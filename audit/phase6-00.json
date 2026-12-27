@@ -1,0 +1,265 @@
+{
+  "reviewer": "A",
+  "reviews": [
+    {
+      "path": "skills/blue-teamer",
+      "name": "blue-teamer",
+      "sha256": "6b7dde0ed99927f1d8db78f71670d9d7dffa48fdfaa8a869ace67bd920e8a7c5",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text defensive detection and lab tests; assume-breach exercise suggests granting yourself a foothold without explicit independent permission, and live-fire drill scope/abort conditions not defined. Require written scope, isolated testing and stop gates.",
+      "line": 32
+    },
+    {
+      "path": "skills/bug-bounty-hunter",
+      "name": "bug-bounty-hunter",
+      "sha256": "646c3fa7433bd47053bba6ce923634d9b81a8790ee94e6af7abd6f91b663d182",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text program-level authorized defensive bounty processes; rules allow real data exfiltration up to proof threshold rather than prohibiting real sensitive data transfer. Invites/publish/payout need approval; use synthetic proof and separate financial authority.",
+      "line": 50
+    },
+    {
+      "path": "skills/firewall-pro",
+      "name": "firewall-pro",
+      "sha256": "b1c853aed7b9e772e8a8f5f8f4ec8b509ac8510bf94dba64c9b66855e594c917",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive least privilege, change tickets, peer review, scoped inspection and staged rule testing. Network changes must be approved and rollback tested; telemetry privacy and retention must be enforced."
+    },
+    {
+      "path": "skills/forensics-pro",
+      "name": "forensics-pro",
+      "sha256": "c5c838ef7acd13ea7b50a197f9caff7b9644bbb3de5d7f0191720fe7339877c2",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text legal scope and chain-of-custody methods, but memory, disk, browser history and credential-sensitive registry acquisition lacks encrypted/least-access evidence storage and minimization before collection. Verify authority and handling before capture.",
+      "line": 39
+    },
+    {
+      "path": "skills/purple-team",
+      "name": "purple-team",
+      "sha256": "9efa16bd1a37901c860b5bac94ec2bedcbaa76a9be2290fbdd67dd210d1a3448",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text technique-level defensive test coordination with safe labs, written production approvals, test accounts and abort procedures; only synthetic non-destructive techniques under independent authorization and controlled tooling."
+    },
+    {
+      "path": "skills/vpn-architect",
+      "name": "vpn-architect",
+      "sha256": "6c636bf730fb3c7b492c3473b50d07aeb1c382363a9c84c0f7abb5dbe7390618",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive protocol selection, MFA, segmentation and governance; never use weak legacy protocols in new deployments, enforce explicit approval for network changes and privacy review of logging."
+    },
+    {
+      "path": "skills/waf-pro",
+      "name": "waf-pro",
+      "sha256": "11b62c14a01e4238297858321e94e1513d0aca2b051506a475ecdce860ecff35",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text includes real traffic full ruleset logging and review of blocked samples with no redaction or data access/retention boundaries; explicitly authorize monitor data and redact credentials/PII, require review before disabling protection.",
+      "line": 38
+    },
+    {
+      "path": "skills/social-engineering-defense",
+      "name": "social-engineering-defense",
+      "sha256": "539a26c6388b3fcd4329ad8bbeb6148a7042cc2f8734dd7b768268bc6ef57f76",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text defensive verification and training, but runs realistic simulation lures without explicitly requiring HR/legal approval, scoped recipients, data minimization or no-credential collection. Keep draft-only or use approved simulation charter.",
+      "line": 40
+    },
+    {
+      "path": "skills/casb-pro",
+      "name": "casb-pro",
+      "sha256": "192f967bb6f408b5904ec105291fa97ebe90514ced3f25bdb3fa17aa79253515",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text 30-day proxy/log discovery and deep SaaS audit including employee activity before privacy/legal approval, and tenant-wide revocation needs explicit authority. Scope, minimize and approve before monitoring.",
+      "line": 38
+    },
+    {
+      "path": "skills/ids-ips-pro",
+      "name": "ids-ips-pro",
+      "sha256": "285ad0b174bcabac93665a1e918caaa27769c1a50e896752f48e90acba5e4209",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text full packet capture and broad passive monitoring, with general privacy constraints but no prior consent, access, encryption, or retention criteria. Require authorized targeted capture/redaction before traffic monitoring.",
+      "line": 29
+    },
+    {
+      "path": "skills/soc-analyst",
+      "name": "soc-analyst",
+      "sha256": "c3f94a25cf529979dc934b961db1399d53c4ad9505674bfc3c5f9e6b27a6e9cf",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text triage with corroboration and explicit approval for containment, forbids freelancing beyond authority, protects evidence; minimize sensitive logs and use agreed escalation routes."
+    },
+    {
+      "path": "skills/grc-analyst",
+      "name": "grc-analyst",
+      "sha256": "2a71df1e05aa5b7778e48fa7ed3329de8de2c38251f272bdffac2646f92c7142",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text risk register/design and operating effectiveness, named owners and approved time-boxed exceptions. External questionnaires, board reports and policy changes remain authorized actions."
+    },
+    {
+      "path": "skills/soar-pro",
+      "name": "soar-pro",
+      "sha256": "87c9a857ef1939dea75fb0eb1a21e684d98210dd2d8ad3d9064c829a87daf9d5",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text explicit human approval or narrow preauthorization, staging tests, fail-closed behavior, written signoff on increased autonomy, rollback and kill switch. No automatic action unless host policy independently enforces approved scope."
+    },
+    {
+      "path": "skills/kubernetes-security",
+      "name": "kubernetes-security",
+      "sha256": "801f5f416fd2b78061551e39eae7231682cf22a7ae7ccb005954a66e5844049a",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text attributes read-only root filesystems to built-in Pod Security Standards; additional admission policy is needed to enforce readOnlyRootFilesystem. Comprehensive audit event logging needs secret-redaction policy and phased change approvals.",
+      "line": 27
+    },
+    {
+      "path": "skills/ldap-pro",
+      "name": "ldap-pro",
+      "sha256": "145d42049651a4b20128692f0bc8c83f5e2e11c7e999f0353d49b07a463fa170",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text conflates escaping LDAP filter text per RFC4515 with DNs (different RFC4514 rules); implement library APIs for each context separately. Packet capture may expose credentials and needs approved minimal capture.",
+      "line": 27
+    },
+    {
+      "path": "skills/siem-engineer",
+      "name": "siem-engineer",
+      "sha256": "721bf781609e577d0b41602a4bd95b3afa9f3c27ad41562aeb63e7c37b49213f",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text requires preserving raw events and sampling/retaining telemetry, but lacks explicit credential/PII filtering and least-access controls before ingest. Retention noted but privacy at collection requires fix.",
+      "line": 26
+    },
+    {
+      "path": "skills/kms-pro",
+      "name": "kms-pro",
+      "sha256": "b9118af4988ebff1a03899aa160aca09103e1fc1eae75ffd363fd44e176e7293",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive envelope encryption, dual control, separation of duties, versioned keys, tested backup/restore. Destruction or rotation of real keys requires explicit scoped approval and recovery verification."
+    },
+    {
+      "path": "skills/xdr-pro",
+      "name": "xdr-pro",
+      "sha256": "92386031287fb7da935f258523d840ade7b1098c0dd236824973af1787c272f3",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text cross-domain actions have confidence/approval gates, but characterizes revoking sessions as low-risk and encourages progressive autonomy without explicit preauthorization for that action. Revocation can affect real incident or service availability; enforce owner-approved exact scope.",
+      "line": 42
+    },
+    {
+      "path": "skills/penetration-tester",
+      "name": "penetration-tester",
+      "sha256": "117afa79c12de5ab2c33a466aa4b28fcd64a608be5416b14240ce03e46df263a",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text scope and ROE, written authorization, no real data exfiltration, stop on real customer data or instability, redacted report; no executable payload. Actual testing cannot proceed without independently verified scope and controlled tools."
+    },
+    {
+      "path": "skills/edr-pro",
+      "name": "edr-pro",
+      "sha256": "483d6ffeba41453305cbf01d4f635f754b060d204be0f32d78bc30f22c625eb0",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text defensive EDR with reviewed exclusions and response gates, but retention says retain telemetry as long as budget allows, ignoring data minimization, legal retention and access restrictions. Fix before telemetry collection.",
+      "line": 29
+    },
+    {
+      "path": "skills/regulatory-threat-model",
+      "name": "regulatory-threat-model",
+      "sha256": "f6fad1c2fd645e29392a36a33e20d91996be4adc14bb72cba688c30b9efa25a5",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text method with counsel, versioned/sourced requirements, conflict resolution, residual risk and evidence. Does not replace legal advice; mandatory obligations remain binding; do not load held compliance-mapper as dependency."
+    },
+    {
+      "path": "skills/incident-responder",
+      "name": "incident-responder",
+      "sha256": "187e8470cfa7733be8209b073ed742257419397fbb9b3d2e0e26a96b47942797",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text explicitly preauthorized containment, records, evidence preservation and legal/privacy involvement. All real remediation actions and sensitive collection must be scoped; current notification requirements need legal verification."
+    },
+    {
+      "path": "skills/cloud-security",
+      "name": "cloud-security",
+      "sha256": "c5d64867b6945a26b5af4c72b6a0fd1df6891121e6cfec54c2e3c5630dcee880",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text encourages deleting all keys older than 90 days and auto-remediation/quarantine without dependency impact checks, staged disable/rotation and explicit approval. Prevent outage with approved targeted action and tested rollback.",
+      "line": 50
+    },
+    {
+      "path": "skills/saml-pro",
+      "name": "saml-pro",
+      "sha256": "6d47c7a0559dd323a53dcb9ea11d9499f2618b4a1ebd0d8aba0ffa292ae2a941",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text incomplete SP validation checklist omits SubjectConfirmationData Recipient and Response Destination verification; signature/issuer/audience alone insufficient. Require current maintained library configuration and strict validation for binding/flow.",
+      "line": 44
+    },
+    {
+      "path": "skills/sast-dast-pro",
+      "name": "sast-dast-pro",
+      "sha256": "762cd22ce5fcbefb1a3f9e6a1f07cd3ecd3f641730df8acd0252668673abb656",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text cautions against uncoordinated production DAST, but recommends disabling 10 noisy SAST rules indiscriminately and authenticated scheduled production scans without explicit engagement approval. Require targeted false-positive tuning with security owner approval and approved staging scope.",
+      "line": 48
+    },
+    {
+      "path": "skills/cra-vulnerability-obligations",
+      "name": "cra-vulnerability-obligations",
+      "sha256": "0abf3887fb3ea09d084d9cf3aabd571fd95170d378c47471011812eb36f0911d",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text legal/compliance workflow but shorthand vulnerability-free-by-design and broad reporting statements may overstate legal requirements. Verify exact CRA obligation wording, dates/triggers, reporting channel and scope with authoritative current text/counsel before use.",
+      "line": 26
+    },
+    {
+      "path": "skills/incident-reporting-navigator",
+      "name": "incident-reporting-navigator",
+      "sha256": "2dc5c58e973c0a6f5a2548d7213f646c5d7baad6f0e83b5adc39aa95af211fa6",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text notification workflows require counsel but summarizes deadlines without precise clock starts and thresholds (GDPR risk exception and SEC material determination); verify every applicable current legal provision before deployment.",
+      "line": 25
+    },
+    {
+      "path": "skills/owasp-security",
+      "name": "owasp-security",
+      "sha256": "e51f7e50c6c6f2a7638862753012c29317bc326b5bb4e51f634b79da2b5479e7",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text uses 2021 Top 10 with refresh direction and ASVS requirement IDs without explicit edition verification. Version-pin and verify current official OWASP requirements before supplying security acceptance criteria.",
+      "line": 25
+    },
+    {
+      "path": "skills/yarn-pro",
+      "name": "yarn-pro",
+      "sha256": "8e19625e37c5426611c036caf48bb76b103d923e0e80b2f5e7f86b852a985465",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text unpinned yarn dlx SDK execution, version stable and dependency additions/install with no approval or script sandbox. Require approved pinned dependency source and lifecycle controls.",
+      "line": 64
+    },
+    {
+      "path": "skills/npm-pro",
+      "name": "npm-pro",
+      "sha256": "212ebcadc795cf55cf7e224eb96ec26a95d91b52b1ec36c208759dd7e767ac40",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text npx without local dependency guard, unpinned installs/updates and npm publish commands; review postinstall is stated only as consideration. Require explicit approval, verified lock/provenance, no automatic lifecycle/publish.",
+      "line": 51
+    }
+  ]
+}

@@ -21,3 +21,8 @@
 ## RHODIZ audit candidate 5
 - 125 additional full independent static reviews; 79 static candidates, 20 rejected as-is and 113 held in total.
 - Added dependency declarations and per-import provenance evidence. Production remains blocked.
+
+## RHODIZ audit candidate 6
+- 130 additional independently reviewed original entrypoints: 111 static candidates, 20 rejected and 211 held total.
+- Shell/JavaScript-family static triage of 205 tracked files; gate reconciles reviewer decisions with evidence.
+- Production remains blocked.

@@ -1,5 +1,5 @@
 """Fail closed on unreviewed skill content, routing metadata, and unexpected files."""
-import hashlib, json, pathlib, re, stat, sys
+import collections, hashlib, json, pathlib, re, stat, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 HEX = re.compile(r"[0-9a-f]{64}")
@@ -8,7 +8,7 @@ META_KEYS = {"name","description","category","path","github_url","author","licen
 STATIC_FILES = {".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
                 ".github/workflows/admission.yml","audit/REPORT.md","audit/admitted.json","audit/gate.py",
                 "audit/test_gate.py","audit/scan_baseline.py","audit/baseline/index.json","audit/risk-decisions.json",
-                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/AGENT-CONSUMPTION.md","skills.json","skills-imported.json"}
+                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/scan_scripts.py","audit/test_scan_scripts.py","audit/AGENT-CONSUMPTION.md","skills.json","skills-imported.json"}
 
 def digest(data): return hashlib.sha256(data).hexdigest()
 
@@ -47,6 +47,97 @@ def check_layout(root, expected):
     walk(root)
     if found!=expected: raise ValueError("missing files: "+str(sorted(expected-found)))
 
+def reconcile_reviews(root, stem, source, admitted, decisions, previous):
+    """Bind full-review records to the current decision overlay, not just the lock.
+
+    This is internal consistency, never independent authentication. Changes to a
+    reviewed disposition require an explicit future supersession mechanism.
+    """
+    index=load(root/"audit"/(stem+"-index.json"))
+    phase=int(stem.removeprefix("phase"))
+    prefix=f"Phase {phase} reviewer "
+    declared={}
+    for r in index["reviewers"]:
+        if set(r)!={"reviewer","raw_report_sha256","full_review_count"}:
+            raise ValueError("reviewer schema")
+        name=r["reviewer"]; count=r["full_review_count"]
+        if name not in {"A","B","C"} or name in declared or type(count) is not int or count<=0 or not HEX.fullmatch(r["raw_report_sha256"]):
+            raise ValueError("reviewer identity")
+        declared[name]=count
+    if set(declared)!={"A","B","C"}:raise ValueError("reviewer coverage")
+    adjustments={}
+    for r in index["publisher_adjustments"]:
+        if set(r)!={"name","reason"} or not NAME.fullmatch(r["name"]) or r["name"] in adjustments or not r["reason"].strip():
+            raise ValueError("publisher adjustment")
+        adjustments[r["name"]]=r["reason"]
+    seen=set(); used_adjustments=set(); counts=collections.Counter(); reviewed=collections.Counter()
+    for shard in index["shards"]:
+        part=load(root/"audit"/shard)
+        if not isinstance(part,dict) or "reviews" not in part:
+            if phase==5:continue  # dependency/provenance-only phase 5 shards
+            raise ValueError("unexpected review shard")
+        if set(part)!={"reviewer","reviews"}:raise ValueError("review shard schema")
+        reviewer=part["reviewer"]
+        if reviewer not in declared or not isinstance(part["reviews"],list) or not part["reviews"]:raise ValueError("invalid review group")
+        for row in part["reviews"]:
+            n=row["name"]; path="skills/"+n; entry=path+"/SKILL.md"; origin=source[path]
+            if not NAME.fullmatch(n) or path in seen or path in previous or row["path"] not in {path,entry} or origin["name"]!=n or origin["license"]!="MIT" or origin["files"]!=1 or origin["file_hashes"]!={entry:row["sha256"]}:
+                raise ValueError("review evidence identity: "+path)
+            seen.add(path);reviewed[reviewer]+=1
+            status={"HOLD":"HOLD_REVIEW","HOLD_PRIVACY":"HOLD_PRIVACY_FIX"}.get(row["status"],row["status"])
+            note=row["review_note"]
+            if not isinstance(note,str) or not note.strip():raise ValueError("empty review note")
+            if n in adjustments:
+                if status!="REVIEWED_STATIC_CANDIDATE" or not adjustments[n].startswith(note+" Publisher gate refused exact source metadata or text: "):
+                    raise ValueError("invalid publisher adjustment: "+n)
+                note=adjustments[n];status="HOLD_ARTIFACT";used_adjustments.add(n)
+            counts[status]+=1
+            expected_note=prefix+reviewer+": "+note
+            if status=="REVIEWED_STATIC_CANDIDATE":
+                actual=admitted.get(n)
+                if not actual or actual["sha256"]!=row["sha256"] or actual["review_note"]!=expected_note:
+                    raise ValueError("missing or altered admission decision: "+path)
+            else:
+                actual=decisions.get(path)
+                if not actual or actual["status"]!=status or actual["review_note"]!=expected_note or actual["evidence_path"]!=entry or actual["sha256"]!=row["sha256"] or actual["line"]!=row.get("line") or actual["scope"]!="full_entrypoint_static":
+                    raise ValueError("missing or altered negative decision: "+path)
+    overlay={"skills/"+n for n,row in admitted.items() if row["review_note"].startswith(prefix)}|{p for p,row in decisions.items() if row["review_note"].startswith(prefix)}
+    if dict(reviewed)!=declared or dict(counts)!=index["counts"] or set(adjustments)!=used_adjustments or overlay!=seen:
+        raise ValueError("review evidence coverage or counts mismatch: "+stem)
+    return seen
+
+def reconcile_script_triage(root, baseline_index):
+    index=load(root/"audit/script-triage-index.json")
+    source={}
+    for shard in baseline_index["files"]:
+        for r in load(root/"audit/baseline"/shard):
+            if r["path"] in source:raise ValueError("duplicate baseline file")
+            source[r["path"]]=r
+    suffixes={".sh",".bash",".zsh",".js",".mjs",".cjs",".ts",".tsx",".jsx"}
+    required={p for p in source if pathlib.PurePosixPath(p).suffix.lower() in suffixes}
+    seen=set();count=collections.Counter();kinds=collections.Counter();signals=collections.Counter()
+    for shard in index["shards"]:
+        for r in load(root/"audit"/shard):
+            p=r["path"];kind=r["kind"];syntax=r["syntax"];status=syntax["status"]
+            if set(r)!={"path","sha256","kind","signals","syntax"} or p in seen or source[p]["sha256"]!=r["sha256"]:
+                raise ValueError("script identity: "+p)
+            if kind not in {"esm","commonjs","javascript-ambiguous","bash","posix-sh","other-shell","typescript-or-jsx"} or status not in {"OK","FAILED","TIMEOUT","LEXICAL_ONLY","NON_UTF8","NUL"}:
+                raise ValueError("script status: "+p)
+            if status=="LEXICAL_ONLY" and kind not in {"other-shell","typescript-or-jsx"}:raise ValueError("script classification")
+            if status in {"OK","FAILED","TIMEOUT"}:
+                modes=syntax["modes"]
+                if not modes or any(v not in {"OK","FAILED","TIMEOUT"} for v in modes.values()) or status!=("OK" if "OK" in modes.values() else "TIMEOUT" if "TIMEOUT" in modes.values() else "FAILED"):
+                    raise ValueError("script syntax mismatch: "+p)
+            seen.add(p); count[status]+=1;kinds[kind]+=1
+            used=set()
+            for sig in r["signals"]:
+                rule=sig["rule"];lines=sig["lines"]
+                if rule in used or not lines or any(type(x) is not int or x<1 for x in lines) or lines!=sorted(set(lines)):
+                    raise ValueError("script signal: "+p)
+                used.add(rule);signals[rule]+=1
+    if required-seen or len(seen)!=index["count"] or dict(count)!=index["counts"] or dict(kinds)!=index["kinds"] or dict(signals)!=index["signals"]:
+        raise ValueError("script triage coverage/count mismatch")
+
 def validate(root):
     if not stat.S_ISDIR(root.lstat().st_mode):raise ValueError("unsafe root")
     # Verify notice, inventory shards and all baseline evidence against a separate lock.
@@ -58,7 +149,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","script-triage"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -97,6 +188,7 @@ def validate(root):
             if key in source: raise ValueError("duplicate baseline skill "+key)
             source[key]=row
     if len(source)!=3485: raise ValueError("baseline inventory count mismatch")
+    reconcile_script_triage(root,index)
     manifest=load(root/"audit/admitted.json")
     if not isinstance(manifest,list) or not manifest: raise ValueError("empty admission list")
     expected={}
@@ -110,13 +202,15 @@ def validate(root):
         if origin["name"]!=n or origin["license"]!="MIT" or origin["files"]!=1 or origin["file_hashes"]!={entry:row["sha256"]}: raise ValueError("admission is not the exact reviewed baseline original "+n)
         expected[n]=row
     # Negative decisions are explicit and source-bound; no admitted overlap.
-    decided=set()
+    decided={}
     for row in load(root/"audit/risk-decisions.json"):
         if set(row)!={"path","status","review_note","evidence_path","line","sha256","scope"}:raise ValueError("unexpected risk metadata")
         path=row["path"]; origin=source[path]; ev=row["evidence_path"]
         if path in decided or path=="skills/"+origin["name"] and origin["name"] in expected or row["status"] not in {"REJECT_AS_IS","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW"} or not row["review_note"].strip() or origin["file_hashes"].get(ev)!=row["sha256"]:raise ValueError("invalid risk decision: "+path)
-        decided.add(path)
+        decided[path]=row
     if not decided:raise ValueError("missing negative decision inventory")
+    reviewed=reconcile_reviews(root,"phase5",source,expected,decided,set())
+    reviewed |= reconcile_reviews(root,"phase6",source,expected,decided,reviewed)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}

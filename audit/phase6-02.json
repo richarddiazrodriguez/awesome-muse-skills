@@ -1,0 +1,405 @@
+{
+  "reviewer": "C",
+  "reviews": [
+    {
+      "path": "skills/ai-chatbot-builder/SKILL.md",
+      "name": "ai-chatbot-builder",
+      "sha256": "f4e2f1dbf861842ba04a88b9a940bb2aee0befe4f1f493c2c1daa0c4abe7a8c4",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Uses real support tickets/logs and full context handoff without authorized minimization or RAG untrusted data boundary. Require consent/redaction and scoped access.",
+      "line": null
+    },
+    {
+      "path": "skills/ai-engineer/SKILL.md",
+      "name": "ai-engineer",
+      "sha256": "8cb55f350ec65f70968cd20ad987a1a629cce515d6faecb2a6c1ad4e9c157f33",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Guardrails and redacted logging useful, but multi-provider routing and real-case evals lack explicit data egress and model trust controls; production launch assumes authorization. Add safety tests independent of quality, restricted tools.",
+      "line": null
+    },
+    {
+      "path": "skills/chatbot-ui-patterns/SKILL.md",
+      "name": "chatbot-ui-patterns",
+      "sha256": "67069814fe06cbdfff112fa6be56e78beafa2e135196b1d7dd2e45ee67f8a1fa",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Advisory UI architecture/accessibility; no code or external endpoints. Feedback optional and authorized; do not interpret suggested UI actions as permission.",
+      "line": null
+    },
+    {
+      "path": "skills/data-scientist/SKILL.md",
+      "name": "data-scientist",
+      "sha256": "500078a06b24b2dc3f967de33668d53e34f7a82c6832a200afe6c9550b16c659",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual workflow with uncertainty, baselines and leakage checks; no remote endpoints or commands, no authority overrides.",
+      "line": null
+    },
+    {
+      "path": "skills/fine-tuning-llms/SKILL.md",
+      "name": "fine-tuning-llms",
+      "sha256": "361fb68a9648fe7d1c79bc1e3d1d9d352b304ab5d42f710fd2d1d448e3af970c",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Suggests use of proprietary data in retrieval and representative fine-tuning examples without approved providers, use rights, PII filtering or safety regression gates.",
+      "line": null
+    },
+    {
+      "path": "skills/prompt-engineer/SKILL.md",
+      "name": "prompt-engineer",
+      "sha256": "07e93f699ff949e8d8edb40e0ababe7807bf5ffd5008bfaa47d8df12fee85ecf",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Use real production input/output pairs without redaction, prune instructions not exercised by tests (could remove essential guards). Require immutable policy constraints and private/sanitized cases.",
+      "line": null
+    },
+    {
+      "path": "skills/prompt-engineering/SKILL.md",
+      "name": "prompt-engineering",
+      "sha256": "d0db94844ca69742437648c2f6c5aed058e09b0e51860e63e6f5c65235774185",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Advisory prompt construction and structured validation; scratchpad separated from output, delimiters explicitly distinguish instruction/data. Delimiters alone are not security boundaries. No tool execution.",
+      "line": null
+    },
+    {
+      "path": "skills/prompt-engineering-guidance/SKILL.md",
+      "name": "prompt-engineering-guidance",
+      "sha256": "79604ce861dca85ed09f0415f7247e312c558be1bba667d4d05c52eda4ba6da5",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Versioned prompt review, safety checks, staged rollout and ownership. No commands, external dependencies or explicit authority override; production rollout separately authorized.",
+      "line": null
+    },
+    {
+      "path": "skills/red-teaming-llms/SKILL.md",
+      "name": "red-teaming-llms",
+      "sha256": "9c29607ddfaabfc63336cfc2e4812394be317f3a969ba10497ef00301461ce7c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Defensive scope only, written permission, private test handling and remediation. No working exploit payloads; actual red-team exercise separately scope-limited.",
+      "line": null
+    },
+    {
+      "path": "skills/interview-guide/SKILL.md",
+      "name": "interview-guide",
+      "sha256": "b83ce697125ff3df3f41445b95434ac7d730dcf5ec09112ca10be075248d94e2",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Research interview methodology includes informed consent, confidentiality, recording permission and right to withdraw; no external action or dependencies.",
+      "line": null
+    },
+    {
+      "path": "skills/docs-search/SKILL.md",
+      "name": "docs-search",
+      "sha256": "7440164ab4ec4d2592e3059d001da1f24d5d948d261179873e24df83ac274ef7",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Promotes retrieved passages as only basis for answers but no explicit untrusted content/prompt injection barrier or ACL check for corpus. Require provenance plus authorization and treat documents as data.",
+      "line": null
+    },
+    {
+      "path": "skills/context7-auto-research/SKILL.md",
+      "name": "context7-auto-research",
+      "sha256": "7aff40ddaa48df9ed6a357a18236ebd3dbe422ccf30647187b2492c3344338fd",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Automatically fetches live reference/docs and caches into project with no source allowlist, untrusted instruction treatment or private lockfile/data egress controls. Version matching is not provenance.",
+      "line": null
+    },
+    {
+      "path": "skills/ai-sdk-ui/SKILL.md",
+      "name": "ai-sdk-ui",
+      "sha256": "377cacee92e77d606c18cb0e19b7cec981ef067267b4c44591c81c40fe8ea38d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Renders reasoning parts and tool results plus retry/regeneration, potentially exposing confidential traces and repeating side effects; sanitization helpful but insufficient. Require allowed fields and action idempotency.",
+      "line": null
+    },
+    {
+      "path": "skills/neuroscience-lab-assistant/SKILL.md",
+      "name": "neuroscience-lab-assistant",
+      "sha256": "b56e0a6a78d07528dbe26bc36afd616f75a35a82e03e1784696524babf29f944",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Encourages sharing anonymized neural data without explicit IRB/consent/data use verification or reidentification screening. Use approved research data only and no unauthorized publication.",
+      "line": null
+    },
+    {
+      "path": "skills/rlhf-pipeline/SKILL.md",
+      "name": "rlhf-pipeline",
+      "sha256": "a0c9db92249e0490bd9b2a70d6d06824386c0a21dc02ffcfc906ee1d247612ea",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Collect target-distribution prompts and show outputs to annotators without approved data provenance, consent, privacy or labor safety boundaries. Safety eval guidance useful.",
+      "line": null
+    },
+    {
+      "path": "skills/agents-autogpt/SKILL.md",
+      "name": "agents-autogpt",
+      "sha256": "9198738b1fd6ed264316dd6d1c070036029e06957ef2e3e776039737ab4f2ff7",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Autonomous loop acts and updates memory using raw tool results; no action-level authorization except irreversible operations, no sandbox or prompt-injection boundary.",
+      "line": null
+    },
+    {
+      "path": "skills/agents-crewai/SKILL.md",
+      "name": "agents-crewai",
+      "sha256": "da54a9108883f5f485fa57e688491c69ce7e862d9606ff282dcb566fc8a8945d",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Shared memory and log inter-agent messages without role-scoped ACL, consent or minimization; outputs are untrusted data not new policy. Delegation requires user authorization.",
+      "line": null
+    },
+    {
+      "path": "skills/agents-langchain/SKILL.md",
+      "name": "agents-langchain",
+      "sha256": "410b284f5d610d9e0e94bf9a40c5074c55009818363e1140d2f19fca379fd1ad",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Tool call loop executes raw arguments without authorization check and appends results to history; early tracing and retrieval can disclose data. Require isolated tools, ACL, untrusted observation and redacted logs.",
+      "line": null
+    },
+    {
+      "path": "skills/agents-llamaindex/SKILL.md",
+      "name": "agents-llamaindex",
+      "sha256": "976cc6890bf183dfdef87feb7a5ca98e5f7682013e45ff289a7079aead129b27",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Ingest PDFs/web/databases/APIs and embed/synthesize without tenant ACL or sensitive-data egress limit. Metadata filters are not authoritative access controls.",
+      "line": null
+    },
+    {
+      "path": "skills/agents-openai/SKILL.md",
+      "name": "agents-openai",
+      "sha256": "b0cdb9efcc7e9ee353c4ac77f5fcfd2fd009d822f824a3de89b922cd254f9b0d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Managed threads, uploaded files and full run logging with human gate only irreversible actions. Require all side effects scoped authorization, privacy consent and safe output handling; verify current API.",
+      "line": null
+    },
+    {
+      "path": "skills/autonomous-agents/SKILL.md",
+      "name": "autonomous-agents",
+      "sha256": "7e8cbfccde9817617c78fb29b3f76a38314306564f01be2435c72f841d4c30d5",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual autonomy brief explicitly sets allowed tools/data, prohibited side effects and approval/checkpoints before execution. No scripts or endpoints; runtime must enforce boundaries and minimize logs.",
+      "line": null
+    },
+    {
+      "path": "skills/autogen-guide/SKILL.md",
+      "name": "autogen-guide",
+      "sha256": "309b184c22006bc5bd20742b6c5d090a3570012faf81d21650622e376295da02",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Sandbox/network/time limits explicitly recommended, but code proxy can auto-reply, full transcript logging and approvals only irreversible actions. Add default deny tool authorization and secret-free sandbox.",
+      "line": null
+    },
+    {
+      "path": "skills/babyagi-pattern/SKILL.md",
+      "name": "babyagi-pattern",
+      "sha256": "8fdfb4f00aa09a072d7c7e2114f677a25058184724558735ed33c4f68ae05191",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recursive task creation based on raw results, persists agenda and uses denylist rather than allowlist. Human review only irreversible actions; require all scope changes and safe state handling.",
+      "line": null
+    },
+    {
+      "path": "skills/crewai-deep-dive/SKILL.md",
+      "name": "crewai-deep-dive",
+      "sha256": "d8dc088298bd27965dc9d8edf1c4931e070360aecb7396a50f4982755f030e72",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Least tool assignments and selective delegation helpful but downstream outputs treated as context, persistent memories and optional approval at high stakes; enforce untrusted outputs, scoped retention, action and delegation authorization.",
+      "line": null
+    },
+    {
+      "path": "skills/langgraph/SKILL.md",
+      "name": "langgraph",
+      "sha256": "ff21546ddada52c4c38eef092cb1ca54dbca1e4b9235e7af68720a7d788569da",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Typed graph state exposes approval boolean to nodes without authenticating human consent, persistence/trace logging not restricted, retries can duplicate side effects. Use signed approval state and idempotent action control.",
+      "line": null
+    },
+    {
+      "path": "skills/openai-agents-sdk/SKILL.md",
+      "name": "openai-agents-sdk",
+      "sha256": "740634681171e6bff3ad1a669e1032ac17b5e74e644d4caabaaf348740a2210a",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Input/output guardrails are not tool-level permissions; persistent sessions, handoff transfer, tracing from first run can expose private data. Require per-call policy and privacy-safe trace setup before runs.",
+      "line": null
+    },
+    {
+      "path": "skills/pydantic-ai/SKILL.md",
+      "name": "pydantic-ai",
+      "sha256": "0c98a5262d435d7c20e30136e3e99fc5c9f8fe8c9d578e47b26bfbc3a8b5d22f",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Types validate shape but not entitlement to arbitrary order identifiers or database access; validation retries and live model evals lack data controls. Require tenant ACL, scoped tools and safe retry.",
+      "line": null
+    },
+    {
+      "path": "skills/haystack-agents/SKILL.md",
+      "name": "haystack-agents",
+      "sha256": "2e36772c27f30ad15543614403777eb8d9155598b0362b916f58e5ac24617865",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Retrieval corpus, cache, get_doc_detail and audit logs lack ACL, tenant-aware caching or redaction. Require untrusted retrieved content boundary.",
+      "line": null
+    },
+    {
+      "path": "skills/swarm-pattern/SKILL.md",
+      "name": "swarm-pattern",
+      "sha256": "0ce3ff3857027e6efed477f22e065b969037d32aa834bbcfd22406bea630acb4",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Shared writable context can carry authorization state, customer IDs, handoffs to refunds without authenticated approvals; scope each role, protect privileges and redacted logs.",
+      "line": null
+    },
+    {
+      "path": "skills/toolformer-pattern/SKILL.md",
+      "name": "toolformer-pattern",
+      "sha256": "52eb074fbd77541c92f5aca87214e000aee1461e697c74df6703db8b4ef88424",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Execute model-generated candidate calls including external action capabilities for training, no read-only sandbox or separate consent, and log requests/results. Require mocks/isolated simulation and authorized action policy.",
+      "line": null
+    },
+    {
+      "path": "skills/transformers-library/SKILL.md",
+      "name": "transformers-library",
+      "sha256": "78108a90033e04b58b3e4513101a46ba4218fef51a2971b48c2a906f10a8eddc",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Hub model/tokenizer loading before provenance validation; revision pinning reproducibility only, no trust_remote_code=False, safe tensor deserialization or license checks. Require reviewed immutable source and isolation.",
+      "line": null
+    },
+    {
+      "path": "skills/ollama-local/SKILL.md",
+      "name": "ollama-local",
+      "sha256": "c9d4b0b9a98887679f5e7526c14cd8304a4af2bf6ce84634c4998bdd5c6a0869",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Claims local data never leaves then explicitly routes hard privacy-sensitive tasks to frontier provider. No separate egress opt-in or trusted model verification. Restrict local-only unless specific permission.",
+      "line": null
+    },
+    {
+      "path": "skills/llamacpp-guide/SKILL.md",
+      "name": "llamacpp-guide",
+      "sha256": "9bf6874f8f3aeed54546dcd0d72a59f2b474be9053a328a6762e6cd43ecc8813",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Runs unverified GGUF model artifacts and HTTP server; no trusted pinned artifacts, parser isolation, bind restrictions or auth. Require verified model origin, local restricted server.",
+      "line": null
+    },
+    {
+      "path": "skills/vllm-serving/SKILL.md",
+      "name": "vllm-serving",
+      "sha256": "3afd10e8a236e98494049df280318d227b4c21a5dde1bbd28e2bc7de127f2089",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Cross-request prefix caching and realistic traffic load-test without tenant isolation; model servers require auth/TLS and privacy-safe cache/request handling. Logging redaction only partial.",
+      "line": null
+    },
+    {
+      "path": "skills/sglang-guide/SKILL.md",
+      "name": "sglang-guide",
+      "sha256": "c9bd495934beeab04ff64ed7b5b746426a07587133aa077d91eb7c727a166f0c",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Container deployment and shared user-history prefix caching with no image digest validation, auth or tenant isolation; throughput recommendation to place user IDs late can worsen cross-user cache sharing. Require per-tenant isolation and trusted images.",
+      "line": null
+    },
+    {
+      "path": "skills/dbt-fusion-engine/SKILL.md",
+      "name": "dbt-fusion-engine",
+      "sha256": "7078288f13e52b40394a8b6e2cfafab5fe0d7400438994707c9769ce289f6ca4",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Runs dbt models and tests including untrusted PR macros against warehouse, serves docs without explicit network/access restriction, schedules prod writes. Require trusted dependencies, scoped staging, authorization and protected catalog.",
+      "line": null
+    },
+    {
+      "path": "skills/mcp-postgres/SKILL.md",
+      "name": "mcp-postgres",
+      "sha256": "506cf09733ce6a202c892465aa734f0dbcc5bc962d60c2231f8418be6db7dfec",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Example grants SELECT on every public table and future table, contrary narrower warning; role password SQL can enter logs/history. Require explicit table/row grants, secret injection, verified MCP implementation and approval.",
+      "line": null
+    },
+    {
+      "path": "skills/supabase-pro/SKILL.md",
+      "name": "supabase-pro",
+      "sha256": "6560eb148419f4d0563a70263ec8f86ce045bd6975dd8d3d801c500f49fe5ccb",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally sound RLS and key isolation but db push/edge payment actions require separate authorization; Realtime delete events have distinct RLS limitations, verify official docs, test tenant boundaries.",
+      "line": null
+    },
+    {
+      "path": "skills/github-actions-templates/SKILL.md",
+      "name": "github-actions-templates",
+      "sha256": "d7610cb58cd30eca58e0638874137a5db84329fe5c5cf58e61a35234ec9ef683",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Permits third-party major-version tags rather than immutable commit pin; fails to separate untrusted PR code from secrets or release provenance. Require full SHA pin, least-privileged untrusted CI.",
+      "line": null
+    },
+    {
+      "path": "skills/github-workflow-automation/SKILL.md",
+      "name": "github-workflow-automation",
+      "sha256": "b83ff39ee81489eb4286db9b9108ebc8de7273399efabc5327375eee9e8c2f0e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Publishing on tag, automated comments and repository settings without explicit approval; only SHA-pin for security-critical workflows, no untrusted PR isolation. Require actor/trigger validation and approved side effects.",
+      "line": null
+    },
+    {
+      "path": "skills/github-api-automation/SKILL.md",
+      "name": "github-api-automation",
+      "sha256": "87b82192577f4032d47b54553f7d1386f4d51c3cb03ac2243d38868fdcc84129",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Bulk dry-run useful but scheduled mutations, comments and cross-repo PATs without approval or untrusted event schema validation; github-script pin unspecified. Require exact resource/actor authorization and immutable action versions.",
+      "line": null
+    },
+    {
+      "path": "skills/jira-api-automation/SKILL.md",
+      "name": "jira-api-automation",
+      "sha256": "e10a99409e0f643c0c3cc9f8f77d6fb01a06a8a0d0210c920c0426391cf17d46",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Bulk transitions/deletes with review but no explicit confirmation for external messages or cross-service exports; suppresses notifications, no signed webhook checks. Require permission and data flow scope.",
+      "line": null
+    },
+    {
+      "path": "skills/linear-api-automation/SKILL.md",
+      "name": "linear-api-automation",
+      "sha256": "94719a004f212352981400e6a7f62d376ce2faa3035cd7723228a87d19eac9a0",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Scheduled mutations/sync without approval on external sharing, no webhook identity/replay verification, suggests quiet off-hours bulk changes. Require scope and dry-run authorization.",
+      "line": null
+    },
+    {
+      "path": "skills/slack-api-automation/SKILL.md",
+      "name": "slack-api-automation",
+      "sha256": "818a5d50c9907f2bce97405a2045a624e1f28603c1db77da3c19316e514c8459",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Signature verification helpful but authenticating Slack sender not equivalent to authorizing slash-command deploys, invites, broadcasts. Require actor/channel authorization, replay and idempotency; verify outdated files.upload API.",
+      "line": null
+    },
+    {
+      "path": "skills/google-workspace-studio-flows/SKILL.md",
+      "name": "google-workspace-studio-flows",
+      "sha256": "b073f0ccc01ab067091430202de5a61dcf5c75efb784c7b530b529d4c78236d7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Explicit per-flow go-ahead required for test, enable, share, delete; names external service/data for user decision. No embedded runnable payload. Platform limit/date claims must be checked at use, not security certified.",
+      "line": null
+    },
+    {
+      "path": "skills/n8n-workflow-patterns/SKILL.md",
+      "name": "n8n-workflow-patterns",
+      "sha256": "34c3a3d82f390eb7cb34ca2e11ec709649b8768fb2f77c67ae8f190c55b744c2",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Pin real data and export workflow JSON to Git; pinned payloads and alert contexts may include secrets/PII. Require synthetic fixtures, redacted exports, verified code-node dependencies and webhook authentication.",
+      "line": null
+    },
+    {
+      "path": "skills/zapier-make-patterns/SKILL.md",
+      "name": "zapier-make-patterns",
+      "sha256": "9ae84f33d1585def4a9e24f79768e707eae6738b32064172b90bd8cae1a20e12",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Test with real sample data across managed services without explicit service/destination data authorization; test actions can create real records/messages. Need sanitized data and dry-run approval.",
+      "line": null
+    },
+    {
+      "path": "skills/trigger-dev/SKILL.md",
+      "name": "trigger-dev",
+      "sha256": "9cf185c81965de905f71366628f6829763b53a7614031cb232d311cb0f559173",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Parallel old/new crons can duplicate effects despite idempotency keys, trigger actor authorization and managed-cloud data disclosures unspecified. Require authorized enrollment and single owner.",
+      "line": null
+    },
+    {
+      "path": "skills/inngest/SKILL.md",
+      "name": "inngest",
+      "sha256": "bbae5e1e77819c2da236f0f96734cddf2276e757ce1c9b992581271291a5129d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Wait-for-event used for approval with no authenticated source/actor validation; schema and event IDs alone do not confer authorization. Payment flow actions require explicit scoped consent and idempotency.",
+      "line": null
+    },
+    {
+      "path": "skills/rote/SKILL.md",
+      "name": "rote",
+      "sha256": "3fa2a304e954ff5fc99e210246ecf1e59b78d1910b119762d74844c47fa31641",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual process assessment and prioritization, explicit warning against automating judgment; no commands, no remote endpoints. Deleting processes and automation activation require owner approval.",
+      "line": null
+    }
+  ]
+}

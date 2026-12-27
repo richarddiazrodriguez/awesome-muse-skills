@@ -1,5 +1,5 @@
 import json, os, pathlib, shutil, tempfile, unittest
-from gate import ROOT, validate, metadata_digest
+from gate import ROOT, validate, metadata_digest, digest
 
 class GateTests(unittest.TestCase):
     def setUp(self):
@@ -77,4 +77,25 @@ class GateTests(unittest.TestCase):
         finally:link.unlink(missing_ok=True)
     def test_duplicate_json_key(self):
         p=self.root/"skills.json"; s=p.read_text().replace('"name":', '"name":"unreviewed","name":',1); p.write_text(s); self.rejects()
+    def relock(self,path):
+        self.mutate_json("audit/evidence-lock.json",lambda a:a.update({path:digest((self.root/path).read_bytes())}))
+    def test_phase5_incorrect_count_even_relocked(self):
+        p="audit/phase5-index.json"
+        self.mutate_json(p,lambda a:a["counts"].update(HOLD_DEPENDENCY=999));self.relock(p);self.rejects()
+    def test_phase5_altered_admission_note(self):
+        self.mutate_json("audit/admitted.json",lambda a:next(x for x in a if x["name"]=="clean-code").update(review_note="unreviewed claim"));self.rejects()
+    def test_phase5_altered_hold_status(self):
+        self.mutate_json("audit/risk-decisions.json",lambda a:next(x for x in a if x["path"]=="skills/skill-lint").update(status="REJECT_AS_IS"));self.rejects()
+    def test_phase5_duplicate_review_even_relocked(self):
+        p="audit/phase5-00.json"
+        self.mutate_json(p,lambda a:a["reviews"].append(a["reviews"][0]));self.relock(p);self.rejects()
+    def test_phase6_count_relocked(self):
+        p="audit/phase6-index.json"
+        self.mutate_json(p,lambda a:a["counts"].update(HOLD_REVIEW=1));self.relock(p);self.rejects()
+    def test_script_triage_hash_relocked(self):
+        p="audit/script-triage-00.json"
+        self.mutate_json(p,lambda a:a[0].update(sha256="0"*64));self.relock(p);self.rejects()
+    def test_script_triage_count_relocked(self):
+        p="audit/script-triage-index.json"
+        self.mutate_json(p,lambda a:a.update(count=1));self.relock(p);self.rejects()
 if __name__=="__main__": unittest.main()

@@ -1,0 +1,1607 @@
+[
+  {
+    "path": "skills-imported/add-shader-cursor-trail/scripts/verify-cursor-trail.mjs",
+    "sha256": "543f870ee86ba7689ef659f2072aafc993b16b1e1438ce2500488b51ffccd590",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          31
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/agent-development/scripts/validate-agent.sh",
+    "sha256": "d22e1292f997169fb745793dc50ebe3e9c6631603e1d77f04c2e79bb1fc63cba",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/artifacts-builder/scripts/bundle-artifact.sh",
+    "sha256": "abf0e480bf6585b56fab8526a407dfb7dc740812bddd70c636e1e8f3df5f9618",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          36
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/artifacts-builder/scripts/init-artifact.sh",
+    "sha256": "355e5dd4382aaaee91f01f1627eaeab30b2676ffa8d9b3ec328a1ae450ebccaa",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          93
+        ]
+      },
+      {
+        "rule": "package_install",
+        "lines": [
+          36
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/build-threejs-scroll-worlds/references/scroll-conductor.js",
+    "sha256": "d72cb6da9f4ad5cdfb1ea42678a073a74f590154f639cf66737d194d1d63c103",
+    "kind": "javascript-ambiguous",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          15,
+          21,
+          40,
+          43,
+          46,
+          68,
+          196,
+          200
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "OK",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/claude-d3js-skill/assets/chart-template.jsx",
+    "sha256": "3aa2859ee1078ec3b9cc47f666cd02b8f96a3bfab5562aea0c4d9b14d4387c39",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/claude-d3js-skill/assets/interactive-template.jsx",
+    "sha256": "d2a8bb59d33c754ed2b7dfed6fbf38f3463c5486c82704b322e098d1f47d209e",
+    "kind": "typescript-or-jsx",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          99,
+          120,
+          125,
+          136
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/data-feeds/scripts/datasets.sh",
+    "sha256": "b68829f0b7baace455278e041ba38bf00f452a60e55506ce4a92f45fe210c12d",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/data-feeds/scripts/fetch.sh",
+    "sha256": "7785de3856f1cdf54e7b896e50de4f75897036ecd28eb5c449c13d2c0b01a6b8",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          23,
+          40
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          15,
+          24,
+          41
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/dependency-updater/scripts/check-tool.sh",
+    "sha256": "80a2cba1a6ecd82c6c69fc58d3e2c0059c9fe7fe958b2e4a7b0836ef2fafae45",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/dependency-updater/scripts/run-taze.sh",
+    "sha256": "b2748f41ec77599cea1649285bcd8b7585441807b4d2c31ce35567c957f024fa",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "package_install",
+        "lines": [
+          13,
+          14
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/design-mirror/scripts/scrape_html.sh",
+    "sha256": "11d3f8dac88ada0f907975261719ebfa8e5c7b30b255b6d29c2df2030d4fb648",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          25
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          13,
+          26
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/design-mirror/scripts/screenshot.sh",
+    "sha256": "daa4ed0b9ec9eb4e5502f5457d73776b852b6feeb58e0eda523be344417a8130",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          25
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          13,
+          26
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/develop-web-game/scripts/web_game_playwright_client.js",
+    "sha256": "e95c3bcbdc0d15eb08fd3a6021283ec32f715b51f1e5847d3db20df526be5996",
+    "kind": "javascript-ambiguous",
+    "signals": [
+      {
+        "rule": "encoded_data",
+        "lines": [
+          179,
+          180,
+          181
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "FAILED",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/diagnosing-bugs/bin/hitl-loop.template.sh",
+    "sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/doordash-spend-guard/scripts/dd-guard.sh",
+    "sha256": "62265a2827e452c263c540a331272bc203e5c198487b3db8fba4cb297c4755c8",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/draw-io/scripts/convert-drawio-to-png.sh",
+    "sha256": "8c69a3210e99f1d98c9df1b01f419da89f4ecc92aefb9cc457244abc8e2b167c",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/epic-design/scripts/validate-layers.js",
+    "sha256": "e02ef000f65e6c690ddc654a9d641f7a28da55813fca47beac770089d7a5a929",
+    "kind": "javascript-ambiguous",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "OK",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/git-context-controller/scripts/gcc_init.sh",
+    "sha256": "fafd47b6e14a9c9e7cf87776ea29deab047539fbd351f71abbf1f84b6ded8c5c",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/git-guardrails-claude-code/bin/block-dangerous-git.sh",
+    "sha256": "234922b83c0a1737ee7300806c21ac0f389b07aaeb65c2d71ccedafbc5e1ea4b",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/git-pushing/scripts/smart_commit.sh",
+    "sha256": "616132ac2632889a8ea3289a3c42d4fddb7404a7cc4d44b2b9887cee27181f43",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/configure-proxy.sh",
+    "sha256": "a8c23f6191af5817b090899e88ed48a3bf1f0d09489915584320c7cfc7c27ce6",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/ensure-latest.sh",
+    "sha256": "403cc736d41020ddf6a2fd0229c23d6d0e31853295fe6721614532b48c388294",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "package_install",
+        "lines": [
+          5,
+          6,
+          10
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/helpers_test.sh",
+    "sha256": "c2773019e718c0f942124cdee43bd2d1556ab6240337304973bdba2c6c96608a",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          41,
+          54,
+          70
+        ]
+      },
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          7
+        ]
+      },
+      {
+        "rule": "package_install",
+        "lines": [
+          12,
+          16,
+          27,
+          31
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/run-local.sh",
+    "sha256": "872c55d836ac86b73a2f08b0a63206979a1ae47f4437f236a6de19829bed3b71",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/select-proxy-sponsors.mjs",
+    "sha256": "42f8097343e2c7701d879e9a13c8ef9e0a683b1454b92f041c226f4bfe0ec7fd",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/select-proxy-sponsors.test.mjs",
+    "sha256": "b142152eaf11fa30100a227dd11bdfe00bd610548af8d1f52f61e5b666cb6a08",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/status-local.mjs",
+    "sha256": "56312eb6671eed1ac50e507b0827438623816db5421c13c9fd47df89984ad472",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "process_execution",
+        "lines": [
+          3,
+          64
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/scripts/status-local.test.mjs",
+    "sha256": "04d22c2365d505eb36e75bdcc8ee5318ff214563f9824b614c7a56212439c995",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/helm-chart-scaffolding/scripts/validate-chart.sh",
+    "sha256": "f1de1b886fc8e171fd4c6e10f1cb53796d47dac9b7a76babd710e2a86471089a",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/examples/load-context.sh",
+    "sha256": "0d614599e711c087b381a4ac7ee3c40758af1022669fc998649d199b9dfe15ed",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/examples/validate-bash.sh",
+    "sha256": "348c58f4cf38a2e7080ea5272935a7658c7122d83dd6c52d0a1f2ef599c176ab",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          25,
+          26,
+          37
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/examples/validate-write.sh",
+    "sha256": "89a8ef9bb7508e4819080e65834d6783afa5a5a614d458a3821b80a329eb32e5",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/scripts/hook-linter.sh",
+    "sha256": "85a7d55488f8f38f9b98350b5cb597fb306432d5e61eaa3444e7226ca9309e0b",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/scripts/test-hook.sh",
+    "sha256": "ded642e811b4731f6a2c90c73b02e00c937511d9ee65236bb8cf9964f0069393",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/hook-development/scripts/validate-hook-schema.sh",
+    "sha256": "7ea466bb2d498da42355a0be89646cb8468f3483eaa7f14564fef85a6afd7bf9",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/idea-refine/bin/idea-refine.sh",
+    "sha256": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/jev-seo/bin/jevseo",
+    "sha256": "02651e7142205befa2508f5533fa4486babf5c6da88a5ba7aa9816125c1c2e55",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/latex-posters/scripts/review_poster.sh",
+    "sha256": "db1fcfcda80c0ae1be5ceb075ec9e7f00df6908aa1bc395c029f8dfcb97f43a9",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "package_install",
+        "lines": [
+          67,
+          123,
+          143
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner/scripts/clean-safe.sh",
+    "sha256": "7d1a914f6d30e1b6d60e60e873f118a1f08ec4322ea20bc31e43f88369c56fc6",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          20,
+          22
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner/scripts/find-extras.sh",
+    "sha256": "7dd0efff3bf74137453ed239902282de4856c1834670a78b8f8ca46b313f0515",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner/scripts/lib.sh",
+    "sha256": "0c2aaeed651b8af7dfbe87cdb2f4cd340193bbc28ce2907d884a7f77163936a8",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          8
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner/scripts/survey.sh",
+    "sha256": "82ad34007f64b0367dbe01e72181b37ee6c03fd299722544fb4c49cf735a5e9e",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner/scripts/trash-items.sh",
+    "sha256": "6e44351d08718bad9b4d31d84377ebc1492e738035baa9e902770ba729b27cf3",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/planning-with-files/scripts/check-complete.sh",
+    "sha256": "8cac13a594852bc00ab2c64db79d346ae651048178055b1afb49878c0faf883e",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/planning-with-files/scripts/init-session.sh",
+    "sha256": "1be722d7471cc1dd58ffd136af2f2e91136559a5acd10929ec507c20a10fc895",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/playwright/scripts/playwright_cli.sh",
+    "sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "package_install",
+        "lines": [
+          4,
+          5,
+          19
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/plugin-settings/examples/read-settings-hook.sh",
+    "sha256": "627fce38d37d64c971401ecc85d548f060075670bcac52f65c92ca156e810c70",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/plugin-settings/scripts/parse-frontmatter.sh",
+    "sha256": "1ab8c42d5a19e0b404af3c573d0267fc19b5987e1d7885f522066ffd76e54553",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/plugin-settings/scripts/validate-settings.sh",
+    "sha256": "2f4975285cba7f16b82c764a95fe76d34ac488308ba6705c04561267da4f4f75",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pptx/scripts/html2pptx.js",
+    "sha256": "c675d09a54d6a002e8ca5917b9d24a6568aa8d455bb7abeb212d4f564dd07a34",
+    "kind": "javascript-ambiguous",
+    "signals": [
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          898
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "OK",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/common.mjs",
+    "sha256": "ef2b06c12cc9356b2c7bed506ab8cfb767129d5d185a9d24596b993dc51f057d",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/model-selection.mjs",
+    "sha256": "47cac1b0cc53c6983831ded09ef94679df3d5ffdd458d70a154617f755dc1bff",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/ollama-adapter.mjs",
+    "sha256": "f95e30198c8d03becb90b3454958b8fef4309d49258dd636b251890b3df2c278",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          15,
+          108
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/pudu-adapter.mjs",
+    "sha256": "a6ed103b592fb5bf355b22e427a3f4c2e076a28961a9ea1615bdfea77a8884a4",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "process_execution",
+        "lines": [
+          1,
+          8
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          43
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/report.mjs",
+    "sha256": "9d7291d16a62f22cb36261628bb439a3a1cdbe84a1058bab65a209d7b7102a00",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/task-store.mjs",
+    "sha256": "3f2a20b23f0d6c4661fe30444e89de67d1228a70b74dc42fcc68c281e2015587",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/lib/telemetry.mjs",
+    "sha256": "8fe8894f2377af2a38d60b4163549c0a943fda0511d2fc9925ad2f8c991d9dac",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/pudu-task-telemetry/scripts/pudu-task.mjs",
+    "sha256": "fc78ff85e4cf2e60ae4a12fced386ff8f6381d1990666aeab911ae3ed46b81d0",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "process_execution",
+        "lines": [
+          4,
+          36
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/qa-test-planner/scripts/create_bug_report.sh",
+    "sha256": "d77ceee80ba23cea4a5de7d3223110a45760bdd5c0677977fdd358117608d182",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          32,
+          35
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/qa-test-planner/scripts/generate_test_cases.sh",
+    "sha256": "7f86370c27277573a994e338b234b538809da75077d1a88f3eb893b92dff5543",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          33,
+          36
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/react-best-practices/references/rules/download_rules.sh",
+    "sha256": "01535445eeed9df9a33c35d83e9c5e18c7181b20a190fcd77353834e63e6850b",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          20,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          57,
+          60,
+          61
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/remotion-video-creation/rules/assets/charts-bar-chart.tsx",
+    "sha256": "6e5e219c596c8515336570a5bc89c233e32e695d5816dec88eb929e798eeea61",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/remotion-video-creation/rules/assets/text-animations-typewriter.tsx",
+    "sha256": "92b5f47d6d18387a0aa008ce9dceefd30f673ae5879e16892bd4b4ea97f5dddb",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/remotion-video-creation/rules/assets/text-animations-word-highlight.tsx",
+    "sha256": "5dbba688b875baaa62555c7a243f54739e81edbf34148c87048594a210c3ec2c",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/remotion/references/assets/charts/bar-chart.tsx",
+    "sha256": "6e5e219c596c8515336570a5bc89c233e32e695d5816dec88eb929e798eeea61",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/remotion/references/assets/text-animations-typewriter.tsx",
+    "sha256": "92b5f47d6d18387a0aa008ce9dceefd30f673ae5879e16892bd4b4ea97f5dddb",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/remotion/references/assets/text-animations-word-highlight.tsx",
+    "sha256": "5dbba688b875baaa62555c7a243f54739e81edbf34148c87048594a210c3ec2c",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/roier-seo/scripts/audit-api.js",
+    "sha256": "1f051a91b7234e6cefd3335af48498c00fc1517ea20a398c4fb68f007cbb400b",
+    "kind": "javascript-ambiguous",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          57
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "OK",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/roier-seo/scripts/audit.js",
+    "sha256": "5b6fa8f7ff519b2d93e89559f5b2ab7b2bb6d39a7028ba259101ae85de70f3fa",
+    "kind": "javascript-ambiguous",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "FAILED",
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/scrape/scripts/scrape.sh",
+    "sha256": "94ded10d4b86c01d5f3e4d4386415b305a55c443d0c850f8d977f40c20904681",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          34
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          11,
+          35
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/screenshot/scripts/ensure_macos_permissions.sh",
+    "sha256": "9aa750f1e9592519d6c18b966fd65c1d4108c25bd3471ce625dfafd784856d7f",
+    "kind": "bash",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/search/scripts/search.sh",
+    "sha256": "2fd8ff31f7f8163ceb48a288acc2f560dbecc9c49640f780cf2b620b55699430",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "remote_download",
+        "lines": [
+          40
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          12,
+          41
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/setup-ts-deep-modules/assets/dependency-cruiser.config.cjs",
+    "sha256": "3c4973bec69f73b2117654abf9e666a7c28665b213be20e6d39869e29842428e",
+    "kind": "commonjs",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          26,
+          77
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "commonjs": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/skill-stocktake/scripts/quick-diff.sh",
+    "sha256": "ebb95f8bb38e2cc1624d16b9f4eaa075b0f2aaff352cd1d1c8b6f04a7e75beca",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          64
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/skill-stocktake/scripts/save-results.sh",
+    "sha256": "250968532dc3bf1074f024a710d5d8aeec930e6798269703072f062fad1905bd",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          24
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/skill-stocktake/scripts/scan.sh",
+    "sha256": "366cbf75ec4ecb7bb1609e843ebb16917d42a81b983ad90cb69341f764456cb6",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "destructive_or_permission",
+        "lines": [
+          101
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/supply-chain-guard/scripts/scan-all.sh",
+    "sha256": "a5779ed1e8d021ae52adcb24fec43a751256c62525a2b13acc65199510d43627",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "package_install",
+        "lines": [
+          58,
+          59
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/supply-chain-guard/scripts/scan-ci.sh",
+    "sha256": "6ec578462aeafd52adb091a97221a4c0ffda25df048d7503650a271273fcdf16",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          69,
+          71
+        ]
+      },
+      {
+        "rule": "package_install",
+        "lines": [
+          104,
+          107,
+          146,
+          150,
+          151,
+          152,
+          236,
+          238
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/supply-chain-guard/scripts/scan-npm.sh",
+    "sha256": "6bb1c2e7202b22c2f43a273fc16edb56ed2a3b0e3c9d2e5187c864c329a2483c",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          215
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/supply-chain-guard/scripts/scan-python.sh",
+    "sha256": "65717a268f6bb7db96974360201274e7af398932f7641a3d65397a1029080edf",
+    "kind": "bash",
+    "signals": [
+      {
+        "rule": "persistence",
+        "lines": [
+          225,
+          226
+        ]
+      },
+      {
+        "rule": "package_install",
+        "lines": [
+          273
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "bash": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/typescript-expert/references/utility-types.ts",
+    "sha256": "72c9a65db30be18fa08a7e3fe9335aba271f871e91085ab586d5da49f7a6ca7e",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/auth-route.mjs",
+    "sha256": "c06a222bccd2c57b418b1d935d73f5b81297dac8533c004ec5bb4027cec3307a",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/budget-summary.mjs",
+    "sha256": "8662a2914940b8c548be164c09ce7706ea261549fb61147d2a7a13af1e3337cc",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/citations.mjs",
+    "sha256": "41a1bafa7addc4b39d144491f178a159cc23ff779b4803f2c152fe579209b384",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/cost-coverage.mjs",
+    "sha256": "483b0f03f5db08e15388e1c047ffad414bb132bb3ce48418defc0d9a70a20e44",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/dedup-recs.mjs",
+    "sha256": "5fc631c1f56eea8bf8c59afb773511d9a8f42d29574fa14f03abb60c881206cc",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "process_execution",
+        "lines": [
+          276
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/deep-dive.mjs",
+    "sha256": "c86c5ed224c00c2e72a54eef16260b8e7237302a7e69e47310077eae7f65ced1",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/display-labels.mjs",
+    "sha256": "e56e54a0e19ed3ed4f45112cb358c1df5a77caa7411f5c2267c73064f64d1b08",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/extract-claims.mjs",
+    "sha256": "a3f44334dad0ba743699860d6b83a06e38c7e465f73418749822cf00d563ee2a",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          402,
+          403
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/framework-support.mjs",
+    "sha256": "ed8ef73604d5bd91f4aea6fb0de465079474e00299c23bbdba8b04dd70545364",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/build-minutes-fanout.mjs",
+    "sha256": "c088ab1f91af8b4e86e8f3f3210c7b625757a3699bd5818c905f66ade92064b1",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/cold-start.mjs",
+    "sha256": "40023aae34ebc37df1382c7c4c00efc3864b2c11a8c9ee8cf05f371762680300",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/contract.mjs",
+    "sha256": "e0bd012b53b6a70684279a3ad58598f5a1f79698d0e521d0e9d0994e87b3ae65",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/cwv-poor.mjs",
+    "sha256": "17ab4ae24b5d0220d941215db8544bed68c1af02e6d5d7aba4ff077a46675fbb",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/external-api-slow.mjs",
+    "sha256": "12ce4f0cf906e5631170a58307758f095069d3051c16f64ddeec00bb99a66dc9",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/hard-gates.mjs",
+    "sha256": "b31d94495e20721b8ce825bde073ba9a32c14063b0cc711e23e2582fb0ebd677",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/index.mjs",
+    "sha256": "d473dfce777f68430d2b68836efb184152a59da97d3b06d37a6f618c7d4c59a6",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/isr-overrevalidation.mjs",
+    "sha256": "333d2dc8523d5850fddb5c13cd78fe62c0838ffd627c41b374804dca26cc63c6",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/gates/middleware-heavy.mjs",
+    "sha256": "1ad98bc73be97254d6131707ed93c72262c071e54ce071a392549df33d0d7ae7",
+    "kind": "esm",
+    "signals": [],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "scope": "130 full static original single-file reads; normalized JSON source report hashes retained for identity, not byte reconstruction",
+  "shards": [
+    "phase6-00.json",
+    "phase6-01.json",
+    "phase6-02.json"
+  ],
+  "reviewers": [
+    {
+      "reviewer": "A",
+      "raw_report_sha256": "57eecaebed64751c4a30866b8ec1b428066dd1a15512bd48cae391a725969d5a",
+      "full_review_count": 30
+    },
+    {
+      "reviewer": "B",
+      "raw_report_sha256": "247f996cda81d3ed40c432b30c8f03fefa0e91323dac27a371fe85f65a40e6eb",
+      "full_review_count": 50
+    },
+    {
+      "reviewer": "C",
+      "raw_report_sha256": "a42d0acc8817fa04441292427cfcfc1a90ac9f351dcac2beae4805ce147dd03c",
+      "full_review_count": 50
+    }
+  ],
+  "publisher_adjustments": [],
+  "counts": {
+    "HOLD_SAFETY_FIX": 33,
+    "REVIEWED_STATIC_CANDIDATE": 32,
+    "HOLD_PRIVACY_FIX": 17,
+    "HOLD_ACCURACY": 6,
+    "HOLD_DEPENDENCY": 5,
+    "HOLD_REVIEW": 37
+  }
+}

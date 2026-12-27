@@ -72,6 +72,15 @@
     "license": "MIT"
   },
   {
+    "name": "autonomous-agents",
+    "description": "Build agents that work toward goals with minimal supervision — goal decomposition, self-correction loops, safe autonomy levels, and long-horizon task management. Use when an agent must run for hours or complete open-ended tasks.",
+    "category": "ai-research",
+    "path": "skills/autonomous-agents",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/autonomous-agents",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "brainstorming",
     "description": "Structured ideation for technical problems: divergent generation, constraint framing, and convergent selection. Use when stuck on a design, naming, architecture, or feature approach and need fresh options.",
     "category": "development",
@@ -90,11 +99,29 @@
     "license": "MIT"
   },
   {
+    "name": "career-coach",
+    "description": "Clarify career direction, set goals, and build actionable development plans through structured coaching.",
+    "category": "career",
+    "path": "skills/career-coach",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/career-coach",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "causal-inference",
     "description": "Estimate causal effects from observational and experimental data — DAGs, confounding control, quasi-experimental designs, and sensitivity analysis. Use when you need \"what causes what,\" not just correlation.",
     "category": "ai-research",
     "path": "skills/causal-inference",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/causal-inference",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "chatbot-ui-patterns",
+    "description": "Design chatbot user interfaces — message layouts, suggestion chips, rich cards, feedback controls, and accessibility. Use when designing the visual and interaction layer of conversational UIs.",
+    "category": "ai-research",
+    "path": "skills/chatbot-ui-patterns",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/chatbot-ui-patterns",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -180,6 +207,15 @@
     "license": "MIT"
   },
   {
+    "name": "cover-letter-writer",
+    "description": "Write concise, role-specific cover letters that connect the candidate's story to the employer's needs.",
+    "category": "career",
+    "path": "skills/cover-letter-writer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/cover-letter-writer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "css-pro",
     "description": "Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, reviewing, or debugging CSS.",
     "category": "development",
@@ -194,6 +230,15 @@
     "category": "ai-research",
     "path": "skills/data-analysis-nlp",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/data-analysis-nlp",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "data-scientist",
+    "description": "Run the data science workflow end to end — framing, exploration, feature engineering, modeling, validation, and communicating results. Use when turning raw data into decisions or predictions.",
+    "category": "ai-research",
+    "path": "skills/data-scientist",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/data-scientist",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -243,6 +288,15 @@
     "license": "MIT"
   },
   {
+    "name": "devils-advocate",
+    "description": "Apply the devil's advocate technique: structured critical thinking that stress-tests ideas, plans, and decisions. Use when you need honest critique before committing to something important.",
+    "category": "productivity",
+    "path": "skills/devils-advocate",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/devils-advocate",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "devsecops-pro",
     "description": "Embed security into DevOps — pipeline security gates, guardrails, and culture that ships fast and safe.",
     "category": "security",
@@ -279,6 +333,15 @@
     "license": "MIT"
   },
   {
+    "name": "energy-manager",
+    "description": "Manage energy, not just time: map your ultradian rhythms, align tasks to energy states, and design recovery. Use when time management alone isn't fixing fatigue or afternoon slumps.",
+    "category": "productivity",
+    "path": "skills/energy-manager",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/energy-manager",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "excel-pro",
     "description": "Spreadsheet automation — reading, writing, and analyzing Excel workbooks — use for xlsx generation, parsing, and data workflows.",
     "category": "document-processing",
@@ -297,11 +360,74 @@
     "license": "MIT"
   },
   {
+    "name": "feynman-teachback",
+    "description": "Learn a topic by teaching it: explain in your own words first, expose gaps with Socratic questions, rebuild simply, then transfer to a new context — not a summary generator. Use when the user wants to truly learn or check understanding of a topic by explaining it.",
+    "category": "education",
+    "path": "skills/feynman-teachback",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/feynman-teachback",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "firewall-pro",
+    "description": "Design, implement, and audit firewall policy — rule hygiene, segmentation, change control, and continuous compliance.",
+    "category": "security",
+    "path": "skills/firewall-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/firewall-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "goal-setter",
+    "description": "Set goals you'll actually pursue: SMART goals, OKRs, outcome vs. process goals, quarterly planning, and review cadences. Use when defining personal or team goals and building the system to track them.",
+    "category": "productivity",
+    "path": "skills/goal-setter",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/goal-setter",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "google-workspace-studio-flows",
+    "description": "Design and manage automations in Google Workspace Studio (formerly Workspace Flows): starters, AI and Workspace steps, webhooks and Apps Script custom steps, the platform limits that shape a design, and the test-run discipline. Use when the user wants to automate something inside Google Workspace, or asks what Studio can do.",
+    "category": "workflow-automation",
+    "path": "skills/google-workspace-studio-flows",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/google-workspace-studio-flows",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "graphrag",
     "description": "Combine knowledge graphs with retrieval-augmented generation — graph construction, community summaries, and graph-guided retrieval. Use when RAG needs to answer questions spanning many documents.",
     "category": "ai-research",
     "path": "skills/graphrag",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/graphrag",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "grc-analyst",
+    "description": "Run governance, risk, and compliance operations — risk registers, control testing, policy lifecycle, and board reporting.",
+    "category": "security",
+    "path": "skills/grc-analyst",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/grc-analyst",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "habit-tracker",
+    "description": "Design habit systems that stick: habit selection, tracking methods, streaks, environment design, and recovery from slips. Use when building new routines or fixing ones that keep failing.",
+    "category": "productivity",
+    "path": "skills/habit-tracker",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/habit-tracker",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "humanizer",
+    "description": "Make AI-generated text sound human: de-genericizing drafts, restoring voice, and editing for natural flow. Use when AI-assisted writing sounds robotic, verbose, or obviously generated.",
+    "category": "productivity",
+    "path": "skills/humanizer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/humanizer",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -315,11 +441,47 @@
     "license": "MIT"
   },
   {
+    "name": "incident-responder",
+    "description": "Lead security incident response end to end — preparation, detection, containment, eradication, recovery, and lessons learned.",
+    "category": "security",
+    "path": "skills/incident-responder",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/incident-responder",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "interview-coach",
+    "description": "Run realistic mock interviews with structured feedback on answers, body language, and storytelling technique.",
+    "category": "career",
+    "path": "skills/interview-coach",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/interview-coach",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "interview-guide",
+    "description": "Plan and conduct research interviews — guides, probing techniques, rapport, recording, and ethical practice. Use when gathering deep qualitative insight from conversations.",
+    "category": "ai-research",
+    "path": "skills/interview-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/interview-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "jailbreak-analysis",
     "description": "Analyze LLM jailbreak techniques defensively — how bypasses work, detection signals, and hardening strategies. Use for safety research and building more robust guardrails. Taxonomy and defense only; no bypass instructions.",
     "category": "ai-research",
     "path": "skills/jailbreak-analysis",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/jailbreak-analysis",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "kms-pro",
+    "description": "Design key management with KMS/HSM — envelope encryption, key hierarchy, rotation, and access governance.",
+    "category": "security",
+    "path": "skills/kms-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/kms-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -405,6 +567,24 @@
     "license": "MIT"
   },
   {
+    "name": "pdf-pro",
+    "description": "Programmatic PDF work — creating, reading, merging, and filling PDFs — use when automating PDF generation or extraction.",
+    "category": "document-processing",
+    "path": "skills/pdf-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/pdf-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "penetration-tester",
+    "description": "Run authorized penetration tests with a defined scope and rules of engagement, and convert findings into prioritized, remediable reports.",
+    "category": "security",
+    "path": "skills/penetration-tester",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/penetration-tester",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "planning",
     "description": "Plan multi-step AI agent work: decompose goals, sequence agents, define handoffs, and handle failure. Use when orchestrating agents through complex tasks that need structure before execution.",
     "category": "ai-maestro",
@@ -423,11 +603,38 @@
     "license": "MIT"
   },
   {
+    "name": "prompt-engineering",
+    "description": "Craft effective prompts — instruction design, few-shot examples, structured outputs, chain-of-thought, and iterative prompt refinement. Use when a model's responses need to be more reliable, specific, or correctly formatted.",
+    "category": "ai-research",
+    "path": "skills/prompt-engineering",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/prompt-engineering",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "prompt-engineering-guidance",
+    "description": "Team-level guidance for prompt engineering — standards, review processes, prompt libraries, versioning, and rollout practices. Use when standardizing how an organization writes and maintains prompts.",
+    "category": "ai-research",
+    "path": "skills/prompt-engineering-guidance",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/prompt-engineering-guidance",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "prompt-injection-defense",
     "description": "Defend LLM systems against prompt injection — attack taxonomy, input handling, output validation, and layered mitigations. Use when building LLM features that process untrusted input. Defensive only.",
     "category": "ai-research",
     "path": "skills/prompt-injection-defense",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/prompt-injection-defense",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "purple-team",
+    "description": "Run collaborative purple-team exercises where offense and defense work together to validate and improve detection coverage.",
+    "category": "security",
+    "path": "skills/purple-team",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/purple-team",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -477,11 +684,29 @@
     "license": "MIT"
   },
   {
+    "name": "red-teaming-llms",
+    "description": "Red-team LLM systems methodically — scoping, adversarial test design, vulnerability classification, and remediation tracking. Use when you need to find weaknesses before attackers do. Defensive security practice only.",
+    "category": "ai-research",
+    "path": "skills/red-teaming-llms",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/red-teaming-llms",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "refactoring-pro",
     "description": "Systematic refactoring: safe transformations, strangler patterns, characterization tests, and large-scale change management. Use when improving code structure without changing behavior.",
     "category": "development",
     "path": "skills/refactoring-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/refactoring-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "regulatory-threat-model",
+    "description": "Threat-model regulatory and compliance risk — mapping legal obligations to security controls and residual exposure.",
+    "category": "security",
+    "path": "skills/regulatory-threat-model",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/regulatory-threat-model",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -531,6 +756,15 @@
     "license": "MIT"
   },
   {
+    "name": "rote",
+    "description": "Eliminate rote work: identify repetitive tasks, measure their cost, and automate or remove them systematically. Use when drowning in repetitive busywork or building a culture of leverage.",
+    "category": "workflow-automation",
+    "path": "skills/rote",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rote",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "runbook-writer",
     "description": "Writing runbooks that work at 3am — structure, diagnostics, and safe procedures — use when documenting operational response.",
     "category": "operations",
@@ -545,6 +779,24 @@
     "category": "development",
     "path": "skills/rxjs-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rxjs-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "salary-negotiator",
+    "description": "Prepare and execute compensation negotiations with market data, scripts, and counter-offer strategy.",
+    "category": "career",
+    "path": "skills/salary-negotiator",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/salary-negotiator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "salon-no-show-deposit",
+    "description": "Calculate yearly no-show losses for beauty salons and small appointment businesses, and draft a warm deposit and rescheduling policy. Use when a salon, clinic, studio, or solo practitioner asks about no-shows, late cancellations, deposits, booking policies, or how much empty appointment slots cost per year. Taiwan Traditional Chinese output by default.",
+    "category": "business-marketing",
+    "path": "skills/salon-no-show-deposit",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/salon-no-show-deposit",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -581,6 +833,33 @@
     "category": "development",
     "path": "skills/semantic-versioning-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/semantic-versioning-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "soar-pro",
+    "description": "Build security orchestration and automation — playbooks that enrich, contain, and close the loop on repetitive response work.",
+    "category": "security",
+    "path": "skills/soar-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/soar-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "soc-analyst",
+    "description": "Run security operations center workflows — alert triage, investigation, escalation, and shift handover for detection and response.",
+    "category": "security",
+    "path": "skills/soc-analyst",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/soc-analyst",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "speed-reader",
+    "description": "Read faster with comprehension: techniques for skimming, scanning, and deep reading at the right speed for the purpose. Use when reading volume overwhelms or you want study efficiency.",
+    "category": "productivity",
+    "path": "skills/speed-reader",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/speed-reader",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -662,6 +941,15 @@
     "category": "ai-research",
     "path": "skills/vector-databases",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/vector-databases",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "vpn-architect",
+    "description": "Design secure remote-access VPN architecture — protocol choice, authentication, segmentation, and migration to zero-trust access.",
+    "category": "security",
+    "path": "skills/vpn-architect",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/vpn-architect",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

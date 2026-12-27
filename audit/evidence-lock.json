@@ -74,11 +74,19 @@
   "audit/phase5-13.json": "35b1e5984ab7f965ed891459ad5d19fa9ed7bfd270775c44772792adc966615b",
   "audit/phase5-14.json": "bba99544133c06d9b3a6b55e0ae3d3ceb7de1cce24f8c6bfdaf75904c6a32a1a",
   "audit/phase5-index.json": "0589aaffd15574ab96be5478fd9a2c41f2ef8920d370053245d4cf0379af1b52",
+  "audit/phase6-00.json": "627790bb95f1f42375df824ab568c7d7f0d5f48e7bb9d7fca9e4fac9892a7fdf",
+  "audit/phase6-01.json": "c33d0a89248a0cc136b9e96c217b13df1b0a6da466a4d90b043034b7ca785c9e",
+  "audit/phase6-02.json": "c1e7c985f6179992efd1c6b62e35ae3275fbaa90a58ae7bc90a775b89797bd33",
+  "audit/phase6-index.json": "2099ebbf9b43dceb2ffc983ee5b9f4d42dc641029df62b4a0a0e037a54d75839",
   "audit/policy-triage-01.json": "a7a6983c275d5b87e5622326e764e6cbc10867b63b6ebb6eba41bb620155de18",
   "audit/policy-triage-02.json": "e325a81451b697f8850551218578839aa8febcb1b64e33ad8546a3f48fc8dacb",
   "audit/policy-triage-03.json": "ae00b57e092f5177b3dfeba02f459995de805b86a8cb27b064a80e0e519cbefc",
   "audit/policy-triage-index.json": "d1b21d1dca113266743fc3d000ae9c8b3942393f26205acf1ab4a1839e7ac48b",
   "audit/python-ast-01.json": "b590f444d70fe810761dfb8a18ad89bbae49b69b675df3d969de934aca7bbb77",
   "audit/python-ast-02.json": "2f2fb4f2ff83faf8f10cbcd4f5ea6e39b8b79fac1f61d6680c97821d61ded2c3",
-  "audit/python-ast-index.json": "7017502cf63224d3f8781ca2bc547215e61bf72263d103faa89c797d28bf6e6d"
+  "audit/python-ast-index.json": "7017502cf63224d3f8781ca2bc547215e61bf72263d103faa89c797d28bf6e6d",
+  "audit/script-triage-00.json": "90de2e6467ef5fd65c98c126d9b30c807f5e312bc836605d8ecc19f66d1f896f",
+  "audit/script-triage-01.json": "533c62c8393a4cf9d05c50c0ad110d5ae5f749a8a3270d719ce917a52aae1faf",
+  "audit/script-triage-02.json": "691eb38f320b598e5f9655d01489418932affe11c66c601af0ffb1fa78d99d7c",
+  "audit/script-triage-index.json": "f5668aa57edfb3f5f6f2ff4ed91c0195330c1afdb60a774cb83e051416b8bc0c"
 }

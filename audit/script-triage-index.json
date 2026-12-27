@@ -1,0 +1,36 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "scope": "All shell/JS-family extensions and recognized shebangs in tracked baseline; bash/dash/node syntax-only isolated subprocesses; TS/JSX and unsupported shell lexical only; lexical signals not data-flow or malware verdicts.",
+  "parsers": {
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "dash": "dash -n (installed)",
+    "node": "v24.24.0"
+  },
+  "counts": {
+    "OK": 174,
+    "LEXICAL_ONLY": 31
+  },
+  "kinds": {
+    "esm": 110,
+    "bash": 57,
+    "javascript-ambiguous": 6,
+    "typescript-or-jsx": 31,
+    "commonjs": 1
+  },
+  "signals": {
+    "sensitive_access": 18,
+    "destructive_or_permission": 7,
+    "dynamic_evaluation": 16,
+    "package_install": 12,
+    "remote_download": 12,
+    "encoded_data": 3,
+    "process_execution": 25,
+    "persistence": 1
+  },
+  "shards": [
+    "script-triage-00.json",
+    "script-triage-01.json",
+    "script-triage-02.json"
+  ],
+  "count": 205
+}
