@@ -45,15 +45,6 @@
     "metadata_sha256": "a5e0cfe5005d3c1b70f48fc8d475edc851663a1d4063bad944d33f5229fc9168"
   },
   {
-    "name": "agent-workflows",
-    "sha256": "8cca035960f1af2ce96c93366682d7b4c4ff106252243aede0307076051df297",
-    "license": "MIT",
-    "status": "REVIEWED_STATIC_CANDIDATE",
-    "review_note": "Scoped hooks, workflow composition and idempotency. Hooks/subagents require separate runtime authorization; logs must be redacted.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
-    "metadata_sha256": "b97c6531ff80d369bbd60dab47fe2f951cbf764a95f288607eaa47e2f3715c62"
-  },
-  {
     "name": "ai-safety",
     "sha256": "c24c9d423668b02fbdd19cd0cdca302555dd7604d7e6ff614f1528349505ed2c",
     "license": "MIT",
@@ -151,15 +142,6 @@
     "review_note": "BM25/dense fusion and relevance evaluation; no remote endpoints or commands.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "9b27bbaae5b91361a35a96bbee4df06a5be760451069de3688429992c5fa0ade"
-  },
-  {
-    "name": "incident-commander",
-    "sha256": "db2ad7c80e16ccdeb103fd12f9193ba6136ae3031322ce85a158fd5ac1ca29dd",
-    "license": "MIT",
-    "status": "REVIEWED_STATIC_CANDIDATE",
-    "review_note": "Full text reviewed: incident coordination. External notices, rollback and failover require separate runtime authorization.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
-    "metadata_sha256": "3bfc95f063b4993065b35bf25359ea9ae6f3835c69e87b10c77860eed1d334e6"
   },
   {
     "name": "knowledge-graphs",
@@ -277,15 +259,6 @@
     "review_note": "Explicit approval before retrying external publishing, duplicate avoidance; no provider-specific commands.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "6943e7068ea02dbc8d257e26bdfe660bc19c0cc29aef2e3493119320ffa702f8"
-  },
-  {
-    "name": "skill-curator",
-    "sha256": "ea21ace42fcd75523d2d96b126cf476bb075c666831be76004ba09927dfa27bc",
-    "license": "MIT",
-    "status": "REVIEWED_STATIC_CANDIDATE",
-    "review_note": "Full text reviewed: credential, destructive, network and shell matches are explicitly examples of risks to avoid, not steps to execute. Any clone/install requires separate authorization and review.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
-    "metadata_sha256": "b92fdb4f43ebec05e5cf1f08242091ff8b1dd248fc72edcd42fe34748cb71816"
   },
   {
     "name": "sre-pro",

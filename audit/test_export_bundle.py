@@ -1,0 +1,46 @@
+import io,json,pathlib,stat,unittest,zipfile
+from export_bundle import ROOT,MANIFEST,STATUS,build,canonical,sha,verify
+
+def bundle(entries):
+    out=io.BytesIO()
+    with zipfile.ZipFile(out,"w") as z:
+        for name,data,mode in entries:
+            i=zipfile.ZipInfo(name);i.create_system=3;i.external_attr=mode<<16
+            z.writestr(i,data)
+    return out.getvalue()
+
+class BundleTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):cls.raw,cls.manifest=build(ROOT)
+    def test_valid(self):
+        m=verify(self.raw,sha(self.raw));self.assertEqual(m["status"],STATUS);self.assertFalse(m["runtime_authorized"])
+    def test_reproducible(self):self.assertEqual(build(ROOT)[0],self.raw)
+    def test_no_scripts_and_no_git(self):
+        with zipfile.ZipFile(io.BytesIO(self.raw)) as z:
+            self.assertTrue(all(n in ("LICENSE",MANIFEST) or n.endswith("/SKILL.md") for n in z.namelist()))
+    def test_variation_selector(self):
+        self.assertIn("skills/runbook-writer/SKILL.md",[x["path"] for x in self.manifest["excluded"]])
+    def test_archive_digest(self):
+        with self.assertRaises(ValueError):verify(self.raw,"0"*64)
+    def test_path_traversal(self):
+        raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,b"{}",0o100644),("../x",b"x",0o100644)])
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_exec(self):
+        raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,b"{}",0o100644),("skills/test/SKILL.md",b"x",0o100755)])
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_symlink(self):
+        raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,b"{}",0o100644),("skills/test/SKILL.md",b"../x",0o120777)])
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_unknown_member(self):
+        raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,b"{}",0o100644),("run.py",b"x",0o100644)])
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_manipulated_manifest(self):
+        with zipfile.ZipFile(io.BytesIO(self.raw)) as z:
+            entries=[(i,z.read(i),0o100644) for i in z.namelist() if i!=MANIFEST]
+        m=dict(self.manifest);m["runtime_authorized"]=True
+        entries.append((MANIFEST,canonical(m),0o100644));raw=bundle(entries)
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_invisible_content(self):
+        raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,canonical({"schema":1,"status":STATUS,"runtime_authorized":False,"entries":[{"path":"LICENSE","sha256":sha(b"x"),"bytes":1},{"path":"skills/test/SKILL.md","sha256":sha("\u200b".encode()),"bytes":3}],"excluded":[]}),0o100644),("skills/test/SKILL.md","\u200b".encode(),0o100644)])
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+if __name__=="__main__":unittest.main()

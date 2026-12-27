@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "source_baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "reports": [
+    {
+      "reviewer": "originals",
+      "sha256": "54aa8431db1cc670861af84e950f17a317546bcb59fb2264a6015c9c7b9c7b2c",
+      "bytes": 786229,
+      "parts": [
+        {
+          "path": "originals-01.txt",
+          "sha256": "fa671a52380a91584faa3cd1f6d77f8c16378f83316e31b8764869bed98401d1",
+          "bytes": 135000
+        },
+        {
+          "path": "originals-02.txt",
+          "sha256": "be1230d18595924e414a642ef471656449525773d0913210f0b974abb064f001",
+          "bytes": 135000
+        },
+        {
+          "path": "originals-03.txt",
+          "sha256": "dd6310cacad4c43dd8793dc89834a3fd7842a31b1fa54e7df8c195611d82c6f9",
+          "bytes": 135000
+        },
+        {
+          "path": "originals-04.txt",
+          "sha256": "09899a3d69adfdf6e83a1f2e4b921b646e98b6cae3651d38bd986f97cd78b66b",
+          "bytes": 135000
+        },
+        {
+          "path": "originals-05.txt",
+          "sha256": "8e4867677ad2837c16ecd48b9255ad50f3ee2a5c22cc1982d97084976737a3b4",
+          "bytes": 135000
+        },
+        {
+          "path": "originals-06.txt",
+          "sha256": "bb7fd4b247ab2ada695918d6686025f95b917763498046f95ccd02a97480bba0",
+          "bytes": 111229
+        }
+      ],
+      "reconstruction": "concatenate raw UTF-8 parts in order, then verify report SHA-256 and parse JSON"
+    },
+    {
+      "reviewer": "imports",
+      "sha256": "e4c2a0e0548a7db7a4c910d5b28f189c2f7b0381d43e1606d70c244dc837c6d0",
+      "bytes": 2532187,
+      "parts": [
+        {
+          "path": "imports-01.txt",
+          "sha256": "5cb66a2f81a6f65e1183de613893f8be7781aa6d04e965a98594157537b0f071",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-02.txt",
+          "sha256": "8f689d5fb4a3026d3f69dce6d0b73fc86ddd2a5dc8bd19c3786948308d9ac411",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-03.txt",
+          "sha256": "1d15884296fb2c67c3a0367bd2f81a247373f1eb717e0b7ad387ec27d0f97b21",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-04.txt",
+          "sha256": "6323071ec5aba49a7029e3f0d6ad3e2a2e0b41a3ab3c532111fdf66ac17eed2a",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-05.txt",
+          "sha256": "168811a7086ea757bd5cf4893c19f372f113dfa746c9fb4091301b9e387b17c5",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-06.txt",
+          "sha256": "70235c2bc128ff76d2a2b1383ede90c4447965d11030531c30801bf12ef866de",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-07.txt",
+          "sha256": "92717e947ba4935934f8a640adb3e9b94c73aac966675f48ad1181a842e5a87d",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-08.txt",
+          "sha256": "7b29799af2cb85aa2dd50e623f2a7c606a8a25de3cacd656db9dd86d6308d80d",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-09.txt",
+          "sha256": "02413bad39f66ea150eb0206702be5ec3b13d7ea1a4dbd58a3ddb3c75aa2c2eb",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-10.txt",
+          "sha256": "506523e9ce61d23c5faa488c718cae978b0d94f08d3a8f2b35dc67d52fcabcb1",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-11.txt",
+          "sha256": "1a4c1be6c9ac893593e6d2d520fdaf2421d8b4c3c85840a1daebc858938f6c57",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-12.txt",
+          "sha256": "cec73c9c3390134469fa4f598e1901bf92d4313f36fe4a4371c1ab75e6cae7ef",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-13.txt",
+          "sha256": "78c6fb9b369aadd5db5a165c84d0b178153de7864742b8b9416b853f9e9f083b",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-14.txt",
+          "sha256": "f681f3c4743000ba2087c8a28a592d9e445a2a724796fd03f660317dc9f8d517",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-15.txt",
+          "sha256": "a42f0e70b6cad91c9da18a3e353ca28c2dbe0d83a51463cb4779d0dbb5ac928e",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-16.txt",
+          "sha256": "5e430c2dc64f1ad3be48c3701e67b34787170473dcffde32a30a9497950915a4",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-17.txt",
+          "sha256": "a5bcbe6f128f6730247f8996a45ad8e6b9a87e0661c0d2a05d05cae54cc42c24",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-18.txt",
+          "sha256": "e9cedb166ea900c67d9705d8852de4c1ff0af6799bbd4d31b008345faec50cb7",
+          "bytes": 135000
+        },
+        {
+          "path": "imports-19.txt",
+          "sha256": "b445b804139247c42e4ad234df88b8d9c62090a759b0a9799521a07dceec3fd1",
+          "bytes": 102187
+        }
+      ],
+      "reconstruction": "concatenate raw UTF-8 parts in order, then verify report SHA-256 and parse JSON"
+    },
+    {
+      "reviewer": "gate",
+      "sha256": "ad9b771f6783b607a721efde6f7ab54d502d85ffc279119a325dbde69d05904f",
+      "bytes": 12598,
+      "parts": [
+        {
+          "path": "gate-01.txt",
+          "sha256": "ad9b771f6783b607a721efde6f7ab54d502d85ffc279119a325dbde69d05904f",
+          "bytes": 12598
+        }
+      ],
+      "reconstruction": "concatenate raw UTF-8 parts in order, then verify report SHA-256 and parse JSON"
+    }
+  ],
+  "support": [
+    {
+      "path": "gate-probes.txt",
+      "sha256": "910651086fe5d52dacdebed78f00925bb56d52d304890502b86c5fea2eab150f",
+      "bytes": 4636
+    },
+    {
+      "path": "scanner-imports.txt",
+      "sha256": "f3e0c46224a6ada418f16894edc3491783ddf0998d2aa91d57b939700ad462e8",
+      "bytes": 11574
+    },
+    {
+      "path": "scanner-originals.txt",
+      "sha256": "7abdb1943796d5fa84cdf88021cd5c6eccf1cbfcf0b9cb6473e543f75cca77b9",
+      "bytes": 8376
+    },
+    {
+      "path": "semantic-originals.txt",
+      "sha256": "b11245655e62598eed5db82d0e09b14ada49834a6f9f2eb290f5f41c31274db6",
+      "bytes": 9491
+    }
+  ]
+}

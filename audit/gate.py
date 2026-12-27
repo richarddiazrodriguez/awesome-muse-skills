@@ -8,7 +8,7 @@ META_KEYS = {"name","description","category","path","github_url","author","licen
 STATIC_FILES = {".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
                 ".github/workflows/admission.yml","audit/REPORT.md","audit/admitted.json","audit/gate.py",
                 "audit/test_gate.py","audit/scan_baseline.py","audit/baseline/index.json","audit/risk-decisions.json",
-                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","skills.json","skills-imported.json"}
+                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/AGENT-CONSUMPTION.md","skills.json","skills-imported.json"}
 
 def digest(data): return hashlib.sha256(data).hexdigest()
 
@@ -16,8 +16,8 @@ def metadata_digest(row):
     return digest(json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode("utf-8"))
 
 def require_file(path):
-    mode=path.lstat().st_mode
-    if not stat.S_ISREG(mode) or mode & 0o111: raise ValueError("unsafe file: "+str(path))
+    info=path.lstat();mode=info.st_mode
+    if not stat.S_ISREG(mode) or mode & 0o111 or info.st_nlink!=1: raise ValueError("unsafe file: "+str(path))
 
 def load(path):
     require_file(path)
@@ -48,8 +48,9 @@ def check_layout(root, expected):
     if found!=expected: raise ValueError("missing files: "+str(sorted(expected-found)))
 
 def validate(root):
+    if not stat.S_ISDIR(root.lstat().st_mode):raise ValueError("unsafe root")
     # Verify notice, inventory shards and all baseline evidence against a separate lock.
-    for directory in (root/"audit",root/"audit/baseline"):
+    for directory in (root/"audit",root/"audit/baseline",root/"audit/independent"):
         if not stat.S_ISDIR(directory.lstat().st_mode): raise ValueError("unsafe evidence directory")
     lock=load(root/"audit/evidence-lock.json")
     index=load(root/"audit/baseline/index.json")
@@ -62,6 +63,29 @@ def validate(root):
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
         locked.add(path); locked.update("audit/"+n for n in shards)
+    independent=load(root/"audit/independent/index.json")
+    if independent["source_baseline"]!=BASE: raise ValueError("independent evidence baseline mismatch")
+    locked.add("audit/independent/index.json")
+    for report in independent["reports"]:
+        names=[]
+        for part in report["parts"]:
+            n=part["path"]
+            if not re.fullmatch(r"(originals|imports|gate)-[0-9]{2}\.txt",n) or n in names:raise ValueError("invalid independent part")
+            names.append(n); locked.add("audit/independent/"+n)
+        for n in names:require_file(root/"audit/independent"/n)
+        fragments=[(root/"audit/independent"/n).read_bytes() for n in names]
+        for data,part in zip(fragments,report["parts"]):
+            if digest(data)!=part["sha256"] or len(data)!=part["bytes"]:raise ValueError("independent evidence mismatch")
+        raw=b"".join(fragments)
+        if digest(raw)!=report["sha256"] or len(raw)!=report["bytes"]:raise ValueError("independent report mismatch")
+    if len(independent["reports"])!=3 or {r["reviewer"] for r in independent["reports"]}!={"originals","imports","gate"}:raise ValueError("missing independent report")
+    for part in independent["support"]:
+        n=part["path"]
+        if n not in {"scanner-originals.txt","semantic-originals.txt","scanner-imports.txt","gate-probes.txt"}:raise ValueError("invalid independent support")
+        fp=root/"audit/independent"/n;require_file(fp)
+        data=fp.read_bytes()
+        if digest(data)!=part["sha256"] or len(data)!=part["bytes"]:raise ValueError("independent support mismatch")
+        locked.add("audit/independent/"+n)
     if set(lock)!=locked: raise ValueError("evidence lock missing or extra path")
     for path,sha in lock.items():
         f=root/path; require_file(f)
@@ -78,6 +102,7 @@ def validate(root):
     expected={}
     for row in manifest:
         n=row["name"]
+        if set(row)!={"name","sha256","license","status","review_note","source_commit","metadata_sha256"}:raise ValueError("unexpected admission metadata")
         if not NAME.fullmatch(n) or n in expected: raise ValueError("invalid/duplicate skill "+n)
         if row["status"]!="REVIEWED_STATIC_CANDIDATE" or row["license"]!="MIT" or not HEX.fullmatch(row["sha256"]) or not HEX.fullmatch(row["metadata_sha256"]) or not row["review_note"].strip() or row["source_commit"]!=BASE: raise ValueError("invalid admission "+n)
         origin=source["skills/"+n]
@@ -87,9 +112,11 @@ def validate(root):
     # Negative decisions are explicit and source-bound; no admitted overlap.
     decided=set()
     for row in load(root/"audit/risk-decisions.json"):
+        if set(row)!={"path","status","review_note","evidence_path","line","sha256","scope"}:raise ValueError("unexpected risk metadata")
         path=row["path"]; origin=source[path]; ev=row["evidence_path"]
         if path in decided or path=="skills/"+origin["name"] and origin["name"] in expected or row["status"] not in {"REJECT_AS_IS","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW"} or not row["review_note"].strip() or origin["file_hashes"].get(ev)!=row["sha256"]:raise ValueError("invalid risk decision: "+path)
         decided.add(path)
+    if not decided:raise ValueError("missing negative decision inventory")
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}

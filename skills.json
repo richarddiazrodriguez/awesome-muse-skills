@@ -45,15 +45,6 @@
     "license": "MIT"
   },
   {
-    "name": "agent-workflows",
-    "description": "Build reusable agent workflow patterns — subagents with scoped briefs, event hooks, slash commands, and session management. Use when turning one-off agent tasks into repeatable, composable workflows.",
-    "category": "ai-research",
-    "path": "skills/agent-workflows",
-    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/agent-workflows",
-    "author": "awesome-muse-skills",
-    "license": "MIT"
-  },
-  {
     "name": "ai-safety",
     "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
     "category": "ai-research",
@@ -149,15 +140,6 @@
     "category": "ai-research",
     "path": "skills/hybrid-search",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/hybrid-search",
-    "author": "awesome-muse-skills",
-    "license": "MIT"
-  },
-  {
-    "name": "incident-commander",
-    "description": "Leading incident response — roles, communication, and decision-making under pressure — use when running or improving on-call response.",
-    "category": "operations",
-    "path": "skills/incident-commander",
-    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/incident-commander",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -275,15 +257,6 @@
     "category": "workflow-automation",
     "path": "skills/scheduled-approval-gate",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/scheduled-approval-gate",
-    "author": "awesome-muse-skills",
-    "license": "MIT"
-  },
-  {
-    "name": "skill-curator",
-    "description": "Safely vet and import third-party agent skills: read-only shallow clone, validate frontmatter, safety-scan every file, adapt tool-specific-isms, never execute repo code or installers, dedupe by content not just name. Use when adding skills from GitHub repos or community sources to a skills library.",
-    "category": "workflow-automation",
-    "path": "skills/skill-curator",
-    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/skill-curator",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

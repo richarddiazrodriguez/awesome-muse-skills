@@ -13,3 +13,7 @@
 ## RHODIZ audit candidate 3
 - Offline AST triage of 724 Python scripts; two additional rejections for reproducible syntax failures.
 - Explicit license and duplicate-file policy flags for 1,551 distinct imports.
+
+## RHODIZ audit candidate 4
+- Integrated 3 independent review reports and targeted decisions; tightened admission to 34 static-review candidates.
+- Added deterministic review-only Markdown export, externally pinned digest verifier, Unicode and archive defenses. Production authorization remains blocked.

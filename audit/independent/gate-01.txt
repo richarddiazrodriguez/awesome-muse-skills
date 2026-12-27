@@ -1,0 +1,226 @@
+{
+  "reviewer": "Independent reviewer C (gate/admission/export)",
+  "snapshot": {
+    "local_commit": "d1491d39349fc0dd0b7d16c52978b02d5fafece9",
+    "tree": "b017630f779d5f0fcb217d29fb74dfacd60b75df",
+    "remote_candidate_commit_at_observation": "ff699f7f1a61530476ecf2a482b3f9708a3cc1a9",
+    "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "hashes": {
+      "audit/gate.py": "cd103e109a66cb90e4540d27ce7f35c4fe5d2812172c45833277ff9564da2793",
+      "audit/test_gate.py": "f26a464451cbb21db606faaa73027ebeb777dbfa9c1b61295a50ff142f4cade1",
+      ".github/workflows/admission.yml": "474b16096edd3cb3d806115764fb75ba7a7a2efdba0ed9acefd2b2f53c5cbcf4",
+      "audit/admitted.json": "a809f7300f6a07046dbad467b404135d21841ee4caf507f1609b17ce74cc7411",
+      "audit/evidence-lock.json": "8817e137cb63618f8e6fcebc1ac8b138e1d3b40da00d58feac6e4d31cd8418d9"
+    }
+  },
+  "method": "git archive pinned commit, offline Python gate and test suite, isolated temporary copies with benign sentinel substitutions, live GitHub read-only branch/ruleset verification, scoped static scan of all 37 admitted frontmatters/Markdown dangerous-action phrases. No upstream scripts or third-party payloads executed. No actual agent runtime sandbox tested.",
+  "baseline_tests": {
+    "gate": "PASS: 37",
+    "unittest": "28/28 PASS"
+  },
+  "adversarial_results": {
+    "readme_changed": {
+      "accepted": true,
+      "count": 37
+    },
+    "workflow_changed": {
+      "accepted": true,
+      "count": 37
+    },
+    "test_changed": {
+      "accepted": true,
+      "count": 37
+    },
+    "gate_changed": {
+      "accepted": true,
+      "count": 37
+    },
+    "review_note_changed": {
+      "accepted": true,
+      "count": 37
+    },
+    "admitted_extra_key": {
+      "accepted": true,
+      "count": 37
+    },
+    "risk_decisions_removed_entirely": {
+      "accepted": true,
+      "count": 37
+    },
+    "coordinated_skill_manifest_evidence_lock_change": {
+      "accepted": true,
+      "count": 37
+    },
+    "new_original_with_fabricated_review_note": {
+      "accepted": true,
+      "count": 38
+    },
+    "git_dir_arbitrary_content": {
+      "accepted": true,
+      "count": 37
+    },
+    "resume_link_is_hardlink": {
+      "accepted": true,
+      "count": 37
+    },
+    "frontmatter_changed_only": {
+      "accepted": false,
+      "error": "ValueError('unreviewed modification agent-evaluation')"
+    },
+    "symlink_root": {
+      "accepted": true,
+      "count": 37
+    }
+  },
+  "github_observations": {
+    "main_protected": false,
+    "candidate_protected": false,
+    "required_checks": "off",
+    "rulesets": [],
+    "candidate_signature": "unsigned"
+  },
+  "findings": [
+    {
+      "id": "C-01",
+      "severity": "CRITICAL",
+      "class": "same-trust-root / fabricated admission",
+      "evidence": [
+        "audit/gate.py:40-79",
+        "audit/admitted.json",
+        "audit/evidence-lock.json"
+      ],
+      "verified": true,
+      "repro_tests": [
+        "coordinated_skill_manifest_evidence_lock_change",
+        "new_original_with_fabricated_review_note",
+        "review_note_changed"
+      ],
+      "impact": "Current verifier accepts a coordinated SKILL.md/manifest/baseline/evidence-lock change as 37 approved and accepts a fabricated nonempty review note for an otherwise exact baseline skill as 38. No authenticated reviewer or independently trusted digest is required. This is a trust-boundary design gap, not a malware discovery.",
+      "remediation": "Pin externally trusted SHA-256 of exact reviewed release manifest or use signed attestation with verifier public key obtained independently. Build from immutable reviewed content; independent reviewer approval tied to manifest/tree digest. Block artifact construction or activation until approved."
+    },
+    {
+      "id": "C-02",
+      "severity": "CRITICAL",
+      "class": "default branch resolver escape",
+      "evidence": [
+        "skills.json github_url values all use /tree/main/skills/<name>",
+        "GitHub main HEAD e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+      ],
+      "verified": true,
+      "impact": "Catalog links lead to unaudited main instead of candidate bytes. An agent following them can bypass admission and load source from old inventory.",
+      "remediation": "Omit source URLs from agent-facing index or use exact immutable reviewed commit URL for provenance only; require all loading from verified local bundle with no network fetch."
+    },
+    {
+      "id": "C-03",
+      "severity": "HIGH",
+      "class": "self-verifying CI / mutable executable audit metadata",
+      "evidence": [
+        ".github/workflows/admission.yml",
+        "audit/gate.py:10-14,90"
+      ],
+      "verified": true,
+      "repro_tests": [
+        "workflow_changed",
+        "gate_changed",
+        "test_changed",
+        "readme_changed"
+      ],
+      "impact": "Path allowlisting alone accepts altered audit code, tests, workflow and README. The current workflow verifies candidate code using candidate gate/tests; changes to verifier can forge success. It checks out with pinned action and read-only contents, positive controls but insufficient to certify.",
+      "remediation": "Required independent trusted workflow or external verifier checks signed/pinned artifact; add CODEOWNERS/reviewer requirements to audit policy, protect branches/tags + required checks + stale review dismissal; do not distribute audit scripts/metadata to agents."
+    },
+    {
+      "id": "C-04",
+      "severity": "HIGH",
+      "class": "GitHub protection and signature not present",
+      "evidence": [
+        "GitHub API GET /branches/main",
+        "GET /branches/rhodiz/security-review",
+        "GET /rulesets"
+      ],
+      "verified": true,
+      "impact": "Both branches protected=false; branch protection checks enforcement off; rulesets empty; current remote candidate commit ff699f7 verification unsigned. CI success does not establish mandatory control.",
+      "remediation": "Configure and verify protected publishing branch and tag or release workflow, required independent approvals, restrictions on bypass and force push, signed release manifest. Do not claim these controls configured until verified."
+    },
+    {
+      "id": "C-05",
+      "severity": "HIGH",
+      "class": "prompt semantics and transitive capability expansion",
+      "evidence": [
+        "skills/skill-curator/SKILL.md:14,41,46",
+        "skills/agent-workflows/SKILL.md:48-53",
+        "skills/incident-commander/SKILL.md:56-63",
+        "skills/autonomous-agent-patterns/SKILL.md:40",
+        "skills/conversation-memory/SKILL.md:49-52"
+      ],
+      "verified": true,
+      "impact": "Reviewed Markdown contains procedural prompts requesting clones/installation including scripts, hooks/subagents, rollback/kill switch/external status updates, generated code execution, persistence. They are not inherently malware or injection. Runtime could follow them without separate authorization, defeating safety assumptions. Static gate cannot guarantee how model interprets text.",
+      "remediation": "Do not consume as privileged system rules; isolate as provenance-labeled untrusted guidance. Explicit runtime authorization per side effect; no skill self-admission; loader denies network, install, code execution, data reads/writes and tool escalation on skill authority; least privilege, sandbox and real adversarial tests before production; consider hold/annotate affected skills."
+    },
+    {
+      "id": "C-06",
+      "severity": "HIGH",
+      "class": "negative decision completeness and schema trust",
+      "evidence": [
+        "audit/gate.py:70-79",
+        "audit/admitted.json",
+        "audit/risk-decisions.json"
+      ],
+      "verified": true,
+      "repro_tests": [
+        "risk_decisions_removed_entirely",
+        "admitted_extra_key"
+      ],
+      "impact": "Gate accepts removal of all negative adjudications and arbitrary added manifest field. This is audit tamper acceptance, not proof of executable malware.",
+      "remediation": "Validate exact field sets/schema and require complete one-to-one inventory disposition with permitted transitions and independently signed decision log. Never distribute free-form review_note or auxiliary fields in the agent catalog."
+    },
+    {
+      "id": "C-07",
+      "severity": "MEDIUM",
+      "class": "filesystem link / race / .git metadata",
+      "evidence": [
+        "audit/gate.py:18-38,91-105"
+      ],
+      "verified": true,
+      "repro_tests": [
+        "resume_link_is_hardlink",
+        "symlink_root",
+        "git_dir_arbitrary_content",
+        "frontmatter_changed_only"
+      ],
+      "impact": "External hardlink, symlink root, arbitrary ignored .git accepted. lstat/check and later reads are separate: TOCTOU risk if untrusted code can write concurrently. Git metadata not tracked as payload; export excluding .git mitigates. Regular unreviewed SKILL.md content change rejected as expected.",
+      "remediation": "Export only fixed allowed paths from immutable snapshot. Read and hash exact bytes copied using dirfd/O_NOFOLLOW and fstat; reject nlink !=1, symlink dirs/root, output inside source, noncanonical paths; write fresh private destination atomically; verify resulting package independently. Treat workspace as trusted during export; don't promise race resistance without descriptor-based implementation."
+    },
+    {
+      "id": "C-08",
+      "severity": "MEDIUM",
+      "class": "frontmatter parser mismatch / invisible content",
+      "evidence": [
+        "audit/gate.py:96-105",
+        "skills/runbook-writer/SKILL.md"
+      ],
+      "verified": true,
+      "impact": "Gate regex validates name/description/category but not all YAML semantics, disallowed keys or aliases/tags. Current 37 entrypoints have exactly one each of name, description, category and no frontmatter backslashes; observed U+FE0F in runbook-writer as ordinary warning emoji variation selector, no malware claim. This is a future schema hazard if review authority compromised.",
+      "remediation": "Use strictly constrained frontmatter parser, reject any noncanonical/extra/duplicate/unsupported keys and dangerous control characters; compare exactly to sanitized index values. Never auto-enable tool permissions from frontmatter."
+    },
+    {
+      "id": "C-09",
+      "severity": "MEDIUM",
+      "class": "nonsemantic evidence checks",
+      "evidence": [
+        "audit/gate.py:41-62"
+      ],
+      "verified": true,
+      "impact": "Supplementary evidence lock validates same-tree digest and filename format; gate does not cross-check every row/count against source inventories or validate completeness. Candidate 37 is not audit of 3485.",
+      "remediation": "Validate counts, unique paths, hashes, per-source statuses and cross-shard referential integrity; external attestation pins evidence and audited scope."
+    }
+  ],
+  "recommended_release_controls": [
+    "Separate review workspace from agent delivery. Do not clone repo or allow auto skill discovery from repo main.",
+    "Release only exact reviewed SKILL.md bytes, sanitized index allowlist and license notice; no audit scripts, tests, .git, URLs to main, auxiliary files or unreviewed content. Keep manifest/signature outside auto-discovery path.",
+    "Trust anchor: manifest signature by independent holder, or expected SHA-256 provided from trusted external channel; verify before parse/load. Bind filenames, sizes, SHA-256 and immutable source tree to release id; reject missing/extra files.",
+    "Safe copy: immutable source, closed path traversal, lstat/fstat no links, verify bytes read and copied, fresh destination, atomic publish. Recheck at consumption, read-only permissions/mount. No auto-download/auto-update.",
+    "Enforce runtime deterministic tool authorization, network deny by default, no secrets accessible, no shell/package install solely on skill influence; least privilege and separate approval for writes/side effects. Prompt content never grants permission.",
+    "Independent review and adjudication must bind exact manifest digest and runtime version. Test tamper, archive/path handling, unexpected files, symlinks, hardlinks, unsigned/replayed releases, output destination overlap and injection/privilege boundaries. Revoke compromised releases; verify actual protected refs/check policies."
+  ],
+  "verdict": "NO_GO_PRODUCTION; baseline candidate gate is useful as a hygiene check; cannot establish independent review, malware absence, or injection immunity. Release and deployment remain blocked until trust anchors and runtime controls are verified."
+}

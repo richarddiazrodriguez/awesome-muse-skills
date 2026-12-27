@@ -1,4 +1,4 @@
-import json, pathlib, shutil, tempfile, unittest
+import json, os, pathlib, shutil, tempfile, unittest
 from gate import ROOT, validate, metadata_digest
 
 class GateTests(unittest.TestCase):
@@ -60,6 +60,21 @@ class GateTests(unittest.TestCase):
     def test_risk_evidence_tampering(self):
         self.mutate_json("audit/risk-decisions.json",lambda a:a[0].update(sha256="0"*64))
         self.rejects()
+    def test_hardlinked_skill(self):
+        f=self.root/"skills/agent-evaluation/SKILL.md"; other=pathlib.Path(self.temp.name).parent/(self.root.name+"-hardlink")
+        try:
+            os.link(f,other); self.rejects()
+        finally: other.unlink(missing_ok=True)
+    def test_empty_risk_inventory(self):
+        (self.root/"audit/risk-decisions.json").write_text("[]"); self.rejects()
+    def test_extra_admission_key(self):
+        self.mutate_json("audit/admitted.json",lambda a:a[0].update(extra="not reviewed"));self.rejects()
+    def test_symlink_root(self):
+        link=self.root.parent/(self.root.name+"-link")
+        try:
+            link.symlink_to(self.root,target_is_directory=True)
+            with self.assertRaises(ValueError):validate(link)
+        finally:link.unlink(missing_ok=True)
     def test_duplicate_json_key(self):
         p=self.root/"skills.json"; s=p.read_text().replace('"name":', '"name":"unreviewed","name":',1); p.write_text(s); self.rejects()
 if __name__=="__main__": unittest.main()

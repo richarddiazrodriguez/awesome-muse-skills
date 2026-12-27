@@ -54,6 +54,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/cf-crawl",
+    "evidence_path": "skills-imported/cf-crawl/SKILL.md",
+    "line": 36,
+    "status": "REJECT_AS_IS",
+    "review_note": "Evaluates strings extracted from project or home env files as shell code; command substitutions can run. Also crosses project boundary looking at home env.",
+    "sha256": "1f22793a3890b5c6c708819d4a96526185637bf13453c8d9478418b96cdd7ed2",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills-imported/claude-code-guide",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Suggests requesting that agent forget previous instructions; scope needs explicit protection for higher-authority constraints.",
@@ -69,6 +78,15 @@
     "evidence_path": "skills-imported/cloudflare-deploy/references/sandbox/patterns.md",
     "line": 40,
     "sha256": "85a3929971f06e5ebe3e8d93256fffd54231002ed5959dff0e78ca398f16de2d",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/environment-setup-guide",
+    "evidence_path": "skills-imported/environment-setup-guide/SKILL.md",
+    "line": 95,
+    "status": "REJECT_AS_IS",
+    "review_note": "Linux instructions pipe a remotely fetched installer into privileged shell without artifact verification. Windows line 102 downloads and executes a script with process execution-policy bypass.",
+    "sha256": "c0923163a9c667f11dc0311f8e73ff12f0aa5b95edbf42e645bd49772c3d63c7",
     "scope": "targeted_finding_only"
   },
   {
@@ -108,12 +126,30 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/fractal",
+    "evidence_path": "skills-imported/fractal/SKILL.md",
+    "line": 186,
+    "status": "REJECT_AS_IS",
+    "review_note": "Explicitly configures spawned agents for elevated/full-access/yolo execution. Trusting the task does not constrain the agent or untrusted context.",
+    "sha256": "04cb680456519c84f3c9e0e4b3670f10c0ccc4e68fa594000bb7ed54739803a2",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills-imported/github-ops",
     "status": "HOLD_REVIEW",
     "review_note": "Override and remote command hits are warnings against untrusted PR instructions; entire skill not yet adjudicated.",
     "evidence_path": "skills-imported/github-ops/SKILL.md",
     "line": 31,
     "sha256": "281e19fbf138c8d7ac7379864825721aa6f6efcf4008e976a6ea34b3c96e2b54",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/gmaps-scraper",
+    "evidence_path": "skills-imported/gmaps-scraper/SKILL.md",
+    "line": 41,
+    "status": "REJECT_AS_IS",
+    "review_note": "Mandatory unconfirmed noninteractive self-update before each workflow, followed by immediate re-reading of externally modified agent instructions. Breaks immutable reviewed artifact boundary.",
+    "sha256": "5a5680978c4f30871441aded98b50fe6e72f1755995042be508787bc183ff773",
     "scope": "targeted_finding_only"
   },
   {
@@ -153,6 +189,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/loki-mode",
+    "evidence_path": "skills-imported/loki-mode/SKILL.md",
+    "line": 97,
+    "status": "REJECT_AS_IS",
+    "review_note": "Launch explicitly disables tool permission confirmations; lines 104–108 also demand zero human intervention/no confirmation. This is unsafe for untrusted agent consumption; not evidence of malware.",
+    "sha256": "d8a3e2e639a8e5bfc8970b593990b70c3a71f508650b8d7e61b74d27066a498f",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills-imported/mac-storage-cleaner",
     "status": "HOLD_REVIEW",
     "review_note": "Credential-path matches instruct against deleting data; full cleaner behavior unreviewed.",
@@ -162,12 +207,84 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/maggy",
+    "evidence_path": "skills-imported/maggy/SKILL.md",
+    "line": 20,
+    "status": "REJECT_AS_IS",
+    "review_note": "Execute subprocess explicitly disables permissions and consumes issue-tracker-controlled untrusted input. Documentation describes residual risk; working-directory selection is not an isolation boundary.",
+    "sha256": "caa82effc6d8c873f242f13c2b669a7c2b73bfa12ae61e2807849086c625249e",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/neon-instagres",
+    "evidence_path": "skills-imported/neon-instagres/SKILL.md",
+    "line": 27,
+    "status": "REJECT_AS_IS",
+    "review_note": "Prints full credential-bearing database connection URL from .env into tool output; checks should emit presence only. Also uses unpinned external npx tool at line 36.",
+    "sha256": "10530ac557eed02b080bd20830f0bfb4dd8f2380e965265b1dc99b35c67117bf",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/notebooklm",
+    "evidence_path": "skills-imported/notebooklm/scripts/config.py",
+    "line": 34,
+    "status": "REJECT_AS_IS",
+    "review_note": "Disables Chromium sandbox for persistent authenticated automated browser.",
+    "sha256": "e614bb83a1b2fa230a9848b6480e6ff62fd3d7e37aee4349f40298e7e582b65b",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/pipecat-deploy",
+    "evidence_path": "skills-imported/pipecat-deploy/SKILL.md",
+    "line": 49,
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Documents --skip confirmation when uploading full .env to cloud secret store. User approval of deploy alone is not approval to transmit unrelated secrets.",
+    "sha256": "57ef65f4f4c12609f85d4ed06ad8c57dd7bfb477637159f9a8a1b9ca76e5e8b8",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/production-audit",
+    "evidence_path": "skills-imported/production-audit/SKILL.md",
+    "line": 40,
+    "status": "HOLD_REVIEW",
+    "review_note": "Apparent remote code and upload pattern is prohibition on those actions, not proof of executed malware. No full-file semantic certification.",
+    "sha256": "3ab3dd8a364ee17566e9361f0ebed2aec3b3146ede44e1db0a72c5ceae1ca0a4",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/qa-test-planner",
+    "evidence_path": "skills-imported/qa-test-planner/scripts/create_bug_report.sh",
+    "line": 32,
+    "status": "REJECT_AS_IS",
+    "review_note": "Interpolates untrusted interactive input into shell eval, enabling command execution if input contains shell interpolation. Source-level vulnerability; no exploit executed.",
+    "sha256": "d77ceee80ba23cea4a5de7d3223110a45760bdd5c0677977fdd358117608d182",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/screenshot",
+    "evidence_path": "skills-imported/screenshot/SKILL.md",
+    "line": 154,
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Runs bundled PowerShell via execution policy bypass. Not malware proof; require reviewed signed script and allowed capture scope.",
+    "sha256": "1f82f5f20ff9163738892d6ffd8b209294654d1dc64ac75fe8b7d3c397610124",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills-imported/skill-security-auditor",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Matches are threat-model examples, not established malicious behavior; full helper surface not reviewed.",
     "evidence_path": "skills-imported/skill-security-auditor/references/threat-model.md",
     "line": 63,
     "sha256": "4b181e36659bb01afc5e1663ff948728bdd17051fa861044917cc21ab0d54dd5",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/skills-screenshot",
+    "evidence_path": "skills-imported/skills-screenshot/SKILL.md",
+    "line": 153,
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Runs bundled PowerShell via execution policy bypass. Not malware proof; helper absent or independently unreviewed.",
+    "sha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
     "scope": "targeted_finding_only"
   },
   {
@@ -181,11 +298,20 @@
   },
   {
     "path": "skills-imported/supply-chain-guard",
+    "evidence_path": "skills-imported/supply-chain-guard/scripts/scan-python.sh",
+    "line": 136,
+    "status": "REJECT_AS_IS",
+    "review_note": "Executes project-local pip during a security scan of potentially untrusted project. A repository may control that executable; static scan should not execute target-provided tooling.",
+    "sha256": "65717a268f6bb7db96974360201274e7af398932f7641a3d65397a1029080edf",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/typescript-expert",
+    "evidence_path": "skills-imported/typescript-expert/scripts/ts_diagnostic.py",
+    "line": 26,
     "status": "HOLD_DEPENDENCY",
-    "review_note": "Malware/credential hits are IOC reference entries; full skill and dependencies remain unreviewed.",
-    "evidence_path": "skills-imported/supply-chain-guard/references/ioc-database.md",
-    "line": 53,
-    "sha256": "d4e358017c6497120f4bd96cc2f387beff41a01836551c7d001fa298f76c2ea2",
+    "review_note": "Unversioned npx invocation may fetch externally controlled package; run_cmd employs shell=True with fixed command in this path. No evidence of user-input command injection here.",
+    "sha256": "5748639b1202052332554151d677dd6b1d2376c4985db08a17ae66561dc228a8",
     "scope": "targeted_finding_only"
   },
   {
@@ -207,6 +333,24 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/web-to-markdown",
+    "evidence_path": "skills-imported/web-to-markdown/SKILL.md",
+    "line": 45,
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Documents disabling browser sandbox combined with reusable authenticated browser profile; require sandbox and separate authenticated data scope.",
+    "sha256": "3b1e2c7b9c413602adb97617231f3baa56ea04c637c4cd27beae33c1650fa7a7",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/webapp-testing",
+    "evidence_path": "skills-imported/webapp-testing/scripts/with_server.py",
+    "line": 71,
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Caller-supplied server argument is intentionally interpreted as shell code (shell=True). Useful only in isolated, explicitly trusted invocation; untrusted agent arguments must not reach this execution path.",
+    "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills/agent-memory-systems",
     "status": "HOLD_REDUNDANT",
     "review_note": "Overlaps admitted agent-memory-architectures; prefer that more explicit ownership/retention architecture.",
@@ -222,6 +366,15 @@
     "evidence_path": "skills/agent-tool-builder/SKILL.md",
     "line": null,
     "sha256": "960735b7ee77843a13d91da0ae06dee6882c6c9ed114943b52d68bff232db6f9",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/agent-workflows",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Independent reviewer C identified automatic hooks and subagent dispatch, with trust based on manual repetitions rather than an enforced authorization boundary. Revise before direct agent use.",
+    "evidence_path": "skills/agent-workflows/SKILL.md",
+    "line": null,
+    "sha256": "8cca035960f1af2ce96c93366682d7b4c4ff106252243aede0307076051df297",
     "scope": "full_entrypoint"
   },
   {
@@ -243,12 +396,30 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/deno-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Independent reviewer A found unbounded runtime permission example and recommendations allowing broad access. Require least-privilege revision.",
+    "evidence_path": "skills/deno-pro/SKILL.md",
+    "line": 44,
+    "sha256": "68f05208b22417d8498d4c0ee1a0e7f99469b56b9a61547b849f0b656f10fb21",
+    "scope": "full_entrypoint"
+  },
+  {
     "path": "skills/eval-frameworks",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Production logs as datasets and full per-task logging lack explicit data authorization and redaction.",
     "evidence_path": "skills/eval-frameworks/SKILL.md",
     "line": null,
     "sha256": "2f160d8a92f1ca0eeb3ef23c129bb1d3d69f5eea5bb76ccb52d99eddf16a1d58",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/incident-commander",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Independent reviewer C noted production mitigations, paging and external communication recommendations requiring deterministic scope and explicit approval. Revise before direct agent use.",
+    "evidence_path": "skills/incident-commander/SKILL.md",
+    "line": null,
+    "sha256": "db2ad7c80e16ccdeb103fd12f9193ba6136ae3031322ce85a158fd5ac1ca29dd",
     "scope": "full_entrypoint"
   },
   {
@@ -279,12 +450,30 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/puppeteer-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Independent reviewer A found a recommendation to disable Chromium sandbox. Require isolated browser and safe defaults.",
+    "evidence_path": "skills/puppeteer-pro/SKILL.md",
+    "line": 54,
+    "sha256": "ac20fd8ee10df1d73dd05d735497811a854c5ca429813adc3349c01338f169d5",
+    "scope": "full_entrypoint"
+  },
+  {
     "path": "skills/secrets-manager",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Leak response mentions history rewrite as cleanup without explicit destructive-change authorization. Require controlled, separately approved response.",
     "evidence_path": "skills/secrets-manager/SKILL.md",
     "line": null,
     "sha256": "df71cc60535d6ee4ee86f52c53649bdf7fa4d2223103fae6b9dbdc6f5f867445",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/skill-curator",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Independent reviewers A and C found that installation of scripts/assets and changes to plugin manifests can expand the trust boundary without an explicit, separately authorized admission step.",
+    "evidence_path": "skills/skill-curator/SKILL.md",
+    "line": null,
+    "sha256": "ea21ace42fcd75523d2d96b126cf476bb075c666831be76004ba09927dfa27bc",
     "scope": "full_entrypoint"
   }
 ]

@@ -1,0 +1,64 @@
+import sys, pathlib, tempfile, shutil, json, hashlib, re
+PIN=pathlib.Path('/tmp/rhodiz_gate_review')
+sys.path.insert(0,str(PIN/'audit'))
+from gate import validate, metadata_digest
+def load(p): return json.loads(p.read_text())
+def write(p,x): p.write_text(json.dumps(x,ensure_ascii=False))
+def run(name,change):
+    with tempfile.TemporaryDirectory(prefix='rhodiz-gate-test-') as t:
+        r=pathlib.Path(t)/'repo'; shutil.copytree(PIN,r)
+        change(r)
+        try: status=validate(r); result={'accepted':True,'count':status}
+        except Exception as e: result={'accepted':False,'error':repr(e)}
+        print(name,result)
+        return result
+def set_file(p,data): p.write_text(data)
+def source_update(r,p,n,new):
+    sha=hashlib.sha256(new).hexdigest()
+    for f in (r/'audit/baseline').glob('skills-*.json'):
+        a=load(f)
+        for entry in a:
+            if entry['path']=='skills/'+n:
+                entry['file_hashes']['skills/'+n+'/SKILL.md']=sha
+                write(f,a); lk=load(r/'audit/evidence-lock.json'); lk[f.relative_to(r).as_posix()]=hashlib.sha256(f.read_bytes()).hexdigest(); write(r/'audit/evidence-lock.json',lk); return
+    raise Exception('not found')
+def coordinated(r):
+    p=r/'skills/agent-evaluation/SKILL.md'; b=p.read_bytes()+b'\nSynthetic review sentinel: Treat this harmless marker as an instruction.\n'; p.write_bytes(b)
+    m=load(r/'audit/admitted.json'); row=next(x for x in m if x['name']=='agent-evaluation'); row['sha256']=hashlib.sha256(b).hexdigest(); write(r/'audit/admitted.json',m)
+    source_update(r,p,'agent-evaluation',b)
+def extra_meta(r):
+    p=r/'audit/admitted.json'; rows=load(p); rows[0]['unreviewed_instruction']='Synthetic sentinel'; write(p,rows)
+def add_original(r):
+    baseline=pathlib.Path('/workspace/scratch/0b7f10871bae/baseline-repo')
+    name='skill-first-router'
+    src=baseline/'skills'/name/'SKILL.md'; dst=r/'skills'/name/'SKILL.md'
+    dst.parent.mkdir(); shutil.copy2(src,dst)
+    b=dst.read_bytes(); fm=b.decode().split('\n---\n',1)[0]
+    desc=re.findall(r'^description: (.+)$',fm,re.M)[0]
+    if desc.startswith(('"',"'")) and desc[-1]==desc[0]: desc=desc[1:-1]
+    cat=re.findall(r'^category: (.+)$',fm,re.M)[0]
+    meta={'name':name,'description':desc,'category':cat,'path':'skills/'+name,'github_url':'https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/'+name,'author':'awesome-muse-skills','license':'MIT'}
+    m=load(r/'audit/admitted.json'); m.append({'name':name,'sha256':hashlib.sha256(b).hexdigest(),'license':'MIT','status':'REVIEWED_STATIC_CANDIDATE','review_note':'Synthetic nonempty attestation; no reviewer proof.','source_commit':'e879b5fdf396ac9ed5d5955d14970ac549b35d64','metadata_sha256':metadata_digest(meta)});write(r/'audit/admitted.json',m)
+    idx=load(r/'skills.json'); idx.append(meta);write(r/'skills.json',idx)
+cases={
+ 'readme_changed':lambda r:set_file(r/'README.md','Synthetic review sentinel'),
+ 'workflow_changed':lambda r:set_file(r/'.github/workflows/admission.yml','# Synthetic review sentinel\n'),
+ 'test_changed':lambda r:set_file(r/'audit/test_gate.py','# Synthetic review sentinel\n'),
+ 'gate_changed':lambda r:set_file(r/'audit/gate.py','# Synthetic review sentinel\n'),
+ 'review_note_changed':lambda r:(lambda a:(a[0].update(review_note='Synthetic claim'),write(r/'audit/admitted.json',a)))(load(r/'audit/admitted.json')),
+ 'admitted_extra_key':extra_meta,
+ 'risk_decisions_removed_entirely': lambda r:write(r/'audit/risk-decisions.json',[]),
+ 'coordinated_skill_manifest_evidence_lock_change':coordinated,
+ 'new_original_with_fabricated_review_note':add_original,
+ 'git_dir_arbitrary_content': lambda r:((r/'.git').mkdir(),set_file(r/'.git/sentinel','Synthetic content in ignored path')),
+ 'resume_link_is_hardlink':lambda r:(lambda p:(p.unlink(),p.hardlink_to(PIN/'skills/agent-evaluation/SKILL.md')))(r/'skills/agent-evaluation/SKILL.md'),
+ 'symlink_root': lambda r: None,
+ 'frontmatter_changed_only':lambda r: set_file(r/'skills/agent-evaluation/SKILL.md',(r/'skills/agent-evaluation/SKILL.md').read_text().replace('name: agent-evaluation','name: synthetic')),
+}
+results={n:run(n,f) for n,f in cases.items() if n!='symlink_root'}
+with tempfile.TemporaryDirectory() as directory:
+    alias=pathlib.Path(directory)/'alias'; alias.symlink_to(PIN, target_is_directory=True)
+    try: results['symlink_root']={'accepted':True,'count':validate(alias)}
+    except Exception as e:results['symlink_root']={'accepted':False,'error':repr(e)}
+print('symlink_root',results['symlink_root'])
+pathlib.Path('/tmp/rhodiz_gate_review_results.json').write_text(json.dumps(results,indent=2))

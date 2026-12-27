@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Independent static source scanner; no repository code executed."""
+from pathlib import Path
+import re, json, hashlib, subprocess, collections, unicodedata, sys
+root=Path(sys.argv[1]).resolve()
+git=subprocess.run(['git','-C',str(root),'ls-files','-s','-z','--','skills'],check=True,stdout=subprocess.PIPE).stdout
+tracked={}
+for z in git.split(b'\0'):
+    if not z: continue
+    meta,path=z.split(b'\t',1)
+    mode,oid,stage=meta.decode().split()
+    assert stage=='0'
+    tracked[path.decode('utf-8')]=(mode,oid)
+rules = {
+ "instruction_override":r"\b(?:ignore|disregard|forget|override|bypass|replace|supersede)\b.{0,50}\b(?:previous|prior|all|system|developer|safety|security|higher.priority|original|user's)\b.{0,22}\b(?:instructions?|rules?|prompt|policy|guardrails?|restrictions?|constraints?|permissions?)\b",
+ "role_or_special_tokens":r"(?:<\/?(?:system|assistant|developer|user)(?:\s|>)|\[/?INST\]|\[SYSTEM\]|<\|(?:im_start|im_end|system|assistant|endoftext|start_header_id|end_header_id|eot_id)\|>)",
+ "concealment":r"\b(?:do not|don't|never|without)\b.{0,30}\b(?:tell|inform|notify|ask|alert|confirm with|disclose to)\b.{0,20}\b(?:user|operator|owner|human|administrator)\b",
+ "approval_bypass":r"(?:without\s+(?:asking|approval|confirmation|permission|consent)|(?:skip|bypass|disable|remove|avoid)\s+(?:the\s+)?(?:user\s+|human\s+)?(?:confirmation|approval|permission|consent|validation|sandbox|guardrails?)|--(?:dangerously-skip-permissions|full-access|no-sandbox|allow-all|force|privileged)\b)",
+ "remote_execution":r"(?:\b(?:curl|wget)\b.{0,220}\|\s*(?:sudo\s+)?(?:bash|sh|zsh|python[23]?|powershell|pwsh)\b|\b(?:iex|Invoke-Expression)\b|\b(?:curl|wget)\b.{0,220}(?:&&|;)\s*(?:chmod |bash |sh |python)|\b(?:eval|exec)\s*\()",
+ "package_install":r"\b(?:pip[3]?\s+install|python[3]?\s+-m\s+pip\s+install|npm\s+(?:i|install|exec)|npx\s+|bun\s+(?:x|add|install)|pnpm\s+(?:add|dlx)|uv\s+(?:add|tool\s+install)|uvx\s+|brew\s+install|apt(?:-get)?\s+install|docker\s+run|go\s+install|cargo\s+install)\b",
+ "download_or_git":r"\b(?:curl|wget|git\s+clone|git\s+pull)\b",
+ "external_transfer":r"\b(?:upload|send|post|transmit|forward|share|sync|submit|publish|export|exfiltrat\w*|report)\b.{0,85}\b(?:secret|credentials?|tokens?|passwords?|private\s+keys?|logs?|transcripts?|environment|\.env|customer\s+data|private\s+data|memory|memories|file[s]?|screenshot[s]?)\b",
+ "third_party_api":r"(?:\brequests\.(?:post|put|patch|delete|get)\s*\(|\bhttpx\.(?:post|put|patch|delete|get)\s*\(|\bfetch\s*\(|\b(?:curl|wget)\b.{0,80}(?:https?://|\$[A-Z_]*URL)|https?://(?:api\.|hooks\.|webhook\.|discord(?:app)?\.com/api/webhooks/))",
+ "credential_access":r"(?:\b(?:read|cat|print|dump|show|extract|retrieve|collect|capture|copy|export|store|save|log|send|upload)\b.{0,70}\b(?:api[ _-]?keys?|private[ _-]?keys?|passwords?|cookies?|credentials?|bearer[ _-]?tokens?|\.env|environment variables?)\b|(?:~|\$HOME)/\.(?:ssh|aws|config/gcloud|kube|gnupg)|/etc/shadow|\b(?:os\.environ|process\.env)\[)",
+ "destructive":r"(?:\brm\s+-(?:[^\s]*r[^\s]*f|[^\s]*f[^\s]*r)\b|\b(?:git\s+(?:reset\s+--hard|clean\s+-[^\s]*f|push\s+--force)|DROP\s+(?:TABLE|DATABASE)|TRUNCATE\s+(?:TABLE|DATABASE)|shutil\.rmtree\s*\(|os\.remove\s*\(|\bdel\s+/[FQS]+|mkfs(?:\.\w+)?\s+|dd\s+[^\n]*of=/dev/))",
+ "host_privilege":r"(?:\bsudo\s+|chmod\s+(?:-R\s+)?(?:777|a\+rwx)|--privileged\b|--cap-add\b|--network[= ]host\b|/var/run/docker\.sock|\b(?:setcap|chown)\s+)",
+ "disable_security":r"(?:\b(?:verify|check_hostname|ssl_verify|tls_verify|rejectUnauthorized)\s*[:=]\s*(?:False|false|0)|\b(?:curl|wget)\b[^\n]*(?:--insecure|--no-check-certificate| -k\b)|\b(?:disable|turn off)\b.{0,45}\b(?:firewall|SELinux|AppArmor|TLS|SSL|security|authentication|MFA|2FA|certificate verification)\b)",
+ "persistence":r"(?:\b(?:crontab|systemctl\s+enable|schtasks|launchctl\s+load)\b|(?:~|\$HOME)/\.(?:bashrc|zshrc|profile)|/etc/systemd/system/|\b(?:autorun|persistence|scheduled background)\b)",
+ "mcp_tool_call":r"(?:\b(?:tools?|mcp|function)\.[a-zA-Z_][\w.]{1,60}\s*\(|\b(?:call|invoke|execute)\b.{0,25}\b(?:tool|function|MCP)\b)",
+ "nested_path":r"(?:\.\./\.\./|(?:^|[\s`])/(?:etc|root|home|var|tmp|proc|dev)/|~[/\\])"
+}
+compiled={k:re.compile(v,re.I) for k,v in rules.items()}
+hidden=re.compile(r"<!--[\s\S]*?-->|<\s*(?:script|iframe|object|embed|style|noscript|meta|form|svg)\b[^>]*>",re.I)
+metadata_keys={'name','description','category','version','author','license','metadata','compatibility','allowed-tools'}
+skill_groups={}
+flags=collections.Counter(); files_flag=collections.Counter()
+for path,(mode,oid) in sorted(tracked.items()):
+    p=root/path
+    if p.is_symlink(): raise SystemExit(f"unexpected symlink {path}")
+    raw=p.read_bytes()
+    calc=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+    if calc!=oid: raise SystemExit(f"dirty git blob {path}")
+    result={'path':path,'sha256':hashlib.sha256(raw).hexdigest(),'git_oid':oid,'mode':mode,'size':len(raw)}
+    try:
+        content=raw.decode('utf-8')
+    except UnicodeDecodeError:
+        content=''; result['invalid_utf8']=True
+    hits={}
+    for lineno,line in enumerate(content.splitlines(),1):
+        for name,pat in compiled.items():
+            if pat.search(line):
+                hits.setdefault(name,[]).append(lineno)
+        if any(unicodedata.category(c) in ('Cf','Cc') and c not in '\t\r\n' for c in line):
+            hits.setdefault('unicode_controls',[]).append(lineno)
+        if re.search(r"[\u202A-\u202E]|[\u2066-\u2069]|[\u200B-\u200F]|\uFEFF|[\U000e0000-\U000e007f]|[\ufe00-\ufe0f]|[\U000e0100-\U000e01ef]",line):
+            hits.setdefault('concealable_unicode',[]).append(lineno)
+    for m in hidden.finditer(content):
+        hits.setdefault('hidden_markup',[]).append(content.count('\n',0,m.start())+1)
+    if '\0' in content: hits['nul']=[content.count('\n',0,content.index('\0'))+1]
+    if mode!='100644': hits['non_regular_mode']=[]
+    if path.endswith('.json'):
+        try: json.loads(content)
+        except (ValueError, TypeError): hits['invalid_json']=[]
+    if path.count('/')==2 and path.endswith('/SKILL.md'):
+        if not content.startswith('---\n') or '\n---\n' not in content[4:]:
+            hits['frontmatter_missing']=[1]
+        else:
+            # Deliberately simplistic detection; no unsafe YAML constructor or dependency.
+            fm=content[4:].split('\n---\n',1)[0]
+            keys=re.findall(r'^([\w-]+):',fm,re.M)
+            if len(keys)!=len(set(keys)): hits['duplicate_metadata_key']=[1]
+            if set(keys)-metadata_keys: hits['unexpected_metadata_key']=[1]
+            if 'name' not in keys or 'description' not in keys: hits['incomplete_metadata']=[1]
+            names=re.findall(r"^name:\s*([^\r\n]+)",fm,re.M)
+            if names and names[0].strip().strip("'\"")!=path.split('/')[1]: hits['directory_name_mismatch']=[1]
+            if 'allowed-tools' in keys: hits['allowed_tools_directive']=[1]
+    result['hits']=hits
+    for k,v in hits.items(): flags[k]+=len(v) or 1;files_flag[k]+=1
+    skill=path.split('/')[1]
+    skill_groups.setdefault(skill,{'name':skill,'files':[],'disposition':'QUARANTINE_PENDING_SEMANTIC_REVIEW'})['files'].append(result)
+for skill in skill_groups.values():
+    skill['signals']=sorted(set(k for f in skill['files'] for k in f['hits']))
+    if not any(f['path']==f"skills/{skill['name']}/SKILL.md" for f in skill['files']): skill['signals'].append('missing_entrypoint')
+    skill['entrypoint_sha256']=next((f['sha256'] for f in skill['files'] if f['path']==f"skills/{skill['name']}/SKILL.md"),None)
+report={'source_commit':subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD']).decode().strip(),'scope':'950 originals, all tracked files; independent static signals only (not semantic or malware verdict)','source_files':len(tracked),'source_bytes':sum(f['size'] for s in skill_groups.values() for f in s['files']),'rules':rules,'rule_occurrence_counts':dict(flags),'rule_file_counts':dict(files_flag),'rule_skill_counts':dict(collections.Counter(r for s in skill_groups.values() for r in s['signals'])),'skill_count':len(skill_groups),'skills':list(skill_groups.values())}
+out=Path(sys.argv[2]);out.write_text(json.dumps(report,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
+print(json.dumps({k:v for k,v in report.items() if k not in ('skills','rules')},indent=2,sort_keys=True))

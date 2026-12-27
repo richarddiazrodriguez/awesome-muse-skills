@@ -13,3 +13,5 @@ A skill is untrusted code-adjacent content. A pattern scan is not proof of malwa
 The current gate detects deviations from the admitted snapshot; it cannot prove the truth of a review note or stop a privileged actor from changing both the manifest and gate. Do not treat CI alone as a trust boundary. Do not promote until independent review and any required sandbox validations are complete.
 
 Routing metadata is part of the attack surface. The candidate gate now binds the complete metadata record, also compares descriptions/categories to the reviewed entrypoint, checks exact tree membership, and locks historical evidence hashes. The candidate gate and its lock are not independent signatures; protected review is still required.
+
+For agent delivery, use the separate contract in audit/AGENT-CONSUMPTION.md. The review-only exporter excludes the Git history, audit scripts, and quarantined content. Production authorization is deliberately unavailable.

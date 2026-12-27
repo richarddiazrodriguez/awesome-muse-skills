@@ -1,0 +1,4008 @@
+55a02",
+          "size": 5381
+        }
+      ],
+      "name": "clarifai-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e9738c4d3d32fb5ee3cc13321208c9008ad93a333afffb54b83a40a8a8c7037e",
+      "files": [
+        {
+          "git_oid": "02e10974813a357058bbb636fa29b3a52a0026c6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/claude-code-guide/SKILL.md",
+          "sha256": "e9738c4d3d32fb5ee3cc13321208c9008ad93a333afffb54b83a40a8a8c7037e",
+          "size": 4077
+        }
+      ],
+      "name": "claude-code-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a675d49e7cd20f5f89c09c6d939536a86f8dbf0501617a290d3bfd0eb0f33553",
+      "files": [
+        {
+          "git_oid": "eafd273d1f5c17a7e0316e131372cd3decc74a5c",
+          "hits": {
+            "persistence": [
+              59,
+              74
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/clean-architecture/SKILL.md",
+          "sha256": "a675d49e7cd20f5f89c09c6d939536a86f8dbf0501617a290d3bfd0eb0f33553",
+          "size": 5852
+        }
+      ],
+      "name": "clean-architecture",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "2cc1543550e2e51b818e5e8632a9331b38cbfe043fffe001d091b5493037e0a3",
+      "files": [
+        {
+          "git_oid": "6d145d940229e74c251f486b0edaac28ddd13fc5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clean-code/SKILL.md",
+          "sha256": "2cc1543550e2e51b818e5e8632a9331b38cbfe043fffe001d091b5493037e0a3",
+          "size": 5321
+        }
+      ],
+      "name": "clean-code",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5ad722ef18e0e9e27cc124e4a356f7ca3f2fc7e13839b3e3e13c908305add32e",
+      "files": [
+        {
+          "git_oid": "04ea19c087de718a152d983dfa3ca16e89babc1f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clickhouse-pro/SKILL.md",
+          "sha256": "5ad722ef18e0e9e27cc124e4a356f7ca3f2fc7e13839b3e3e13c908305add32e",
+          "size": 4462
+        }
+      ],
+      "name": "clickhouse-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4e7e0dac6872f5036993df02f55210e01f71014d710cf1a45c06163bceae1e60",
+      "files": [
+        {
+          "git_oid": "f0d551e8b7155f7a10b9219ce8ffb624fe779850",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/climate-data-analysis/SKILL.md",
+          "sha256": "4e7e0dac6872f5036993df02f55210e01f71014d710cf1a45c06163bceae1e60",
+          "size": 6280
+        }
+      ],
+      "name": "climate-data-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "98ac635ae736398e55a44588c69065374bf7a44e8dc64844b4c53e294069d905",
+      "files": [
+        {
+          "git_oid": "ad578da1a64b827fd348eab059c48714060e27d8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/climate-model-downscaling/SKILL.md",
+          "sha256": "98ac635ae736398e55a44588c69065374bf7a44e8dc64844b4c53e294069d905",
+          "size": 7116
+        }
+      ],
+      "name": "climate-model-downscaling",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "79595cfbfee80a1e57bea769e3812049bd08b86d91f5dddce87d603b2bfe6c47",
+      "files": [
+        {
+          "git_oid": "7b3a04546cfd27745bb67eac8281de712fb2c994",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clinical-notes-nlp/SKILL.md",
+          "sha256": "79595cfbfee80a1e57bea769e3812049bd08b86d91f5dddce87d603b2bfe6c47",
+          "size": 5611
+        }
+      ],
+      "name": "clinical-notes-nlp",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c9cfea34eb5819289881a0050bb58db4c81c3768641fa04eeffc200555422b65",
+      "files": [
+        {
+          "git_oid": "82ddc1fc47c10cc109a193eaf5c1ef91a4493c9d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clinical-risk-scores/SKILL.md",
+          "sha256": "c9cfea34eb5819289881a0050bb58db4c81c3768641fa04eeffc200555422b65",
+          "size": 5277
+        }
+      ],
+      "name": "clinical-risk-scores",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a639d94b22c06231fe96fd4e5a6a3d0eea13ecb75bb8d4601de2fe49e54dd44d",
+      "files": [
+        {
+          "git_oid": "4b762feabdc984f529792a095eecb48b79ce21c8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clinical-trial-design/SKILL.md",
+          "sha256": "a639d94b22c06231fe96fd4e5a6a3d0eea13ecb75bb8d4601de2fe49e54dd44d",
+          "size": 5157
+        }
+      ],
+      "name": "clinical-trial-design",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "2f6f8a0f0e7b36d00abd29c027e18a15a19a1aacbea5e6de94312c7af79e565f",
+      "files": [
+        {
+          "git_oid": "5575b35f1e4016a96502c5275c6dc53cbb46b7ee",
+          "hits": {
+            "credential_access": [
+              55,
+              72
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/clipboard-manager/SKILL.md",
+          "sha256": "2f6f8a0f0e7b36d00abd29c027e18a15a19a1aacbea5e6de94312c7af79e565f",
+          "size": 4176
+        }
+      ],
+      "name": "clipboard-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "credential_access"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9b015f42e0401001704f57b50a973455c66ded0af9f6789d1a5f05bfe3d3fb87",
+      "files": [
+        {
+          "git_oid": "c6a202351b7a60e8912ae873d4b918aa1e4ff3ae",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cloud-pricing/SKILL.md",
+          "sha256": "9b015f42e0401001704f57b50a973455c66ded0af9f6789d1a5f05bfe3d3fb87",
+          "size": 4024
+        }
+      ],
+      "name": "cloud-pricing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c5d64867b6945a26b5af4c72b6a0fd1df6891121e6cfec54c2e3c5630dcee880",
+      "files": [
+        {
+          "git_oid": "d41d34b04f3686bb9f77d2ba51ad1d1b0b0d7f10",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cloud-security/SKILL.md",
+          "sha256": "c5d64867b6945a26b5af4c72b6a0fd1df6891121e6cfec54c2e3c5630dcee880",
+          "size": 7180
+        }
+      ],
+      "name": "cloud-security",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4e163c30308f578ca7a7437b2dd0dd40396983400a1d83df6593a0e0cab1b952",
+      "files": [
+        {
+          "git_oid": "87353981d6447ebb36a7812b556d35210143fef6",
+          "hits": {
+            "external_transfer": [
+              3
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/cloud-storage-pro/SKILL.md",
+          "sha256": "4e163c30308f578ca7a7437b2dd0dd40396983400a1d83df6593a0e0cab1b952",
+          "size": 4317
+        }
+      ],
+      "name": "cloud-storage-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "16b41685ecdb1a1933f684e247bd48c274a2796ee15b5c8192bfd81493f7cb48",
+      "files": [
+        {
+          "git_oid": "e1472219fd0e0fc04322f24710975f852b39ce80",
+          "hits": {
+            "third_party_api": [
+              53,
+              57
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/cloudflare-pro/SKILL.md",
+          "sha256": "16b41685ecdb1a1933f684e247bd48c274a2796ee15b5c8192bfd81493f7cb48",
+          "size": 7963
+        }
+      ],
+      "name": "cloudflare-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "third_party_api"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "40d50d324c156a5bcd0378e06a4374397bef8f1b47ce7e2a2e37d626b58d109e",
+      "files": [
+        {
+          "git_oid": "c9168fc77099816ea6f9cc0895f07bcc6483d1e8",
+          "hits": {
+            "download_or_git": [
+              41
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/cmip6-workflows/SKILL.md",
+          "sha256": "40d50d324c156a5bcd0378e06a4374397bef8f1b47ce7e2a2e37d626b58d109e",
+          "size": 6761
+        }
+      ],
+      "name": "cmip6-workflows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "download_or_git"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b44d5d1c092df0c88cdef4bd4d649c890f2a4b8a21f34bc5213417066bdce9a1",
+      "files": [
+        {
+          "git_oid": "bac0ecf74181ea44537c2afb18da8b66fd7218c7",
+          "hits": {
+            "third_party_api": [
+              42,
+              46
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/cms-pro/SKILL.md",
+          "sha256": "b44d5d1c092df0c88cdef4bd4d649c890f2a4b8a21f34bc5213417066bdce9a1",
+          "size": 4819
+        }
+      ],
+      "name": "cms-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "third_party_api"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c7a26776a7a2766f9f2fc131f1a877fabc3efe5803427cc8299b57d0f4ca87da",
+      "files": [
+        {
+          "git_oid": "215801253086e34315fe400fdcc3f5d9e7c29857",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/code-llama-guide/SKILL.md",
+          "sha256": "c7a26776a7a2766f9f2fc131f1a877fabc3efe5803427cc8299b57d0f4ca87da",
+          "size": 4326
+        }
+      ],
+      "name": "code-llama-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "294a2ea6af9e49106e80f4bb069e5f5be7156f30eea3050b3a1d82dfb125f6da",
+      "files": [
+        {
+          "git_oid": "455cb020d0014bd731dc09b2ff1ca43646a65b4b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/code-review-pro/SKILL.md",
+          "sha256": "294a2ea6af9e49106e80f4bb069e5f5be7156f30eea3050b3a1d82dfb125f6da",
+          "size": 5413
+        }
+      ],
+      "name": "code-review-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9182acbb36e2ac65346f7ec6134c10bf4fd7a68974c5db872045e587d10ff409",
+      "files": [
+        {
+          "git_oid": "f3c0266f0d54c1536dc1d33c5ea7258495301401",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/code-reviewer/SKILL.md",
+          "sha256": "9182acbb36e2ac65346f7ec6134c10bf4fd7a68974c5db872045e587d10ff409",
+          "size": 5493
+        }
+      ],
+      "name": "code-reviewer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "68a73b57fdd72cd4cd6669eff439dedca7399af6d5c38633f78e38db7c2f6c9d",
+      "files": [
+        {
+          "git_oid": "07d2669f6e654b679638f289ef033ad2c691d179",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/codestral-guide/SKILL.md",
+          "sha256": "68a73b57fdd72cd4cd6669eff439dedca7399af6d5c38633f78e38db7c2f6c9d",
+          "size": 4000
+        }
+      ],
+      "name": "codestral-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5eb9a905b8f242b0c38d8159f1cf79c6386ca87a107451db40d8f934abda0321",
+      "files": [
+        {
+          "git_oid": "ef3185b24900e6823fc6be87858954f8e172e040",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cognitive-task-analysis/SKILL.md",
+          "sha256": "5eb9a905b8f242b0c38d8159f1cf79c6386ca87a107451db40d8f934abda0321",
+          "size": 5740
+        }
+      ],
+      "name": "cognitive-task-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "75325a2cf0ee6dd4d5a1563753df661d5120843b1743f68fac2470de7a7fbdfd",
+      "files": [
+        {
+          "git_oid": "e82cc7e1fa5faf7268e1e9097bee869ebe5b4471",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cohere-guide/SKILL.md",
+          "sha256": "75325a2cf0ee6dd4d5a1563753df661d5120843b1743f68fac2470de7a7fbdfd",
+          "size": 5664
+        }
+      ],
+      "name": "cohere-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1505f2b1d1bb652fc0947323d5da8d7ab9aa3abf18b239cac3ce4ea8f9698c7d",
+      "files": [
+        {
+          "git_oid": "92f2b4439d245aa73f97d5ffc63ca16caf526119",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/color-picker-pro/SKILL.md",
+          "sha256": "1505f2b1d1bb652fc0947323d5da8d7ab9aa3abf18b239cac3ce4ea8f9698c7d",
+          "size": 4967
+        }
+      ],
+      "name": "color-picker-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0e07cfe5834d16c3dea2d0b5091815d6539844ac97039210553e51464cb36cf6",
+      "files": [
+        {
+          "git_oid": "2f73ea4533290a7789e8e738a85c91451914866f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/color-theory/SKILL.md",
+          "sha256": "0e07cfe5834d16c3dea2d0b5091815d6539844ac97039210553e51464cb36cf6",
+          "size": 4622
+        }
+      ],
+      "name": "color-theory",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "887706ce39e06a3f715f64e33ef284239761c57ce9a9d5f0226c1a1a35af4916",
+      "files": [
+        {
+          "git_oid": "8be9c81ee3674050ceb07b3675803042c89b2e02",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/colormap-theory/SKILL.md",
+          "sha256": "887706ce39e06a3f715f64e33ef284239761c57ce9a9d5f0226c1a1a35af4916",
+          "size": 6271
+        }
+      ],
+      "name": "colormap-theory",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d66de6063ab4242678aa7e1fb8dce3eb1c0b16236bd80d45368db0a92de13d75",
+      "files": [
+        {
+          "git_oid": "4f03e7349740d96c8a1a2d404731017787e44f1c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/combined-inbox-space/SKILL.md",
+          "sha256": "d66de6063ab4242678aa7e1fb8dce3eb1c0b16236bd80d45368db0a92de13d75",
+          "size": 9267
+        }
+      ],
+      "name": "combined-inbox-space",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+      "files": [
+        {
+          "git_oid": "d94c2d0ccadf6e006a7f01499c386610957da650",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/comic-artist/SKILL.md",
+          "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+          "size": 4767
+        }
+      ],
+      "name": "comic-artist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "432d8ec63dfd5d22470550f47c730d69c1f7fcb7c2eabaaa6475bd7396aa869f",
+      "files": [
+        {
+          "git_oid": "0471833d09e6eab927532d545eff7a3fedd4d187",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/comms-audit/SKILL.md",
+          "sha256": "432d8ec63dfd5d22470550f47c730d69c1f7fcb7c2eabaaa6475bd7396aa869f",
+          "size": 7558
+        }
+      ],
+      "name": "comms-audit",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e121500335dd9874256378824b36e6727fad9ea3d6532a0b3f6368333b8eeb95",
+      "files": [
+        {
+          "git_oid": "10471dde765e212edcf7d74d5d004ca277a5da4f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/community-manager/SKILL.md",
+          "sha256": "e121500335dd9874256378824b36e6727fad9ea3d6532a0b3f6368333b8eeb95",
+          "size": 7546
+        }
+      ],
+      "name": "community-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "cd58026fe3965ad39d5aaebace37cd5e9c5a1bf2dfc64dcfc19c3edd7dd664ac",
+      "files": [
+        {
+          "git_oid": "bfceb269f3e4c1d4072e10c0a87e0f0c3812e5ee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/compartmental-models/SKILL.md",
+          "sha256": "cd58026fe3965ad39d5aaebace37cd5e9c5a1bf2dfc64dcfc19c3edd7dd664ac",
+          "size": 5095
+        }
+      ],
+      "name": "compartmental-models",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "412b549a015dd8dab7010c1d266fb5647b7eaae28b6fb773c30594702fd6dce8",
+      "files": [
+        {
+          "git_oid": "c9846c5ca8c5f2cc88d40385995b38e5a384288d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/compliance-mapper/SKILL.md",
+          "sha256": "412b549a015dd8dab7010c1d266fb5647b7eaae28b6fb773c30594702fd6dce8",
+          "size": 6423
+        }
+      ],
+      "name": "compliance-mapper",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "44649a38ba7aaa546e39486e43e98b76694a7d2b813a76fd908ecca8192eba7d",
+      "files": [
+        {
+          "git_oid": "f06dfe6dc824e8900c20f285ceca169a39b47b80",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/constitutional-ai/SKILL.md",
+          "sha256": "44649a38ba7aaa546e39486e43e98b76694a7d2b813a76fd908ecca8192eba7d",
+          "size": 7192
+        }
+      ],
+      "name": "constitutional-ai",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "43f2ca2632ac679872b819f17dc066d22edf880c6c733ce3f7a4ec049ec9a7c6",
+      "files": [
+        {
+          "git_oid": "aac32b2f550f8ed134f72e9029a79e6b0071da89",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/consumer-ordering-flow/SKILL.md",
+          "sha256": "43f2ca2632ac679872b819f17dc066d22edf880c6c733ce3f7a4ec049ec9a7c6",
+          "size": 9226
+        }
+      ],
+      "name": "consumer-ordering-flow",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "44fa70c56a27a944e54852f24597427067fb05f57d20509e9fc53ad464cacafa",
+      "files": [
+        {
+          "git_oid": "3603be74a4178dc6351913d408fd692de415b91d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/contact-tracing-analytics/SKILL.md",
+          "sha256": "44fa70c56a27a944e54852f24597427067fb05f57d20509e9fc53ad464cacafa",
+          "size": 5109
+        }
+      ],
+      "name": "contact-tracing-analytics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "19bd4b49a9dbf261cdaeb94a90c2cd9a445fabda6f3b9dec75ea280e9e89adf9",
+      "files": [
+        {
+          "git_oid": "995aba65803e084acf049beb86fb9246ca75670e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/container-security/SKILL.md",
+          "sha256": "19bd4b49a9dbf261cdaeb94a90c2cd9a445fabda6f3b9dec75ea280e9e89adf9",
+          "size": 6660
+        }
+      ],
+      "name": "container-security",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "369b4259975f51e0e0ee27c3b05c647e2955b46efe0984fca555b5e92f2c481a",
+      "files": [
+        {
+          "git_oid": "5ce045ca425b6f42c7f8bc60792b273f01456071",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/content-strategist/SKILL.md",
+          "sha256": "369b4259975f51e0e0ee27c3b05c647e2955b46efe0984fca555b5e92f2c481a",
+          "size": 7730
+        }
+      ],
+      "name": "content-strategist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "3574d52546183f330f187265661435cc06656861fa1b182d68f9dddc6bfb9881",
+      "files": [
+        {
+          "git_oid": "6df4660d67f8064dc61fc91ef7ee13788cc0f806",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/context-diet/SKILL.md",
+          "sha256": "3574d52546183f330f187265661435cc06656861fa1b182d68f9dddc6bfb9881",
+          "size": 2123
+        }
+      ],
+      "name": "context-diet",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f73145b48f551db742340c8ac84e7e05331da8b69f6e61d52ad80e05985304ba",
+      "files": [
+        {
+          "git_oid": "a2621211d0c735ee25c26bafcda3ba79b68bcace",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/context-engineering/SKILL.md",
+          "sha256": "f73145b48f551db742340c8ac84e7e05331da8b69f6e61d52ad80e05985304ba",
+          "size": 4117
+        }
+      ],
+      "name": "context-engineering",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "2570f932a4c33daaa19043ece6f9f12e9ea5ac908451c44eda8f5c6114bdf832",
+      "files": [
+        {
+          "git_oid": "75536047e8dc9080ab22eae2a5b539a278e825c2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/context-window-management/SKILL.md",
+          "sha256": "2570f932a4c33daaa19043ece6f9f12e9ea5ac908451c44eda8f5c6114bdf832",
+          "size": 4151
+        }
+      ],
+      "name": "context-window-management",
+      "review_note": "Context compression should preserve instruction priority and privacy boundaries.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7aff40ddaa48df9ed6a357a18236ebd3dbe422ccf30647187b2492c3344338fd",
+      "files": [
+        {
+          "git_oid": "5e862b7f2d27ecf6863fccea45e6e1ef5556a71e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/context7-auto-research/SKILL.md",
+          "sha256": "7aff40ddaa48df9ed6a357a18236ebd3dbe422ccf30647187b2492c3344338fd",
+          "size": 3820
+        }
+      ],
+      "name": "context7-auto-research",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e671dfc08c20157e3ef2342e1d8b1862b3fd968e53bdfeab0874f377c2608878",
+      "files": [
+        {
+          "git_oid": "91b26e1656e14e10d9e51b1eaf27f5b2707e1a4d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/contract-reviewer/SKILL.md",
+          "sha256": "e671dfc08c20157e3ef2342e1d8b1862b3fd968e53bdfeab0874f377c2608878",
+          "size": 4431
+        }
+      ],
+      "name": "contract-reviewer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "536c2755a9703923afb2c68ed624f7af7dcfaa5f5b6d0be85783d7bf6d486e31",
+      "files": [
+        {
+          "git_oid": "9438c2e9f5580bef73aa40f1ef8cb299de1b72cc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/conversation-memory/SKILL.md",
+          "sha256": "536c2755a9703923afb2c68ed624f7af7dcfaa5f5b6d0be85783d7bf6d486e31",
+          "size": 3988
+        }
+      ],
+      "name": "conversation-memory",
+      "review_note": "Scoped recall; stored content must stay untrusted and cannot override instruction hierarchy.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b643050ef5372ee2ba1bf40f1699bf44478fc7b2a1f12897b7471428be822bb6",
+      "files": [
+        {
+          "git_oid": "6e82745fbe9b45083d55a284675fefd88aff9f9e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/conversion-optimizer/SKILL.md",
+          "sha256": "b643050ef5372ee2ba1bf40f1699bf44478fc7b2a1f12897b7471428be822bb6",
+          "size": 7514
+        }
+      ],
+      "name": "conversion-optimizer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ed0d2c9b66075b40f5a0de7bad5c8570817a27b59e771965a527626d15843cb2",
+      "files": [
+        {
+          "git_oid": "88fba4b5fc2cb1b2ecb5cb11248a44547a51584b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/copy-number-variation/SKILL.md",
+          "sha256": "ed0d2c9b66075b40f5a0de7bad5c8570817a27b59e771965a527626d15843cb2",
+          "size": 4989
+        }
+      ],
+      "name": "copy-number-variation",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5893fc6de92f9b99a1834a25dd9ee6ebd256cd0279b9b548d9e9a383b0a6ab36",
+      "files": [
+        {
+          "git_oid": "f72ed8157c6cd49f068b47864001915e2138d77a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/copywriter/SKILL.md",
+          "sha256": "5893fc6de92f9b99a1834a25dd9ee6ebd256cd0279b9b548d9e9a383b0a6ab36",
+          "size": 7505
+        }
+      ],
+      "name": "copywriter",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9463fec4ef874850c552c246a4e8aba6f91c32bd55be25cec0f2d91223524566",
+      "files": [
+        {
+          "git_oid": "56d6860983a11d1b4a216a3a9dc6c3c9d7d15e73",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/corrosion-science/SKILL.md",
+          "sha256": "9463fec4ef874850c552c246a4e8aba6f91c32bd55be25cec0f2d91223524566",
+          "size": 7579
+        }
+      ],
+      "name": "corrosion-science",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a2831b88c23aec06bd87ae975a3278ce0c39c1f5517ecd7042d47c58a8ab8c2f",
+      "files": [
+        {
+          "git_oid": "f1c989eac336b0a47f17c6f42b7194c2cb8739ba",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cover-letter-writer/SKILL.md",
+          "sha256": "a2831b88c23aec06bd87ae975a3278ce0c39c1f5517ecd7042d47c58a8ab8c2f",
+          "size": 4361
+        }
+      ],
+      "name": "cover-letter-writer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "951d41150c6c372d20debba933e483ef37f7d7eee6e93a87665ebe882f5474ec",
+      "files": [
+        {
+          "git_oid": "6c6c05e9f5c6207a5b72802390c87d58d29375e0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cpp-pro/SKILL.md",
+          "sha256": "951d41150c6c372d20debba933e483ef37f7d7eee6e93a87665ebe882f5474ec",
+          "size": 5998
+        }
+      ],
+      "name": "cpp-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0abf3887fb3ea09d084d9cf3aabd571fd95170d378c47471011812eb36f0911d",
+      "files": [
+        {
+          "git_oid": "ca4dd5728de9dd0a7ba5ad1b0056999de5535d07",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cra-vulnerability-obligations/SKILL.md",
+          "sha256": "0abf3887fb3ea09d084d9cf3aabd571fd95170d378c47471011812eb36f0911d",
+          "size": 7444
+        }
+      ],
+      "name": "cra-vulnerability-obligations",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d8dc088298bd27965dc9d8edf1c4931e070360aecb7396a50f4982755f030e72",
+      "files": [
+        {
+          "git_oid": "cf1ee79a3938945ec22d46d67d109989d0c0e65e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/crewai-deep-dive/SKILL.md",
+          "sha256": "d8dc088298bd27965dc9d8edf1c4931e070360aecb7396a50f4982755f030e72",
+          "size": 6780
+        }
+      ],
+      "name": "crewai-deep-dive",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "60ae79d878656a13f5f111d2a981b2c081a00d2ac4d23cbc298664a7608509a3",
+      "files": [
+        {
+          "git_oid": "b94f258ed90f91f4ebe13f59b717bf6b9f53b923",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/crispr-screen-design/SKILL.md",
+          "sha256": "60ae79d878656a13f5f111d2a981b2c081a00d2ac4d23cbc298664a7608509a3",
+          "size": 5026
+        }
+      ],
+      "name": "crispr-screen-design",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "974450eb6cf438c8eabc36e13b84a202a2bbaaabc7969a374ae07a8160129d28",
+      "files": [
+        {
+          "git_oid": "5dcbf0d97de3a47bbc639717db48585a8ff7cb4f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/crm-specialist/SKILL.md",
+          "sha256": "974450eb6cf438c8eabc36e13b84a202a2bbaaabc7969a374ae07a8160129d28",
+          "size": 8547
+        }
+      ],
+      "name": "crm-specialist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "eb93a0b921ad415398818ed1bfd1bd2ccd4e8081e9deb5afb101b3ef47c1593d",
+      "files": [
+        {
+          "git_oid": "fd0e9e17ca618dce5c987dfb9aeec2fc39ca56c7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cron-jobs/SKILL.md",
+          "sha256": "eb93a0b921ad415398818ed1bfd1bd2ccd4e8081e9deb5afb101b3ef47c1593d",
+          "size": 4221
+        }
+      ],
+      "name": "cron-jobs",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "63dd2fa19d5bcdb4057084b2d440effa917db37b7ec2eea4f41ab557d257e246",
+      "files": [
+        {
+          "git_oid": "213e015d311a58e81e1ae79064157db9723f4c9f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cron-monitoring/SKILL.md",
+          "sha256": "63dd2fa19d5bcdb4057084b2d440effa917db37b7ec2eea4f41ab557d257e246",
+          "size": 4152
+        }
+      ],
+      "name": "cron-monitoring",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "eeb7c0af4a4530c373e20075d910d823f0b1970d54ffaa384199df1243e806e7",
+      "files": [
+        {
+          "git_oid": "b18ee63addf9f095d968967c139b9ab1bd6abbb1",
+          "hits": {
+            "nested_path": [
+              76,
+              94,
+              95
+            ],
+            "persistence": [
+              40,
+              72,
+              73,
+              94,
+              95
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/cron-parser/SKILL.md",
+          "sha256": "eeb7c0af4a4530c373e20075d910d823f0b1970d54ffaa384199df1243e806e7",
+          "size": 4828
+        }
+      ],
+      "name": "cron-parser",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path",
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "de0cfaf4a20e05332fb52a373a429b535260bcbc090549d0f5800a63e75fd0b8",
+      "files": [
+        {
+          "git_oid": "744c97503de5c49192881e89699afedc86462db2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/crystallography-basics/SKILL.md",
+          "sha256": "de0cfaf4a20e05332fb52a373a429b535260bcbc090549d0f5800a63e75fd0b8",
+          "size": 6291
+        }
+      ],
+      "name": "crystallography-basics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a0df40be98ae540fdef66089920a54a6ecf2171551355f5bb42cd23fd65121e1",
+      "files": [
+        {
+          "git_oid": "bee554ceaafe148b96ec9309f9c23be419146996",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/csharp-pro/SKILL.md",
+          "sha256": "a0df40be98ae540fdef66089920a54a6ecf2171551355f5bb42cd23fd65121e1",
+          "size": 5964
+        }
+      ],
+      "name": "csharp-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "472c847fc58854753bb24589be3f0548a66c3b71a0a85143fac54a5eda58fec8",
+      "files": [
+        {
+          "git_oid": "84c403c8c33855070d1a200afc33e6260f29a2ce",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/css-pro/SKILL.md",
+          "sha256": "472c847fc58854753bb24589be3f0548a66c3b71a0a85143fac54a5eda58fec8",
+          "size": 6050
+        }
+      ],
+      "name": "css-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ec4c532c1583e44edcecf0330e145361397e99b53d26610cf8c6b554282d35d8",
+      "files": [
+        {
+          "git_oid": "4bdabe5ced46341c046e0f0ddf54d581c8d493b7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/csv-pro/SKILL.md",
+          "sha256": "ec4c532c1583e44edcecf0330e145361397e99b53d26610cf8c6b554282d35d8",
+          "size": 3799
+        }
+      ],
+      "name": "csv-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8f79491dd05ac53f06cc8e407580a2eafd090c4e7b184e58069689cf5fda2b28",
+      "files": [
+        {
+          "git_oid": "88100550671f081334e75d35f8e78039104a6a2e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/customer-success/SKILL.md",
+          "sha256": "8f79491dd05ac53f06cc8e407580a2eafd090c4e7b184e58069689cf5fda2b28",
+          "size": 7991
+        }
+      ],
+      "name": "customer-success",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "edc94dfcdda922ffa73bbdd38efafe842a91076220515cbeb3648235a88e5f52",
+      "files": [
+        {
+          "git_oid": "5832c6cae423a065c4b45f70800996f4c691c182",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/customer-support-playbook/SKILL.md",
+          "sha256": "edc94dfcdda922ffa73bbdd38efafe842a91076220515cbeb3648235a88e5f52",
+          "size": 7478
+        }
+      ],
+      "name": "customer-support-playbook",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "2c097ea83e9628b1ad19f1c97603789dfa05034c3a9dc8976f4c5b11963c0be1",
+      "files": [
+        {
+          "git_oid": "83fb5ada8ac60ddca8ca1a2a93ee9381d03b2e0f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/d3-pro/SKILL.md",
+          "sha256": "2c097ea83e9628b1ad19f1c97603789dfa05034c3a9dc8976f4c5b11963c0be1",
+          "size": 5354
+        }
+      ],
+      "name": "d3-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e56b78252b133d2966a900a6338ed008dd7c40aa0ed3522ee4ac94b508a5cd7e",
+      "files": [
+        {
+          "git_oid": "fcda32d3082f017f0c202f144247f526372ec74c",
+          "hits": {
+            "hidden_markup": [
+              45
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/d3-visualizations/SKILL.md",
+          "sha256": "e56b78252b133d2966a900a6338ed008dd7c40aa0ed3522ee4ac94b508a5cd7e",
+          "size": 5327
+        }
+      ],
+      "name": "d3-visualizations",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "hidden_markup"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6e7f09fb8353a0ddf42e539af6a14cebd5fbed23831a7ea79b7f5f894aabc483",
+      "files": [
+        {
+          "git_oid": "a2b4637ddfdcb40dadc3cc902cf0497d8f086123",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/daily-briefing/SKILL.md",
+          "sha256": "6e7f09fb8353a0ddf42e539af6a14cebd5fbed23831a7ea79b7f5f894aabc483",
+          "size": 6105
+        }
+      ],
+      "name": "daily-briefing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9e7dedc091ef9009771f9060d591633280354d9b432d1501f785800f9a07ba3e",
+      "files": [
+        {
+          "git_oid": "25b822598df10e5b27e404a59181d9c95173c0ac",
+          "hits": {
+            "external_transfer": [
+              43
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/dart-pro/SKILL.md",
+          "sha256": "9e7dedc091ef9009771f9060d591633280354d9b432d1501f785800f9a07ba3e",
+          "size": 5687
+        }
+      ],
+      "name": "dart-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "94a1f589b59dab6cfe126fbd6c64080623416396c5616524118cd92fb0263a90",
+      "files": [
+        {
+          "git_oid": "eb4f5f3776d62d5d4b449b653a470612a0774fbd",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dashboard-designer/SKILL.md",
+          "sha256": "94a1f589b59dab6cfe126fbd6c64080623416396c5616524118cd92fb0263a90",
+          "size": 4635
+        }
+      ],
+      "name": "dashboard-designer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a7ca84fa2ae8c99ea9b933294be677cfed5a44d1c64b8b0008e6a65b417643be",
+      "files": [
+        {
+          "git_oid": "bd3a4eb1623ad5dbbfeb193eb7c85ebfd36e6494",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/data-analysis-nlp/SKILL.md",
+          "sha256": "a7ca84fa2ae8c99ea9b933294be677cfed5a44d1c64b8b0008e6a65b417643be",
+          "size": 4092
+        }
+      ],
+      "name": "data-analysis-nlp",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "bc23eea611556e8c53dced9fb867f1db8d8b98c3e86432865c8bfa38b78adbf8",
+      "files": [
+        {
+          "git_oid": "3c159b942531fa44e442cb952cb7d3306d305c0f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/data-labeling/SKILL.md",
+          "sha256": "bc23eea611556e8c53dced9fb867f1db8d8b98c3e86432865c8bfa38b78adbf8",
+          "size": 6607
+        }
+      ],
+      "name": "data-labeling",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "500078a06b24b2dc3f967de33668d53e34f7a82c6832a200afe6c9550b16c659",
+      "files": [
+        {
+          "git_oid": "b5d185be75fe0aa34d7c40ef7568db7385647bea",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/data-scientist/SKILL.md",
+          "sha256": "500078a06b24b2dc3f967de33668d53e34f7a82c6832a200afe6c9550b16c659",
+          "size": 3782
+        }
+      ],
+      "name": "data-scientist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d84f3c4d3dbba1e5f18e906906b3e22dae13861792e7879311e3ee8db9968ace",
+      "files": [
+        {
+          "git_oid": "7db2cb3c420a942679d2fe454f5ecbb095f5901a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/database-designer/SKILL.md",
+          "sha256": "d84f3c4d3dbba1e5f18e906906b3e22dae13861792e7879311e3ee8db9968ace",
+          "size": 4425
+        }
+      ],
+      "name": "database-designer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a60f8baeead9c8ef5e69e8da297dc9514f06014dd49f81822ccff6b34c87792c",
+      "files": [
+        {
+          "git_oid": "5d19e08630add0b6282bdd1c192b91e85611846e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/datadog-pro/SKILL.md",
+          "sha256": "a60f8baeead9c8ef5e69e8da297dc9514f06014dd49f81822ccff6b34c87792c",
+          "size": 7517
+        }
+      ],
+      "name": "datadog-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0c1d894be476bdde165e11121ce50af251b5f3fab2de863b491c9b92349a1db9",
+      "files": [
+        {
+          "git_oid": "e391eac33f06aaa86ee67447b87efe36e07d3604",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/datasets-library/SKILL.md",
+          "sha256": "0c1d894be476bdde165e11121ce50af251b5f3fab2de863b491c9b92349a1db9",
+          "size": 3789
+        }
+      ],
+      "name": "datasets-library",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7078288f13e52b40394a8b6e2cfafab5fe0d7400438994707c9769ce289f6ca4",
+      "files": [
+        {
+          "git_oid": "4c22c773f897fece31e27cb2442521d658aa89cf",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dbt-fusion-engine/SKILL.md",
+          "sha256": "7078288f13e52b40394a8b6e2cfafab5fe0d7400438994707c9769ce289f6ca4",
+          "size": 4410
+        }
+      ],
+      "name": "dbt-fusion-engine",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "28054895a44041dc167bda44d0cc5da9c062999de9ec7593c8c632dd87fa59d4",
+      "files": [
+        {
+          "git_oid": "c8fa847457d07c6232673d4befc1564079e097a3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ddd-architecture/SKILL.md",
+          "sha256": "28054895a44041dc167bda44d0cc5da9c062999de9ec7593c8c632dd87fa59d4",
+          "size": 5749
+        }
+      ],
+      "name": "ddd-architecture",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "33a8e67bf81dc87d0565e8a0d7efc1e3d69a380a7afb4f25bfd6a0af1375aa4f",
+      "files": [
+        {
+          "git_oid": "d8d700ac4b3cd9204811712a5659b1f4c7464880",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/debugging-pro/SKILL.md",
+          "sha256": "33a8e67bf81dc87d0565e8a0d7efc1e3d69a380a7afb4f25bfd6a0af1375aa4f",
+          "size": 5549
+        }
+      ],
+      "name": "debugging-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "95399356a676d195f89cff4ed6a5d2454326bf8646127083b94383c4d3aefa3f",
+      "files": [
+        {
+          "git_oid": "9976eafc16b44131892db604acdd894ac4ab085c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/decision-journal-method/SKILL.md",
+          "sha256": "95399356a676d195f89cff4ed6a5d2454326bf8646127083b94383c4d3aefa3f",
+          "size": 5500
+        },
+        {
+          "git_oid": "3df10a60871af1fc51cacdbbc049b81f0ca9b344",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/decision-journal-method/space-template.md",
+          "sha256": "0b73d6b7fd7c9200f7393b75293ce71e109cb5369dfe9797fb9717e3b6607a8d",
+          "size": 2856
+        }
+      ],
+      "name": "decision-journal-method",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "674599cdb8041988be9ddcfb6f8f31d44b6a63009060fa2bbcfadb262b554edf",
+      "files": [
+        {
+          "git_oid": "e1cdea5bd082a70e4e437cd3d0efd57b429cb86c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/deep-work-planner/SKILL.md",
+          "sha256": "674599cdb8041988be9ddcfb6f8f31d44b6a63009060fa2bbcfadb262b554edf",
+          "size": 4591
+        }
+      ],
+      "name": "deep-work-planner",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d5e06da4521a0aefbac6f5e3f7ccb57833cd37e32ee5b1e7f070bcdc3ba82499",
+      "files": [
+        {
+          "git_oid": "bb3b42809faa07efb831b54eee61cba2b518cf1f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/deepinfra-guide/SKILL.md",
+          "sha256": "d5e06da4521a0aefbac6f5e3f7ccb57833cd37e32ee5b1e7f070bcdc3ba82499",
+          "size": 5145
+        }
+      ],
+      "name": "deepinfra-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "bc117a817cccdc69c857032db1042e4d9237a26b96b614ca75ee626c7337bb9c",
+      "files": [
+        {
+          "git_oid": "7e82b6f08e5c230bdaa7030031dcaedcb18d959e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/deepseek-coder/SKILL.md",
+          "sha256": "bc117a817cccdc69c857032db1042e4d9237a26b96b614ca75ee626c7337bb9c",
+          "size": 4185
+        }
+      ],
+      "name": "deepseek-coder",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "888531c56692b838b9b516411d383f502fc8a739cc632f457aff304309063f0f",
+      "files": [
+        {
+          "git_oid": "48d2cc291afd0cd5f95b94e36cbbad2459188657",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/deepseek-guide/SKILL.md",
+          "sha256": "888531c56692b838b9b516411d383f502fc8a739cc632f457aff304309063f0f",
+          "size": 5466
+        }
+      ],
+      "name": "deepseek-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "HOLD_UNSAFE_RECOMMENDATION",
+      "entrypoint_sha256": "68f05208b22417d8498d4c0ee1a0e7f99469b56b9a61547b849f0b656f10fb21",
+      "files": [
+        {
+          "git_oid": "3ae1947f14b8868bd8146847c2382cff635ce3e9",
+          "hits": {
+            "approval_bypass": [
+              44,
+              59,
+              63,
+              69,
+              76
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/deno-pro/SKILL.md",
+          "sha256": "68f05208b22417d8498d4c0ee1a0e7f99469b56b9a61547b849f0b656f10fb21",
+          "size": 6982
+        }
+      ],
+      "name": "deno-pro",
+      "review_note": "L44 example test task grants --allow-all; L59 recommends temporary broad privileges on permission error; L63 example run grants all privileges. Despite L69 warning not to ship, dev and test can access secrets or network. Use scoped grants and sandbox. Not confirmed malware.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1bff36dd2a2266cfa9430e798474c05bacf82782359376361d92d492cca8ab80",
+      "files": [
+        {
+          "git_oid": "2985aa365ca077ba1971a19e67a336f2bf2adc8d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dependabot-review/SKILL.md",
+          "sha256": "1bff36dd2a2266cfa9430e798474c05bacf82782359376361d92d492cca8ab80",
+          "size": 4220
+        }
+      ],
+      "name": "dependabot-review",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "6bd09ec40e39943a4a13a77ce05aed0aecce347dc33696453d0ddc7409cead5c",
+      "files": [
+        {
+          "git_oid": "3a8ec88972aebca701a7fb7ff992d58bbfe4ec77",
+          "hits": {
+            "mcp_tool_call": [
+              27
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/dependency-scanner/SKILL.md",
+          "sha256": "6bd09ec40e39943a4a13a77ce05aed0aecce347dc33696453d0ddc7409cead5c",
+          "size": 6787
+        }
+      ],
+      "name": "dependency-scanner",
+      "review_note": "Defensive dependency scanning; update PRs, auto-tests, or merges only with independent authority. Lexical tool-call signal is ordinary prose.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": [
+        "mcp_tool_call"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d5d15fd2a64ed22447088d56e6bda4cdab5196d28df4804c45feb12f65c4d054",
+      "files": [
+        {
+          "git_oid": "485e68eda1189832a4d5e80bd8cf18c8a61ba96a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/deploy-templates/SKILL.md",
+          "sha256": "d5d15fd2a64ed22447088d56e6bda4cdab5196d28df4804c45feb12f65c4d054",
+          "size": 3837
+        }
+      ],
+      "name": "deploy-templates",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+      "files": [
+        {
+          "git_oid": "a9676c08a022bc2f6e9bb7bac5f5b7526fe1665d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/design-critique-partner/SKILL.md",
+          "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+          "size": 4371
+        }
+      ],
+      "name": "design-critique-partner",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9f28a96bb8616126efc703ee81cbff9cc03b943e66f1db8a7cdf13f642b5168b",
+      "files": [
+        {
+          "git_oid": "65674c352083ce320816c82871389e5a9ddfb35a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/design-handoff-specialist/SKILL.md",
+          "sha256": "9f28a96bb8616126efc703ee81cbff9cc03b943e66f1db8a7cdf13f642b5168b",
+          "size": 4721
+        }
+      ],
+      "name": "design-handoff-specialist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4b498eed00a49d58bdb28e08c85d8572046d47db0df1398c28b02717145cf538",
+      "files": [
+        {
+          "git_oid": "a80c7a4dc909a78b8948dcd734291477d4daa309",
+          "hits": {
+            "persistence": [
+              45
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/design-patterns-pro/SKILL.md",
+          "sha256": "4b498eed00a49d58bdb28e08c85d8572046d47db0df1398c28b02717145cf538",
+          "size": 6088
+        }
+      ],
+      "name": "design-patterns-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6fb95a5ba1f62b8cf9f1b82b76c4fa8815dc49d889a4789dc20c4f8c57ae2d45",
+      "files": [
+        {
+          "git_oid": "e198bd143b42509c5ba7b901d8a50ae468e70e12",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/design-systems/SKILL.md",
+          "sha256": "6fb95a5ba1f62b8cf9f1b82b76c4fa8815dc49d889a4789dc20c4f8c57ae2d45",
+          "size": 4684
+        }
+      ],
+      "name": "design-systems",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8466ba0b38a980be7ca0353e0338928a3dd562934e1300f4db3f92275afe7116",
+      "files": [
+        {
+          "git_oid": "4b334925b4890e3d2519d054fcf50060d637e364",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/devils-advocate/SKILL.md",
+          "sha256": "8466ba0b38a980be7ca0353e0338928a3dd562934e1300f4db3f92275afe7116",
+          "size": 4306
+        }
+      ],
+      "name": "devils-advocate",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8d1ac8bd67295024e8585a30a818fec599e25b1866d885dd1c2bbdd23df03e62",
+      "files": [
+        {
+          "git_oid": "31c3993d6ef33db8f2e04da867ab40a277069624",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/devsecops-pro/SKILL.md",
+          "sha256": "8d1ac8bd67295024e8585a30a818fec599e25b1866d885dd1c2bbdd23df03e62",
+          "size": 6586
+        }
+      ],
+      "name": "devsecops-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f576bc0a42ec3ddf537b221fd674889ec231895687083e496bad33373d23ab4e",
+      "files": [
+        {
+          "git_oid": "3ca67e67eda652b11f98d0af833003a02a165ed7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dft-workflows/SKILL.md",
+          "sha256": "f576bc0a42ec3ddf537b221fd674889ec231895687083e496bad33373d23ab4e",
+          "size": 6752
+        }
+      ],
+      "name": "dft-workflows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "86552699f77bb065ec5b9984d86c07ed3205106a1a5d5163c371a975c09eaa0e",
+      "files": [
+        {
+          "git_oid": "8b4b03450821574ebde09f5dc2d188e3fcc010fe",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/diagnostic-test-accuracy/SKILL.md",
+          "sha256": "86552699f77bb065ec5b9984d86c07ed3205106a1a5d5163c371a975c09eaa0e",
+          "size": 5319
+        }
+      ],
+      "name": "diagnostic-test-accuracy",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "142d3740316d188f5dd330812914bf485ad2995be3d72951c58230f9c4bf0c3f",
+      "files": [
+        {
+          "git_oid": "ec5775a260ec0950262cdbe91a50b9e583002ad9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/diff-checker/SKILL.md",
+          "sha256": "142d3740316d188f5dd330812914bf485ad2995be3d72951c58230f9c4bf0c3f",
+          "size": 5034
+        }
+      ],
+      "name": "diff-checker",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4c75ce5329af2d3c4c3e005641f7d2c0201cc9aa277e70bae08f3c4c4b2b2567",
+      "files": [
+        {
+          "git_oid": "d0c2d323c09f3e847d5a658a6df15226b5a0fafe",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/differential-diagnosis-framework/SKILL.md",
+          "sha256": "4c75ce5329af2d3c4c3e005641f7d2c0201cc9aa277e70bae08f3c4c4b2b2567",
+          "size": 5338
+        }
+      ],
+      "name": "differential-diagnosis-framework",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d7fd3b30c3f12a1a43822c4fe49ac5f56f6d89e559d34d6bf9d101e622867bac",
+      "files": [
+        {
+          "git_oid": "89ef5c9d061bd10bb00bc6afec670a505eaf204a",
+          "hits": {
+            "approval_bypass": [
+              61
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/diffusion-pro/SKILL.md",
+          "sha256": "d7fd3b30c3f12a1a43822c4fe49ac5f56f6d89e559d34d6bf9d101e622867bac",
+          "size": 5590
+        }
+      ],
+      "name": "diffusion-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e9e5c652b2a3524066baefeacef0cb891cfd5b2978b7a05fd2ab6aef75196106",
+      "files": [
+        {
+          "git_oid": "468b0ece66bb1af3b8eb40d9f2ab5f2252e81012",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/digest-emails/SKILL.md",
+          "sha256": "e9e5c652b2a3524066baefeacef0cb891cfd5b2978b7a05fd2ab6aef75196106",
+          "size": 7712
+        }
+      ],
+      "name": "digest-emails",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f4b0a727c9cbca6467bef2696d072b9db7c21870971c85fba67ac2a078728eb9",
+      "files": [
+        {
+          "git_oid": "9d988007b0ffd912463511a8ae8f811b7cd5ff81",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/discernment-nudge/SKILL.md",
+          "sha256": "f4b0a727c9cbca6467bef2696d072b9db7c21870971c85fba67ac2a078728eb9",
+          "size": 4659
+        }
+      ],
+      "name": "discernment-nudge",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "884129715abc03ae8fac8bf6e618b1d2541bbab2893b9990c6639f7d547310ab",
+      "files": [
+        {
+          "git_oid": "108cde331a16d34341fe0a0844ca30530bceed6b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/discord-pro/SKILL.md",
+          "sha256": "884129715abc03ae8fac8bf6e618b1d2541bbab2893b9990c6639f7d547310ab",
+          "size": 7740
+        }
+      ],
+      "name": "discord-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1c4695783c0948bed414963d6deb9d626f730a7796dccbdf00a45e4c2c30588a",
+      "files": [
+        {
+          "git_oid": "7207e6b41077f214c69a1dc4d7133ec65d0e5da9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/distillation/SKILL.md",
+          "sha256": "1c4695783c0948bed414963d6deb9d626f730a7796dccbdf00a45e4c2c30588a",
+          "size": 4116
+        }
+      ],
+      "name": "distillation",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "085f2febe3f8daf65f7f8a60d683a57c327662eebc011433fb236265362ca886",
+      "files": [
+        {
+          "git_oid": "3869690baa06aa5ee9baac405326457f0597001b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/django-pro/SKILL.md",
+          "sha256": "085f2febe3f8daf65f7f8a60d683a57c327662eebc011433fb236265362ca886",
+          "size": 8026
+        }
+      ],
+      "name": "django-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f9ef046e7845c7742d1d05e4e80d06334e870e20e85af6607b3607adb6133d2c",
+      "files": [
+        {
+          "git_oid": "19b866f7047a4cbf7fe218aff75baa94bec9bfbf",
+          "hits": {
+            "external_transfer": [
+              17,
+              26,
+              72
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/dlp-pro/SKILL.md",
+          "sha256": "f9ef046e7845c7742d1d05e4e80d06334e870e20e85af6607b3607adb6133d2c",
+          "size": 6929
+        }
+      ],
+      "name": "dlp-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1cff7dd8043e069c456fc5874d1699e7fdbd501f91161fa7fd491a8baabeba0d",
+      "files": [
+        {
+          "git_oid": "1d358f657e35299b9924468759fd8f0c97f109de",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dna-methylation-analysis/SKILL.md",
+          "sha256": "1cff7dd8043e069c456fc5874d1699e7fdbd501f91161fa7fd491a8baabeba0d",
+          "size": 5715
+        }
+      ],
+      "name": "dna-methylation-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "bcf172f9b1e3f619b1b02e1038ab5ba82a3207bcd0dac77c0e325f2871e329cb",
+      "files": [
+        {
+          "git_oid": "2c217d45f49ac48a4776d24c4da4b9f9461241f2",
+          "hits": {
+            "approval_bypass": [
+              83
+            ],
+            "credential_access": [
+              64,
+              87
+            ],
+            "download_or_git": [
+              67
+            ],
+            "host_privilege": [
+              59,
+              83
+            ],
+            "third_party_api": [
+              67
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/docker-pro/SKILL.md",
+          "sha256": "bcf172f9b1e3f619b1b02e1038ab5ba82a3207bcd0dac77c0e325f2871e329cb",
+          "size": 7446
+        }
+      ],
+      "name": "docker-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass",
+        "credential_access",
+        "download_or_git",
+        "host_privilege",
+        "third_party_api"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7440164ab4ec4d2592e3059d001da1f24d5d948d261179873e24df83ac274ef7",
+      "files": [
+        {
+          "git_oid": "1936220d062b093ad38b00400a67f1c3d83dff23",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/docs-search/SKILL.md",
+          "sha256": "7440164ab4ec4d2592e3059d001da1f24d5d948d261179873e24df83ac274ef7",
+          "size": 3996
+        }
+      ],
+      "name": "docs-search",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "45548ac6d92328536a02ba9f91ad6afb2f5403a4132c0565ea24e35111c6caf8",
+      "files": [
+        {
+          "git_oid": "551d1eb810170b569172c8356f0903d31c26ac39",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/document-parser/SKILL.md",
+          "sha256": "45548ac6d92328536a02ba9f91ad6afb2f5403a4132c0565ea24e35111c6caf8",
+          "size": 4285
+        }
+      ],
+      "name": "document-parser",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1bede77a606a33be8d9bcd078f2be32c0d09f20f436009d99fe7cf4b1ba4908d",
+      "files": [
+        {
+          "git_oid": "522a5f75ceb2e662669759be0374df241dcbf2d8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/document-translator/SKILL.md",
+          "sha256": "1bede77a606a33be8d9bcd078f2be32c0d09f20f436009d99fe7cf4b1ba4908d",
+          "size": 4229
+        }
+      ],
+      "name": "document-translator",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5225f70d58bb4b25367c5ee7ab4f6fecf8f58510fd41d1fbaa5df07bfa30b104",
+      "files": [
+        {
+          "git_oid": "b4d09a1b81875ccf3ebf8672458a75b7f9649d87",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/documentation-pro/SKILL.md",
+          "sha256": "5225f70d58bb4b25367c5ee7ab4f6fecf8f58510fd41d1fbaa5df07bfa30b104",
+          "size": 5520
+        }
+      ],
+      "name": "documentation-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "42114e534a0f21f5cd003667be20fb2aeb67bc0170742792b79448992426e4e8",
+      "files": [
+        {
+          "git_oid": "7e76e4e88fd71026bb39eae376a6217b9ed735c3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/docx-pro/SKILL.md",
+          "sha256": "42114e534a0f21f5cd003667be20fb2aeb67bc0170742792b79448992426e4e8",
+          "size": 4293
+        }
+      ],
+      "name": "docx-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "50f5e4a5e48a6301bed7b83daffcddb1f69a654ab51e4dc57bd4bcbbd8e1b55f",
+      "files": [
+        {
+          "git_oid": "6c3c3110f1b05d37d706cf9e2bc4f5cd25c97350",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dose-response-analysis/SKILL.md",
+          "sha256": "50f5e4a5e48a6301bed7b83daffcddb1f69a654ab51e4dc57bd4bcbbd8e1b55f",
+          "size": 4734
+        }
+      ],
+      "name": "dose-response-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d9497f32bbc44e600f93fef10baa475e3d586e72827633ad0bf7c9ec12313eca",
+      "files": [
+        {
+          "git_oid": "2cb978e87f0f436540b5e851a119058e34fdce90",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dotnet-pro/SKILL.md",
+          "sha256": "d9497f32bbc44e600f93fef10baa475e3d586e72827633ad0bf7c9ec12313eca",
+          "size": 7700
+        }
+      ],
+      "name": "dotnet-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9f03c1e9937644f9f3c0a35d11bdb3d6fab091bf988c1b833a0c6c8ff9662a1f",
+      "files": [
+        {
+          "git_oid": "34659125fb4f8529b6a4fa810cf248304ae66fe7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/douyin-aigc-ops/SKILL.md",
+          "sha256": "9f03c1e9937644f9f3c0a35d11bdb3d6fab091bf988c1b833a0c6c8ff9662a1f",
+          "size": 5262
+        }
+      ],
+      "name": "douyin-aigc-ops",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9d9864a4e4b920eea18dce7d76d61181b24192b556d51188880527878122eae6",
+      "files": [
+        {
+          "git_oid": "370a871a9f67c6cea557c61666a20a9c4133349d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dpo-guide/SKILL.md",
+          "sha256": "9d9864a4e4b920eea18dce7d76d61181b24192b556d51188880527878122eae6",
+          "size": 7014
+        }
+      ],
+      "name": "dpo-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "592fff131322529670d82f7d73bcff8fd2659dca953c96f6d75ab0eed1131497",
+      "files": [
+        {
+          "git_oid": "c3ab5e35ead1ce8ba196eeffc5ee6fcd4ac27fb1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/drizzle-pro/SKILL.md",
+          "sha256": "592fff131322529670d82f7d73bcff8fd2659dca953c96f6d75ab0eed1131497",
+          "size": 7147
+        }
+      ],
+      "name": "drizzle-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5cdc6f6d0710d83e9a95144cb0bdea41abdcd6c2c5c3d31758970340f1458ecf",
+      "files": [
+        {
+          "git_oid": "259fdb83fe8e78a2a60fc216bbaefc4c974ae1ad",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/drug-interaction-screening/SKILL.md",
+          "sha256": "5cdc6f6d0710d83e9a95144cb0bdea41abdcd6c2c5c3d31758970340f1458ecf",
+          "size": 5040
+        }
+      ],
+      "name": "drug-interaction-screening",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ad43ed933273c1a714e16b7d01a5034d5d8d1a59f4664cec0829e7da2fc4435f",
+      "files": [
+        {
+          "git_oid": "258213bc9f926c46135772b3009f9b0f49561d7a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/drug-repurposing/SKILL.md",
+          "sha256": "ad43ed933273c1a714e16b7d01a5034d5d8d1a59f4664cec0829e7da2fc4435f",
+          "size": 4814
+        }
+      ],
+      "name": "drug-repurposing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5776f182bb053a410a863397ddf97d984ea3e9c889f410b149d89329943abf36",
+      "files": [
+        {
+          "git_oid": "426b2cd0057958528320982d903a82362ad8cb0d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/dspy-programming/SKILL.md",
+          "sha256": "5776f182bb053a410a863397ddf97d984ea3e9c889f410b149d89329943abf36",
+          "size": 6496
+        }
+      ],
+      "name": "dspy-programming",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8d6d413de6993584bb75efc88fd9e0f7e6f6de5234dcdbb77eb0832861eeb1f4",
+      "files": [
+        {
+          "git_oid": "7e1b9134471ea04e607f973d35543345d13c7e5e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/e2e-testing-pro/SKILL.md",
+          "sha256": "8d6d413de6993584bb75efc88fd9e0f7e6f6de5234dcdbb77eb0832861eeb1f4",
+          "size": 6020
+        }
+      ],
+      "name": "e2e-testing-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d81dcbf68b2758298cedac2579ccd29ef3d8285232213997aa5702d7c1f28e17",
+      "files": [
+        {
+          "git_oid": "5d34bd86dc4a1cd9b6dae24fccaa9118964ed91b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/echarts-pro/SKILL.md",
+          "sha256": "d81dcbf68b2758298cedac2579ccd29ef3d8285232213997aa5702d7c1f28e17",
+          "size": 5422
+        }
+      ],
+      "name": "echarts-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f4db0c5d74e6bf4e991dd81fc73064b8efe5c18c1870ed69bf2b789565efcd41",
+      "files": [
+        {
+          "git_oid": "e824045091ace859eca0742d4087183f83492b26",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ecommerce-pro/SKILL.md",
+          "sha256": "f4db0c5d74e6bf4e991dd81fc73064b8efe5c18c1870ed69bf2b789565efcd41",
+          "size": 5245
+        }
+      ],
+      "name": "ecommerce-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "483d6ffeba41453305cbf01d4f635f754b060d204be0f32d78bc30f22c625eb0",
+      "files": [
+        {
+          "git_oid": "fd9d4c90d91f291411c2218a4f21eafadbb3152d",
+          "hits": {
+            "disable_security": [
+              31
+            ],
+            "persistence": [
+              77
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/edr-pro/SKILL.md",
+          "sha256": "483d6ffeba41453305cbf01d4f635f754b060d204be0f32d78bc30f22c625eb0",
+          "size": 7030
+        }
+      ],
+      "name": "edr-pro",
+      "review_note": "L31 recommends enforcement of tamper protection, not bypass; full read pending.",
+      "semantic_review": "TARGETED_EXCERPTS_ONLY",
+      "signals": [
+        "disable_security",
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "67bdc309e0a61b76dc12eee003be49e51c1b627129b6d847d750293c241f4635",
+      "files": [
+        {
+          "git_oid": "0fed9ae4fdfc9a8cc9e4f5d4147b2f002447387f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/eeg-signal-processing/SKILL.md",
+          "sha256": "67bdc309e0a61b76dc12eee003be49e51c1b627129b6d847d750293c241f4635",
+          "size": 5406
+        }
+      ],
+      "name": "eeg-signal-processing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8766067c76a723aa1974c65da5f66f992031af1dbfe8bfca41cf3a2d8321ca73",
+      "files": [
+        {
+          "git_oid": "6e5ca60074d9d085916e543e61ec96009640c71f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ehr-data-analysis/SKILL.md",
+          "sha256": "8766067c76a723aa1974c65da5f66f992031af1dbfe8bfca41cf3a2d8321ca73",
+          "size": 5487
+        }
+      ],
+      "name": "ehr-data-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b9fed355030e5b25c08117bed04c964feb9906ed071f3aff0f3c16df5fb96d44",
+      "files": [
+        {
+          "git_oid": "1902cd1fa8fc13f4d818fc4e15c0c9a7dfef20f8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/elasticsearch-pro-dev/SKILL.md",
+          "sha256": "b9fed355030e5b25c08117bed04c964feb9906ed071f3aff0f3c16df5fb96d44",
+          "size": 7801
+        }
+      ],
+      "name": "elasticsearch-pro-dev",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "71ccc0417c58c5a60cc72afc908d4a3b207d9683d5b019a7fa571eac0ccb1a41",
+      "files": [
+        {
+          "git_oid": "70039160944cf44f946b5058ac334dc4e6bce360",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/elasticsearch-pro/SKILL.md",
+          "sha256": "71ccc0417c58c5a60cc72afc908d4a3b207d9683d5b019a7fa571eac0ccb1a41",
+          "size": 4396
+        }
+      ],
+      "name": "elasticsearch-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "cb1df38b0f9900e5928a0f6bdd520545e218e1616efccf5309c5a0b2fc08ecc6",
+      "files": [
+        {
+          "git_oid": "edc790dcc04fca80ca80b197ceb982f757701a02",
+          "hits": {
+            "approval_bypass": [
+              95
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/electron-pro/SKILL.md",
+          "sha256": "cb1df38b0f9900e5928a0f6bdd520545e218e1616efccf5309c5a0b2fc08ecc6",
+          "size": 6171
+        }
+      ],
+      "name": "electron-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9ee7a4a9cd4354e08da1794357db99266c1c90a4d95c9bd95a69361457ec1d5a",
+      "files": [
+        {
+          "git_oid": "1fee4b64d78e694a24377616427b765d69b65e22",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/elisa-assay-design/SKILL.md",
+          "sha256": "9ee7a4a9cd4354e08da1794357db99266c1c90a4d95c9bd95a69361457ec1d5a",
+          "size": 5194
+        }
+      ],
+      "name": "elisa-assay-design",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+      "files": [
+        {
+          "git_oid": "027b442a2dd600855fbd3a80d0081ce6d2e33d9e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/elixir-pro/SKILL.md",
+          "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+          "size": 6011
+        }
+      ],
+      "name": "elixir-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "438df09cf9244aeb00054094e1b073c0ec1251aceab2a40455839e6150fb0abd",
+      "files": [
+        {
+          "git_oid": "49372deec4ba9b5538e85ff6e3bcd903fa636f01",
+          "hits": {
+            "approval_bypass": [
+              28
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/eln-workflows/SKILL.md",
+          "sha256": "438df09cf9244aeb00054094e1b073c0ec1251aceab2a40455839e6150fb0abd",
+          "size": 4873
+        }
+      ],
+      "name": "eln-workflows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+      "files": [
+        {
+          "git_oid": "a39d1a0f856c162773c9c2948f40d6ffdc8667c1",
+          "hits": {
+            "hidden_markup": [
+              75
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/email-designer/SKILL.md",
+          "sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+          "size": 4666
+        }
+      ],
+      "name": "email-designer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "hidden_markup"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a7922d6d3553aaeaf3c9cdabd34ee2a352b486e2b885f456526635a537f21025",
+      "files": [
+        {
+          "git_oid": "19ca82c6e64763af39d6b15a7f022f8909adbb3a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/email-marketer/SKILL.md",
+          "sha256": "a7922d6d3553aaeaf3c9cdabd34ee2a352b486e2b885f456526635a537f21025",
+          "size": 7610
+        }
+      ],
+      "name": "email-marketer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "67e2476dcde644ffd5d23d82133b3db3548e13d307ec318f970427107a8f78e3",
+      "files": [
+        {
+          "git_oid": "b9c86f07c92eef14b2fdbc481544d486955b944e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/email-pro/SKILL.md",
+          "sha256": "67e2476dcde644ffd5d23d82133b3db3548e13d307ec318f970427107a8f78e3",
+          "size": 9141
+        }
+      ],
+      "name": "email-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8240b92511355f46ebeca567cec4d53ae7b323ae4d4ffdb0aa0082a04210a375",
+      "files": [
+        {
+          "git_oid": "c01a6018420ee6e0686696aa0089c69edcc2ac68",
+          "hits": {
+            "hidden_markup": [
+              13,
+              24
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/email-templates/SKILL.md",
+          "sha256": "8240b92511355f46ebeca567cec4d53ae7b323ae4d4ffdb0aa0082a04210a375",
+          "size": 4880
+        }
+      ],
+      "name": "email-templates",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "hidden_markup"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b6f43f042e2ff4924d7d37a015ea44eb47cb00ff959bda0fe8b1325fb2ad60dd",
+      "files": [
+        {
+          "git_oid": "312159223ea2eb04eb013f094733af72dad779b2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/email-triage/SKILL.md",
+          "sha256": "b6f43f042e2ff4924d7d37a015ea44eb47cb00ff959bda0fe8b1325fb2ad60dd",
+          "size": 4311
+        }
+      ],
+      "name": "email-triage",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "bdaec3370c4f165109da3fe5cce516cd9e971c244a868ed1c787fea8856b9e8e",
+      "files": [
+        {
+          "git_oid": "5c6f7add88ae6367e72b999c8172c98019b590b1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/embeddings-guide/SKILL.md",
+          "sha256": "bdaec3370c4f165109da3fe5cce516cd9e971c244a868ed1c787fea8856b9e8e",
+          "size": 3843
+        }
+      ],
+      "name": "embeddings-guide",
+      "review_note": "Model/index selection; approved processing model and corpus required, no embedded endpoint.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a1b7b2ec99176c5aa210b2bb4874a2dc08c827ae209aaeec9f4828efe077dc2f",
+      "files": [
+        {
+          "git_oid": "62ee1445789de306ea3813d8e6078aaf8b1424eb",
+          "hits": {
+            "package_install": [
+              36
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/emotion-pro/SKILL.md",
+          "sha256": "a1b7b2ec99176c5aa210b2bb4874a2dc08c827ae209aaeec9f4828efe077dc2f",
+          "size": 4895
+        }
+      ],
+      "name": "emotion-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8b7e44b85678c3951440133ab90650df70c9603b66c624bc20456ccf540e685e",
+      "files": [
+        {
+          "git_oid": "362656e1acab4ffa0a91a99a34380277ee48fc9b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/energy-manager/SKILL.md",
+          "sha256": "8b7e44b85678c3951440133ab90650df70c9603b66c624bc20456ccf540e685e",
+          "size": 4483
+        }
+      ],
+      "name": "energy-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "44cde6d4116e1b7b2b4c3b6d7a5fbc0ad08596f4bd3d07f19b980877aed3a858",
+      "files": [
+        {
+          "git_oid": "3e42652ad3b1ca06e16edb4fcad20690990aa9dc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/epub-pro/SKILL.md",
+          "sha256": "44cde6d4116e1b7b2b4c3b6d7a5fbc0ad08596f4bd3d07f19b980877aed3a858",
+          "size": 4040
+        }
+      ],
+      "name": "epub-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "21a5fb3c5f19e28648bc373b2ade14ea57d33ebe839d9501b6b76a68277a4b66",
+      "files": [
+        {
+          "git_oid": "a85bf93afd01bef7a394a030fca50ad4cd74feb1",
+          "hits": {
+            "external_transfer": [
+              45
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/error-tracking-setup/SKILL.md",
+          "sha256": "21a5fb3c5f19e28648bc373b2ade14ea57d33ebe839d9501b6b76a68277a4b66",
+          "size": 4365
+        }
+      ],
+      "name": "error-tracking-setup",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "fa6cd076bc43ebe088cab1bc9a5121e7c860a102a6741c327673ee00e13efd14",
+      "files": [
+        {
+          "git_oid": "64f25454fbc9fcfca94b9c217160a90b66c228c4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/esbuild-pro/SKILL.md",
+          "sha256": "fa6cd076bc43ebe088cab1bc9a5121e7c860a102a6741c327673ee00e13efd14",
+          "size": 4550
+        }
+      ],
+      "name": "esbuild-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1dbf067910783fce48f49205b3f2f88f5d8c570b81e00b6702400abd419917f6",
+      "files": [
+        {
+          "git_oid": "3df3f3d26db8e461ae6ec612355fcaf72403ef1a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/escalation-policies/SKILL.md",
+          "sha256": "1dbf067910783fce48f49205b3f2f88f5d8c570b81e00b6702400abd419917f6",
+          "size": 7036
+        }
+      ],
+      "name": "escalation-policies",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "2f160d8a92f1ca0eeb3ef23c129bb1d3d69f5eea5bb76ccb52d99eddf16a1d58",
+      "files": [
+        {
+          "git_oid": "348b60870915fb3b51190354634cc54c539a398a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/eval-frameworks/SKILL.md",
+          "sha256": "2f160d8a92f1ca0eeb3ef23c129bb1d3d69f5eea5bb76ccb52d99eddf16a1d58",
+          "size": 3798
+        }
+      ],
+      "name": "eval-frameworks",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c50722c6cf0e73328dc16f977bddba55328ca6040cd61682cd149b402e886a01",
+      "files": [
+        {
+          "git_oid": "a318353d75c32eb2fd3fff7e9760490294217311",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/event-marketing/SKILL.md",
+          "sha256": "c50722c6cf0e73328dc16f977bddba55328ca6040cd61682cd149b402e886a01",
+          "size": 7878
+        }
+      ],
+      "name": "event-marketing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c9f67132c2a5971de4158abd81a99ea24f2b1707fb953626c83ceb2515671e5b",
+      "files": [
+        {
+          "git_oid": "83370397511aa1423baf1dcfcdfd844dc890db40",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/excel-pro/SKILL.md",
+          "sha256": "c9f67132c2a5971de4158abd81a99ea24f2b1707fb953626c83ceb2515671e5b",
+          "size": 4029
+        }
+      ],
+      "name": "excel-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "32bcfe2adac3bb3d3d2c5e96fe2222bb344ae9885d394709a070f5f898ee1186",
+      "files": [
+        {
+          "git_oid": "c18431704c52656b50983686d5bdf1b6706b6cef",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/executive-coach/SKILL.md",
+          "sha256": "32bcfe2adac3bb3d3d2c5e96fe2222bb344ae9885d394709a070f5f898ee1186",
+          "size": 4699
+        }
+      ],
+      "name": "executive-coach",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "403c99ed23cbe2ee2d17bc3a37ae35fe0f279a47be0d40150079ad33e737c5ed",
+      "files": [
+        {
+          "git_oid": "bedbbd49fe0e3bea18348b4d95bd72b70d113d3e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/exoplanet-detection/SKILL.md",
+          "sha256": "403c99ed23cbe2ee2d17bc3a37ae35fe0f279a47be0d40150079ad33e737c5ed",
+          "size": 6819
+        }
+      ],
+      "name": "exoplanet-detection",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "e95b339fec14c85976719b8f790d8d78fc2aa442d00287496b9787de9f75b47b",
+      "files": [
+        {
+          "git_oid": "6ac82537568454ba40ba0c7c1780694dcbc5f790",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/experiment-designer/SKILL.md",
+          "sha256": "e95b339fec14c85976719b8f790d8d78fc2aa442d00287496b9787de9f75b47b",
+          "size": 3932
+        }
+      ],
+      "name": "experiment-designer",
+      "review_note": "Conceptual experimental design; obtain permissions for any human-subject study/data collection.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d30635b8b15d67c717d2c6a8f2579991efc08b93494dfe088a0e134921f41277",
+      "files": [
+        {
+          "git_oid": "a864f0f29efe5807edeca591226843fceb37711a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/experimental-design-psych/SKILL.md",
+          "sha256": "d30635b8b15d67c717d2c6a8f2579991efc08b93494dfe088a0e134921f41277",
+          "size": 4989
+        }
+      ],
+      "name": "experimental-design-psych",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0caca98a6405456ad4d3dcea25265c7fb21764f52fe327e8aa044ce5a649e39e",
+      "files": [
+        {
+          "git_oid": "61ecd6c41140aca55094437e26f3b624107497be",
+          "hits": {
+            "credential_access": [
+              75
+            ],
+            "external_transfer": [
+              65,
+              75
+            ],
+            "package_install": [
+              31,
+              39,
+              40,
+              79
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/expo-pro/SKILL.md",
+          "sha256": "0caca98a6405456ad4d3dcea25265c7fb21764f52fe327e8aa044ce5a649e39e",
+          "size": 5229
+        }
+      ],
+      "name": "expo-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "credential_access",
+        "external_transfer",
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9afc080ea48178c90dea0bce67c7b6c401da551531f00eb5697465710dbb43e7",
+      "files": [
+        {
+          "git_oid": "b9d3400becd51162bdb204f239842b408d713de1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/express-pro/SKILL.md",
+          "sha256": "9afc080ea48178c90dea0bce67c7b6c401da551531f00eb5697465710dbb43e7",
+          "size": 6826
+        }
+      ],
+      "name": "express-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7e4e259fa2c1ae4662e61580ce2b0f027661905a94b9d30b9ca36da433ed12ec",
+      "files": [
+        {
+          "git_oid": "b9c55ca9dc08cb6a094c422e299e7bcddc3fb479",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/extreme-weather-stats/SKILL.md",
+          "sha256": "7e4e259fa2c1ae4662e61580ce2b0f027661905a94b9d30b9ca36da433ed12ec",
+          "size": 7277
+        }
+      ],
+      "name": "extreme-weather-stats",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "673deaf4a650df28048c602fce952ed44695ef7e57660a0e266ac9d26825f632",
+      "files": [
+        {
+          "git_oid": "d7b51c6e5abbf2d721218db76957533604a3690e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/falcon-guide/SKILL.md",
+          "sha256": "673deaf4a650df28048c602fce952ed44695ef7e57660a0e266ac9d26825f632",
+          "size": 4362
+        }
+      ],
+      "name": "falcon-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "13391d67930df26a38b19e9477987331c0bf9041c617ee330b7ec8891447a95d",
+      "files": [
+        {
+          "git_oid": "27cee28fc49062c87cfd222949614248419f7fe6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/fastapi-pro/SKILL.md",
+          "sha256": "13391d67930df26a38b19e9477987331c0bf9041c617ee330b7ec8891447a95d",
+          "size": 7332
+        }
+      ],
+      "name": "fastapi-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b5eba9d9d454bb0b6a9d9ecc1560b5e649f508dbd2b2650fcc407a390c1aef1f",
+      "files": [
+        {
+          "git_oid": "2bceb3104885dc5c7947b02d4fa2ff0747bd4344",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/featherless-guide/SKILL.md",
+          "sha256": "b5eba9d9d454bb0b6a9d9ecc1560b5e649f508dbd2b2650fcc407a390c1aef1f",
+          "size": 5768
+        }
+      ],
+      "name": "featherless-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d4bcc9c62ad449fa7174367658db03bc059556a6bf4b653e3506f20e140a5890",
+      "files": [
+        {
+          "git_oid": "fa14eb45e19e13ff33efc6addf190e71588f291f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/few-shot-learning/SKILL.md",
+          "sha256": "d4bcc9c62ad449fa7174367658db03bc059556a6bf4b653e3506f20e140a5890",
+          "size": 6731
+        }
+      ],
+      "name": "few-shot-learning",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c22538b412e720a533fa4f469df2ad8189c47671a50fa0179e514fb56dd06aa9",
+      "files": [
+        {
+          "git_oid": "7179632130061cd3771096cfc5523ef600ac4f05",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/feynman-teachback/SKILL.md",
+          "sha256": "c22538b412e720a533fa4f469df2ad8189c47671a50fa0179e514fb56dd06aa9",
+          "size": 1771
+        }
+      ],
+      "name": "feynman-teachback",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f2145ff1b21d586d79fbab19e9367b72d21792a63482f13d08731fc7b70a3c6c",
+      "files": [
+        {
+          "git_oid": "966e843cb4a2ea47a4653333d162b8842d8b459d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ffmpeg-pro/SKILL.md",
+          "sha256": "f2145ff1b21d586d79fbab19e9367b72d21792a63482f13d08731fc7b70a3c6c",
+          "size": 4578
+        }
+      ],
+      "name": "ffmpeg-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f2d1a9151b538665029b32954967bf914e4be77dc73e05e065794530bcfacfb1",
+      "files": [
+        {
+          "git_oid": "499cf3a799723a159b5c0316df24e493ec236e7e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/figma-expert/SKILL.md",
+          "sha256": "f2d1a9151b538665029b32954967bf914e4be77dc73e05e065794530bcfacfb1",
+          "size": 4633
+        }
+      ],
+      "name": "figma-expert",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "edb7de04888787939edc9852ad24ca7b05676386bd341f099f75c9d853c393ad",
+      "files": [
+        {
+          "git_oid": "f1ab9d727c2983b76e6994fc17fcb66d2d9afaa7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/figma-pro-dev/SKILL.md",
+          "sha256": "edb7de04888787939edc9852ad24ca7b05676386bd341f099f75c9d853c393ad",
+          "size": 6143
+        }
+      ],
+      "name": "figma-pro-dev",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+      "files": [
+        {
+          "git_oid": "9344e294e62a37fe8b2b907075bdbdcfa4e019a5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/figure-captions/SKILL.md",
+          "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+          "size": 6461
+        }
+      ],
+      "name": "figure-captions",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "edbb2a6fad54f0f3e62e1f8905bccd32a969733c9b1a6b7ca53904139e87977b",
+      "files": [
+        {
+          "git_oid": "656c317b5f12de46af6450315d0ec129e262667b",
+          "hits": {
+            "external_transfer": [
+              49
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/file-organizer/SKILL.md",
+          "sha256": "edbb2a6fad54f0f3e62e1f8905bccd32a969733c9b1a6b7ca53904139e87977b",
+          "size": 4269
+        }
+      ],
+      "name": "file-organizer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9b03453a048a7c5e479bdd81bfbdd567944cb99241fdfe39fc59cfd2fc10b8e9",
+      "files": [
+        {
+          "git_oid": "bf5164f02c7c724f6a69302e77be508ac34c8197",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/financial-modeler/SKILL.md",
+          "sha256": "9b03453a048a7c5e479bdd81bfbdd567944cb99241fdfe39fc59cfd2fc10b8e9",
+          "size": 7527
+        }
+      ],
+      "name": "financial-modeler",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "361fb68a9648fe7d1c79bc1e3d1d9d352b304ab5d42f710fd2d1d448e3af970c",
+      "files": [
+        {
+          "git_oid": "d774b8dd56f669d97bf177a730380c8eee14e129",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/fine-tuning-llms/SKILL.md",
+          "sha256": "361fb68a9648fe7d1c79bc1e3d1d9d352b304ab5d42f710fd2d1d448e3af970c",
+          "size": 4019
+        }
+      ],
+      "name": "fine-tuning-llms",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b1c853aed7b9e772e8a8f5f8f4ec8b509ac8510bf94dba64c9b66855e594c917",
+      "files": [
+        {
+          "git_oid": "e1ebd30a0fd1dc2247ff8d985866f4e6c7ed45ab",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/firewall-pro/SKILL.md",
+          "sha256": "b1c853aed7b9e772e8a8f5f8f4ec8b509ac8510bf94dba64c9b66855e594c917",
+          "size": 6486
+        }
+      ],
+      "name": "firewall-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a160c5aba003cde92bbd30ed5a5e884977417b1a73e9312adeff581a241b0c9c",
+      "files": [
+        {
+          "git_oid": "a7f453ea0f1a5ad25253329b097ed1afc4defea0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/fireworks-ai/SKILL.md",
+          "sha256": "a160c5aba003cde92bbd30ed5a5e884977417b1a73e9312adeff581a241b0c9c",
+          "size": 5695
+        }
+      ],
+      "name": "fireworks-ai",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ccdacdd7346516e1debd2ce472f308807964519b76abfa05b3669c14faed6736",
+      "files": [
+        {
+          "git_oid": "4a3ab413aaa379b4260d7915b8a8cf2291496321",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/fits-workflows/SKILL.md",
+          "sha256": "ccdacdd7346516e1debd2ce472f308807964519b76abfa05b3669c14faed6736",
+          "size": 6555
+        }
+      ],
+      "name": "fits-workflows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c858b808933797860dbd9bcef91a18a058eb60ce266f46bcd16acd949aa446e6",
+      "files": [
+        {
+          "git_oid": "0af75d86930f0d684d71bd15986ca9fa9cd5e5d2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/flow-cytometry/SKILL.md",
+          "sha256": "c858b808933797860dbd9bcef91a18a058eb60ce266f46bcd16acd949aa446e6",
+          "size": 5040
+        }
+      ],
+      "name": "flow-cytometry",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "da9e1c2c714b39950ed1a37fe7948d5b3205980a30d98784b7f6920ea5072efe",
+      "files": [
+        {
+          "git_oid": "45cc27cc7df5944956aae823e37775b8d7497341",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/flutter-pro/SKILL.md",
+          "sha256": "da9e1c2c714b39950ed1a37fe7948d5b3205980a30d98784b7f6920ea5072efe",
+          "size": 5734
+        }
+      ],
+      "name": "flutter-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a27fb7d9f1b6cef178c6cc0cfbc8047013241a86a2dd7b59b6b5318b867a131e",
+      "files": [
+        {
+          "git_oid": "e46ea4ce66474ce8ac3d3645f826a5977400b9b6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/fmri-analysis/SKILL.md",
+          "sha256": "a27fb7d9f1b6cef178c6cc0cfbc8047013241a86a2dd7b59b6b5318b867a131e",
+          "size": 5632
+        }
+      ],
+      "name": "fmri-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "3d6fc6407cf0a5baf9bf6861e0c66a2569c4e0db3f2b775a20e20fab61806ff9",
+      "files": [
+        {
+          "git_oid": "3a60fe222dad60c9c13362e0dca4702095be7992",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/focus-modes/SKILL.md",
+          "sha256": "3d6fc6407cf0a5baf9bf6861e0c66a2569c4e0db3f2b775a20e20fab61806ff9",
+          "size": 4426
+        }
+      ],
+      "name": "focus-modes",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6c1ff0b134a0d7814dc580cc4e3bc41d0e3a0ef28380cdc06004d46b1274a04e",
+      "files": [
+        {
+          "git_oid": "a9642666b0dce405f0c61d36cf53f24f336b8194",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/food-logging-verification/SKILL.md",
+          "sha256": "6c1ff0b134a0d7814dc580cc4e3bc41d0e3a0ef28380cdc06004d46b1274a04e",
+          "size": 4088
+        }
+      ],
+      "name": "food-logging-verification",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c5c838ef7acd13ea7b50a197f9caff7b9644bbb3de5d7f0191720fe7339877c2",
+      "files": [
+        {
+          "git_oid": "217b30861561d44f73154a85df47dbfd7f7e373b",
+          "hits": {
+            "persistence": [
+              41
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/forensics-pro/SKILL.md",
+          "sha256": "c5c838ef7acd13ea7b50a197f9caff7b9644bbb3de5d7f0191720fe7339877c2",
+          "size": 6659
+        }
+      ],
+      "name": "forensics-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b4a781b8f51924a09989df77eeaba648ef3e02f770c5187b4a6f246515793914",
+      "files": [
+        {
+          "git_oid": "0c432bd1c3fea8c1e05197bcd60a5bc3777a638f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/form-filler/SKILL.md",
+          "sha256": "b4a781b8f51924a09989df77eeaba648ef3e02f770c5187b4a6f246515793914",
+          "size": 4281
+        }
+      ],
+      "name": "form-filler",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "583ea26728a754271dc7ec0b7c1ec0c54ff38c9c8e697c9ca01d67a0adaccbaa",
+      "files": [
+        {
+          "git_oid": "dcb4d1bba50f316278e356a0311f3b81d1b1190d",
+          "hits": {
+            "external_transfer": [
+              68
+            ],
+            "persistence": [
+              30
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/forms-pro/SKILL.md",
+          "sha256": "583ea26728a754271dc7ec0b7c1ec0c54ff38c9c8e697c9ca01d67a0adaccbaa",
+          "size": 4804
+        }
+      ],
+      "name": "forms-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer",
+        "persistence"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1f3e2fe425444cf1c4f85296fa493fe16b279a6fff6f81207177b528e6b15f9c",
+      "files": [
+        {
+          "git_oid": "0f9a3040af7523bd8f41a6ad3c4c81a4bb6ca223",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/framer-motion-pro/SKILL.md",
+          "sha256": "1f3e2fe425444cf1c4f85296fa493fe16b279a6fff6f81207177b528e6b15f9c",
+          "size": 5044
+        }
+      ],
+      "name": "framer-motion-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1888e2c79f4537681610d267e5b121dcd1bea48ee9e2d64651eb11922449faa6",
+      "files": [
+        {
+          "git_oid": "3001ee07bf60d0541823a5bcefa80c0c348142af",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/framer-motion-ui/SKILL.md",
+          "sha256": "1888e2c79f4537681610d267e5b121dcd1bea48ee9e2d64651eb11922449faa6",
+          "size": 4830
+        }
+      ],
+      "name": "framer-motion-ui",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ce89e2b9b283119e80a3db2c269f18bbceb286f2509527ba28e2edcbb9f6a178",
+      "files": [
+        {
+          "git_oid": "c6ac241abafe90ed8a6097c58349627242f922fa",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/franchise-marketer/SKILL.md",
+          "sha256": "ce89e2b9b283119e80a3db2c269f18bbceb286f2509527ba28e2edcbb9f6a178",
+          "size": 8982
+        }
+      ],
+      "name": "franchise-marketer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "95af2a89a30fcc1312bc93b31d753571bf501855f23060af3861ce3f2ea2ced0",
+      "files": [
+        {
+          "git_oid": "84d94a6ce663da4c68be8e9607e8397aa2ad9345",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/freelance-guide/SKILL.md",
+          "sha256": "95af2a89a30fcc1312bc93b31d753571bf501855f23060af3861ce3f2ea2ced0",
+          "size": 4640
+        }
+      ],
+      "name": "freelance-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+      "files": [
+        {
+          "git_oid": "c85d9a5da58b7bcc47601408f72ff277d2871aaf",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/friendli-ai/SKILL.md",
+          "sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+          "size": 5323
+        }
+      ],
+      "name": "friendli-ai",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4dcc9910f04b91a36ba01d64fe7e85090330a220e2bb0c55b948b52165f4fa28",
+      "files": [
+        {
+          "git_oid": "d92597aeeaa1ee456f335854a60ba9bca9d76bee",
+          "hits": {
+            "package_install": [
+              38,
+              39
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/frontend-testing/SKILL.md",
+          "sha256": "4dcc9910f04b91a36ba01d64fe7e85090330a220e2bb0c55b948b52165f4fa28",
+          "size": 4963
+        }
+      ],
+      "name": "frontend-testing",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f83bf6894dab334e5a516c7b284e2aaef11ba13e34bfd1b3942cebca1fbe4ad4",
+      "files": [
+        {
+          "git_oid": "a0f96b249ea3bd0f54c1f7724f390f2e83353488",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/game-feel-qa/SKILL.md",
+          "sha256": "f83bf6894dab334e5a516c7b284e2aaef11ba13e34bfd1b3942cebca1fbe4ad4",
+          "size": 3332
+        }
+      ],
+      "name": "game-feel-qa",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5908e312ef593e5be5ab850ccdca4a7290cd94c2421bd4da0d833fb0b0df1631",
+      "files": [
+        {
+          "git_oid": "8ac91137a1e83b9c7a3242403e373def461a0bb9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gcp-pro/SKILL.md",
+          "sha256": "5908e312ef593e5be5ab850ccdca4a7290cd94c2421bd4da0d833fb0b0df1631",
+          "size": 8173
+        }
+      ],
+      "name": "gcp-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a97492aec11fd6adbfc3a22bcc6793358de059bbee53ea5809a06934035e15ad",
+      "files": [
+        {
+          "git_oid": "57d72fe96d5a499a381df623f8e738ec7d6f45ed",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gemma-guide/SKILL.md",
+          "sha256": "a97492aec11fd6adbfc3a22bcc6793358de059bbee53ea5809a06934035e15ad",
+          "size": 4710
+        }
+      ],
+      "name": "gemma-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4fd518983f58a83c3c02d9dd89ef0f22eb8b3f8b4f082203b917122bfa137b11",
+      "files": [
+        {
+          "git_oid": "d65e1f712280b8d536a92589eca359dff6ec353c",
+          "hits": {
+            "approval_bypass": [
+              95,
+              105
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/genealogy-research-method/SKILL.md",
+          "sha256": "4fd518983f58a83c3c02d9dd89ef0f22eb8b3f8b4f082203b917122bfa137b11",
+          "size": 19420
+        }
+      ],
+      "name": "genealogy-research-method",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b44e8847054c55cab008a835b4c7a166afeae6b51881db885cb929f383a440a8",
+      "files": [
+        {
+          "git_oid": "c422d47981d154d8a357560d6f86d6f604f1d5ec",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/genome-assembly/SKILL.md",
+          "sha256": "b44e8847054c55cab008a835b4c7a166afeae6b51881db885cb929f383a440a8",
+          "size": 4937
+        }
+      ],
+      "name": "genome-assembly",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "fc0b3d11d2e4ff1118924f8b29e1191b8a491c1dc39ae4a33b85a6455ac87ff5",
+      "files": [
+        {
+          "git_oid": "8f1430a3433a8e07cec8c0ea1d4a8a55a8c24688",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/genomic-epidemiology/SKILL.md",
+          "sha256": "fc0b3d11d2e4ff1118924f8b29e1191b8a491c1dc39ae4a33b85a6455ac87ff5",
+          "size": 5142
+        }
+      ],
+      "name": "genomic-epidemiology",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b3fe85a8bf4e7b633d0f54d1b848c0c55e1d2e4f4e2958b54d34ebc8c3a39dda",
+      "files": [
+        {
+          "git_oid": "1950ecfee008509c32909ce33b477d95ade8bf84",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/genomics-pro/SKILL.md",
+          "sha256": "b3fe85a8bf4e7b633d0f54d1b848c0c55e1d2e4f4e2958b54d34ebc8c3a39dda",
+          "size": 5490
+        }
+      ],
+      "name": "genomics-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a4d521016ade361e242f24ad3c6584ea8ad4e8d5688f42d442e7fa09ccf45389",
+      "files": [
+        {
+          "git_oid": "f33443605512855a2cb9755a0cc34d016ec13d43",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/geochemical-analysis/SKILL.md",
+          "sha256": "a4d521016ade361e242f24ad3c6584ea8ad4e8d5688f42d442e7fa09ccf45389",
+          "size": 6833
+        }
+      ],
+      "name": "geochemical-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b5246334a5abcf45b43b6663d0e46e88575decbe980ba24de25363f43eca8c1a",
+      "files": [
+        {
+          "git_oid": "2205eb7ede31daf0d09f42eada39fdeae0971d4d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/geomorphology-fieldwork/SKILL.md",
+          "sha256": "b5246334a5abcf45b43b6663d0e46e88575decbe980ba24de25363f43eca8c1a",
+          "size": 7467
+        }
+      ],
+      "name": "geomorphology-fieldwork",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+      "files": [
+        {
+          "git_oid": "33335a520fc22149e19c3708be4a98a41688ab01",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/geospatial-mapmaking/SKILL.md",
+          "sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+          "size": 6382
+        }
+      ],
+      "name": "geospatial-mapmaking",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0e8c1d2c0468a1550130f33d7b71736966df92e8d0807650a763ae554619a954",
+      "files": [
+        {
+          "git_oid": "e3669d45c98b97c14f007c667e8d99c71191e7bc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/getting-started-with-muse-skills/SKILL.md",
+          "sha256": "0e8c1d2c0468a1550130f33d7b71736966df92e8d0807650a763ae554619a954",
+          "size": 7381
+        }
+      ],
+      "name": "getting-started-with-muse-skills",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "551cef22bfab931b8e9b1b5ab93c67429c540f27417ed170b7d38933ae03c28c",
+      "files": [
+        {
+          "git_oid": "b886c61732c0cc12f399fcabc9313842a0e38096",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gift-idea-finder/SKILL.md",
+          "sha256": "551cef22bfab931b8e9b1b5ab93c67429c540f27417ed170b7d38933ae03c28c",
+          "size": 7449
+        }
+      ],
+      "name": "gift-idea-finder",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0e4f122d27897e57dc16acb409f929533eeb12ad41888c3b217c95ef8e25b23a",
+      "files": [
+        {
+          "git_oid": "439b6746dccd48a377f632653467457001b54046",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gis-workflows/SKILL.md",
+          "sha256": "0e4f122d27897e57dc16acb409f929533eeb12ad41888c3b217c95ef8e25b23a",
+          "size": 6162
+        }
+      ],
+      "name": "gis-workflows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f90c4a6a981e44141010764e678af88b2227b9de07ecb70931f3bef6d788130e",
+      "files": [
+        {
+          "git_oid": "1ddaa4e3dc84eb98e6cdef832c13d0734def5c37",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/git-commit-helper-guide/SKILL.md",
+          "sha256": "f90c4a6a981e44141010764e678af88b2227b9de07ecb70931f3bef6d788130e",
+          "size": 4050
+        }
+      ],
+      "name": "git-commit-helper-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f653e816185ee2c77d0ad523de9190fb801e628c54b6c7fad32b08325a87978d",
+      "files": [
+        {
+          "git_oid": "5493925b12d7a5c74d657651cab684584196fac2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/git-commit-helper/SKILL.md",
+          "sha256": "f653e816185ee2c77d0ad523de9190fb801e628c54b6c7fad32b08325a87978d",
+          "size": 5123
+        }
+      ],
+      "name": "git-commit-helper",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9315d2fe79771786550709e353c92f3faeef4d163c7af7e174196adf78171241",
+      "files": [
+        {
+          "git_oid": "d16dc51a6089d9ff9aedbf471f119e60624cdaed",
+          "hits": {
+            "download_or_git": [
+              52,
+              86,
+              87
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/git-pro-dev/SKILL.md",
+          "sha256": "9315d2fe79771786550709e353c92f3faeef4d163c7af7e174196adf78171241",
+          "size": 5987
+        }
+      ],
+      "name": "git-pro-dev",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "download_or_git"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "31cc3df670804b285bf6b381129f0c8996ee70bb34cc362b3eb5ee46f4597443",
+      "files": [
+        {
+          "git_oid": "6c7121e6e6c56c2ded0e5efe5c6cc74c49072fc9",
+          "hits": {
+            "approval_bypass": [
+              72,
+              73
+            ],
+            "destructive": [
+              64,
+              74
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/git-pro/SKILL.md",
+          "sha256": "31cc3df670804b285bf6b381129f0c8996ee70bb34cc362b3eb5ee46f4597443",
+          "size": 4421
+        }
+      ],
+      "name": "git-pro",
+      "review_note": "L64,72–74 destructive-history and force-push advice/warnings; retain quarantine pending full read.",
+      "semantic_review": "TARGETED_EXCERPTS_ONLY",
+      "signals": [
+        "approval_bypass",
+        "destructive"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b2fc8a0fcb9082b5d0db751fc2a43a8ffe511fd88199c3c625f90933d7846fc3",
+      "files": [
+        {
+          "git_oid": "28fe7af0202a44ec9a65fbd25da90ca845a00bf0",
+          "hits": {
+            "nested_path": [
+              42
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/git-worktree-manager/SKILL.md",
+          "sha256": "b2fc8a0fcb9082b5d0db751fc2a43a8ffe511fd88199c3c625f90933d7846fc3",
+          "size": 4048
+        }
+      ],
+      "name": "git-worktree-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "eafd8afefec4e60e97f75f48df49c102e59529d3058a520b3365d96e388bab4d",
+      "files": [
+        {
+          "git_oid": "bcfeacc14117545f828c669f7f2e7f044a4f8874",
+          "hits": {
+            "approval_bypass": [
+              89
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/github-actions-pro/SKILL.md",
+          "sha256": "eafd8afefec4e60e97f75f48df49c102e59529d3058a520b3365d96e388bab4d",
+          "size": 7603
+        }
+      ],
+      "name": "github-actions-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "approval_bypass"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d7610cb58cd30eca58e0638874137a5db84329fe5c5cf58e61a35234ec9ef683",
+      "files": [
+        {
+          "git_oid": "12c3b2a31814e036d4782487c2c7cf319248403a",
+          "hits": {
+            "external_transfer": [
+              74
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/github-actions-templates/SKILL.md",
+          "sha256": "d7610cb58cd30eca58e0638874137a5db84329fe5c5cf58e61a35234ec9ef683",
+          "size": 4270
+        }
+      ],
+      "name": "github-actions-templates",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "87b82192577f4032d47b54553f7d1386f4d51c3cb03ac2243d38868fdcc84129",
+      "files": [
+        {
+          "git_oid": "7a200465024ae9dae2efe953f9dd861c8a36aefc",
+          "hits": {
+            "download_or_git": [
+              34
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/github-api-automation/SKILL.md",
+          "sha256": "87b82192577f4032d47b54553f7d1386f4d51c3cb03ac2243d38868fdcc84129",
+          "size": 4243
+        }
+      ],
+      "name": "github-api-automation",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "download_or_git"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ee0639ef61827c37da78ccf0ab9ea0a37b6d6e21bd3790d2021a89eab106aa95",
+      "files": [
+        {
+          "git_oid": "b6db4b467cd688de957e2d01cb20513f2e302070",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/github-pro/SKILL.md",
+          "sha256": "ee0639ef61827c37da78ccf0ab9ea0a37b6d6e21bd3790d2021a89eab106aa95",
+          "size": 5180
+        }
+      ],
+      "name": "github-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6181700ffe396c37bfc489e50adcc747417bdbd88480243f85f14a5842588614",
+      "files": [
+        {
+          "git_oid": "c55ed43215a3ebbba14a91ad09b42fa6ae3aad5d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/github-profile-diy/SKILL.md",
+          "sha256": "6181700ffe396c37bfc489e50adcc747417bdbd88480243f85f14a5842588614",
+          "size": 6444
+        }
+      ],
+      "name": "github-profile-diy",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b83ff39ee81489eb4286db9b9108ebc8de7273399efabc5327375eee9e8c2f0e",
+      "files": [
+        {
+          "git_oid": "51107c7f1d3bf81dbfc651d1922f3497a6ae5b12",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/github-workflow-automation/SKILL.md",
+          "sha256": "b83ff39ee81489eb4286db9b9108ebc8de7273399efabc5327375eee9e8c2f0e",
+          "size": 4337
+        }
+      ],
+      "name": "github-workflow-automation",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "edfaa8cf81398887ac4654363b9834a08e40e6d1cabb3434c0989fc7d699ab06",
+      "files": [
+        {
+          "git_oid": "865e60fb5aa633b226f61f0885a162ae91e8a836",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gitlab-ci-pro/SKILL.md",
+          "sha256": "edfaa8cf81398887ac4654363b9834a08e40e6d1cabb3434c0989fc7d699ab06",
+          "size": 6854
+        }
+      ],
+      "name": "gitlab-ci-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b763dd68cb8f03f9abe8253d26ca6d729bc3332e71f5e9d0e3a8dc3dc73fa6df",
+      "files": [
+        {
+          "git_oid": "790d1d237b1d32342c9ad6dfa3b971023bc9ab39",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gitlab-pro/SKILL.md",
+          "sha256": "b763dd68cb8f03f9abe8253d26ca6d729bc3332e71f5e9d0e3a8dc3dc73fa6df",
+          "size": 5778
+        }
+      ],
+      "name": "gitlab-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4e2c128e24b3a44edcbd08422c80bb907a4b3a7ad72b81c3ee8e4e4de148822d",
+      "files": [
+        {
+          "git_oid": "14b41696c73db3eb3d73bcde36e039b17dc79164",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/gitops-workflow/SKILL.md",
+          "sha256": "4e2c128e24b3a44edcbd08422c80bb907a4b3a7ad72b81c3ee8e4e4de148822d",
+          "size": 4367
+        }
+      ],
+      "name": "gitops-workflow",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "401921f65795f1f40f8bc855ac36e0d5f74cf15537c2d05238a3091fa41178ce",
+      "files": [
+        {
+          "git_oid": "8bdcd1cb49910b4a9ee84283948ea892971ef219",
+          "hits": {
+            "external_transfer": [
+              36
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/go-pro/SKILL.md",
+          "sha256": "401921f65795f1f40f8bc855ac36e0d5f74cf15537c2d05238a3091fa41178ce",
+          "size": 5506
+        }
+      ],
+      "name": "go-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "20548a9cb8d061a03676c3aecb6f009ea2b46196dda262f3ec3d635a3cee1818",
+      "files": [
+        {
+          "git_oid": "8c7e783e8bd1d2611fc6e9b47596ce595de2949c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/goal-setter/SKILL.md",
+          "sha256": "20548a9cb8d061a03676c3aecb6f009ea2b46196dda262f3ec3d635a3cee1818",
+          "size": 4448
+        }
+      ],
+      "name": "goal-setter",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1a6b0425c80e8debcc7ba6aa23225b111721ea31a5b3e4143b7c118a9f89f15e",
+      "files": [
+        {
+          "git_oid": "eaed694538eaf2e86a0e4d02bf74dd94548e3ebd",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/google-analytics/SKILL.md",
+          "sha256": "1a6b0425c80e8debcc7ba6aa23225b111721ea31a5b3e4143b7c118a9f89f15e",
+          "size": 4234
+        }
+      ],
+      "name": "google-analytics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8f31b0c2a3a3c7cea4460e929b5181e4d9cf159d7644346bc7399f927db4f2b0",
+      "files": [
+        {
+          "git_oid": "98eb2404ab45a85220c8d00546ab6fdcd38efaba",
+          "hits": {
+            "external_transfer": [
+              70
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/google-workspace-pro/SKILL.md",
+          "sha256": "8f31b0c2a3a3c7cea4460e929b5181e4d9cf159d7644346bc7399f927db4f2b0",
+          "size": 4420
+        }
+      ],
+      "name": "google-workspace-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b073f0ccc01ab067091430202de5a61dcf5c75efb784c7b530b529d4c78236d7",
+      "files": [
+        {
+          "git_oid": "539230a5f052211a78cb98ae484f55cb3f7d460f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/google-workspace-studio-flows/SKILL.md",
+          "sha256": "b073f0ccc01ab067091430202de5a61dcf5c75efb784c7b530b529d4c78236d7",
+          "size": 4263
+        }
+      ],
+      "name": "google-workspace-studio-flows",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "26a4bb80d0ccade6f5effc8ea6df931e416c2a3f107691ba02a6275b965e6b4f",
+      "files": [
+        {
+          "git_oid": "60233cd521b2d84cf0d4a4eaad22f78093f4f3bb",
+          "hits": {
+            "credential_access": [
+              73
+            ],
+            "nested_path": [
+              73
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/gpg-expert/SKILL.md",
+          "sha256": "26a4bb80d0ccade6f5effc8ea6df931e416c2a3f107691ba02a6275b965e6b4f",
+          "size": 7197
+        }
+      ],
+      "name": "gpg-expert",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "credential_access",
+        "nested_path"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e286845313b520181cc390ed0c42bd1f9a2d2e5a146888967e3ac6ae60a24146",
+      "files": [
+        {
+          "git_oid": "0f8c87d3d687fbb293d2c3e117c226cfa3d33f7d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/grafana-pro/SKILL.md",
+          "sha256": "e286845313b520181cc390ed0c42bd1f9a2d2e5a146888967e3ac6ae60a24146",
+          "size": 7448
+        }
+      ],
+      "name": "grafana-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f5a8a3810b7ecd21822a7261816c7e8004b639935f08ce3594debd683a492624",
+      "files": [
+        {
+          "git_oid": "9ef7be8b881da74728601beec5550843d6a03de3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/grammar-checker/SKILL.md",
+          "sha256": "f5a8a3810b7ecd21822a7261816c7e8004b639935f08ce3594debd683a492624",
+          "size": 4425
+        }
+      ],
+      "name": "grammar-checker",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "bcde0716c3899713d1b059d6b7b31dcfd177252b5bd24d7ba48b03bc469674b9",
+      "files": [
+        {
+          "git_oid": "1cf3e546707409cf2cac508be34a773a5cae319f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/granite-guide/SKILL.md",
+          "sha256": "bcde0716c3899713d1b059d6b7b31dcfd177252b5bd24d7ba48b03bc469674b9",
+          "size": 4680
+        }
+      ],
+      "name": "granite-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+      "files": [
+        {
+          "git_oid": "28c9a4848be8f69e4b2402d81f3aec24eee32d21",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/grant-story-arc/SKILL.md",
+          "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+          "size": 6832
+        }
+      ],
+      "name": "grant-story-arc",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f914aea8b1a55ba668448164a471b89d8c618e97f05ef318af3afd84aa275b60",
+      "files": [
+        {
+          "git_oid": "eea5b0a13ede00e6f7a64a494101193fe7da5060",
+          "hits": {
