@@ -1,0 +1,2027 @@
+[
+  {
+    "name": "100x",
+    "path": "skills-imported/100x",
+    "source": "deadinternetstudios/100x-engineer-skill",
+    "source_url": "https://github.com/deadinternetstudios/100x-engineer-skill",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "21st-dev",
+    "path": "skills-imported/21st-dev",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "3d-logo",
+    "path": "skills-imported/3d-logo",
+    "source": "hasuwini77/3d-logo-skill",
+    "source_url": "https://github.com/hasuwini77/3d-logo-skill",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "3d-web-experience",
+    "path": "skills-imported/3d-web-experience",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "a-b-test-design",
+    "path": "skills-imported/a-b-test-design",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "a-philosophy-of-software-design",
+    "path": "skills-imported/a-philosophy-of-software-design",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "a11y-audit",
+    "path": "skills-imported/a11y-audit",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "a11y-audit-uxui",
+    "path": "skills-imported/a11y-audit-uxui",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "aae",
+    "path": "skills-imported/aae",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ab-test-analysis",
+    "path": "skills-imported/ab-test-analysis",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ab-test-setup",
+    "path": "skills-imported/ab-test-setup",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ab-testing",
+    "path": "skills-imported/ab-testing",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "abc-xyz-segmentation",
+    "path": "skills-imported/abc-xyz-segmentation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "academic-cv-builder",
+    "path": "skills-imported/academic-cv-builder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "academy-guide",
+    "path": "skills-imported/academy-guide",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/academy-guide/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      }
+    ]
+  },
+  {
+    "name": "accessibility",
+    "path": "skills-imported/accessibility",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "accessibility-audit",
+    "path": "skills-imported/accessibility-audit",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "accessibility-auditor",
+    "path": "skills-imported/accessibility-auditor",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "accessibility-review",
+    "path": "skills-imported/accessibility-review",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "accessibility-test-plan",
+    "path": "skills-imported/accessibility-test-plan",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "account-context",
+    "path": "skills-imported/account-context",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "account-plan",
+    "path": "skills-imported/account-plan",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "account-tiering",
+    "path": "skills-imported/account-tiering",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "acquisition-channel-advisor",
+    "path": "skills-imported/acquisition-channel-advisor",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ad-angle-multiplier",
+    "path": "skills-imported/ad-angle-multiplier",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "ad-creative",
+    "path": "skills-imported/ad-creative",
+    "source": "coreyhaines31/marketingskills",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ad-manager",
+    "path": "skills-imported/ad-manager",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "adaptyv",
+    "path": "skills-imported/adaptyv",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "add-mouse-driven-orbit",
+    "path": "skills-imported/add-mouse-driven-orbit",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "add-shader-cursor-trail",
+    "path": "skills-imported/add-shader-cursor-trail",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "address-github-comments",
+    "path": "skills-imported/address-github-comments",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "adkit",
+    "path": "skills-imported/adkit",
+    "source": "adkit-so/skills",
+    "source_url": "https://github.com/adkit-so/skills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ads",
+    "path": "skills-imported/ads",
+    "source": "coreyhaines31/marketingskills",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "adversarial-reviewer",
+    "path": "skills-imported/adversarial-reviewer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "aeo",
+    "path": "skills-imported/aeo",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "aeo-magicstone",
+    "path": "skills-imported/aeo-magicstone",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "aeon",
+    "path": "skills-imported/aeon",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "aesthetic-usability",
+    "path": "skills-imported/aesthetic-usability",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "affinity-diagram",
+    "path": "skills-imported/affinity-diagram",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agency-grid-layout-minimal",
+    "path": "skills-imported/agency-grid-layout-minimal",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-capability-extension",
+    "path": "skills-imported/agent-capability-extension",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "See LICENSE file",
+    "legal_files": [
+      {
+        "path": "skills-imported/agent-capability-extension/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e"
+      }
+    ]
+  },
+  {
+    "name": "agent-decision-receipts",
+    "path": "skills-imported/agent-decision-receipts",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-development",
+    "path": "skills-imported/agent-development",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-evaluation",
+    "path": "skills-imported/agent-evaluation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-framework-azure-ai-py",
+    "path": "skills-imported/agent-framework-azure-ai-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agent-management",
+    "path": "skills-imported/agent-management",
+    "source": "23blocks-os/ai-maestro",
+    "source_url": "https://github.com/23blocks-os/ai-maestro",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-manager-skill",
+    "path": "skills-imported/agent-manager-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-md-refactor",
+    "path": "skills-imported/agent-md-refactor",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agent-memory-systems",
+    "path": "skills-imported/agent-memory-systems",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-messaging",
+    "path": "skills-imported/agent-messaging",
+    "source": "23blocks-os/ai-maestro",
+    "source_url": "https://github.com/23blocks-os/ai-maestro",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-notifications",
+    "path": "skills-imported/agent-notifications",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-platform-skill-registry",
+    "path": "skills-imported/agent-platform-skill-registry",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-reach",
+    "path": "skills-imported/agent-reach",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "vercel-composition-patterns",
+    "path": "skills-imported/agent-skills-vercel-composition-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "vercel-optimize",
+    "path": "skills-imported/agent-skills-vercel-optimize",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "vercel-react-best-practices",
+    "path": "skills-imported/agent-skills-vercel-react-best-practices",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "vercel-react-native-skills",
+    "path": "skills-imported/agent-skills-vercel-react-native-skills",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "vercel-react-view-transitions",
+    "path": "skills-imported/agent-skills-vercel-react-view-transitions",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "web-design-guidelines",
+    "path": "skills-imported/agent-skills-web-design-guidelines",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "writing-guidelines",
+    "path": "skills-imported/agent-skills-writing-guidelines",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-tool-builder",
+    "path": "skills-imported/agent-tool-builder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agent-usability-test",
+    "path": "skills-imported/agent-usability-test",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agentic-design-systems",
+    "path": "skills-imported/agentic-design-systems",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agentic-readiness-assessment",
+    "path": "skills-imported/agentic-readiness-assessment",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "agentic-wallet",
+    "path": "skills-imported/agentic-wallet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agentic-wallet",
+    "path": "skills-imported/agentic-wallet-skills-agentic-wallet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agents-autogpt",
+    "path": "skills-imported/agents-autogpt",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agents-crewai",
+    "path": "skills-imported/agents-crewai",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agents-langchain",
+    "path": "skills-imported/agents-langchain",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agents-llamaindex",
+    "path": "skills-imported/agents-llamaindex",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agents-sdk",
+    "path": "skills-imported/agents-sdk",
+    "source": "cloudflare/agents",
+    "source_url": "https://github.com/cloudflare/agents",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agile-product-owner",
+    "path": "skills-imported/agile-product-owner",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "agirails-agent-payments",
+    "path": "skills-imported/agirails-agent-payments",
+    "source": "agirails/sdk-js",
+    "source_url": "https://github.com/agirails/sdk-js",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "agy-ppt",
+    "path": "skills-imported/agy-ppt",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-agents-architect",
+    "path": "skills-imported/ai-agents-architect",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-product",
+    "path": "skills-imported/ai-product",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-release-hunter",
+    "path": "skills-imported/ai-release-hunter",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "ai-search-optimization",
+    "path": "skills-imported/ai-search-optimization",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "ai-security",
+    "path": "skills-imported/ai-security",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-seo",
+    "path": "skills-imported/ai-seo",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-shaped-readiness-advisor",
+    "path": "skills-imported/ai-shaped-readiness-advisor",
+    "source": "deanpeters/product-manager-skills",
+    "source_url": "https://github.com/deanpeters/product-manager-skills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ai-wrapper-product",
+    "path": "skills-imported/ai-wrapper-product",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "schema-markup",
+    "path": "skills-imported/akii-seo-ai-search-optimizer-schema-markup",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "algolia-search",
+    "path": "skills-imported/algolia-search",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "algorithmic-art",
+    "path": "skills-imported/algorithmic-art",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/algorithmic-art/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      }
+    ]
+  },
+  {
+    "name": "alipay-upload",
+    "path": "skills-imported/alipay-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "alloydb-basics",
+    "path": "skills-imported/alloydb-basics",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "alpha-insights",
+    "path": "skills-imported/alpha-insights",
+    "source": "ericyoung-183/alpha-insights",
+    "source_url": "https://github.com/ericyoung-183/alpha-insights",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "alphafold-database",
+    "path": "skills-imported/alphafold-database",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "altitude-horizon-framework",
+    "path": "skills-imported/altitude-horizon-framework",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ambient-section-particles",
+    "path": "skills-imported/ambient-section-particles",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "analytics",
+    "path": "skills-imported/analytics",
+    "source": "coreyhaines31/marketingskills",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "analytics-tracking",
+    "path": "skills-imported/analytics-tracking",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "analyze",
+    "path": "skills-imported/analyze",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "analyze-feature-requests",
+    "path": "skills-imported/analyze-feature-requests",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "andreessen",
+    "path": "skills-imported/andreessen",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "android-cicd",
+    "path": "skills-imported/android-cicd",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "android-native-dev",
+    "path": "skills-imported/android-native-dev",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "angular",
+    "path": "skills-imported/angular",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "angular-developer",
+    "path": "skills-imported/angular-developer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "animate",
+    "path": "skills-imported/animate",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "animate-expo",
+    "path": "skills-imported/animate-expo",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "animation-on-scroll",
+    "path": "skills-imported/animation-on-scroll",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "animation-principles",
+    "path": "skills-imported/animation-principles",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "animation-systems",
+    "path": "skills-imported/animation-systems",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "animation-vocabulary",
+    "path": "skills-imported/animation-vocabulary",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "anndata",
+    "path": "skills-imported/anndata",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ansoff-matrix",
+    "path": "skills-imported/ansoff-matrix",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "answer-me-with-html",
+    "path": "skills-imported/answer-me-with-html",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "answers",
+    "path": "skills-imported/answers",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "antislop",
+    "path": "skills-imported/antislop",
+    "source": "miqdadbadjuber/anti-slop",
+    "source_url": "https://github.com/miqdadbadjuber/anti-slop",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "antislop-code",
+    "path": "skills-imported/antislop-code",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "antislop-layoutmobile",
+    "path": "skills-imported/antislop-layoutmobile",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "antislop-ui",
+    "path": "skills-imported/antislop-ui",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ap-processor",
+    "path": "skills-imported/ap-processor",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "api-and-interface-design",
+    "path": "skills-imported/api-and-interface-design",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-design",
+    "path": "skills-imported/api-design",
+    "source": "affaan-m/ECC",
+    "source_url": "https://github.com/affaan-m/ECC",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "api-design-principles",
+    "path": "skills-imported/api-design-principles",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-design-reviewer",
+    "path": "skills-imported/api-design-reviewer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-documentation-generator",
+    "path": "skills-imported/api-documentation-generator",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-integration-specialist",
+    "path": "skills-imported/api-integration-specialist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-patterns",
+    "path": "skills-imported/api-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-security-best-practices",
+    "path": "skills-imported/api-security-best-practices",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "api-security-testing",
+    "path": "skills-imported/api-security-testing",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "apitube-news-api",
+    "path": "skills-imported/apitube-news-api",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-client",
+    "path": "skills-imported/apollo-client",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-connectors",
+    "path": "skills-imported/apollo-connectors",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-federation",
+    "path": "skills-imported/apollo-federation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-kotlin",
+    "path": "skills-imported/apollo-kotlin",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-prospect",
+    "path": "skills-imported/apollo-prospect",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-router",
+    "path": "skills-imported/apollo-router",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-router-plugin-creator",
+    "path": "skills-imported/apollo-router-plugin-creator",
+    "source": "apollographql/router",
+    "source_url": "https://github.com/apollographql/router",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apollo-server",
+    "path": "skills-imported/apollo-server",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "app-builder",
+    "path": "skills-imported/app-builder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "app-store-optimization",
+    "path": "skills-imported/app-store-optimization",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "app-store-preflight-skills",
+    "path": "skills-imported/app-store-preflight-skills",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "appium-skill",
+    "path": "skills-imported/appium-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apple-bridges",
+    "path": "skills-imported/apple-bridges",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "apple-design",
+    "path": "skills-imported/apple-design",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "apply-aesthetic",
+    "path": "skills-imported/apply-aesthetic",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "arboreto",
+    "path": "skills-imported/arboreto",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "archify",
+    "path": "skills-imported/archify",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "archify",
+    "path": "skills-imported/archify-archify",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "archify-review",
+    "path": "skills-imported/archify-review",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "architecture",
+    "path": "skills-imported/architecture",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "architecture-decision-records",
+    "path": "skills-imported/architecture-decision-records",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "architecture-patterns",
+    "path": "skills-imported/architecture-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "article-writing",
+    "path": "skills-imported/article-writing",
+    "source": "affaan-m/ECC",
+    "source_url": "https://github.com/affaan-m/ECC",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "artifacts-builder",
+    "path": "skills-imported/artifacts-builder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/artifacts-builder/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      }
+    ]
+  },
+  {
+    "name": "ask-matt",
+    "path": "skills-imported/ask-matt",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ask-sonner",
+    "path": "skills-imported/ask-sonner",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "aspnet-core",
+    "path": "skills-imported/aspnet-core",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "assessment-validity-checker",
+    "path": "skills-imported/assessment-validity-checker",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "astro",
+    "path": "skills-imported/astro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "astropy",
+    "path": "skills-imported/astropy",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "async-python-patterns",
+    "path": "skills-imported/async-python-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "atmosphere-background",
+    "path": "skills-imported/atmosphere-background",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "atomicmail",
+    "path": "skills-imported/atomicmail",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "attach-db",
+    "path": "skills-imported/attach-db",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "audio-tldr",
+    "path": "skills-imported/audio-tldr",
+    "source": "augustusw/audio-tldr-skill",
+    "source_url": "https://github.com/augustusw/audio-tldr-skill",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "audit-ai-design-slop",
+    "path": "skills-imported/audit-ai-design-slop",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "audit-context-building",
+    "path": "skills-imported/audit-context-building",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "audit-design-system",
+    "path": "skills-imported/audit-design-system",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "audit-support",
+    "path": "skills-imported/audit-support",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "auteur",
+    "path": "skills-imported/auteur",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "autonomous-agent-patterns",
+    "path": "skills-imported/autonomous-agent-patterns",
+    "source": "cline/cline",
+    "source_url": "https://github.com/cline/cline",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "autonomous-agents",
+    "path": "skills-imported/autonomous-agents",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "autonomous-research",
+    "path": "skills-imported/autonomous-research",
+    "source": "federicodeponte/opendraft",
+    "source_url": "https://github.com/federicodeponte/opendraft",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "avalonia-layout-zafiro",
+    "path": "skills-imported/avalonia-layout-zafiro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "avalonia-viewmodels-zafiro",
+    "path": "skills-imported/avalonia-viewmodels-zafiro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "avalonia-zafiro-development",
+    "path": "skills-imported/avalonia-zafiro-development",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "avatar-extraction",
+    "path": "skills-imported/avatar-extraction",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "avoid-ai-writing",
+    "path": "skills-imported/avoid-ai-writing",
+    "source": "brandonwise/humanizer",
+    "source_url": "https://github.com/brandonwise/humanizer",
+    "license_metadata": "MIT",
+    "legal_files": [
+      {
+        "path": "skills-imported/avoid-ai-writing/LICENSE.txt",
+        "sha256": "4da9b9f0bb899269b6e79fb383b4c3f24ebcadf7352f970871bae3e215401589"
+      }
+    ]
+  },
+  {
+    "name": "aws-serverless",
+    "path": "skills-imported/aws-serverless",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-anomalydetector-java",
+    "path": "skills-imported/azure-ai-anomalydetector-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-contentsafety-java",
+    "path": "skills-imported/azure-ai-contentsafety-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-contentsafety-py",
+    "path": "skills-imported/azure-ai-contentsafety-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-contentunderstanding-py",
+    "path": "skills-imported/azure-ai-contentunderstanding-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-document-intelligence-dotnet",
+    "path": "skills-imported/azure-ai-document-intelligence-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-formrecognizer-java",
+    "path": "skills-imported/azure-ai-formrecognizer-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-ml-py",
+    "path": "skills-imported/azure-ai-ml-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-openai-dotnet",
+    "path": "skills-imported/azure-ai-openai-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-projects-dotnet",
+    "path": "skills-imported/azure-ai-projects-dotnet",
+    "source": "azure/azure-sdk-for-net",
+    "source_url": "https://github.com/azure/azure-sdk-for-net",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-projects-java",
+    "path": "skills-imported/azure-ai-projects-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-projects-py",
+    "path": "skills-imported/azure-ai-projects-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-textanalytics-py",
+    "path": "skills-imported/azure-ai-textanalytics-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-transcription-py",
+    "path": "skills-imported/azure-ai-transcription-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-translation-document-py",
+    "path": "skills-imported/azure-ai-translation-document-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-translation-text-py",
+    "path": "skills-imported/azure-ai-translation-text-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-vision-imageanalysis-java",
+    "path": "skills-imported/azure-ai-vision-imageanalysis-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-vision-imageanalysis-py",
+    "path": "skills-imported/azure-ai-vision-imageanalysis-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-voicelive-dotnet",
+    "path": "skills-imported/azure-ai-voicelive-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-voicelive-java",
+    "path": "skills-imported/azure-ai-voicelive-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-ai-voicelive-py",
+    "path": "skills-imported/azure-ai-voicelive-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-appconfiguration-java",
+    "path": "skills-imported/azure-appconfiguration-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-appconfiguration-py",
+    "path": "skills-imported/azure-appconfiguration-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-communication-callautomation-java",
+    "path": "skills-imported/azure-communication-callautomation-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-communication-callingserver-java",
+    "path": "skills-imported/azure-communication-callingserver-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-communication-chat-java",
+    "path": "skills-imported/azure-communication-chat-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-communication-common-java",
+    "path": "skills-imported/azure-communication-common-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-communication-sms-java",
+    "path": "skills-imported/azure-communication-sms-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-compute-batch-java",
+    "path": "skills-imported/azure-compute-batch-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-containerregistry-py",
+    "path": "skills-imported/azure-containerregistry-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-cosmos-db-py",
+    "path": "skills-imported/azure-cosmos-db-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-cosmos-java",
+    "path": "skills-imported/azure-cosmos-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-cosmos-py",
+    "path": "skills-imported/azure-cosmos-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-cosmos-rust",
+    "path": "skills-imported/azure-cosmos-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-data-tables-java",
+    "path": "skills-imported/azure-data-tables-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-data-tables-py",
+    "path": "skills-imported/azure-data-tables-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventgrid-dotnet",
+    "path": "skills-imported/azure-eventgrid-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventgrid-java",
+    "path": "skills-imported/azure-eventgrid-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventgrid-py",
+    "path": "skills-imported/azure-eventgrid-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventhub-dotnet",
+    "path": "skills-imported/azure-eventhub-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventhub-java",
+    "path": "skills-imported/azure-eventhub-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventhub-py",
+    "path": "skills-imported/azure-eventhub-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-eventhub-rust",
+    "path": "skills-imported/azure-eventhub-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-functions",
+    "path": "skills-imported/azure-functions",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "azure-identity-dotnet",
+    "path": "skills-imported/azure-identity-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-identity-java",
+    "path": "skills-imported/azure-identity-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-identity-py",
+    "path": "skills-imported/azure-identity-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-identity-rust",
+    "path": "skills-imported/azure-identity-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-identity-ts",
+    "path": "skills-imported/azure-identity-ts",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-keyvault-certificates-rust",
+    "path": "skills-imported/azure-keyvault-certificates-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-keyvault-keys-rust",
+    "path": "skills-imported/azure-keyvault-keys-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-keyvault-py",
+    "path": "skills-imported/azure-keyvault-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-keyvault-secrets-rust",
+    "path": "skills-imported/azure-keyvault-secrets-rust",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-maps-search-dotnet",
+    "path": "skills-imported/azure-maps-search-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-messaging-webpubsub-java",
+    "path": "skills-imported/azure-messaging-webpubsub-java",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-messaging-webpubsubservice-py",
+    "path": "skills-imported/azure-messaging-webpubsubservice-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-apicenter-dotnet",
+    "path": "skills-imported/azure-mgmt-apicenter-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-apicenter-py",
+    "path": "skills-imported/azure-mgmt-apicenter-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-apimanagement-dotnet",
+    "path": "skills-imported/azure-mgmt-apimanagement-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-apimanagement-py",
+    "path": "skills-imported/azure-mgmt-apimanagement-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-applicationinsights-dotnet",
+    "path": "skills-imported/azure-mgmt-applicationinsights-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-arizeaiobservabilityeval-dotnet",
+    "path": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-botservice-dotnet",
+    "path": "skills-imported/azure-mgmt-botservice-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-botservice-py",
+    "path": "skills-imported/azure-mgmt-botservice-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-fabric-dotnet",
+    "path": "skills-imported/azure-mgmt-fabric-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-fabric-py",
+    "path": "skills-imported/azure-mgmt-fabric-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-mongodbatlas-dotnet",
+    "path": "skills-imported/azure-mgmt-mongodbatlas-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-mgmt-weightsandbiases-dotnet",
+    "path": "skills-imported/azure-mgmt-weightsandbiases-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-microsoft-playwright-testing-ts",
+    "path": "skills-imported/azure-microsoft-playwright-testing-ts",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-ingestion-java",
+    "path": "skills-imported/azure-monitor-ingestion-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-ingestion-py",
+    "path": "skills-imported/azure-monitor-ingestion-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-opentelemetry-exporter-java",
+    "path": "skills-imported/azure-monitor-opentelemetry-exporter-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-opentelemetry-exporter-py",
+    "path": "skills-imported/azure-monitor-opentelemetry-exporter-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-opentelemetry-py",
+    "path": "skills-imported/azure-monitor-opentelemetry-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-query-java",
+    "path": "skills-imported/azure-monitor-query-java",
+    "source": "azure/azure-sdk-for-java",
+    "source_url": "https://github.com/azure/azure-sdk-for-java",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-monitor-query-py",
+    "path": "skills-imported/azure-monitor-query-py",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "azure-resource-manager-cosmosdb-dotnet",
+    "path": "skills-imported/azure-resource-manager-cosmosdb-dotnet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  }
+]

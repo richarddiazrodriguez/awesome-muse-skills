@@ -1,0 +1,297 @@
+[
+  {
+    "name": "writing-rules",
+    "path": "skills-imported/writing-rules",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "writing-shape",
+    "path": "skills-imported/writing-shape",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "writing-skills",
+    "path": "skills-imported/writing-skills",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "writing-texts",
+    "path": "skills-imported/writing-texts",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "wwas",
+    "path": "skills-imported/wwas",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "x-twitter-scraper",
+    "path": "skills-imported/x-twitter-scraper",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "xberg",
+    "path": "skills-imported/xberg",
+    "source": "xberg-io/xberg",
+    "source_url": "https://github.com/xberg-io/xberg",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "xcuitest-skill",
+    "path": "skills-imported/xcuitest-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "xiaohongshu-upload",
+    "path": "skills-imported/xiaohongshu-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "xlsx",
+    "path": "skills-imported/xlsx",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Proprietary. LICENSE.txt has complete terms",
+    "legal_files": [
+      {
+        "path": "skills-imported/xlsx/LICENSE.txt",
+        "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
+      }
+    ]
+  },
+  {
+    "name": "xlsx-official",
+    "path": "skills-imported/xlsx-official",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Proprietary. LICENSE.txt has complete terms",
+    "legal_files": [
+      {
+        "path": "skills-imported/xlsx-official/LICENSE.txt",
+        "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
+      }
+    ]
+  },
+  {
+    "name": "xr-cockpit-interaction-specialist",
+    "path": "skills-imported/xr-cockpit-interaction-specialist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "xr-immersive-developer",
+    "path": "skills-imported/xr-immersive-developer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "xr-interface-architect",
+    "path": "skills-imported/xr-interface-architect",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "xueqiu-upload",
+    "path": "skills-imported/xueqiu-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "xunit-skill",
+    "path": "skills-imported/xunit-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "yeet",
+    "path": "skills-imported/yeet",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": [
+      {
+        "path": "skills-imported/yeet/LICENSE.txt",
+        "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+      }
+    ]
+  },
+  {
+    "name": "youtube-clipper",
+    "path": "skills-imported/youtube-clipper",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "youtube-fetcher",
+    "path": "skills-imported/youtube-fetcher",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "youtube-upload",
+    "path": "skills-imported/youtube-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "yuwen-publish-precheck",
+    "path": "skills-imported/yuwen-publish-precheck",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zapier-make-patterns",
+    "path": "skills-imported/zapier-make-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zarr-python",
+    "path": "skills-imported/zarr-python",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zeigarnik-effect",
+    "path": "skills-imported/zeigarnik-effect",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zero-hallucination-coder",
+    "path": "skills-imported/zero-hallucination-coder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zero-slop",
+    "path": "skills-imported/zero-slop",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "zh-code-reviewer",
+    "path": "skills-imported/zh-code-reviewer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zhihu-upload",
+    "path": "skills-imported/zhihu-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "zinc-database",
+    "path": "skills-imported/zinc-database",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zod-validation-expert",
+    "path": "skills-imported/zod-validation-expert",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "zoom-apps-sdk",
+    "path": "skills-imported/zoom-apps-sdk",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "zoom-mcp",
+    "path": "skills-imported/zoom-mcp",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "zoom-mcp-whiteboard",
+    "path": "skills-imported/zoom-mcp-whiteboard",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "zoom-plugin-start",
+    "path": "skills-imported/zoom-plugin-start",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "zustand-store-ts",
+    "path": "skills-imported/zustand-store-ts",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  }
+]

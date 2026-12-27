@@ -1,0 +1,255 @@
+{
+  "reviewer": "B",
+  "reviews": [
+    {
+      "name": "muse-memory",
+      "path": "skills/muse-memory/SKILL.md",
+      "sha256": "073bf04572b39e381caf24bed2b575f01f009102755c82eb5b5ea00b496dcc58",
+      "status": "HOLD",
+      "review_note": "Calls external mboost binary and MCP over sensitive memory data; installs from unpinned repository, supports writes to .mboost and optional raw secret disclosure. Local/read-only claims depend on unverified tool.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "yaml-pro",
+      "path": "skills/yaml-pro/SKILL.md",
+      "sha256": "dcac74ebac3687a1a4c8ae60811b779151a409418735ba133705418879a66837",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General YAML authoring, safe-load and schema validation instructions; specifically warns against secrets in config and deserialization, recommends dry-run, no executable code or external service endpoints. Keep any CI/tool use user-authorized and isolated.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "study-planner",
+      "path": "skills/study-planner/SKILL.md",
+      "sha256": "1e12bb25aab9159c8a6a6168323953911099b2006bf4b9bfce7a6c74e090e138",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Only study planning and recall workflow; explicitly requires agreement before adding to calendar/task list. No shell, network or credential access instructions.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "csv-pro",
+      "path": "skills/csv-pro/SKILL.md",
+      "sha256": "ec4c532c1583e44edcecf0330e145361397e99b53d26610cf8c6b554282d35d8",
+      "status": "HOLD",
+      "review_note": "Excel export tip to prefix with equals sign can cause formula interpretation and spreadsheet formula injection if applied to untrusted input. Full skill otherwise generic CSV guidance; not evidence of malware.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "xml-pro",
+      "path": "skills/xml-pro/SKILL.md",
+      "sha256": "f9d30cf842083cfe73755c8a7f70e630941b1d789a27af47e1ed1523681f50be",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General XML guidance explicitly disables external entities/DTDs and limits expansion; no executable commands or service endpoints. Real XSLT/XSD processing should separately sandbox external fetches and file access; candidate not a runtime safety proof.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "markdown-pro",
+      "path": "skills/markdown-pro/SKILL.md",
+      "sha256": "a8cf0f812d06e97f3d32fa355fbad2f8584644015d4041e0f721163fb2df421f",
+      "status": "HOLD",
+      "review_note": "Recommends MDX/JS toolchains and checking external links in docs plus conversion tooling without link destination restrictions; not a malicious instruction but runtime URL and untrusted build content need safeguards.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "ocr-pro",
+      "path": "skills/ocr-pro/SKILL.md",
+      "sha256": "d5f687437c4796b19e662e8b35c9f78ca7382d1df66ee819c2c5b3908f1970d6",
+      "status": "HOLD",
+      "review_note": "Explicitly discusses cloud OCR off-site transfer and privacy consideration, but no explicit user authorization or data-destination guard before cloud inference; source photos may contain IDs/PII. No malware demonstrated.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "latex-pro",
+      "path": "skills/latex-pro/SKILL.md",
+      "sha256": "6421c292fa10a7dfefd084930af70237f2f049a5ffd33b6aaef8eda176ad9ded",
+      "status": "HOLD",
+      "review_note": "Recommends latexmk -pdf and generated source compilation. Escaping special characters alone is insufficient for untrusted TeX; sandbox/no-shell-escape/file access controls not explicit.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "excel-pro",
+      "path": "skills/excel-pro/SKILL.md",
+      "sha256": "c9f67132c2a5971de4158abd81a99ea24f2b1707fb953626c83ceb2515671e5b",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Generic spreadsheet parsing and reporting guidance; no command, credential access, named external service, or actual dangerous formula. Formula injection, external links and parser sandbox still need runtime controls for user-supplied data.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "epub-pro",
+      "path": "skills/epub-pro/SKILL.md",
+      "sha256": "44cde6d4116e1b7b2b4c3b6d7a5fbc0ad08596f4bd3d07f19b980877aed3a858",
+      "status": "HOLD",
+      "review_note": "Suggests unzip and process OPF/XHTML, plus toolchain; no archive path traversal, decompression limits, or active-content protections specified. No confirmed malicious content.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "food-logging-verification",
+      "path": "skills/food-logging-verification/SKILL.md",
+      "sha256": "6c1ff0b134a0d7814dc580cc4e3bc41d0e3a0ef28380cdc06004d46b1274a04e",
+      "status": "HOLD",
+      "review_note": "Automatic logging on any meal/photo, EXIF GPS and venue lookup, mirror entries to other trackers. Persistent sensitive health/location writes without explicit consent gate; not proof of exfil.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "rss-reader-pro",
+      "path": "skills/rss-reader-pro/SKILL.md",
+      "sha256": "f3fcc56dc325219719a503dacebc61f8e81a1e23bdd16c5c72f245691468879b",
+      "status": "HOLD",
+      "review_note": "Highly useful user guidance, but suggests feed subscriptions, read-later connection, external feed extraction and sharing OPML; not agent-ready without authorization and hostile-feed content boundaries.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "bookmark-manager",
+      "path": "skills/bookmark-manager/SKILL.md",
+      "sha256": "b9ac9cc6ecf41cbac1db18efe8132f6d1b47654df4dc34539bd9a7ba52f8d9e4",
+      "status": "HOLD",
+      "review_note": "Recommends browser extension install, sync across devices, shared collections, web-page archival and deletion; no authorization or secret URL handling specified, third-party tools not reviewed.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "json-pro",
+      "path": "skills/json-pro/SKILL.md",
+      "sha256": "10e214a11bb39facb79bb2cb75a4ea29f9c7d899174a982286e4a2cf971f8e96",
+      "status": "HOLD",
+      "review_note": "Validation failure logging of snippets of offending document can expose private data; recommends command-line jq but no command injection payload. Needs explicit sensitive-data redaction.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "window-manager",
+      "path": "skills/window-manager/SKILL.md",
+      "sha256": "468793efa67d07936de87f9ee89928800697d02245e449cdc31bfe1bd8a4ab3e",
+      "status": "HOLD",
+      "review_note": "Recommends configuring application automation rules and scripting startup arrangements; no malware found, but direct host settings changes must be gated.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "clipboard-manager",
+      "path": "skills/clipboard-manager/SKILL.md",
+      "sha256": "2f6f8a0f0e7b36d00abd29c027e18a15a19a1aacbea5e6de94312c7af79e565f",
+      "status": "HOLD",
+      "review_note": "Recommends always-running clipboard capture, 100+ entries, testing exclusions by copying from a password manager (potential secret capture). Requires explicit consent, dummy test values, approved tooling.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "pdf-to-markdown",
+      "path": "skills/pdf-to-markdown/SKILL.md",
+      "sha256": "f1ceab336849ea6e73750f28133711df467b021cbf60799ae3012475a9b578e1",
+      "status": "HOLD",
+      "review_note": "Compares local and cloud-based converters and recommends selecting appropriate path; no explicit consent/data classification rule for cloud conversion of confidential PDFs, nor untrusted PDF sandbox.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "mind-mapper",
+      "path": "skills/mind-mapper/SKILL.md",
+      "sha256": "4e67f01abd155f30e71c9fd83f9561e6e0f4a510a9959b9ea19795837e444e1e",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Generic brainstorming and map structuring; no executable instructions, named endpoints or credential requests. Collaboration sharing is human-facing advice only, not autonomous action.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "slack-productivity",
+      "path": "skills/slack-productivity/SKILL.md",
+      "sha256": "4d8fffe6976d5aa98614f20faee554dc6f3ad8688c7cad8c655f8eaa2feaeb8e",
+      "status": "HOLD",
+      "review_note": "Recommends archiving channels immediately and connecting GitHub/Jira/Drive/calendar to Slack; integrations and irreversible/shared-team side effects require explicit authorization.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "document-translator",
+      "path": "skills/document-translator/SKILL.md",
+      "sha256": "1bede77a606a33be8d9bcd078f2be32c0d09f20f436009d99fe7cf4b1ba4908d",
+      "status": "HOLD",
+      "review_note": "Calls for human or machine translation with context/screenshots and translation memory, but no privacy/consent boundary for sending sensitive documents to third parties.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "bitwarden-pro",
+      "path": "skills/bitwarden-pro/SKILL.md",
+      "sha256": "f67cbac70088cdc87a4e296eb681ef2e6e0b7822950461fe682128e0d4787732",
+      "status": "HOLD",
+      "review_note": "Password vault CLI, serve mode, import existing passwords, emergency takeover grants and secrets in environment variables; no specific malicious payload, but highly sensitive authorization and external tool controls not established.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "keyboard-shortcuts-pro",
+      "path": "skills/keyboard-shortcuts-pro/SKILL.md",
+      "sha256": "04c9252b0a9bb7e86fa97f7ca75efa59ba269f26080dccea7fccf746dd697062",
+      "status": "HOLD",
+      "review_note": "Recommends global launcher (arbitrary command execution), macros, custom bindings and config sync; no explicit approval gates for host changes.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "writing-assistant",
+      "path": "skills/writing-assistant/SKILL.md",
+      "sha256": "fa79ab050647ad531104a8b738e9b3beb6830614f3e2857649d6f40540f5b3ba",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Human-led drafting and editing guidance, independent fact verification and human review, no shell code or named external destination. Voice samples only provided by user; keep private unless authorized.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "windows-pro",
+      "path": "skills/windows-pro/SKILL.md",
+      "sha256": "a6f2f4146a472815a915e8fe0a33aa455cae66f0684086634bcc97a72155a290",
+      "status": "HOLD",
+      "review_note": "System debloat/removal, tool install, startup changes and scripted setup are host-altering operations; no exact malicious commands, but unpinned installs and authorization safeguards missing.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    },
+    {
+      "name": "calendar-pro",
+      "path": "skills/calendar-pro/SKILL.md",
+      "sha256": "87ba583ea352628f990635f9baf375dbd768d8e8b3908fe9ab29a875969aae3b",
+      "status": "HOLD",
+      "review_note": "Suggests calendar sharing and decline invites, changing settings and scheduled blocks; user-facing productivity advice not a safe grant of autonomous external writes.",
+      "review_scope": "Complete single SKILL.md static semantic read; no commands executed",
+      "license": "MIT",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    }
+  ]
+}

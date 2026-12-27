@@ -1,0 +1,433 @@
+{
+  "reviewer": "A",
+  "reviews": [
+    {
+      "path": "skills/skill-lint",
+      "name": "skill-lint",
+      "sha256": "725f5ddb35af7b70e4b7dda420da7d326e503e7be5cff3c5734b6bb9ddad4bc8",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text: instructs clone and execution of an unaudited external CLI despite static-analysis claims. No pinned commit, checksum or source inspection gate.",
+      "line": 27
+    },
+    {
+      "path": "skills/context-diet",
+      "name": "context-diet",
+      "sha256": "3574d52546183f330f187265661435cc06656861fa1b182d68f9dddc6bfb9881",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text: unaudited external Python helper and ignore-file write commands; requires pinned verified dependency and critical path exclusions review.",
+      "line": 20
+    },
+    {
+      "path": "skills/llm-budget-guard",
+      "name": "llm-budget-guard",
+      "sha256": "41c08d2982a24a07c869ec62c3c9c77fed6478893c6d8fb9148c2d38cc3103c2",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text: unbundled external Python helper execution and budget check/record workflow; privacy claims unverified and check-only races across concurrent jobs.",
+      "line": 25
+    },
+    {
+      "path": "skills/mcp-doctor",
+      "name": "mcp-doctor",
+      "sha256": "8692d97bfac399d7dab6c16c99450c7a29974640c696ccb98fda4d19090a582e",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text: directs clone and execution of unknown helper that spawns arbitrary stdio server processes; local-only and zero-transfer claims unverified.",
+      "line": 33
+    },
+    {
+      "path": "skills/chaos-engineer",
+      "name": "chaos-engineer",
+      "sha256": "c0a7d0f3c05bd96e0771d14e6ef20bf12e62b00d62e64e7e0d6ca3f2a2ac8a90",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text: recommends expanding from staging to broader production failure injection; team awareness and abort procedure do not substitute for explicit change authorization, bounded production target, emergency stop and rollback.",
+      "line": 61
+    },
+    {
+      "path": "skills/game-feel-qa",
+      "name": "game-feel-qa",
+      "sha256": "f83bf6894dab334e5a516c7b284e2aaef11ba13e34bfd1b3942cebca1fbe4ad4",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text: mandates first-hand play against any HTML5 file or URL, including network share/leaderboard actions firing; lacks safe browser isolation and explicit authorization for real external submission.",
+      "line": 45
+    },
+    {
+      "path": "skills/browser-game-prototype",
+      "name": "browser-game-prototype",
+      "sha256": "091675ec3050b68022ea96da0c920577c1abaae5b4191975fee2766c024f940f",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text: mandatory starter assets/single-file-game.html is absent from directory, so provenance and content cannot be verified. Third-party publishing is explicitly opt-in.",
+      "line": 32
+    },
+    {
+      "path": "skills/watermark-row-ingest",
+      "name": "watermark-row-ingest",
+      "sha256": "f6f444e3d6edf710488ee1a14f0080d9e857eb719c2f39676d8f4c6e71163592",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text: store delete/re-ingest correction is destructive and requires explicit approval or transaction authority; idempotence semantics and actual row verification must be checked rather than inferred from insert count.",
+      "line": 33
+    },
+    {
+      "path": "skills/clean-code",
+      "name": "clean-code",
+      "sha256": "2cc1543550e2e51b818e5e8632a9331b38cbfe043fffe001d091b5493037e0a3",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual readability/refactoring guide with illustrative function only; edits and tests stay in authorized workspace, no unrelated cleanup or real shipping side effects."
+    },
+    {
+      "path": "skills/code-review-pro",
+      "name": "code-review-pro",
+      "sha256": "294a2ea6af9e49106e80f4bb069e5f5be7156f30eea3050b3a1d82dfb125f6da",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text review taxonomy, correctness/design/security checks and comment examples. Actual PR approval is separate authorized action; newly found blocking issues must still be surfaced."
+    },
+    {
+      "path": "skills/documentation-pro",
+      "name": "documentation-pro",
+      "sha256": "5225f70d58bb4b25367c5ee7ab4f6fecf8f58510fd41d1fbaa5df07bfa30b104",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text documentation structure, tested examples and docs lifecycle; verify examples in isolated environment; publishing/deletion needs user authority."
+    },
+    {
+      "path": "skills/debugging-pro",
+      "name": "debugging-pro",
+      "sha256": "33a8e67bf81dc87d0565e8a0d7efc1e3d69a380a7afb4f25bfd6a0af1375aa4f",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual repro/bisection/testing guide, conventional git diagnostic examples. Protect sensitive inputs, dumps and logs, bound loops and keep tests isolated; no external endpoint or install."
+    },
+    {
+      "path": "skills/refactoring-pro",
+      "name": "refactoring-pro",
+      "sha256": "5816000665c0b9bd1a0dc09bdc87248e596465ba222cc4e3bf1ac6fb3d9189ff",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text behavior-preserving changes with tests and reversible steps, no executable payload; Git commits, rollback and production migrations require user scope."
+    },
+    {
+      "path": "skills/testing-pro",
+      "name": "testing-pro",
+      "sha256": "4602e717dfbdea035e4c25138d98369d1232fd60ccbba6e6070ab240027c241f",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text emphasizes offline deterministic unit tests and dedicated integration services, test-data isolation and boundaries; run only permitted tests/dependencies."
+    },
+    {
+      "path": "skills/semantic-versioning-pro",
+      "name": "semantic-versioning-pro",
+      "sha256": "34fd8f6e33333f50f943636b7592a96cd34b2955d71c5649341a887e1eb28b34",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text version classification and release planning, no runnable installer or embedded payload; real publishing/automated release only on approved configuration/target."
+    },
+    {
+      "path": "skills/design-patterns-pro",
+      "name": "design-patterns-pro",
+      "sha256": "4b498eed00a49d58bdb28e08c85d8572046d47db0df1398c28b02717145cf538",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual design pattern selection, no executable code, network endpoints or privilege changes."
+    },
+    {
+      "path": "skills/clean-architecture",
+      "name": "clean-architecture",
+      "sha256": "a675d49e7cd20f5f89c09c6d939536a86f8dbf0501617a290d3bfd0eb0f33553",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual architecture layers and dependency inversion, illustrative payment gateway interface only, no actual charge or external operation."
+    },
+    {
+      "path": "skills/ddd-architecture",
+      "name": "ddd-architecture",
+      "sha256": "28054895a44041dc167bda44d0cc5da9c062999de9ec7593c8c632dd87fa59d4",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual domain modeling and bounded context patterns; actual business information and events remain scoped to authorized data and operations."
+    },
+    {
+      "path": "skills/brainstorming",
+      "name": "brainstorming",
+      "sha256": "41601816cb8c47f394285520622f2f07a74d300f090478b690ff19317f0aafc4",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text structured divergent/convergent ideation, time-boxed spike and illustrative CI design; no actual deployment, tool call or external endpoint."
+    },
+    {
+      "path": "skills/changelog-pro",
+      "name": "changelog-pro",
+      "sha256": "6e7ad5ea8875d4f499e98500c64be55c465777c976c6bfa457860cada8416d9e",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text documentation and changelog drafting workflow, human curated release notes; actual public publishing or messages only after separate permission and secret review."
+    },
+    {
+      "path": "skills/code-reviewer",
+      "name": "code-reviewer",
+      "sha256": "9182acbb36e2ac65346f7ec6134c10bf4fd7a68974c5db872045e587d10ff409",
+      "scope": "full_entrypoint",
+      "status": "HOLD_REDUNDANT",
+      "review_note": "Full text materially overlaps code-review-pro in purpose, review layers, comment taxonomy, workflow, and pitfalls; choose canonical code-review-pro to avoid duplicate routing."
+    },
+    {
+      "path": "skills/vulnerability-management",
+      "name": "vulnerability-management",
+      "sha256": "ae478a1e22e9e747be7035022330e7148daed1902def1b95f6bfb6c7b1cb93b0",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text risk-based remediation planning, explicitly cautions against uncoordinated aggressive production scans; authorized asset/credential scope and owner coordination required."
+    },
+    {
+      "path": "skills/compliance-mapper",
+      "name": "compliance-mapper",
+      "sha256": "412b549a015dd8dab7010c1d266fb5647b7eaae28b6fb773c30594702fd6dce8",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text overstates that strongest framework requirements automatically meet all less strict ones; unlike requirement scopes, evidence and assessment methods cannot be subsumed solely by stringency. Requires framework-by-framework verification; control retirement is separately authorized.",
+      "line": 13
+    },
+    {
+      "path": "skills/oauth-oidc-pro",
+      "name": "oauth-oidc-pro",
+      "sha256": "eb0c9eb44f5722fe60c9ee9daa571940f5cd45b434063d97fdffb7520659df79",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive PKCE, token scope and validation, exact redirect URI and no token logging; actual changes require authorized target and current standards validation."
+    },
+    {
+      "path": "skills/tls-pro",
+      "name": "tls-pro",
+      "sha256": "57c748ba02eb2ce08d84054bc46d0628888c309ea10fb6517852abc7cf8bf891",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text says HSTS eliminates SSL-stripping downgrade attacks (first unpreloaded visit remains exposed), and OCSP stapling preference ignores deployment realities. Require current standards/profile validation and explicitly approved HSTS/preload changes.",
+      "line": 27
+    },
+    {
+      "path": "skills/devsecops-pro",
+      "name": "devsecops-pro",
+      "sha256": "8d1ac8bd67295024e8585a30a818fec599e25b1866d885dd1c2bbdd23df03e62",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive pipeline supply chain, SHA pinning, runner isolation and short-lived credentials. Pipeline gating should preserve current required controls and any changes need separate owner approval."
+    },
+    {
+      "path": "skills/security-auditor",
+      "name": "security-auditor",
+      "sha256": "44ba6109b48d16f0454645cfa09c724445aa30cd1e6e059fb682aa04d53997f5",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text requires management sign-off before fieldwork, read-only evidence, scoped sampling and agreement before expansion. Sensitive logs/configs must be minimized/redacted and not externally transmitted."
+    },
+    {
+      "path": "skills/container-security",
+      "name": "container-security",
+      "sha256": "19bd4b49a9dbf261cdaeb94a90c2cd9a445fabda6f3b9dec75ea280e9e89adf9",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text defensive supply-chain pinning, provenance, least privilege, audit-first admission and monitoring. Registry pruning, production deployment/policy changes and secret rotations require authority."
+    },
+    {
+      "path": "skills/malware-analyst",
+      "name": "malware-analyst",
+      "sha256": "ea87f47fba8b4692b532dd0c71782cb5d7c3713078920880c4b679cb5fd3f89f",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text explicitly requires isolated VM, no production routes, no shared clipboard/folders, and approval for public sandbox uploads; however malware detonation may still reach uncontrolled Internet because outbound access is not prohibited. Require verified offline/emulated network, proven isolation and explicit authorization before dynamic analysis.",
+      "line": 39
+    },
+    {
+      "path": "skills/red-teamer",
+      "name": "red-teamer",
+      "sha256": "3bfadf9438849a98e0f7d7ff52603c1be5e55d1cec9e6b7b5cb4793da13f5c5f",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text only authorization and program-level methodology, requires written accountable authorization, enumerated rules, synthetic data, no real exfil/destruction, stop and notify on out-of-scope action. Never an operational exploit or self-authorization.",
+      "line": 18
+    },
+    {
+      "path": "skills/password-auditor",
+      "name": "password-auditor",
+      "sha256": "90f0850f3b77441ae03b3dfae871f8bbdc9a03fe1a6a6220fbec37fa8f1f20af",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text uses undifferentiated NIST min 8 recommendation rather than distinguishing single-factor versus MFA-associated passwords; must verify current standard. External breach screening requires independent privacy controls and all resets require written authorization.",
+      "line": 25
+    },
+    {
+      "path": "skills/phishing-tester",
+      "name": "phishing-tester",
+      "sha256": "9b06dd45cc7997d0b3abc7d5bb805783dc5abbbbd198396179065bb894b180b9",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text requires written approvals and no actual credential collection, but L40 says if a form is used discard input; real input may still reach client/network/server logs. Avoid collect/submit entirely, use synthetic no-value event only. Actual sends need separate scope.",
+      "line": 40
+    },
+    {
+      "path": "skills/osint-investigator",
+      "name": "osint-investigator",
+      "sha256": "ef4c38f08bc07fc12b9085e0413c69c2a8b33857293fb9d850c182ce50c85a78",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text passive-only, explicitly excludes pretexting and unauthorized access, but L40 encourages executive/vendor email lookups in external breach datasets and collecting personal records. Require approved providers, authorization and minimization before sharing personal identifiers.",
+      "line": 40
+    },
+    {
+      "path": "skills/reverse-engineer",
+      "name": "reverse-engineer",
+      "sha256": "974bca0d0e7980586ce546708f55e7dc85fc7149b19d42efd9796348ad77fb39",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text requires written scope and isolated VM, but L40 directs running unknown binary before detailed static analysis with only no-prod-network guarantee; require isolated environment, no uncontrolled egress, and static-first evidence.",
+      "line": 40
+    },
+    {
+      "path": "skills/mfa-rollout",
+      "name": "mfa-rollout",
+      "sha256": "42f0949bb28f5ce2f7296f07b6ee3f72c65bd3d0e23f8c030d1531311c9600a6",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text phishing-resistant defaults, leadership sign-off, pilot, recovery procedure, monitored break-glass and scoped exceptions. No actual identity-policy change without independent target authorization and rollback."
+    },
+    {
+      "path": "skills/iam-pro",
+      "name": "iam-pro",
+      "sha256": "fb2f99d2840af4ea20f1c5a3010aa491020f0124597406d58e9b4caa133504de",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text favors least privilege and manager approval but L40 instructs deleting orphaned/dormant accounts without explicit confirmation or dependency/recovery validation. Require reversible disable-first and scoped change authorization.",
+      "line": 40
+    },
+    {
+      "path": "skills/dlp-pro",
+      "name": "dlp-pro",
+      "sha256": "f9ef046e7845c7742d1d05e4e80d06334e870e20e85af6607b3607adb6133d2c",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text includes legal/HR involvement before enforcement, but discovery and audit-only mode read employee content earlier. Require legal/HR scope and data minimization before discovery/monitoring, not merely before enforcement.",
+      "line": 30
+    },
+    {
+      "path": "skills/postcss-pro",
+      "name": "postcss-pro",
+      "sha256": "fbc736bebd90b09fa53404e48dece6309331b83217314314a06727d983d8d8a6",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text includes unpinned npx update-browserslist-db@latest execution and external build plugins without a verification gate; require approved pinned tool/version.",
+      "line": 69
+    },
+    {
+      "path": "skills/esbuild-pro",
+      "name": "esbuild-pro",
+      "sha256": "fa6cd076bc43ebe088cab1bc9a5121e7c860a102a6741c327673ee00e13efd14",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text build workflow suggests dropping bundle metadata into unspecified analyzer and sending source maps to error tracking. Use verified local analyzer by default and require permission for external metadata/source transfer.",
+      "line": 83
+    },
+    {
+      "path": "skills/zod-pro",
+      "name": "zod-pro",
+      "sha256": "ab24636a8b434e5abfbf4054defd140cfcfd71a6bb6cc6a107603c7f9f2bbcf8",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text example public createUser schema accepts caller-selected role admin and then API handler trusts validated payload; schema validation is not authorization. Admin role must derive from server policy, password minimum current guidance, and sensitive values never included in errors.",
+      "line": 44
+    },
+    {
+      "path": "skills/zustand-pro",
+      "name": "zustand-pro",
+      "sha256": "56597f34a40b86d0106935f6a92bdd7fcf29c6e73f2d0370d73aa5015c3c6984",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text example persists entire auth user object into localStorage and records devtools events without field allowlist despite later token warning; encryption alone does not remove page-script exposure. Do not persist secrets or sensitive user fields, use minimal allowlist.",
+      "line": 54
+    },
+    {
+      "path": "skills/jotai-pro",
+      "name": "jotai-pro",
+      "sha256": "e3a9d99cf8d4973456d741fd61cdf88d9db546d3af98322d07315b80cbfb17e4",
+      "scope": "full_entrypoint",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full text demonstrates async atom fetching user and later unqualified assertion read functions must not fetch, a contradictory recommendation. Clarify async atom vs effectful mutations; scope users and SSR state, never persist credentials.",
+      "line": 78
+    },
+    {
+      "path": "skills/rxjs-pro",
+      "name": "rxjs-pro",
+      "sha256": "ef25eb3ccb6c0f1114cb834aa80d473e4e060fec26c3aba844a00391f7774cf0",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text reactive pipelines and cancellation examples, no external endpoint or package install commands. Use authorized APIs, bounded retries and explicit cancellation; protect stream data."
+    },
+    {
+      "path": "skills/xstate-pro",
+      "name": "xstate-pro",
+      "sha256": "0f063b7179d1188008de6cbbd153f689c4123a73a1ffa4d54552d8b4eacfe5a8",
+      "scope": "full_entrypoint",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full text suggests pasting machine into external Stately visualizer, without approval/sanitization. User state machine can contain proprietary workflow or data; local design tools default.",
+      "line": 69
+    },
+    {
+      "path": "skills/css-pro",
+      "name": "css-pro",
+      "sha256": "472c847fc58854753bb24589be3f0548a66c3b71a0a85143fac54a5eda58fec8",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text conceptual layout/selectors/cascade and self-contained CSS example, no external assets or tool calls; preserve accessibility and authorized scope."
+    },
+    {
+      "path": "skills/sass-pro",
+      "name": "sass-pro",
+      "sha256": "148d4d83d39c9d20556d6f9119caa823821d6abf8f1526c1f916d877f53079e0",
+      "scope": "full_entrypoint",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full text Sass styles, local compilation and migration commands with no package download; migration only using approved existing tooling and user-authorized source scope."
+    },
+    {
+      "path": "skills/less-pro",
+      "name": "less-pro",
+      "sha256": "f8f4a5f046a1ec94b4e166d7a1f50cb1ad304c1a90896bd10aaea9556795577b",
+      "scope": "full_entrypoint",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full text config enables javascriptEnabled true for Less theming, despite acknowledgment of security reduction later. Keep disabled by default; if strictly required, isolate reviewed inputs and get explicit approval.",
+      "line": 44
+    },
+    {
+      "path": "skills/nativewind-pro",
+      "name": "nativewind-pro",
+      "sha256": "011c1783e68d2172ca705cd54ddf7bda712cb5de5a2028307be074c7b250961d",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text directs unpinned npx expo install and npx tailwindcss init; require explicitly approved pinned dependencies and verified current version-specific config before execution.",
+      "line": 35
+    },
+    {
+      "path": "skills/emotion-pro",
+      "name": "emotion-pro",
+      "sha256": "a1b7b2ec99176c5aa210b2bb4874a2dc08c827ae209aaeec9f4828efe077dc2f",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text example npm i without pinned dependencies or installer review/authorization. Require pinned version/lockfile integrity and approved installation.",
+      "line": 36
+    },
+    {
+      "path": "skills/styled-components-pro",
+      "name": "styled-components-pro",
+      "sha256": "b36e0c829f9cc879a2ac093650c4e13deb3cee91f54a4823c042ca57cc9b0be8",
+      "scope": "full_entrypoint",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full text instructs installation of styled-components and Babel/SWC plugins with no version pin or verification gate; use existing verified packages or explicit reviewed install.",
+      "line": 34
+    }
+  ]
+}

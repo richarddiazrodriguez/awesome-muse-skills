@@ -1,5 +1,14 @@
 [
   {
+    "name": "active-learning",
+    "description": "Label smarter, not more — pick the most informative examples for annotation to maximize model gains per label.",
+    "category": "ai-research",
+    "path": "skills/active-learning",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/active-learning",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "agent-evaluation",
     "description": "Evaluate AI agents rigorously — task benchmarks, success criteria, failure taxonomy, cost/latency tracking, and regression testing. Use when you need to know whether an agent actually works, not whether it demos well.",
     "category": "ai-research",
@@ -63,6 +72,15 @@
     "license": "MIT"
   },
   {
+    "name": "brainstorming",
+    "description": "Structured ideation for technical problems: divergent generation, constraint framing, and convergent selection. Use when stuck on a design, naming, architecture, or feature approach and need fresh options.",
+    "category": "development",
+    "path": "skills/brainstorming",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/brainstorming",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "capacity-planner",
     "description": "Capacity planning — forecasting demand, sizing infrastructure, and avoiding both outages and waste — use when scaling systems.",
     "category": "operations",
@@ -72,11 +90,74 @@
     "license": "MIT"
   },
   {
+    "name": "causal-inference",
+    "description": "Estimate causal effects from observational and experimental data — DAGs, confounding control, quasi-experimental designs, and sensitivity analysis. Use when you need \"what causes what,\" not just correlation.",
+    "category": "ai-research",
+    "path": "skills/causal-inference",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/causal-inference",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "chunking-strategies",
     "description": "Split documents for retrieval effectively — fixed, semantic, structural, and hierarchical chunking with overlap tuning. Use when RAG retrieval quality depends on how documents are divided.",
     "category": "ai-research",
     "path": "skills/chunking-strategies",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/chunking-strategies",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "citation-manager",
+    "description": "Manage citations and references — collecting sources, organizing libraries, formatting bibliographies, and keeping reference integrity. Use when writing anything that cites sources.",
+    "category": "ai-research",
+    "path": "skills/citation-manager",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/citation-manager",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "clean-architecture",
+    "description": "Clean/hexagonal architecture: dependency rules, ports and adapters, layering, and testable boundaries. Use when structuring applications for maintainability and testability.",
+    "category": "development",
+    "path": "skills/clean-architecture",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/clean-architecture",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "clean-code",
+    "description": "Write readable, maintainable code: naming, small functions, clear control flow, and honest abstractions. Use when writing new code, refactoring, or reviewing for readability.",
+    "category": "development",
+    "path": "skills/clean-code",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/clean-code",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "code-review-pro",
+    "description": "Professional code review craft: review strategy, feedback that lands, reviewer efficiency, and team review culture. Use when reviewing code or improving a team's review process.",
+    "category": "development",
+    "path": "skills/code-review-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/code-review-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "constitutional-ai",
+    "description": "Train safer, more steerable AI by having the model critique and revise itself against an explicit written constitution.",
+    "category": "ai-research",
+    "path": "skills/constitutional-ai",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/constitutional-ai",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "container-security",
+    "description": "Secure containerized workloads — image hardening, registry scanning, runtime protection, and supply-chain integrity.",
+    "category": "security",
+    "path": "skills/container-security",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/container-security",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -99,6 +180,51 @@
     "license": "MIT"
   },
   {
+    "name": "css-pro",
+    "description": "Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, reviewing, or debugging CSS.",
+    "category": "development",
+    "path": "skills/css-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/css-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "data-analysis-nlp",
+    "description": "Analyze text data with NLP — preprocessing, embeddings, topic modeling, sentiment, classification, and evaluation. Use when turning unstructured text into structured insight.",
+    "category": "ai-research",
+    "path": "skills/data-analysis-nlp",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/data-analysis-nlp",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "database-designer",
+    "description": "Relational schema design — normalization, keys, constraints, and evolution — use when modeling data or reviewing a schema.",
+    "category": "database",
+    "path": "skills/database-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/database-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "ddd-architecture",
+    "description": "Domain-Driven Design: bounded contexts, ubiquitous language, aggregates, and tactical patterns. Use when modeling complex domains or structuring domain logic.",
+    "category": "development",
+    "path": "skills/ddd-architecture",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/ddd-architecture",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "debugging-pro",
+    "description": "Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident.",
+    "category": "development",
+    "path": "skills/debugging-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/debugging-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "dependency-scanner",
     "description": "Manage software composition analysis — SBOMs, vulnerability triage, and remediation of third-party dependencies.",
     "category": "security",
@@ -108,11 +234,56 @@
     "license": "MIT"
   },
   {
+    "name": "design-patterns-pro",
+    "description": "Apply classic design patterns judiciously: when each pattern fits, modern alternatives, and anti-patterns. Use when designing object interactions or reviewing pattern usage.",
+    "category": "development",
+    "path": "skills/design-patterns-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/design-patterns-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "devsecops-pro",
+    "description": "Embed security into DevOps — pipeline security gates, guardrails, and culture that ships fast and safe.",
+    "category": "security",
+    "path": "skills/devsecops-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/devsecops-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "documentation-pro",
+    "description": "Write documentation developers actually use: READMEs, API docs, ADRs, runbooks, and docs-as-code workflows. Use when writing or improving technical documentation.",
+    "category": "development",
+    "path": "skills/documentation-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/documentation-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "dpo-guide",
+    "description": "Align language models with human preferences using Direct Preference Optimization — no reward model, no RL loop.",
+    "category": "ai-research",
+    "path": "skills/dpo-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/dpo-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "embeddings-guide",
     "description": "Work with text embeddings — choosing models, pooling, similarity measures, evaluation, and multilingual considerations. Use when building semantic search, clustering, or any similarity-based feature.",
     "category": "ai-research",
     "path": "skills/embeddings-guide",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/embeddings-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "excel-pro",
+    "description": "Spreadsheet automation — reading, writing, and analyzing Excel workbooks — use for xlsx generation, parsing, and data workflows.",
+    "category": "document-processing",
+    "path": "skills/excel-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/excel-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -144,11 +315,56 @@
     "license": "MIT"
   },
   {
+    "name": "jailbreak-analysis",
+    "description": "Analyze LLM jailbreak techniques defensively — how bypasses work, detection signals, and hardening strategies. Use for safety research and building more robust guardrails. Taxonomy and defense only; no bypass instructions.",
+    "category": "ai-research",
+    "path": "skills/jailbreak-analysis",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/jailbreak-analysis",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "knowledge-graphs",
     "description": "Build and query knowledge graphs — entity extraction, relation modeling, graph databases, and graph-based reasoning. Use when relationships between entities matter as much as the entities themselves.",
     "category": "ai-research",
     "path": "skills/knowledge-graphs",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/knowledge-graphs",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "literature-review",
+    "description": "Conduct systematic literature reviews — search strategy, screening, quality appraisal, synthesis, and gap identification. Use when mapping what a field knows on a question.",
+    "category": "ai-research",
+    "path": "skills/literature-review",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/literature-review",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "llm-benchmarks",
+    "description": "Use LLM benchmarks wisely — what major benchmarks measure, their limits, contamination risks, and how to interpret scores. Use when evaluating models or reading benchmark claims critically.",
+    "category": "ai-research",
+    "path": "skills/llm-benchmarks",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/llm-benchmarks",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "mfa-rollout",
+    "description": "Plan and execute organization-wide MFA adoption — phishing-resistant methods, enrollment, exceptions, and measurement.",
+    "category": "security",
+    "path": "skills/mfa-rollout",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/mfa-rollout",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "mind-mapper",
+    "description": "Use mind mapping effectively: brainstorming, planning, studying, and visual thinking. Use when ideas need spatial organization or linear notes aren't capturing connections.",
+    "category": "productivity",
+    "path": "skills/mind-mapper",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/mind-mapper",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -171,6 +387,15 @@
     "license": "MIT"
   },
   {
+    "name": "oauth-oidc-pro",
+    "description": "Implement OAuth 2.0 and OpenID Connect securely — flow selection, token hardening, and common vulnerability defenses.",
+    "category": "security",
+    "path": "skills/oauth-oidc-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/oauth-oidc-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "on-call-guide",
     "description": "Sustainable on-call — rotations, alert hygiene, handoffs, and burnout prevention — use when setting up or fixing on-call.",
     "category": "operations",
@@ -185,6 +410,15 @@
     "category": "ai-maestro",
     "path": "skills/planning",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/planning",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "planning-with-files",
+    "description": "Plan complex work with files: write plans as documents before executing, for agents and humans. Use when coordinating multi-step work that needs review, handoff, or persistence.",
+    "category": "workflow-automation",
+    "path": "skills/planning-with-files",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/planning-with-files",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -207,6 +441,15 @@
     "license": "MIT"
   },
   {
+    "name": "quantization",
+    "description": "Quantize models for efficient inference — precision formats, calibration, accuracy validation, and hardware considerations. Use when models are too big, slow, or expensive to serve at full precision.",
+    "category": "ai-research",
+    "path": "skills/quantization",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/quantization",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "rag-engineer",
     "description": "Engineer retrieval-augmented generation systems — chunking, embeddings, hybrid retrieval, reranking, and grounded generation with citations. Use when building or fixing RAG pipelines.",
     "category": "ai-research",
@@ -221,6 +464,33 @@
     "category": "security",
     "path": "skills/rbac-designer",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rbac-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "red-teamer",
+    "description": "Plan and execute authorized red-team operations that emulate real adversaries to test detection and response, with strict scoping and safety controls.",
+    "category": "security",
+    "path": "skills/red-teamer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/red-teamer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "refactoring-pro",
+    "description": "Systematic refactoring: safe transformations, strangler patterns, characterization tests, and large-scale change management. Use when improving code structure without changing behavior.",
+    "category": "development",
+    "path": "skills/refactoring-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/refactoring-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "reinforcement-learning",
+    "description": "Understand and apply reinforcement learning — MDPs, value and policy methods, exploration, reward design, and RLHF basics. Use when decisions are sequential and feedback comes as rewards.",
+    "category": "ai-research",
+    "path": "skills/reinforcement-learning",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/reinforcement-learning",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -243,11 +513,47 @@
     "license": "MIT"
   },
   {
+    "name": "research-paper-assistant",
+    "description": "Work with academic papers — find them, read efficiently, extract claims and methods, compare across papers, and track what matters. Use when doing literature-driven research with AI assistance.",
+    "category": "ai-research",
+    "path": "skills/research-paper-assistant",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/research-paper-assistant",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "research-paper-writer",
+    "description": "Write academic papers with AI assistance — outlining, drafting sections, tightening arguments, managing citations, and responding to reviewers. Use when turning research into a publishable manuscript.",
+    "category": "ai-research",
+    "path": "skills/research-paper-writer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/research-paper-writer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "runbook-writer",
     "description": "Writing runbooks that work at 3am — structure, diagnostics, and safe procedures — use when documenting operational response.",
     "category": "operations",
     "path": "skills/runbook-writer",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/runbook-writer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "rxjs-pro",
+    "description": "Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use for event streams, async orchestration, and complex data flows.",
+    "category": "development",
+    "path": "skills/rxjs-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rxjs-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "sass-pro",
+    "description": "Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when styling with Sass in any project.",
+    "category": "development",
+    "path": "skills/sass-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/sass-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -261,11 +567,56 @@
     "license": "MIT"
   },
   {
+    "name": "security-auditor",
+    "description": "Plan and execute security audits against controls frameworks (ISO 27001, SOC 2, NIST CSF) with evidence-based findings.",
+    "category": "security",
+    "path": "skills/security-auditor",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/security-auditor",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "semantic-versioning-pro",
+    "description": "Apply semantic versioning correctly: MAJOR.MINOR.PATCH discipline, breaking-change detection, and version policies. Use when versioning libraries, APIs, or packages.",
+    "category": "development",
+    "path": "skills/semantic-versioning-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/semantic-versioning-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "sre-pro",
     "description": "Site reliability engineering — SLIs/SLOs, error budgets, and reliability practices — use when making systems reliable at scale.",
     "category": "operations",
     "path": "skills/sre-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/sre-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "statistical-modeling",
+    "description": "Build statistical models properly — choosing models, checking assumptions, quantifying uncertainty, and avoiding common inferential traps. Use when moving beyond descriptives to inference or prediction with statistics.",
+    "category": "ai-research",
+    "path": "skills/statistical-modeling",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/statistical-modeling",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "study-planner",
+    "description": "Build weekly study plans with spaced repetition. Use when the user wants a study schedule, revision plan, or exam timetable.",
+    "category": "everyday-assistant",
+    "path": "skills/study-planner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/study-planner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "survey-designer",
+    "description": "Design effective surveys — question writing, response scales, sampling, bias reduction, and pilot testing. Use when collecting structured data from people and wanting answers you can trust.",
+    "category": "ai-research",
+    "path": "skills/survey-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/survey-designer",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -279,6 +630,15 @@
     "license": "MIT"
   },
   {
+    "name": "testing-pro",
+    "description": "Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writing tests, designing test suites, or improving testing practice.",
+    "category": "development",
+    "path": "skills/testing-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/testing-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "threat-modeler",
     "description": "Run structured threat-modeling sessions (STRIDE, attack trees, DREAD) to find design-level flaws before code is written.",
     "category": "security",
@@ -288,11 +648,56 @@
     "license": "MIT"
   },
   {
+    "name": "time-series-analysis",
+    "description": "Analyze time-ordered data — decomposition, stationarity, forecasting models, changepoint detection, and proper temporal validation. Use when the order of observations matters.",
+    "category": "ai-research",
+    "path": "skills/time-series-analysis",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/time-series-analysis",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "vector-databases",
     "description": "Choose and operate vector databases — indexing algorithms, filtering, scaling, and production concerns. Use when storing and querying embeddings at scale.",
     "category": "ai-research",
     "path": "skills/vector-databases",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/vector-databases",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "vulnerability-management",
+    "description": "Run a full vulnerability management lifecycle — discovery, prioritization, remediation SLAs, and continuous measurement.",
+    "category": "security",
+    "path": "skills/vulnerability-management",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/vulnerability-management",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "writing-assistant",
+    "description": "Use AI writing assistants effectively: prompting, drafting, editing, and keeping your voice. Use when writing faster without producing generic AI-sounding text.",
+    "category": "productivity",
+    "path": "skills/writing-assistant",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/writing-assistant",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "xml-pro",
+    "description": "XML processing — parsing, XPath/XSLT, schemas, and safe handling — use when integrating with XML-based systems.",
+    "category": "document-processing",
+    "path": "skills/xml-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/xml-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "yaml-pro",
+    "description": "YAML authoring and processing — gotchas, validation, and safe loading — use when writing configs or parsing YAML.",
+    "category": "document-processing",
+    "path": "skills/yaml-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/yaml-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

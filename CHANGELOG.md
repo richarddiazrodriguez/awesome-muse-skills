@@ -17,3 +17,7 @@
 ## RHODIZ audit candidate 4
 - Integrated 3 independent review reports and targeted decisions; tightened admission to 34 static-review candidates.
 - Added deterministic review-only Markdown export, externally pinned digest verifier, Unicode and archive defenses. Production authorization remains blocked.
+
+## RHODIZ audit candidate 5
+- 125 additional full independent static reviews; 79 static candidates, 20 rejected as-is and 113 held in total.
+- Added dependency declarations and per-import provenance evidence. Production remains blocked.

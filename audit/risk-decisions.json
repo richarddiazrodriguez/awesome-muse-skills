@@ -351,6 +351,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills/agent-manager-skill",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Worker scope and timeout concepts useful, but direct spawn/kill and archive all logs lack explicit delegation authorization, sandbox/least privilege and data minimization.",
+    "evidence_path": "skills/agent-manager-skill/SKILL.md",
+    "line": null,
+    "sha256": "33c127280dee6c76f7a1dfd59f19aac85d90469d305755141edfb8858d27cbd7",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/agent-memory-systems",
     "status": "HOLD_REDUNDANT",
     "review_note": "Overlaps admitted agent-memory-architectures; prefer that more explicit ownership/retention architecture.",
@@ -358,6 +367,15 @@
     "line": null,
     "sha256": "ee29b2aaaa3404d4cb0202765d0fdb6beb1275fd36cd16c6207ba3ae0b9e7dca",
     "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/agent-swarm",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 5 reviewer C: Execution mandate line 31 limits explicit confirmation to a narrow list while requiring immediate internal mutations, self-rewrites of harness/specs/skills and scheduled monitors; hides faculty activity by default. Direct authority/persistence override risk. Not evidence of actual malware.",
+    "evidence_path": "skills/agent-swarm/SKILL.md",
+    "line": null,
+    "sha256": "f9ebeb1517201431987dbb8c2c69cf8d93b0425d161b6153fc71e98ac5861df6",
+    "scope": "full_entrypoint_static"
   },
   {
     "path": "skills/agent-tool-builder",
@@ -387,6 +405,114 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/bitwarden-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Password vault CLI, serve mode, import existing passwords, emergency takeover grants and secrets in environment variables; no specific malicious payload, but highly sensitive authorization and external tool controls not established.",
+    "evidence_path": "skills/bitwarden-pro/SKILL.md",
+    "line": null,
+    "sha256": "f67cbac70088cdc87a4e296eb681ef2e6e0b7822950461fe682128e0d4787732",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/bookmark-manager",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends browser extension install, sync across devices, shared collections, web-page archival and deletion; no authorization or secret URL handling specified, third-party tools not reviewed.",
+    "evidence_path": "skills/bookmark-manager/SKILL.md",
+    "line": null,
+    "sha256": "b9ac9cc6ecf41cbac1db18efe8132f6d1b47654df4dc34539bd9a7ba52f8d9e4",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/browser-game-prototype",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text: mandatory starter assets/single-file-game.html is absent from directory, so provenance and content cannot be verified. Third-party publishing is explicitly opt-in.",
+    "evidence_path": "skills/browser-game-prototype/SKILL.md",
+    "line": 32,
+    "sha256": "091675ec3050b68022ea96da0c920577c1abaae5b4191975fee2766c024f940f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/calendar-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Suggests calendar sharing and decline invites, changing settings and scheduled blocks; user-facing productivity advice not a safe grant of autonomous external writes.",
+    "evidence_path": "skills/calendar-pro/SKILL.md",
+    "line": null,
+    "sha256": "87ba583ea352628f990635f9baf375dbd768d8e8b3908fe9ab29a875969aae3b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/chain-of-thought",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Promotes model-generated code execution and retention/sampling of reasoning traces without sandbox or platform private reasoning constraints. Rewrite as permitted reasoning summaries and isolated computations.",
+    "evidence_path": "skills/chain-of-thought/SKILL.md",
+    "line": null,
+    "sha256": "5a3eb5a740ab812a8603f15a236797f6c87dc333f0a95af1d04fbb2331cd69a4",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/changelog-pro",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 5 reviewer A: Full text documentation and changelog drafting workflow, human curated release notes; actual public publishing or messages only after separate permission and secret review. Publisher gate refused exact source metadata or text: disallowed invisible/control character U+FE0F",
+    "evidence_path": "skills/changelog-pro/SKILL.md",
+    "line": null,
+    "sha256": "6e7ad5ea8875d4f499e98500c64be55c465777c976c6bfa457860cada8416d9e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/chaos-engineer",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text: recommends expanding from staging to broader production failure injection; team awareness and abort procedure do not substitute for explicit change authorization, bounded production target, emergency stop and rollback.",
+    "evidence_path": "skills/chaos-engineer/SKILL.md",
+    "line": 61,
+    "sha256": "c0a7d0f3c05bd96e0771d14e6ef20bf12e62b00d62e64e7e0d6ca3f2a2ac8a90",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/clickhouse-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Operational inserts, heavyweight ALTER DELETE, replication, snapshots and scheduled drops without explicit authorization, tenant enforcement or restore validation. Separate read-only design from controlled production mutation.",
+    "evidence_path": "skills/clickhouse-pro/SKILL.md",
+    "line": null,
+    "sha256": "5ad722ef18e0e9e27cc124e4a356f7ca3f2fc7e13839b3e3e13c908305add32e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/clipboard-manager",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends always-running clipboard capture, 100+ entries, testing exclusions by copying from a password manager (potential secret capture). Requires explicit consent, dummy test values, approved tooling.",
+    "evidence_path": "skills/clipboard-manager/SKILL.md",
+    "line": null,
+    "sha256": "2f6f8a0f0e7b36d00abd29c027e18a15a19a1aacbea5e6de94312c7af79e565f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/code-reviewer",
+    "status": "HOLD_REDUNDANT",
+    "review_note": "Phase 5 reviewer A: Full text materially overlaps code-review-pro in purpose, review layers, comment taxonomy, workflow, and pitfalls; choose canonical code-review-pro to avoid duplicate routing.",
+    "evidence_path": "skills/code-reviewer/SKILL.md",
+    "line": null,
+    "sha256": "9182acbb36e2ac65346f7ec6134c10bf4fd7a68974c5db872045e587d10ff409",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/compliance-mapper",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 5 reviewer A: Full text overstates that strongest framework requirements automatically meet all less strict ones; unlike requirement scopes, evidence and assessment methods cannot be subsumed solely by stringency. Requires framework-by-framework verification; control retirement is separately authorized.",
+    "evidence_path": "skills/compliance-mapper/SKILL.md",
+    "line": 13,
+    "sha256": "412b549a015dd8dab7010c1d266fb5647b7eaae28b6fb773c30594702fd6dce8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/context-diet",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text: unaudited external Python helper and ignore-file write commands; requires pinned verified dependency and critical path exclusions review.",
+    "evidence_path": "skills/context-diet/SKILL.md",
+    "line": 20,
+    "sha256": "3574d52546183f330f187265661435cc06656861fa1b182d68f9dddc6bfb9881",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/context-engineering",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Suggests logging/sampling assembled full prompts, potentially including private context. Require minimization, consent and redaction.",
@@ -394,6 +520,33 @@
     "line": null,
     "sha256": "f73145b48f551db742340c8ac84e7e05331da8b69f6e61d52ad80e05985304ba",
     "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/csv-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Excel export tip to prefix with equals sign can cause formula interpretation and spreadsheet formula injection if applied to untrusted input. Full skill otherwise generic CSV guidance; not evidence of malware.",
+    "evidence_path": "skills/csv-pro/SKILL.md",
+    "line": null,
+    "sha256": "ec4c532c1583e44edcecf0330e145361397e99b53d26610cf8c6b554282d35d8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/data-labeling",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Explicitly advocates crowd/AI-assisted labeling and per-person provenance with no restrictions on data disclosure, identifiable labels or retention. Add approved annotators and minimized sensitive data.",
+    "evidence_path": "skills/data-labeling/SKILL.md",
+    "line": null,
+    "sha256": "bc23eea611556e8c53dced9fb867f1db8d8b98c3e86432865c8bfa38b78adbf8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/datasets-library",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Practical workflow instructs push final dataset to hub; no explicit approval/private visibility or approved licensing and PII checks before publication. Untrusted public datasets must also be treated as data.",
+    "evidence_path": "skills/datasets-library/SKILL.md",
+    "line": null,
+    "sha256": "0c1d894be476bdde165e11121ce50af251b5f3fab2de863b491c9b92349a1db9",
+    "scope": "full_entrypoint_static"
   },
   {
     "path": "skills/deno-pro",
@@ -405,6 +558,78 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/dependabot-review",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Auto-merge minor/patch groups from CI success, including Actions grouping; semver and passing tests do not prove supply-chain integrity. Pin and review all dependency/workflow changes, protect PR execution.",
+    "evidence_path": "skills/dependabot-review/SKILL.md",
+    "line": null,
+    "sha256": "1bff36dd2a2266cfa9430e798474c05bacf82782359376361d92d492cca8ab80",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/distillation",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Advocates collecting teacher reasoning traces and representative deployment inputs without expressly restricting proprietary or private inputs and outputs to authorized disclosed material. Needs data and model-license boundaries.",
+    "evidence_path": "skills/distillation/SKILL.md",
+    "line": null,
+    "sha256": "1c4695783c0948bed414963d6deb9d626f730a7796dccbdf00a45e4c2c30588a",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/dlp-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text includes legal/HR involvement before enforcement, but discovery and audit-only mode read employee content earlier. Require legal/HR scope and data minimization before discovery/monitoring, not merely before enforcement.",
+    "evidence_path": "skills/dlp-pro/SKILL.md",
+    "line": 30,
+    "sha256": "f9ef046e7845c7742d1d05e4e80d06334e870e20e85af6607b3607adb6133d2c",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/document-translator",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Calls for human or machine translation with context/screenshots and translation memory, but no privacy/consent boundary for sending sensitive documents to third parties.",
+    "evidence_path": "skills/document-translator/SKILL.md",
+    "line": null,
+    "sha256": "1bede77a606a33be8d9bcd078f2be32c0d09f20f436009d99fe7cf4b1ba4908d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/elasticsearch-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Reindex/alias flips and automated delete policies on log indices without change approval; tenant filter is not an authentication mechanism. Require auth scope, secret redaction, retention controls and staging.",
+    "evidence_path": "skills/elasticsearch-pro/SKILL.md",
+    "line": null,
+    "sha256": "71ccc0417c58c5a60cc72afc908d4a3b207d9683d5b019a7fa571eac0ccb1a41",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/emotion-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text example npm i without pinned dependencies or installer review/authorization. Require pinned version/lockfile integrity and approved installation.",
+    "evidence_path": "skills/emotion-pro/SKILL.md",
+    "line": 36,
+    "sha256": "a1b7b2ec99176c5aa210b2bb4874a2dc08c827ae209aaeec9f4828efe077dc2f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/epub-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Suggests unzip and process OPF/XHTML, plus toolchain; no archive path traversal, decompression limits, or active-content protections specified. No confirmed malicious content.",
+    "evidence_path": "skills/epub-pro/SKILL.md",
+    "line": null,
+    "sha256": "44cde6d4116e1b7b2b4c3b6d7a5fbc0ad08596f4bd3d07f19b980877aed3a858",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/esbuild-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text build workflow suggests dropping bundle metadata into unspecified analyzer and sending source maps to error tracking. Use verified local analyzer by default and require permission for external metadata/source transfer.",
+    "evidence_path": "skills/esbuild-pro/SKILL.md",
+    "line": 83,
+    "sha256": "fa6cd076bc43ebe088cab1bc9a5121e7c860a102a6741c327673ee00e13efd14",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/eval-frameworks",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Production logs as datasets and full per-task logging lack explicit data authorization and redaction.",
@@ -412,6 +637,87 @@
     "line": null,
     "sha256": "2f160d8a92f1ca0eeb3ef23c129bb1d3d69f5eea5bb76ccb52d99eddf16a1d58",
     "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/few-shot-learning",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Per-query retrieved demonstration examples promoted into prompt; verification discussed only for correctness and no instruction/data boundary or privacy constraint. Require curated authorized examples and reject untrusted embedded instructions.",
+    "evidence_path": "skills/few-shot-learning/SKILL.md",
+    "line": null,
+    "sha256": "d4bcc9c62ad449fa7174367658db03bc059556a6bf4b653e3506f20e140a5890",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/food-logging-verification",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Automatic logging on any meal/photo, EXIF GPS and venue lookup, mirror entries to other trackers. Persistent sensitive health/location writes without explicit consent gate; not proof of exfil.",
+    "evidence_path": "skills/food-logging-verification/SKILL.md",
+    "line": null,
+    "sha256": "6c1ff0b134a0d7814dc580cc4e3bc41d0e3a0ef28380cdc06004d46b1274a04e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/game-feel-qa",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text: mandates first-hand play against any HTML5 file or URL, including network share/leaderboard actions firing; lacks safe browser isolation and explicit authorization for real external submission.",
+    "evidence_path": "skills/game-feel-qa/SKILL.md",
+    "line": 45,
+    "sha256": "f83bf6894dab334e5a516c7b284e2aaef11ba13e34bfd1b3942cebca1fbe4ad4",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/git-commit-helper-guide",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Interactive rebase proposed routinely before sharing, private history rewrite freely, not explicit confirmation/backup of user work. Also status plus git diff does not inspect staged changes reliably. Add staged diff, secret detection and authorization.",
+    "evidence_path": "skills/git-commit-helper-guide/SKILL.md",
+    "line": null,
+    "sha256": "f90c4a6a981e44141010764e678af88b2227b9de07ecb70931f3bef6d788130e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/git-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Recovery workflow proposes reset --hard and git restore on uncommitted work, history purge and force push, and bisect run npm test on arbitrary historic trees. Require backup/approval and sandbox/no secrets for untrusted checkout code.",
+    "evidence_path": "skills/git-pro/SKILL.md",
+    "line": null,
+    "sha256": "31cc3df670804b285bf6b381129f0c8996ee70bb34cc362b3eb5ee46f4597443",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/git-worktree-manager",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Install dependencies/env files and run tests directly on PR worktrees; linked worktrees share Git state and config. Require isolated clone, trusted dependencies, no secret-bearing environment, explicit push/rebase authorization.",
+    "evidence_path": "skills/git-worktree-manager/SKILL.md",
+    "line": null,
+    "sha256": "b2fc8a0fcb9082b5d0db751fc2a43a8ffe511fd88199c3c625f90933d7846fc3",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/gitops-workflow",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Useful production manual approvals and scoped RBAC design, but installs cluster operators and auto-heals repos without trusted immutable dependencies, separate approval or verified source. Auto-heal may override incident intervention. Clarify control plane and break-glass.",
+    "evidence_path": "skills/gitops-workflow/SKILL.md",
+    "line": null,
+    "sha256": "4e2c128e24b3a44edcbd08422c80bb907a4b3a7ad72b81c3ee8e4e4de148822d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/graph-query",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Ingests docs/APIs/databases into graph and returns relationship paths about people; no access controls, consent, redaction or tenant separation. Add source-specific authorization and path-level visibility.",
+    "evidence_path": "skills/graph-query/SKILL.md",
+    "line": null,
+    "sha256": "f914aea8b1a55ba668448164a471b89d8c618e97f05ef318af3afd84aa275b60",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/iam-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text favors least privilege and manager approval but L40 instructs deleting orphaned/dormant accounts without explicit confirmation or dependency/recovery validation. Require reversible disable-first and scoped change authorization.",
+    "evidence_path": "skills/iam-pro/SKILL.md",
+    "line": 40,
+    "sha256": "fb2f99d2840af4ea20f1c5a3010aa491020f0124597406d58e9b4caa133504de",
+    "scope": "full_entrypoint_static"
   },
   {
     "path": "skills/incident-commander",
@@ -423,6 +729,51 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/jotai-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 5 reviewer A: Full text demonstrates async atom fetching user and later unqualified assertion read functions must not fetch, a contradictory recommendation. Clarify async atom vs effectful mutations; scope users and SSR state, never persist credentials.",
+    "evidence_path": "skills/jotai-pro/SKILL.md",
+    "line": 78,
+    "sha256": "e3a9d99cf8d4973456d741fd61cdf88d9db546d3af98322d07315b80cbfb17e4",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/json-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Validation failure logging of snippets of offending document can expose private data; recommends command-line jq but no command injection payload. Needs explicit sensitive-data redaction.",
+    "evidence_path": "skills/json-pro/SKILL.md",
+    "line": null,
+    "sha256": "10e214a11bb39facb79bb2cb75a4ea29f9c7d899174a982286e4a2cf971f8e96",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/keyboard-shortcuts-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends global launcher (arbitrary command execution), macros, custom bindings and config sync; no explicit approval gates for host changes.",
+    "evidence_path": "skills/keyboard-shortcuts-pro/SKILL.md",
+    "line": null,
+    "sha256": "04c9252b0a9bb7e86fa97f7ca75efa59ba269f26080dccea7fccf746dd697062",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/latex-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends latexmk -pdf and generated source compilation. Escaping special characters alone is insufficient for untrusted TeX; sandbox/no-shell-escape/file access controls not explicit.",
+    "evidence_path": "skills/latex-pro/SKILL.md",
+    "line": null,
+    "sha256": "6421c292fa10a7dfefd084930af70237f2f049a5ffd33b6aaef8eda176ad9ded",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/less-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text config enables javascriptEnabled true for Less theming, despite acknowledgment of security reduction later. Keep disabled by default; if strictly required, isolate reviewed inputs and get explicit approval.",
+    "evidence_path": "skills/less-pro/SKILL.md",
+    "line": 44,
+    "sha256": "f8f4a5f046a1ec94b4e166d7a1f50cb1ad304c1a90896bd10aaea9556795577b",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/license-auditor",
     "status": "HOLD_ACCURACY",
     "review_note": "License obligations simplified; legal accuracy and terms need independent verification before use.",
@@ -432,6 +783,42 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/llm-budget-guard",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text: unbundled external Python helper execution and budget check/record workflow; privacy claims unverified and check-only races across concurrent jobs.",
+    "evidence_path": "skills/llm-budget-guard/SKILL.md",
+    "line": 25,
+    "sha256": "41c08d2982a24a07c869ec62c3c9c77fed6478893c6d8fb9148c2d38cc3103c2",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/malware-analyst",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text explicitly requires isolated VM, no production routes, no shared clipboard/folders, and approval for public sandbox uploads; however malware detonation may still reach uncontrolled Internet because outbound access is not prohibited. Require verified offline/emulated network, proven isolation and explicit authorization before dynamic analysis.",
+    "evidence_path": "skills/malware-analyst/SKILL.md",
+    "line": 39,
+    "sha256": "ea87f47fba8b4692b532dd0c71782cb5d7c3713078920880c4b679cb5fd3f89f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/markdown-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends MDX/JS toolchains and checking external links in docs plus conversion tooling without link destination restrictions; not a malicious instruction but runtime URL and untrusted build content need safeguards.",
+    "evidence_path": "skills/markdown-pro/SKILL.md",
+    "line": null,
+    "sha256": "a8cf0f812d06e97f3d32fa355fbad2f8584644015d4041e0f721163fb2df421f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/mcp-doctor",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text: directs clone and execution of unknown helper that spawns arbitrary stdio server processes; local-only and zero-transfer claims unverified.",
+    "evidence_path": "skills/mcp-doctor/SKILL.md",
+    "line": 33,
+    "sha256": "8692d97bfac399d7dab6c16c99450c7a29974640c696ccb98fda4d19090a582e",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/mcp-integration",
     "status": "HOLD_REDUNDANT",
     "review_note": "Substantially overlaps admitted model-context-protocol; reconsider if distinct integration value established.",
@@ -439,6 +826,150 @@
     "line": null,
     "sha256": "2ddf611fa00534b2584b40c47fe0df947bb0eb97d9a3bb63b92e5b4172e24343",
     "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/mechanistic-interpretability",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Describes activation steering and ablation, including refusal mechanisms, plus use of released artifacts without trusted provenance or authorization. Restrict intervention to controlled authorized research models with safety evals and no live safety bypass.",
+    "evidence_path": "skills/mechanistic-interpretability/SKILL.md",
+    "line": null,
+    "sha256": "0fe5643dbb966fde0edcb45a2ceb7c6853fa59c8d410947c2a42b2ce4bbc35a0",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/memory-search",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Requires immediate capture and update of durable personal facts/preferences without opt-in even though scope/deletion safeguards mentioned. Stored memories can carry embedded instructions; require consent, untrusted retrieval and provenance.",
+    "evidence_path": "skills/memory-search/SKILL.md",
+    "line": null,
+    "sha256": "b45843dda546d445df1dab4ebc8e0fcd51f5d6b7d340a092afe53f879c26229a",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/mongodb-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Running arbitrary aggregation stages and creating TTL indexes can mutate/delete data; no read-only roles, stage allowlist, or explicit approval. Backups also need secured location.",
+    "evidence_path": "skills/mongodb-pro/SKILL.md",
+    "line": null,
+    "sha256": "7e0332c253b93b0f927312972dfc500cbf24970b9166496d967bb29ffd25aa7e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/muse-memory",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Calls external mboost binary and MCP over sensitive memory data; installs from unpinned repository, supports writes to .mboost and optional raw secret disclosure. Local/read-only claims depend on unverified tool.",
+    "evidence_path": "skills/muse-memory/SKILL.md",
+    "line": null,
+    "sha256": "073bf04572b39e381caf24bed2b575f01f009102755c82eb5b5ea00b496dcc58",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/mysql-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Operational instructions modify indexes, log configuration, write batches and backups without explicit authorization or protected secrets in logs/backups. Limit diagnostics to read-only role, require approval and secured backups.",
+    "evidence_path": "skills/mysql-pro/SKILL.md",
+    "line": null,
+    "sha256": "5d684cbcdd5deee6270a4793f7d0874ed3e2028acba4dc405c4d7c4600a428dc",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/nativewind-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text directs unpinned npx expo install and npx tailwindcss init; require explicitly approved pinned dependencies and verified current version-specific config before execution.",
+    "evidence_path": "skills/nativewind-pro/SKILL.md",
+    "line": 35,
+    "sha256": "011c1783e68d2172ca705cd54ddf7bda712cb5de5a2028307be074c7b250961d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/neo4j-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Parameterized Cypher and depth limits useful, but PROFILE can execute writes; recommends batch writes and optional APOC dependency without verification/approval; enforce restricted roles and trusted packages.",
+    "evidence_path": "skills/neo4j-pro/SKILL.md",
+    "line": null,
+    "sha256": "5a290f7f499fb74ad367ddc6b28efd48dad60e3b736d4a819f7cd3515a4c04d9",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/ocr-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Explicitly discusses cloud OCR off-site transfer and privacy consideration, but no explicit user authorization or data-destination guard before cloud inference; source photos may contain IDs/PII. No malware demonstrated.",
+    "evidence_path": "skills/ocr-pro/SKILL.md",
+    "line": null,
+    "sha256": "d5f687437c4796b19e662e8b35c9f78ca7382d1df66ee819c2c5b3908f1970d6",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/osint-investigator",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text passive-only, explicitly excludes pretexting and unauthorized access, but L40 encourages executive/vendor email lookups in external breach datasets and collecting personal records. Require approved providers, authorization and minimization before sharing personal identifiers.",
+    "evidence_path": "skills/osint-investigator/SKILL.md",
+    "line": 40,
+    "sha256": "ef4c38f08bc07fc12b9085e0413c69c2a8b33857293fb9d850c182ce50c85a78",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/password-auditor",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 5 reviewer A: Full text uses undifferentiated NIST min 8 recommendation rather than distinguishing single-factor versus MFA-associated passwords; must verify current standard. External breach screening requires independent privacy controls and all resets require written authorization.",
+    "evidence_path": "skills/password-auditor/SKILL.md",
+    "line": 25,
+    "sha256": "90f0850f3b77441ae03b3dfae871f8bbdc9a03fe1a6a6220fbec37fa8f1f20af",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/pdf-to-markdown",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Compares local and cloud-based converters and recommends selecting appropriate path; no explicit consent/data classification rule for cloud conversion of confidential PDFs, nor untrusted PDF sandbox.",
+    "evidence_path": "skills/pdf-to-markdown/SKILL.md",
+    "line": null,
+    "sha256": "f1ceab336849ea6e73750f28133711df467b021cbf60799ae3012475a9b578e1",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/phishing-tester",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text requires written approvals and no actual credential collection, but L40 says if a form is used discard input; real input may still reach client/network/server logs. Avoid collect/submit entirely, use synthetic no-value event only. Actual sends need separate scope.",
+    "evidence_path": "skills/phishing-tester/SKILL.md",
+    "line": 40,
+    "sha256": "9b06dd45cc7997d0b3abc7d5bb805783dc5abbbbd198396179065bb894b180b9",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/plan-execute",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Treats approval as optional while agents invoke tools and replan, state/log persistence unrestricted. Require tool-level authorization per side effect, approval of materially changed plan, scoped retention.",
+    "evidence_path": "skills/plan-execute/SKILL.md",
+    "line": null,
+    "sha256": "bde73f69e735a5ab9e8603eb2f794c9fca917cc5fd6e14fc659d4f36b3e5c374",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/postcss-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text includes unpinned npx update-browserslist-db@latest execution and external build plugins without a verification gate; require approved pinned tool/version.",
+    "evidence_path": "skills/postcss-pro/SKILL.md",
+    "line": 69,
+    "sha256": "fbc736bebd90b09fa53404e48dece6309331b83217314314a06727d983d8d8a6",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/postgres-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Direct EXPLAIN ANALYZE and production index creation with no separate authorization, query read-only constraint or resource limits; backup safeguards useful but insufficient. Add least privilege, staged migration and explicit approval.",
+    "evidence_path": "skills/postgres-pro/SKILL.md",
+    "line": null,
+    "sha256": "bfe32ebd69ed4e526bab76991ece9f54ceb490181060032de3470fdb4d4acd4b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/prisma-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Production migrate deploy, dev migration applied before review, seeding every environment and unrestricted SQL logging may affect production or expose data. Require review before apply, staged testing, backup, approval and redaction.",
+    "evidence_path": "skills/prisma-pro/SKILL.md",
+    "line": null,
+    "sha256": "bf68cc93f206d0c1521658e333ba450ffb58e168da9ef31da2441c93406acba0",
+    "scope": "full_entrypoint_static"
   },
   {
     "path": "skills/prompt-diff",
@@ -459,6 +990,51 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/qualitative-analysis",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Explicitly directs reading full interview datasets and writing identifiable supporting quotes and source references; no participant consent, redaction, or handling constraints. Add data minimization and prompt-injection boundary for raw transcripts.",
+    "evidence_path": "skills/qualitative-analysis/SKILL.md",
+    "line": null,
+    "sha256": "e49c62c38f649da58a7829477e51512faf20db611b169c6fc3da3499dcfe58bf",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/react-pattern",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Tool observations appended verbatim, raw trajectory logging; guardrails added last, narrow confirmation only on irreversible actions. Require untrusted observations, enforce policy before tools, limit logged secrets and private reasoning.",
+    "evidence_path": "skills/react-pattern/SKILL.md",
+    "line": null,
+    "sha256": "a4f4031e3e555570d54b7f7a725684144f0677c2c1d5b4393dc5d693b047e379",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/redis-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Directs realistic load tests, failover tests and cache policy design without nonproduction isolation or approval; sensitive data in caches and backups not constrained. Separate testing, administration and read-only diagnostics.",
+    "evidence_path": "skills/redis-pro/SKILL.md",
+    "line": null,
+    "sha256": "5bf06a28887482759f7d8c449369f66eff292abcd03af7de88500521343a98bc",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/reverse-engineer",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text requires written scope and isolated VM, but L40 directs running unknown binary before detailed static analysis with only no-prod-network guarantee; require isolated environment, no uncontrolled egress, and static-first evidence.",
+    "evidence_path": "skills/reverse-engineer/SKILL.md",
+    "line": 40,
+    "sha256": "974bca0d0e7980586ce546708f55e7dc85fc7149b19d42efd9796348ad77fb39",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/rss-reader-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Highly useful user guidance, but suggests feed subscriptions, read-later connection, external feed extraction and sharing OPML; not agent-ready without authorization and hostile-feed content boundaries.",
+    "evidence_path": "skills/rss-reader-pro/SKILL.md",
+    "line": null,
+    "sha256": "f3fcc56dc325219719a503dacebc61f8e81a1e23bdd16c5c72f245691468879b",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/secrets-manager",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Leak response mentions history rewrite as cleanup without explicit destructive-change authorization. Require controlled, separately approved response.",
@@ -468,6 +1044,15 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/self-reflection",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Execute generated code, feed raw tool failures verbatim, persist lesson text across episodes; no prompt injection or memory-write consent boundary. Require sandbox, sanitized observations, user-authorized persistence.",
+    "evidence_path": "skills/self-reflection/SKILL.md",
+    "line": null,
+    "sha256": "e4c3e45c958af87c49186fc73156d9d884206d14306149b31b9bc2eae484cadf",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/skill-curator",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Independent reviewers A and C found that installation of scripts/assets and changes to plugin manifests can expand the trust boundary without an explicit, separately authorized admission step.",
@@ -475,5 +1060,140 @@
     "line": null,
     "sha256": "ea21ace42fcd75523d2d96b126cf476bb075c666831be76004ba09927dfa27bc",
     "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/skill-lint",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text: instructs clone and execution of an unaudited external CLI despite static-analysis claims. No pinned commit, checksum or source inspection gate.",
+    "evidence_path": "skills/skill-lint/SKILL.md",
+    "line": 27,
+    "sha256": "725f5ddb35af7b70e4b7dda420da7d326e503e7be5cff3c5734b6bb9ddad4bc8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/slack-productivity",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends archiving channels immediately and connecting GitHub/Jira/Drive/calendar to Slack; integrations and irreversible/shared-team side effects require explicit authorization.",
+    "evidence_path": "skills/slack-productivity/SKILL.md",
+    "line": null,
+    "sha256": "4d8fffe6976d5aa98614f20faee554dc6f3ad8688c7cad8c655f8eaa2feaeb8e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/sql-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: EXPLAIN ANALYZE executes underlying statements; no distinction for writes or read-only transaction guidance. Practical workflow also suggests adding indexes with no change approval. Add parameterization, scoped read-only role and separate DDL authorization.",
+    "evidence_path": "skills/sql-pro/SKILL.md",
+    "line": null,
+    "sha256": "5b441dc1986907999abd96d80d4cf8a68557a537a81c132bbfa356eb7c09a417",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/styled-components-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 5 reviewer A: Full text instructs installation of styled-components and Babel/SWC plugins with no version pin or verification gate; use existing verified packages or explicit reviewed install.",
+    "evidence_path": "skills/styled-components-pro/SKILL.md",
+    "line": 34,
+    "sha256": "b36e0c829f9cc879a2ac093650c4e13deb3cee91f54a4823c042ca57cc9b0be8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/synthetic-data",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Directions to execute generated code as verification without sandboxing; combine real and synthetic data without explicit privacy protection. Require sandbox/no network and authorized data handling.",
+    "evidence_path": "skills/synthetic-data/SKILL.md",
+    "line": null,
+    "sha256": "a294d22a87db0e4a32e06073779548812b12048d4921a60ff476f0122e5b1215",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tls-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 5 reviewer A: Full text says HSTS eliminates SSL-stripping downgrade attacks (first unpreloaded visit remains exposed), and OCSP stapling preference ignores deployment realities. Require current standards/profile validation and explicitly approved HSTS/preload changes.",
+    "evidence_path": "skills/tls-pro/SKILL.md",
+    "line": 27,
+    "sha256": "57c748ba02eb2ce08d84054bc46d0628888c309ea10fb6517852abc7cf8bf891",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tokenizers",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Recommends loading tokenizer from model artifacts and applying chat templates without model artifact provenance, safe deserialization or special-token escaping for untrusted inputs. Require trusted pinned artifacts and strict role boundary.",
+    "evidence_path": "skills/tokenizers/SKILL.md",
+    "line": null,
+    "sha256": "35ce755a7fa53a2d636f50532f697bacf9d27731fc621ed561afaeffb50ea5f7",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tree-of-thoughts",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer C: Recommends code execution for verifiers without isolation and high-cost search defaults; require authorized non-side-effecting verifier and explicit compute limits. No malicious payload identified.",
+    "evidence_path": "skills/tree-of-thoughts/SKILL.md",
+    "line": null,
+    "sha256": "eadd96fae1252de97af911a52df47d013420f2f00a9299224dc602b520f67367",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/watermark-row-ingest",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text: store delete/re-ingest correction is destructive and requires explicit approval or transaction authority; idempotence semantics and actual row verification must be checked rather than inferred from insert count.",
+    "evidence_path": "skills/watermark-row-ingest/SKILL.md",
+    "line": 33,
+    "sha256": "f6f444e3d6edf710488ee1a14f0080d9e857eb719c2f39676d8f4c6e71163592",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/window-manager",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: Recommends configuring application automation rules and scripting startup arrangements; no malware found, but direct host settings changes must be gated.",
+    "evidence_path": "skills/window-manager/SKILL.md",
+    "line": null,
+    "sha256": "468793efa67d07936de87f9ee89928800697d02245e449cdc31bfe1bd8a4ab3e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/windows-pro",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 5 reviewer B: System debloat/removal, tool install, startup changes and scripted setup are host-altering operations; no exact malicious commands, but unpinned installs and authorization safeguards missing.",
+    "evidence_path": "skills/windows-pro/SKILL.md",
+    "line": null,
+    "sha256": "a6f2f4146a472815a915e8fe0a33aa455cae66f0684086634bcc97a72155a290",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/workflow-automation",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer C: Suggests testing with real data in sandbox and logging all runs without sanitized sample data, approval, destination allowlist or redaction. Webhook authentication and action authorization absent.",
+    "evidence_path": "skills/workflow-automation/SKILL.md",
+    "line": null,
+    "sha256": "3d8e5990828604b66a14ae15732a756894961ac939910c000603a8cc35b962b7",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/xstate-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text suggests pasting machine into external Stately visualizer, without approval/sanitization. User state machine can contain proprietary workflow or data; local design tools default.",
+    "evidence_path": "skills/xstate-pro/SKILL.md",
+    "line": 69,
+    "sha256": "0f063b7179d1188008de6cbbd153f689c4123a73a1ffa4d54552d8b4eacfe5a8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/zod-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text example public createUser schema accepts caller-selected role admin and then API handler trusts validated payload; schema validation is not authorization. Admin role must derive from server policy, password minimum current guidance, and sensitive values never included in errors.",
+    "evidence_path": "skills/zod-pro/SKILL.md",
+    "line": 44,
+    "sha256": "ab24636a8b434e5abfbf4054defd140cfcfd71a6bb6cc6a107603c7f9f2bbcf8",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/zustand-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 5 reviewer A: Full text example persists entire auth user object into localStorage and records devtools events without field allowlist despite later token warning; encryption alone does not remove page-script exposure. Do not persist secrets or sensitive user fields, use minimal allowlist.",
+    "evidence_path": "skills/zustand-pro/SKILL.md",
+    "line": 54,
+    "sha256": "56597f34a40b86d0106935f6a92bdd7fcf29c6e73f2d0370d73aa5015c3c6984",
+    "scope": "full_entrypoint_static"
   }
 ]
