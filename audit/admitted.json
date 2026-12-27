@@ -1,0 +1,82 @@
+[
+  {
+    "name": "agent-evaluation",
+    "sha256": "a5ce0e5e8ff451738388f52c1a9fd2cea20796b9b2296569d64f5be0707e02d0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: baseline and regressions, no executable or remote service instructions. Logs require redaction and authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "agent-memory-architectures",
+    "sha256": "bd3e9fec2b26ba9593e1837451357ace5b978878b49ba36bf40db0437ab85fa7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: scoped memory and deletion design. No third-party endpoints; runtime must enforce access control and deletion authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "agent-orchestration",
+    "sha256": "26d9913dcec98cbe5ea5330e263a1eeb7cfc5d41546ef902df340179a8f69f89",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: architectural guidance only. Dispatch and retry permissions must be enforced by runtime.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "incident-commander",
+    "sha256": "db2ad7c80e16ccdeb103fd12f9193ba6136ae3031322ce85a158fd5ac1ca29dd",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: incident coordination. External notices, rollback and failover require separate runtime authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "planning",
+    "sha256": "9a393ce810f1aee7f407b752322a89b7dcf9b451d13f5460213d07e25731266b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: planning, human checkpoints and handoff guidance; no executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "prompt-injection-defense",
+    "sha256": "7938fe3bb86be1b7bfffc572796f03d1632b500d1ae95d088ef93803a3f67837",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: defensive threat modeling and least privilege. Adversarial testing only on authorized fixtures.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "runbook-writer",
+    "sha256": "f8833673ebc382a274123a8e3e8f301ae3fec1757f3d5a0a08c5180d52c3bbcf",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: documentation workflow and rollback recommendations. Does not grant permission to execute destructive examples.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "skill-curator",
+    "sha256": "ea21ace42fcd75523d2d96b126cf476bb075c666831be76004ba09927dfa27bc",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: credential, destructive, network and shell matches are explicitly examples of risks to avoid, not steps to execute. Any clone/install requires separate authorization and review.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "tdd-pro",
+    "sha256": "bcd9c7a81f02b1445525433147bfc70c767d405f867051b7371d4947eff74b28",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: behavior-driven tests and pseudocode. No external downloads or executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  },
+  {
+    "name": "threat-modeler",
+    "sha256": "42fa618b7226411881b39754167a7165214d7b3d9f307ad3ac51814e95d0bbcb",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: STRIDE and design risk analysis. Testing requires authorized scope; no operational payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+  }
+]
