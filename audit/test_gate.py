@@ -1,11 +1,11 @@
 import json, pathlib, shutil, tempfile, unittest
-from gate import ROOT, validate
+from gate import ROOT, validate, metadata_digest
 
 class GateTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory()
         self.root=pathlib.Path(self.temp.name)
-        for path in ("skills","audit/admitted.json","skills.json","skills-imported.json"):
+        for path in (".github","skills","audit","skills.json","skills-imported.json",".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md"):
             src=ROOT/path; dst=self.root/path
             dst.parent.mkdir(parents=True,exist_ok=True)
             if src.is_dir(): shutil.copytree(src,dst)
@@ -29,4 +29,37 @@ class GateTests(unittest.TestCase):
         p=self.root/"audit/admitted.json"; a=json.loads(p.read_text()); p.write_text(json.dumps(a+[a[0]])); self.rejects()
     def test_invalid_status(self):
         p=self.root/"audit/admitted.json"; a=json.loads(p.read_text()); a[0]["status"]="PENDING"; p.write_text(json.dumps(a)); self.rejects()
+    def mutate_json(self,path,fn):
+        p=self.root/path; a=json.loads(p.read_text()); fn(a); p.write_text(json.dumps(a))
+    def test_metadata_injection(self):
+        self.mutate_json("skills.json",lambda a:a[0].update(description="unreviewed instruction"))
+        self.rejects()
+    def test_metadata_and_manifest_tamper(self):
+        p=self.root/"skills.json"; a=json.loads(p.read_text()); a[0]["description"]="unreviewed instruction"; p.write_text(json.dumps(a))
+        self.mutate_json("audit/admitted.json",lambda m:m[0].update(metadata_sha256=metadata_digest(a[0])))
+        self.rejects()
+    def test_metadata_extra_field(self):
+        self.mutate_json("skills.json",lambda a:a[0].update(instructions="unreviewed"))
+        self.rejects()
+    def test_source_sha_mismatch(self):
+        self.mutate_json("audit/admitted.json",lambda a:a[0].update(sha256="0"*64))
+        self.rejects()
+    def test_root_script(self):
+        (self.root/"install.sh").touch(); self.rejects()
+    def test_extra_workflow(self):
+        (self.root/".github/workflows/extra.yml").touch(); self.rejects()
+    def test_manifest_symlink(self):
+        p=self.root/"audit/admitted.json"; p.rename(self.root/"other.json"); p.symlink_to(self.root/"other.json")
+        self.rejects()
+    def test_inventory_tampering(self):
+        p=self.root/"audit/baseline/skills-01.json"
+        with p.open("a") as f: f.write(" ")
+        self.rejects()
+    def test_license_tampering(self):
+        (self.root/"LICENSE").write_text("changed"); self.rejects()
+    def test_risk_evidence_tampering(self):
+        self.mutate_json("audit/risk-decisions.json",lambda a:a[0].update(sha256="0"*64))
+        self.rejects()
+    def test_duplicate_json_key(self):
+        p=self.root/"skills.json"; s=p.read_text().replace('"name":', '"name":"unreviewed","name":',1); p.write_text(s); self.rejects()
 if __name__=="__main__": unittest.main()

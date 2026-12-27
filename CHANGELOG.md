@@ -5,3 +5,7 @@
 - Retained ten original Markdown skills as static-review candidates, not production-certified.
 - Excluded every unreviewed skill from the installable candidate, preserving upstream commit history.
 - Replaced inherited publishing workflow with a minimal admission gate; added inventory and tests.
+
+## RHODIZ audit candidate 2
+- Expanded reviewed static candidates to 37. Recorded seven targeted rejections and 23 holds.
+- Hardened the admission gate against routing metadata injection, unexpected files, altered evidence and source-hash drift.

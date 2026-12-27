@@ -9,11 +9,29 @@
     "license": "MIT"
   },
   {
+    "name": "agent-management",
+    "description": "Manage fleets of local AI agents: lifecycle, monitoring, task assignment, and resource control. Use when running multiple CLI agents via an orchestrator like AI Maestro.",
+    "category": "ai-maestro",
+    "path": "skills/agent-management",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/agent-management",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "agent-memory-architectures",
     "description": "Architect persistent, searchable memory for agents — episodic, semantic, and procedural stores with retrieval, consolidation, and forgetting policies. Use when designing how an agent remembers across sessions.",
     "category": "ai-research",
     "path": "skills/agent-memory-architectures",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/agent-memory-architectures",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "agent-messaging",
+    "description": "Coordinate agents via messaging: send, receive, and manage inter-agent communication. Use when agents need to collaborate, hand off work, or notify each other.",
+    "category": "ai-maestro",
+    "path": "skills/agent-messaging",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/agent-messaging",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -27,11 +45,155 @@
     "license": "MIT"
   },
   {
+    "name": "agent-workflows",
+    "description": "Build reusable agent workflow patterns — subagents with scoped briefs, event hooks, slash commands, and session management. Use when turning one-off agent tasks into repeatable, composable workflows.",
+    "category": "ai-research",
+    "path": "skills/agent-workflows",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/agent-workflows",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "ai-safety",
+    "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
+    "category": "ai-research",
+    "path": "skills/ai-safety",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/ai-safety",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "autonomous-agent-patterns",
+    "description": "A pattern catalog for autonomous agents — ReAct, plan-and-execute, reflection, multi-agent debate, toolformer-style tool use, and when each fits. Use when choosing the control pattern for an agent task.",
+    "category": "ai-research",
+    "path": "skills/autonomous-agent-patterns",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/autonomous-agent-patterns",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "capacity-planner",
+    "description": "Capacity planning — forecasting demand, sizing infrastructure, and avoiding both outages and waste — use when scaling systems.",
+    "category": "operations",
+    "path": "skills/capacity-planner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/capacity-planner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "chunking-strategies",
+    "description": "Split documents for retrieval effectively — fixed, semantic, structural, and hierarchical chunking with overlap tuning. Use when RAG retrieval quality depends on how documents are divided.",
+    "category": "ai-research",
+    "path": "skills/chunking-strategies",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/chunking-strategies",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "context-window-management",
+    "description": "Manage LLM context windows deliberately — budgeting, prioritization, summarization, and retrieval instead of dumping everything in. Use when prompts grow long, costs rise, or the model loses track of key details.",
+    "category": "ai-research",
+    "path": "skills/context-window-management",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/context-window-management",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "conversation-memory",
+    "description": "Keep long conversations coherent — summarization checkpoints, entity tracking, topic stacks, and graceful context handoffs. Use when dialogues run long or span sessions and the agent keeps losing the thread.",
+    "category": "ai-research",
+    "path": "skills/conversation-memory",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/conversation-memory",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "dependency-scanner",
+    "description": "Manage software composition analysis — SBOMs, vulnerability triage, and remediation of third-party dependencies.",
+    "category": "security",
+    "path": "skills/dependency-scanner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/dependency-scanner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "embeddings-guide",
+    "description": "Work with text embeddings — choosing models, pooling, similarity measures, evaluation, and multilingual considerations. Use when building semantic search, clustering, or any similarity-based feature.",
+    "category": "ai-research",
+    "path": "skills/embeddings-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/embeddings-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "experiment-designer",
+    "description": "Design rigorous experiments — hypotheses, controls, randomization, power analysis, and preregistration. Use when planning any study where you need trustworthy causal conclusions.",
+    "category": "ai-research",
+    "path": "skills/experiment-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/experiment-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "graphrag",
+    "description": "Combine knowledge graphs with retrieval-augmented generation — graph construction, community summaries, and graph-guided retrieval. Use when RAG needs to answer questions spanning many documents.",
+    "category": "ai-research",
+    "path": "skills/graphrag",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/graphrag",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "hybrid-search",
+    "description": "Combine dense and sparse retrieval — BM25 + vectors, fusion algorithms, weighting, and tuning. Use when neither keyword nor semantic search alone is good enough.",
+    "category": "ai-research",
+    "path": "skills/hybrid-search",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/hybrid-search",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "incident-commander",
     "description": "Leading incident response — roles, communication, and decision-making under pressure — use when running or improving on-call response.",
     "category": "operations",
     "path": "skills/incident-commander",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/incident-commander",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "knowledge-graphs",
+    "description": "Build and query knowledge graphs — entity extraction, relation modeling, graph databases, and graph-based reasoning. Use when relationships between entities matter as much as the entities themselves.",
+    "category": "ai-research",
+    "path": "skills/knowledge-graphs",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/knowledge-graphs",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "model-context-protocol",
+    "description": "Understand the Model Context Protocol deeply — architecture, lifecycle, primitives, security model, and ecosystem patterns. Use when evaluating MCP for your stack or designing protocol-level integrations.",
+    "category": "ai-research",
+    "path": "skills/model-context-protocol",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/model-context-protocol",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "multi-agent-architect",
+    "description": "Design multi-agent systems — communication topologies, coordination protocols, shared state, consensus, and failure handling across agents. Use when one agent isn't enough and you need several to collaborate reliably.",
+    "category": "ai-research",
+    "path": "skills/multi-agent-architect",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/multi-agent-architect",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "on-call-guide",
+    "description": "Sustainable on-call — rotations, alert hygiene, handoffs, and burnout prevention — use when setting up or fixing on-call.",
+    "category": "operations",
+    "path": "skills/on-call-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/on-call-guide",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -54,6 +216,51 @@
     "license": "MIT"
   },
   {
+    "name": "qa-test-planner",
+    "description": "Plan software testing systematically — test strategy, risk-based prioritization, test case design, automation decisions, and defect triage. Use when deciding what to test and how before writing a single test.",
+    "category": "ai-research",
+    "path": "skills/qa-test-planner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/qa-test-planner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "rag-engineer",
+    "description": "Engineer retrieval-augmented generation systems — chunking, embeddings, hybrid retrieval, reranking, and grounded generation with citations. Use when building or fixing RAG pipelines.",
+    "category": "ai-research",
+    "path": "skills/rag-engineer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rag-engineer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "rbac-designer",
+    "description": "Design role-based access control — role engineering, permission modeling, hierarchies, and governance.",
+    "category": "security",
+    "path": "skills/rbac-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/rbac-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "reranking",
+    "description": "Rerank retrieval candidates with cross-encoder models — two-stage pipelines, model selection, latency trade-offs, and evaluation. Use when first-stage retrieval is broad but imprecise.",
+    "category": "ai-research",
+    "path": "skills/reranking",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/reranking",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "research-engineer",
+    "description": "Do applied AI research engineering — reproduce papers, run ablations, manage experiments, and turn prototypes into reliable systems. Use when bridging the gap between a research idea and working code.",
+    "category": "ai-research",
+    "path": "skills/research-engineer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/research-engineer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "runbook-writer",
     "description": "Writing runbooks that work at 3am — structure, diagnostics, and safe procedures — use when documenting operational response.",
     "category": "operations",
@@ -63,11 +270,29 @@
     "license": "MIT"
   },
   {
+    "name": "scheduled-approval-gate",
+    "description": "Handle scheduled publishing that parks on per-post approval — detect approval-gated slots, report pending approval instead of silent failure, and refire only after checking the first attempt did not already publish. Use for scheduled social posts, newsletters or any background publish job.",
+    "category": "workflow-automation",
+    "path": "skills/scheduled-approval-gate",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/scheduled-approval-gate",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "skill-curator",
     "description": "Safely vet and import third-party agent skills: read-only shallow clone, validate frontmatter, safety-scan every file, adapt tool-specific-isms, never execute repo code or installers, dedupe by content not just name. Use when adding skills from GitHub repos or community sources to a skills library.",
     "category": "workflow-automation",
     "path": "skills/skill-curator",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/skill-curator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "sre-pro",
+    "description": "Site reliability engineering — SLIs/SLOs, error budgets, and reliability practices — use when making systems reliable at scale.",
+    "category": "operations",
+    "path": "skills/sre-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/sre-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -86,6 +311,24 @@
     "category": "security",
     "path": "skills/threat-modeler",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/threat-modeler",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "vector-databases",
+    "description": "Choose and operate vector databases — indexing algorithms, filtering, scaling, and production concerns. Use when storing and querying embeddings at scale.",
+    "category": "ai-research",
+    "path": "skills/vector-databases",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/vector-databases",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "zero-trust-architect",
+    "description": "Design zero-trust architecture — identity-centric access, micro-segmentation, continuous verification, and phased migration.",
+    "category": "security",
+    "path": "skills/zero-trust-architect",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/zero-trust-architect",
     "author": "awesome-muse-skills",
     "license": "MIT"
   }

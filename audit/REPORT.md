@@ -1,4 +1,4 @@
-# Phase 1 — baseline and static admission review
+# Phase 1 — baseline and static admission review (historical snapshot)
 
 Date: 2026-12-27. Source commit: `e879b5fdf396ac9ed5d5955d14970ac549b35d64`.
 
@@ -24,3 +24,12 @@ The candidate intentionally removes the inherited website/publishing stack and b
 NOT CERTIFIED. Before promotion: complete independent review requirements under applicable RHODIZ policy, adjudicate the remaining inventory in batches, verify runtime authorization controls and establish required branch checks. The admission gate establishes exact membership and hashes, not certification.
 
 Local checks: `python3 audit/gate.py`, `python3 -B -m unittest discover -s audit -p 'test_*.py' -v`.
+
+
+## Phase 2 — semantic review and gate hardening
+
+- 27 additional original entrypoints fully read; total 37 static-review candidates. Nine more original entrypoints fully read but held for privacy, dependency verification, redundancy, accuracy or safety issues.
+- 21 imported skill findings adjudicated at the evidence-line/context level, not a complete imported-skill audit. Seven rejected as-is for documented unsafe behavior (remote installer pipelines or persistence instructions); the others remain held. No malicious intent or malware is asserted. The original texts and hashes remain in the baseline snapshot.
+- Current mutually exclusive dispositions: 37 static-review candidates, seven rejected as-is, 23 explicit holds, 3,418 not yet individually adjudicated. Total: 3,485. The original inventory shards retain the phase-1 status for provenance; current decision overlays are admitted.json and risk-decisions.json.
+- Hardened the gate against unreviewed routing metadata, duplicate JSON keys, altered baseline evidence, altered source hashes, added scripts/workflows, unexpected directories and symbolic links. Index descriptions and categories now must also match the hash-bound entrypoint; modifying both the index and metadata hash does not bypass this check.
+- All accepted skill contents remain byte-identical to their baseline MIT originals. Candidate remains NOT CERTIFIED; no dynamic or independent audit is claimed.

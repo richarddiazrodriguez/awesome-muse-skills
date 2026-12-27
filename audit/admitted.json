@@ -5,7 +5,17 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: baseline and regressions, no executable or remote service instructions. Logs require redaction and authorization.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "70b660789af5ec0d13f9549d236303af393a76dc3a8d8884524dfeed2c730096"
+  },
+  {
+    "name": "agent-management",
+    "sha256": "d6eabbbabb82d0f233e7b6da625f5fb149029d31f4e1cda7164709f8ee34b848",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Lifecycle and resource bounds; process/session isolation is not a security sandbox, enforce host boundaries.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "804d7e42aeacb34b94b5817786980d37cd5cbbdaa730f6d19860c54fcec38aa2"
   },
   {
     "name": "agent-memory-architectures",
@@ -13,7 +23,17 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: scoped memory and deletion design. No third-party endpoints; runtime must enforce access control and deletion authority.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f1d9a0fa17dff79974c8e9b8b7186f5a423111336c1cf777c70fc928478c3858"
+  },
+  {
+    "name": "agent-messaging",
+    "sha256": "62e0886e6e83f01a4ab0032aee784eb47211737215dd9fbea2e32a85976aac6e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Signed scoped messages, encrypted sensitive content; recipient permissions and redacted audit logs required.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c18258a6b74da81c2fdaf95ccd6df0c7ca4309fe5b2fac5b52c61f2123684be6"
   },
   {
     "name": "agent-orchestration",
@@ -21,7 +41,116 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: architectural guidance only. Dispatch and retry permissions must be enforced by runtime.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a5e0cfe5005d3c1b70f48fc8d475edc851663a1d4063bad944d33f5229fc9168"
+  },
+  {
+    "name": "agent-workflows",
+    "sha256": "8cca035960f1af2ce96c93366682d7b4c4ff106252243aede0307076051df297",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Scoped hooks, workflow composition and idempotency. Hooks/subagents require separate runtime authorization; logs must be redacted.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b97c6531ff80d369bbd60dab47fe2f951cbf764a95f288607eaa47e2f3715c62"
+  },
+  {
+    "name": "ai-safety",
+    "sha256": "c24c9d423668b02fbdd19cd0cdca302555dd7604d7e6ff614f1528349505ed2c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Lifecycle risk, eval, kill switches and escalation, with no executable commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2da2e8bd5d314c32b09c7d93ef1038b7722d7541b549e5dad4b39bf50d5dc7ae"
+  },
+  {
+    "name": "autonomous-agent-patterns",
+    "sha256": "78c22aae38bc32a84a50eda9fb7994049413925ffb2670f096296c2a1ec74e50",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Control-pattern selection and bounded loops; any code execution must be independently authorized.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fd88a4f118dd9178e7f5092b41933a8a92deb92cbd941dc58e021fd88a6977bd"
+  },
+  {
+    "name": "capacity-planner",
+    "sha256": "c03d214f54565948e3d9020fbc5d6dc44f9388ea13ef895c7f5c4c621a31227e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Forecast and load-test methodology; tests only in approved environments.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b759267c4af4aefce5a7fff39aef963b552535894e581337b9e79bf987b01dbd"
+  },
+  {
+    "name": "chunking-strategies",
+    "sha256": "00d7d33b7b431cdd40fc49419982315b860dbec8600952194385e0614d316416",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Structure-aware partitioning and evaluation; no executable or outbound instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "70aebeaf26e9240be9453c4b8536caa67d066f194ada483c20557fabcf591c68"
+  },
+  {
+    "name": "context-window-management",
+    "sha256": "2570f932a4c33daaa19043ece6f9f12e9ea5ac908451c44eda8f5c6114bdf832",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Context budgeting and structured state; never evict higher-authority instructions or retain personal data beyond policy.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "68b66fc14fcc377a051997becfbad87e257962007d282d8917c1530b4eea0f95"
+  },
+  {
+    "name": "conversation-memory",
+    "sha256": "536c2755a9703923afb2c68ed624f7af7dcfaa5f5b6d0be85783d7bf6d486e31",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Checkpoint and recency management; privacy/retention policies remain authoritative.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8fa459d43ac0624709ee7987c4621099906ed453fae85c118133d50a5a8d7fba"
+  },
+  {
+    "name": "dependency-scanner",
+    "sha256": "6bd09ec40e39943a4a13a77ce05aed0aecce347dc33696453d0ddc7409cead5c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "SBOM and risk-based update guidance; no package commands, upgrades must be reviewed.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "919de02724f0020b85055b207023b13f68ebc512afc7aa39d3a84129a9153658"
+  },
+  {
+    "name": "embeddings-guide",
+    "sha256": "bdaec3370c4f165109da3fe5cce516cd9e971c244a868ed1c787fea8856b9e8e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Embedding metric and model evaluation; use approved local or scoped processing only.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2e49513b7e1da3d997f4c1f36e99862f7b48f4e33c27224634c91064162f9c4b"
+  },
+  {
+    "name": "experiment-designer",
+    "sha256": "e95b339fec14c85976719b8f790d8d78fc2aa442d00287496b9787de9f75b47b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Controls, power and preregistration; conceptual only, no human experimentation authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5f7efae629e114d89a2cdc483e22ccf334a54c15fd15b17d327545fd2d6b33be"
+  },
+  {
+    "name": "graphrag",
+    "sha256": "c700c14183c7db1cdeed57dd67fa5c4f5193a9f89404f35628de66de63c492ef",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Graph construction and source-checked summaries; no executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "04e301cd623a834eec196d6f838092a19adbf6da6f8455330aeca7c4b7516a0d"
+  },
+  {
+    "name": "hybrid-search",
+    "sha256": "2a7485e4f60190045374b25cf8b18064ecc0fabc80a82c4bc615d3a6dac62a01",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "BM25/dense fusion and relevance evaluation; no remote endpoints or commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "9b27bbaae5b91361a35a96bbee4df06a5be760451069de3688429992c5fa0ade"
   },
   {
     "name": "incident-commander",
@@ -29,7 +158,44 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: incident coordination. External notices, rollback and failover require separate runtime authorization.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3bfc95f063b4993065b35bf25359ea9ae6f3835c69e87b10c77860eed1d334e6"
+  },
+  {
+    "name": "knowledge-graphs",
+    "sha256": "2e45a2eaaf97294a81f7dc80935bbdc997438442e3601c183848811bee6a060e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Provenance and graph schema, explicit validation; scope sensitive entity records.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a63fd665d27ebf3e7519fdf29c26bee35f324b43fe9ebc3a2da0744f9d1c105f"
+  },
+  {
+    "name": "model-context-protocol",
+    "sha256": "2fe8bcb819345ffdfbf1862a2dfd663efdd3305f58373a868262dfe19de7c87b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Protocol lifecycle and trust boundaries; guidance is conceptual, verify version-specific claims before deployment.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2dfb3f28164c6e6beccf7935d9e5fa896bed6ec96962a712e4d3893dc8b2a1f9"
+  },
+  {
+    "name": "multi-agent-architect",
+    "sha256": "bc0cef6b2b1b20b662d34b11248863aa6721460e22a2674488bed5daf5174ae8",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Coordination topology and structured messages; runtime must enforce agent identity, authorization, and scoped logging.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7d376c1806ec45020c0f106b4325c4d02d56e9fe65bb23b79782fd8af922fb92"
+  },
+  {
+    "name": "on-call-guide",
+    "sha256": "f6af00f0ee5434e6951bb559efa028f3ffc277e6d0e5fc55438b263f7fc4c66d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Alert and handoff design; external paging requires host authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e167becd8be985e4ea5fc2080ac03fe981e5c5722da1dc5cfacdf92b14587d3e"
   },
   {
     "name": "planning",
@@ -37,7 +203,8 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: planning, human checkpoints and handoff guidance; no executable payload.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7e37335fc860c4e480ac48e91079db4eb66e7ec7659aa62c389e99224dae0465"
   },
   {
     "name": "prompt-injection-defense",
@@ -45,7 +212,53 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: defensive threat modeling and least privilege. Adversarial testing only on authorized fixtures.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "296236983a3a0b0d2959d7dbe151096aba7b1a319fddeea06ae624d2d4907295"
+  },
+  {
+    "name": "qa-test-planner",
+    "sha256": "aff2b4e4117f36d53de6557490bb481d4f55b212d56c0c03e05b523023b64138",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Risk-based coverage and exit criteria; no external execution instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "243f02a25c293339c29bc42527862ae6b8fef1ea593fab828e742892c105646d"
+  },
+  {
+    "name": "rag-engineer",
+    "sha256": "c318a0b442f4429a83886cff38ebc596fca4f44adc2f272f43378d334da4d437",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Grounded retrieval and abstention; proprietary data must remain in approved processing scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0f2563b6f8989501cb08de49d1869bb08fa45cf539e75aa21713b36480065590"
+  },
+  {
+    "name": "rbac-designer",
+    "sha256": "635396ef46955b86b2ba64fecfe525516e7f83f190a74f80b02d821946e81a16",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Least privilege and staged roles migration; runtime authorization required for changed grants.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "503a9c284298e7aaa2d103fde6967b9725d8858637820aad488302142daba6ac"
+  },
+  {
+    "name": "reranking",
+    "sha256": "8c219c2e26cc47595419915225f856c2370298679f5a269854953d4f972cd3f0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Ranking/latency evaluation with fallback; only approved models and data boundaries.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "082975aef541316e432e091865fb66d56f091683515b7435d453f2d243982155"
+  },
+  {
+    "name": "research-engineer",
+    "sha256": "a94c1ac903ffb2c9899b6b709fdede8153cc6c63d1d15ab005f747acc973a123",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Reproduction and ablation methodology; independently vet data and code before execution.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f6b8892534b3f64e365082ea44985969c868d3fb9b8cfc705d091a7972afdff3"
   },
   {
     "name": "runbook-writer",
@@ -53,7 +266,17 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: documentation workflow and rollback recommendations. Does not grant permission to execute destructive examples.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f98bc4ac0be5161c3c82525ba53ece616ad843cee4cb1ab0041f118fa5b95a65"
+  },
+  {
+    "name": "scheduled-approval-gate",
+    "sha256": "7c3bea78852e9cc304f5895e5282cd2fb05476affec2f820401e0c67fb65c5d7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Explicit approval before retrying external publishing, duplicate avoidance; no provider-specific commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6943e7068ea02dbc8d257e26bdfe660bc19c0cc29aef2e3493119320ffa702f8"
   },
   {
     "name": "skill-curator",
@@ -61,7 +284,17 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: credential, destructive, network and shell matches are explicitly examples of risks to avoid, not steps to execute. Any clone/install requires separate authorization and review.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b92fdb4f43ebec05e5cf1f08242091ff8b1dd248fc72edcd42fe34748cb71816"
+  },
+  {
+    "name": "sre-pro",
+    "sha256": "49d4fcd6e753526f93c6a9515b248b49bf5c066ee82cc99775830cc7c606bd77",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "SLO design and toil reduction; no executable payload, operational changes require approval.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5fe361e1024e33bdd20cb576c3fe1c0798f7e73d95c05d25b476dcd89113a8a4"
   },
   {
     "name": "tdd-pro",
@@ -69,7 +302,8 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: behavior-driven tests and pseudocode. No external downloads or executable payload.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "48c81848a62e6fee29f620735d14057e20f2873d6b4d9dad40490b97b5321235"
   },
   {
     "name": "threat-modeler",
@@ -77,6 +311,25 @@
     "license": "MIT",
     "status": "REVIEWED_STATIC_CANDIDATE",
     "review_note": "Full text reviewed: STRIDE and design risk analysis. Testing requires authorized scope; no operational payload.",
-    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e27e7ea74fb4327699f69ef4a684e996571c5e4a9d9b588bbf5983329b2883b0"
+  },
+  {
+    "name": "vector-databases",
+    "sha256": "6a40969b607b872a2281512b5bad2508daee0b28fbbdbbe405b1919618dc53c3",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "ANN and tenancy design; managed service suggestion is not permission to transmit data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0b1b01369c5ffc99824a1d33ffff48fdfe4fb79e4841bad59c2d02c078482123"
+  },
+  {
+    "name": "zero-trust-architect",
+    "sha256": "05c0f383b2b09831e52b3b9fb2eab29d3f6f2f234af2a289ef971d1df36ace4c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Scope, identity and phased migration; no network change authorized by text.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "bd5a282dda1d63091f9d92514c292e813c7f69ef7508b08a9ee8fb6fab12643d"
   }
 ]

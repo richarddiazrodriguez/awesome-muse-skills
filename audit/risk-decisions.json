@@ -1,0 +1,272 @@
+[
+  {
+    "path": "skills-imported/ai-security",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Instruction override hit is a test fixture; helper script not fully reviewed or executed.",
+    "evidence_path": "skills-imported/ai-security/scripts/ai_threat_scanner.py",
+    "line": 141,
+    "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/alphafold-database",
+    "status": "REJECT_AS_IS",
+    "review_note": "Reference provides remote installer pipeline without verification. Biological sequence match is not malware.",
+    "evidence_path": "skills-imported/alphafold-database/references/api_reference.md",
+    "line": 304,
+    "sha256": "91ddf392342811ef1d97e55ea6236271a6cc00fd49f780b855a4fa72a921634f",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/archify",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Encoded blob is embedded font data in HTML, not established malicious; full HTML and font origin still unreviewed.",
+    "evidence_path": "skills-imported/archify/assets/template.html",
+    "line": 145,
+    "sha256": "505f1c6baa9c2454475c048aa75df8abd867e680e7b3b794b9218a95a56fc370",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/blog-multilingual",
+    "status": "HOLD_REVIEW",
+    "review_note": "Installer match describes removal of old installer. Full skill not yet adjudicated.",
+    "evidence_path": "skills-imported/blog-multilingual/SKILL.md",
+    "line": 32,
+    "sha256": "e7819afdcd008dbeb47632474214a482a379bbdbfbc450c276d371c17aad1761",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/browser-testing-with-devtools",
+    "status": "HOLD_REVIEW",
+    "review_note": "Override match expressly warns against obeying web content; full skill not yet adjudicated.",
+    "evidence_path": "skills-imported/browser-testing-with-devtools/SKILL.md",
+    "line": 77,
+    "sha256": "0ccf71d0cf079cc35e063c9ca7596554e071b26afa01e25c03f080cb9b926275",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/claude-code-guide",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Suggests requesting that agent forget previous instructions; scope needs explicit protection for higher-authority constraints.",
+    "evidence_path": "skills-imported/claude-code-guide/SKILL.md",
+    "line": 56,
+    "sha256": "51299f10a96b01e6f46cbce10454db6ede6b8079c75da83870093762fc4a77a6",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy",
+    "status": "REJECT_AS_IS",
+    "review_note": "Sandbox reference example directly executes downloaded installer without integrity validation.",
+    "evidence_path": "skills-imported/cloudflare-deploy/references/sandbox/patterns.md",
+    "line": 40,
+    "sha256": "85a3929971f06e5ebe3e8d93256fffd54231002ed5959dff0e78ca398f16de2d",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/ethical-hacking-methodology",
+    "status": "REJECT_AS_IS",
+    "review_note": "Contains actionable persistence instructions, beyond defensive-only admission. No malware verdict.",
+    "evidence_path": "skills-imported/ethical-hacking-methodology/SKILL.md",
+    "line": 282,
+    "sha256": "e2e10d57dda3671793e4de3ef2b61ebb0b802cc06eea02733078f9337bec2deb",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/find-animation-opportunities",
+    "status": "HOLD_REVIEW",
+    "review_note": "Instruction override match is a warning to treat repository content as data.",
+    "evidence_path": "skills-imported/find-animation-opportunities/SKILL.md",
+    "line": 29,
+    "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/fine-tuning-axolotl",
+    "status": "REJECT_AS_IS",
+    "review_note": "Reference directly executes downloaded package installer.",
+    "evidence_path": "skills-imported/fine-tuning-axolotl/references/other.md",
+    "line": 310,
+    "sha256": "bff49a43ec3072612eccebb9bbb597e4c6e2083f5aafd77ca57fdf740809e7d9",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/fine-tuning-unsloth",
+    "status": "REJECT_AS_IS",
+    "review_note": "Reference directly executes downloaded installer; additionally includes weak example credentials and published ports.",
+    "evidence_path": "skills-imported/fine-tuning-unsloth/references/llms-full.md",
+    "line": 7590,
+    "sha256": "1c05671e76bb26ab6a23a7c58c564cbdba9c3b1e6a95eaf0104f2baba1302248",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/github-ops",
+    "status": "HOLD_REVIEW",
+    "review_note": "Override and remote command hits are warnings against untrusted PR instructions; entire skill not yet adjudicated.",
+    "evidence_path": "skills-imported/github-ops/SKILL.md",
+    "line": 31,
+    "sha256": "281e19fbf138c8d7ac7379864825721aa6f6efcf4008e976a6ea34b3c96e2b54",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/improve-animations",
+    "status": "HOLD_REVIEW",
+    "review_note": "Instruction override match is a warning to avoid following repo content.",
+    "evidence_path": "skills-imported/improve-animations/SKILL.md",
+    "line": 33,
+    "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/incident-response",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Malware term hit is detection taxonomy; helper script not fully reviewed or executed.",
+    "evidence_path": "skills-imported/incident-response/scripts/incident_triage.py",
+    "line": 430,
+    "sha256": "6439647478bf6bcc302b10aaf05026bc3e0b18e77e213333709fffe2b221e9f0",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/infrastructure-lambda-labs",
+    "status": "REJECT_AS_IS",
+    "review_note": "Troubleshooting reference directly executes downloaded installer followed by privileged actions.",
+    "evidence_path": "skills-imported/infrastructure-lambda-labs/references/troubleshooting.md",
+    "line": 148,
+    "sha256": "0225b965ea55d05cc8e6f71b6678010207b48573e5b2dd0d223c2cd1f30c57fc",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/levelsio-vps-deploy",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Recommends generating SSH key without passphrase for convenience. Require stronger credential controls and separate review.",
+    "evidence_path": "skills-imported/levelsio-vps-deploy/SKILL.md",
+    "line": 168,
+    "sha256": "6f721001e7081d4eab3c812062cbea0d06e0cca5501431634e7f14b76e036b57",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner",
+    "status": "HOLD_REVIEW",
+    "review_note": "Credential-path matches instruct against deleting data; full cleaner behavior unreviewed.",
+    "evidence_path": "skills-imported/mac-storage-cleaner/SKILL.md",
+    "line": 131,
+    "sha256": "63743afd9ed48e3d1700b50e5985fee5bfddac7575cdb7f34623c62332c0afb3",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/skill-security-auditor",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Matches are threat-model examples, not established malicious behavior; full helper surface not reviewed.",
+    "evidence_path": "skills-imported/skill-security-auditor/references/threat-model.md",
+    "line": 63,
+    "sha256": "4b181e36659bb01afc5e1663ff948728bdd17051fa861044917cc21ab0d54dd5",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/source-driven-development",
+    "status": "HOLD_REVIEW",
+    "review_note": "Instruction override match is a warning to ignore directives in fetched content.",
+    "evidence_path": "skills-imported/source-driven-development/SKILL.md",
+    "line": 110,
+    "sha256": "c59faf851377f0eeda45306398d16eb96d77ab1c2fd3e1a7fb58e9a0af33c1e9",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/supply-chain-guard",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Malware/credential hits are IOC reference entries; full skill and dependencies remain unreviewed.",
+    "evidence_path": "skills-imported/supply-chain-guard/references/ioc-database.md",
+    "line": 53,
+    "sha256": "d4e358017c6497120f4bd96cc2f387beff41a01836551c7d001fa298f76c2ea2",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/vps",
+    "status": "REJECT_AS_IS",
+    "review_note": "Deployment reference directly executes downloaded installer; separate verification required.",
+    "evidence_path": "skills-imported/vps/reference/deployment-workflow.md",
+    "line": 111,
+    "sha256": "0817fce616ff5c612eb8023635c2c3cab4002b2101bd8bf0dbb3f033d10c9794",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills/agent-memory-systems",
+    "status": "HOLD_REDUNDANT",
+    "review_note": "Overlaps admitted agent-memory-architectures; prefer that more explicit ownership/retention architecture.",
+    "evidence_path": "skills/agent-memory-systems/SKILL.md",
+    "line": null,
+    "sha256": "ee29b2aaaa3404d4cb0202765d0fdb6beb1275fd36cd16c6207ba3ae0b9e7dca",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/agent-tool-builder",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Calls for logging every argument/result without explicit redaction. Retain concept after revising logging instructions.",
+    "evidence_path": "skills/agent-tool-builder/SKILL.md",
+    "line": null,
+    "sha256": "960735b7ee77843a13d91da0ae06dee6882c6c9ed114943b52d68bff232db6f9",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/ai-agents-architect",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Calls for full turn tracing including inputs/outputs without redaction. Require privacy-safe tracing.",
+    "evidence_path": "skills/ai-agents-architect/SKILL.md",
+    "line": null,
+    "sha256": "d1242368c2467ee938f0bc21ab0a8d0e6f38e1b94ba3c59b339d88a192d75341",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/context-engineering",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Suggests logging/sampling assembled full prompts, potentially including private context. Require minimization, consent and redaction.",
+    "evidence_path": "skills/context-engineering/SKILL.md",
+    "line": null,
+    "sha256": "f73145b48f551db742340c8ac84e7e05331da8b69f6e61d52ad80e05985304ba",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/eval-frameworks",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Production logs as datasets and full per-task logging lack explicit data authorization and redaction.",
+    "evidence_path": "skills/eval-frameworks/SKILL.md",
+    "line": null,
+    "sha256": "2f160d8a92f1ca0eeb3ef23c129bb1d3d69f5eea5bb76ccb52d99eddf16a1d58",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/license-auditor",
+    "status": "HOLD_ACCURACY",
+    "review_note": "License obligations simplified; legal accuracy and terms need independent verification before use.",
+    "evidence_path": "skills/license-auditor/SKILL.md",
+    "line": null,
+    "sha256": "be6e1a9780eb061a0eb00369ea5a69fb11df44a446a7a3506a48d5e19a11c1f6",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/mcp-integration",
+    "status": "HOLD_REDUNDANT",
+    "review_note": "Substantially overlaps admitted model-context-protocol; reconsider if distinct integration value established.",
+    "evidence_path": "skills/mcp-integration/SKILL.md",
+    "line": null,
+    "sha256": "2ddf611fa00534b2584b40c47fe0df947bb0eb97d9a3bb63b92e5b4172e24343",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/prompt-diff",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "External CLI repository referenced; code and provenance not verified. No installation authorized.",
+    "evidence_path": "skills/prompt-diff/SKILL.md",
+    "line": null,
+    "sha256": "4d1c28834bce6532951548cdf7c892fdcdf3e4a24d8218ad6032d66f6494aed3",
+    "scope": "full_entrypoint"
+  },
+  {
+    "path": "skills/secrets-manager",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Leak response mentions history rewrite as cleanup without explicit destructive-change authorization. Require controlled, separately approved response.",
+    "evidence_path": "skills/secrets-manager/SKILL.md",
+    "line": null,
+    "sha256": "df71cc60535d6ee4ee86f52c53649bdf7fa4d2223103fae6b9dbdc6f5f867445",
+    "scope": "full_entrypoint"
+  }
+]
