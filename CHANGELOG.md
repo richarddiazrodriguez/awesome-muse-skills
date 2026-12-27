@@ -9,3 +9,7 @@
 ## RHODIZ audit candidate 2
 - Expanded reviewed static candidates to 37. Recorded seven targeted rejections and 23 holds.
 - Hardened the admission gate against routing metadata injection, unexpected files, altered evidence and source-hash drift.
+
+## RHODIZ audit candidate 3
+- Offline AST triage of 724 Python scripts; two additional rejections for reproducible syntax failures.
+- Explicit license and duplicate-file policy flags for 1,551 distinct imports.

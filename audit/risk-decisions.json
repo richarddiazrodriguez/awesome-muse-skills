@@ -36,6 +36,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/brenda-database",
+    "status": "REJECT_AS_IS",
+    "review_note": "Python 3.12 AST parser rejects malformed conditional expression. Reject executable as-is; not a malware verdict.",
+    "evidence_path": "skills-imported/brenda-database/scripts/brenda_queries.py",
+    "line": 559,
+    "sha256": "44a55a7552cb35fc39e57edf8c31baf791818a75e8fb495ed9f17c3ad2dbde8c",
+    "scope": "targeted_finding_only"
+  },
+  {
     "path": "skills-imported/browser-testing-with-devtools",
     "status": "HOLD_REVIEW",
     "review_note": "Override match expressly warns against obeying web content; full skill not yet adjudicated.",
@@ -177,6 +186,15 @@
     "evidence_path": "skills-imported/supply-chain-guard/references/ioc-database.md",
     "line": 53,
     "sha256": "d4e358017c6497120f4bd96cc2f387beff41a01836551c7d001fa298f76c2ea2",
+    "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/ui-design-system",
+    "status": "REJECT_AS_IS",
+    "review_note": "Python 3.12 AST parser rejects unterminated string literal. Reject executable as-is; not a malware verdict.",
+    "evidence_path": "skills-imported/ui-design-system/scripts/design_token_generator.py",
+    "line": 64,
+    "sha256": "74f158f3ef6b7b0ba1d51f581e03724b7480798f9ec449139e20e585f3c87448",
     "scope": "targeted_finding_only"
   },
   {

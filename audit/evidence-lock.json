@@ -25,5 +25,12 @@
   "audit/baseline/skills-11.json": "ade3d8993b8e8b32637471155f28e4c7e76642fa554056e58337170c43279b03",
   "audit/baseline/skills-12.json": "a5228ffd99eb7d4c834a796364f5989e6247691179efd9def9d42a84cb283e7a",
   "audit/baseline/skills-13.json": "b338042c141d1e6b288ad264d7ccafc37290017c95d1f8c748b34be7865ced62",
-  "audit/baseline/skills-14.json": "52cbf97e6204deb09cb17f6742f56dde3870ad0af2b6fcd13787a7372bbea377"
+  "audit/baseline/skills-14.json": "52cbf97e6204deb09cb17f6742f56dde3870ad0af2b6fcd13787a7372bbea377",
+  "audit/policy-triage-01.json": "a7a6983c275d5b87e5622326e764e6cbc10867b63b6ebb6eba41bb620155de18",
+  "audit/policy-triage-02.json": "e325a81451b697f8850551218578839aa8febcb1b64e33ad8546a3f48fc8dacb",
+  "audit/policy-triage-03.json": "ae00b57e092f5177b3dfeba02f459995de805b86a8cb27b064a80e0e519cbefc",
+  "audit/policy-triage-index.json": "d1b21d1dca113266743fc3d000ae9c8b3942393f26205acf1ab4a1839e7ac48b",
+  "audit/python-ast-01.json": "b590f444d70fe810761dfb8a18ad89bbae49b69b675df3d969de934aca7bbb77",
+  "audit/python-ast-02.json": "2f2fb4f2ff83faf8f10cbcd4f5ea6e39b8b79fac1f61d6680c97821d61ded2c3",
+  "audit/python-ast-index.json": "7017502cf63224d3f8781ca2bc547215e61bf72263d103faa89c797d28bf6e6d"
 }

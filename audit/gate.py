@@ -8,7 +8,7 @@ META_KEYS = {"name","description","category","path","github_url","author","licen
 STATIC_FILES = {".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
                 ".github/workflows/admission.yml","audit/REPORT.md","audit/admitted.json","audit/gate.py",
                 "audit/test_gate.py","audit/scan_baseline.py","audit/baseline/index.json","audit/risk-decisions.json",
-                "audit/evidence-lock.json","skills.json","skills-imported.json"}
+                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","skills.json","skills-imported.json"}
 
 def digest(data): return hashlib.sha256(data).hexdigest()
 
@@ -57,6 +57,11 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
+    for stem in ("policy-triage","python-ast"):
+        path="audit/"+stem+"-index.json"; extra=load(root/path)
+        shards=extra["shards"]
+        if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
+        locked.add(path); locked.update("audit/"+n for n in shards)
     if set(lock)!=locked: raise ValueError("evidence lock missing or extra path")
     for path,sha in lock.items():
         f=root/path; require_file(f)
