@@ -1,5 +1,5 @@
 import io,json,pathlib,stat,unittest,zipfile
-from export_bundle import ROOT,MANIFEST,STATUS,build,canonical,sha,verify
+from export_bundle import ROOT,MANIFEST,STATUS,archive,build,canonical,sha,verify
 
 def bundle(entries):
     out=io.BytesIO()
@@ -39,6 +39,28 @@ class BundleTests(unittest.TestCase):
             entries=[(i,z.read(i),0o100644) for i in z.namelist() if i!=MANIFEST]
         m=dict(self.manifest);m["runtime_authorized"]=True
         entries.append((MANIFEST,canonical(m),0o100644));raw=bundle(entries)
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def self_pinned(self, mutator):
+        with zipfile.ZipFile(io.BytesIO(self.raw)) as z: contents={n:z.read(n) for n in z.namelist()}
+        m=json.loads(contents[MANIFEST]);mutator(m,contents);contents[MANIFEST]=canonical(m)
+        return archive(contents)
+    def test_self_pinned_trailing_bytes(self):
+        raw=self.raw+b"benign-trailer"
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_self_pinned_leading_bytes(self):
+        raw=b"benign-header"+self.raw
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_bool_schema(self):
+        raw=self.self_pinned(lambda m,c:m.update(schema=True))
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_duplicate_exclusion(self):
+        raw=self.self_pinned(lambda m,c:m["excluded"].append(dict(m["excluded"][0])))
+        with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_self_pinned_no_frontmatter(self):
+        def mutate(m,c):
+            row=next(r for r in m["entries"] if r["path"].startswith("skills/"))
+            b=b"not a skill";c[row["path"]]=b;row.update(sha256=sha(b),bytes=len(b))
+        raw=self.self_pinned(mutate)
         with self.assertRaises(ValueError):verify(raw,sha(raw))
     def test_invisible_content(self):
         raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,canonical({"schema":1,"status":STATUS,"runtime_authorized":False,"entries":[{"path":"LICENSE","sha256":sha(b"x"),"bytes":1},{"path":"skills/test/SKILL.md","sha256":sha("\u200b".encode()),"bytes":3}],"excluded":[]}),0o100644),("skills/test/SKILL.md","\u200b".encode(),0o100644)])

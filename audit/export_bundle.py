@@ -31,6 +31,32 @@ def read_regular(p):
 
 def canonical(obj):return (json.dumps(obj,sort_keys=True,ensure_ascii=False,separators=(",",":"))+"\n").encode("utf-8")
 
+def archive(contents):
+    buf=io.BytesIO()
+    with zipfile.ZipFile(buf,"w",compression=zipfile.ZIP_STORED) as z:
+        for p,b in sorted(contents.items()):
+            if len(b)>MAX_ENTRY: raise ValueError("entry too large")
+            zi=zipfile.ZipInfo(p,date_time=(1980,1,1,0,0,0));zi.create_system=3;zi.external_attr=(stat.S_IFREG|0o644)<<16
+            z.writestr(zi,b)
+    return buf.getvalue()
+
+def validate_skill(path,b):
+    s=safe_text(b)
+    if not s.startswith("---\n") or "\n---\n" not in s[4:]:raise ValueError("missing skill frontmatter")
+    front,body=s[4:].split("\n---\n",1)
+    fields={}
+    for line in front.splitlines():
+        m=re.fullmatch(r"(name|description|category|license): (\S.*)",line)
+        if m is None or m[1] in fields:raise ValueError("unsupported or duplicate frontmatter")
+        fields[m[1]]=m[2]
+    name=path.split("/")[1]
+    if set(fields) not in ({"name","description","category"},{"name","description","category","license"}) or fields["name"]!=name or not body.strip():raise ValueError("invalid skill identity")
+    if fields.get("license","MIT")!="MIT":raise ValueError("unexpected skill license")
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",fields["category"]):raise ValueError("invalid category")
+    desc=fields["description"]
+    if desc.startswith(("!", "&", "*", "|", ">", "{", "[")):raise ValueError("unsafe description syntax")
+    if desc.startswith(('"',"'")) and (len(desc)<3 or desc[-1]!=desc[0]):raise ValueError("unterminated description")
+
 def build(root):
     before=read_regular(root/"audit/admitted.json")
     validate(root)
@@ -52,13 +78,7 @@ def build(root):
     m={"schema":1,"status":STATUS,"runtime_authorized":False,"entries":[{"path":p,"sha256":sha(b),"bytes":len(b)} for p,b in sorted(contents.items())],"excluded":sorted(excluded,key=lambda x:x["path"])}
     contents[MANIFEST]=canonical(m)
     if len(contents)>MAX_FILES or sum(map(len,contents.values()))>MAX_TOTAL: raise ValueError("bundle size limit")
-    buf=io.BytesIO()
-    with zipfile.ZipFile(buf,"w",compression=zipfile.ZIP_STORED) as z:
-        for p,b in sorted(contents.items()):
-            if len(b)>MAX_ENTRY: raise ValueError("entry too large")
-            zi=zipfile.ZipInfo(p,date_time=(1980,1,1,0,0,0));zi.create_system=3;zi.external_attr=(stat.S_IFREG|0o644)<<16
-            z.writestr(zi,b)
-    raw=buf.getvalue()
+    raw=archive(contents)
     verify(raw,sha(raw))
     return raw,m
 
@@ -88,19 +108,27 @@ def verify(raw,expected):
             if i.is_dir() or i.create_system!=3 or i.external_attr!=(stat.S_IFREG|0o644)<<16 or i.flag_bits!=0 or i.compress_type!=zipfile.ZIP_STORED or i.file_size>MAX_ENTRY or i.compress_size!=i.file_size or i.extra or i.comment:
                 raise ValueError("unexpected ZIP attributes")
         if sum(i.file_size for i in infos)>MAX_TOTAL or MANIFEST not in names or "LICENSE" not in names:raise ValueError("missing or oversized contents")
-        m=unique_json(z.read(MANIFEST))
-        if set(m)!={"schema","status","runtime_authorized","entries","excluded"} or m["schema"]!=1 or m["status"]!=STATUS or m["runtime_authorized"] is not False:raise ValueError("not a static-review candidate")
+        manifest_bytes=z.read(MANIFEST);m=unique_json(manifest_bytes)
+        if not isinstance(m,dict) or canonical(m)!=manifest_bytes:raise ValueError("noncanonical manifest")
+        if set(m)!={"schema","status","runtime_authorized","entries","excluded"} or type(m["schema"]) is not int or m["schema"]!=1 or m["status"]!=STATUS or m["runtime_authorized"] is not False:raise ValueError("not a static-review candidate")
+        if not isinstance(m["entries"],list) or not isinstance(m["excluded"],list):raise ValueError("invalid manifest collections")
         expected_names=set()
+        contents={MANIFEST:manifest_bytes}
         for row in m["entries"]:
             p=row["path"]
             if set(row)!={"path","sha256","bytes"} or p in expected_names or p==MANIFEST or p not in names or not HEX.fullmatch(row["sha256"]):raise ValueError("invalid entry manifest")
             b=z.read(p);safe_text(b)
+            if p!="LICENSE":validate_skill(p,b)
+            contents[p]=b
             if sha(b)!=row["sha256"] or type(row["bytes"]) is not int or len(b)!=row["bytes"]:raise ValueError("content digest mismatch")
             expected_names.add(p)
         if expected_names!=names-{MANIFEST}:raise ValueError("member set differs from manifest")
+        excluded_names=set()
         for row in m["excluded"]:
-            if set(row)!={"path","reason"} or not SKILL.fullmatch(row["path"]) or row["path"] in names or not isinstance(row["reason"],str):raise ValueError("invalid exclusion")
+            if set(row)!={"path","reason"} or not SKILL.fullmatch(row["path"]) or row["path"] in names or row["path"] in excluded_names or not isinstance(row["reason"],str):raise ValueError("invalid exclusion")
+            excluded_names.add(row["path"])
         if not any(SKILL.fullmatch(p) for p in expected_names):raise ValueError("empty skill bundle")
+        if archive(contents)!=raw:raise ValueError("noncanonical ZIP byte layout")
         return m
 
 def main():

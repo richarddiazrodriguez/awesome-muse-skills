@@ -54,7 +54,7 @@
   "audit/independent/imports-17.txt": "a5bcbe6f128f6730247f8996a45ad8e6b9a87e0661c0d2a05d05cae54cc42c24",
   "audit/independent/imports-18.txt": "e9cedb166ea900c67d9705d8852de4c1ff0af6799bbd4d31b008345faec50cb7",
   "audit/independent/imports-19.txt": "b445b804139247c42e4ad234df88b8d9c62090a759b0a9799521a07dceec3fd1",
-  "audit/independent/index.json": "5999c4c5be4ede875395c164135aadddc89de3c84d5e485dbdc8ec29335c6e67",
+  "audit/independent/index.json": "768c3b13d4cefd2e32623afe58eea83c19031d0caa8d49d0d074c42701ac218e",
   "audit/independent/originals-01.txt": "fa671a52380a91584faa3cd1f6d77f8c16378f83316e31b8764869bed98401d1",
   "audit/independent/originals-02.txt": "be1230d18595924e414a642ef471656449525773d0913210f0b974abb064f001",
   "audit/independent/originals-03.txt": "dd6310cacad4c43dd8793dc89834a3fd7842a31b1fa54e7df8c195611d82c6f9",
@@ -63,5 +63,6 @@
   "audit/independent/originals-06.txt": "bb7fd4b247ab2ada695918d6686025f95b917763498046f95ccd02a97480bba0",
   "audit/independent/scanner-imports.txt": "f3e0c46224a6ada418f16894edc3491783ddf0998d2aa91d57b939700ad462e8",
   "audit/independent/scanner-originals.txt": "7abdb1943796d5fa84cdf88021cd5c6eccf1cbfcf0b9cb6473e543f75cca77b9",
-  "audit/independent/semantic-originals.txt": "b11245655e62598eed5db82d0e09b14ada49834a6f9f2eb290f5f41c31274db6"
+  "audit/independent/semantic-originals.txt": "b11245655e62598eed5db82d0e09b14ada49834a6f9f2eb290f5f41c31274db6",
+  "audit/independent/gate-recheck.txt": "94a3d694f2cc8e5eabd4e61b414020745e9f9734d33c643ca28f1457a9713985"
 }

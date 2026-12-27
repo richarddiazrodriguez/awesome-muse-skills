@@ -81,7 +81,7 @@ def validate(root):
     if len(independent["reports"])!=3 or {r["reviewer"] for r in independent["reports"]}!={"originals","imports","gate"}:raise ValueError("missing independent report")
     for part in independent["support"]:
         n=part["path"]
-        if n not in {"scanner-originals.txt","semantic-originals.txt","scanner-imports.txt","gate-probes.txt"}:raise ValueError("invalid independent support")
+        if n not in {"scanner-originals.txt","semantic-originals.txt","scanner-imports.txt","gate-probes.txt","gate-recheck.txt"}:raise ValueError("invalid independent support")
         fp=root/"audit/independent"/n;require_file(fp)
         data=fp.read_bytes()
         if digest(data)!=part["sha256"] or len(data)!=part["bytes"]:raise ValueError("independent support mismatch")

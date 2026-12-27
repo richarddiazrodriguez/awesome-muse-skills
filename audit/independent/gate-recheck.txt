@@ -1,0 +1,47 @@
+{
+  "reviewer": "C re-review (read-only)",
+  "snapshot": "1811c995c60eb9a790ee5cb6197d5a1d16ccdf8e",
+  "tree": "5bcf52c8fbdc701890156fb9bbe0fccc729774a0",
+  "gate": "PASS 34",
+  "tests": "43/43 PASS",
+  "review_export": {
+    "sha256": "238baf334e43c3f6150a3679e1973eac5d699c0dc31b014585dd58e920330804",
+    "skill_count": 33,
+    "entry_count": 35,
+    "all_modes": "100644 regular",
+    "only_members": "SKILL.md, LICENSE, bundle-manifest.json",
+    "excluded": "runbook-writer U+FE0F",
+    "status": "STATIC_REVIEW_ONLY_NOT_AUTHORIZED_FOR_AGENT_ACTIVATION",
+    "runtime_authorized": false,
+    "production_authorization": "exit 1 BLOCKED",
+    "expected_digest_required": true,
+    "wrong_original_digest_after_append": "rejected"
+  },
+  "residuals": [
+    {
+      "id": "C2-01",
+      "severity": "MEDIUM",
+      "repro": "Benign prefix or suffix added to ZIP accepted when caller supplies digest of newly altered ZIP; original digest rejects.",
+      "fix": "Reconstruct canonical archive byte-for-byte and compare or enforce exact local+central+EOCD bounds. Treat independently pinned exact trusted builder output as review only."
+    },
+    {
+      "id": "C2-02",
+      "severity": "MEDIUM",
+      "repro": "Verifier accepts a self-pinned synthetic text named SKILL.md without frontmatter; external digest is identity not approval.",
+      "fix": "Strict frontmatter validation and independent release manifest authorization, with pinned signer or supplied digest from actual independent trust authority."
+    },
+    {
+      "id": "C2-03",
+      "severity": "LOW",
+      "repro": "Manifest schema boolean true passes equality check against 1; duplicate excluded paths accepted.",
+      "fix": "Require type(schema) is int and unique excluded paths."
+    },
+    {
+      "id": "C2-04",
+      "severity": "CRITICAL_PRODUCTION_BLOCKER_KNOWN",
+      "repro": "Trust anchor must be independently supplied; current repo only offers review candidate and intentionally blocks production activation. Same-tree evidence is mutable; runtime target not tested.",
+      "fix": "External reviewer/signer and immutable verified release, capability broker and real runtime adversarial testing. No release or activation until adjudicated."
+    }
+  ],
+  "verdict": "Conditional pass for exact reproducibly built review-only archive integrity and restricted member set. NO_GO production; no assurance of malware absence or prompt injection immunity."
+}
