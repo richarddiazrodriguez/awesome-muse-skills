@@ -136,7 +136,7 @@ A skill is guidance, not permission to invoke tools. Do not load the catalog as 
 - [Audit report](audit/REPORT.md)
 - [Full baseline inventory](audit/baseline/index.json): per-file SHA-256, flags and per-skill disposition.
 - [Hash-bound candidate list](audit/admitted.json).
-- [Targeted risk decisions](audit/risk-decisions.json): 35 rejected as-is, 887 held for remediation or additional review.
+- [Targeted risk decisions](audit/risk-decisions.json): 39 rejected as-is, 924 held for remediation or additional review.
 - [Python AST triage](audit/python-ast-index.json) and [license/duplicate policy triage](audit/policy-triage-index.json).
 - [Phase 5 independent reviews and dependency provenance](audit/phase5-index.json).
 - [Phase 6 independent reviews](audit/phase6-index.json) and [Shell/JS static triage](audit/script-triage-index.json).

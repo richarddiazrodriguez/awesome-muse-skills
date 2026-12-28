@@ -126,3 +126,11 @@ Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 
 ## Phase 8 — full tracked-file import/multifile queue checkpoint
 
 108 skills, 152 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 108 new precautionary source-bound holds/rejections; no imports admitted. Totals: 122 static candidates, 35 rejected as-is, 887 held, 2441 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
+
+## Phase 7 continued — publisher adjudication
+
+Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 643 unique first-pass records and 121 second-pass records; all original SHA-256 verified. 25 second-pass concurrences read in full by publisher, with 11 static candidate admissions and 14 holds, subject to exact metadata validation. Distinct sessions use the same RHODIZ-Fast model, not independent model families. Phase 7 dispositions: {'REVIEWED_STATIC_CANDIDATE': 11, 'HOLD_DEPENDENCY': 82, 'HOLD_REDUNDANT': 7, 'HOLD_ACCURACY': 167, 'HOLD_PRIVACY_FIX': 191, 'HOLD_SAFETY_FIX': 133, 'HOLD_ARTIFACT': 3, 'REJECT_AS_IS': 8}. Total 122 static candidates, 35 rejected, 895 held, 2433 not individually adjudicated; 41 proposals are excluded pending second pass. No runtime, AV or dependency certification.
+
+## Phase 8 — full tracked-file import/multifile queue checkpoint
+
+141 skills, 193 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 141 new precautionary source-bound holds/rejections; no imports admitted. Totals: 122 static candidates, 39 rejected as-is, 924 held, 2400 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.

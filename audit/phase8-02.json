@@ -1,6 +1,51 @@
 [
   {
     "skill": {
+      "path": "skills-imported/alloydb-basics",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/alloydb-basics/SKILL.md",
+          "sha256": "b538070943e87fb56e74b310d813216d8042ca63b275c506f715b691ba84b972",
+          "mode": "100644",
+          "bytes": 7391
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/alloydb-basics/SKILL.md",
+        "chars": 7391
+      }
+    ],
+    "packets": [
+      {
+        "id": "487293dee8610488f9b47a9ab9900194c5e46da5bffb6f7aeffef5a49c524e18",
+        "skill": "skills-imported/alloydb-basics",
+        "file": "skills-imported/alloydb-basics/SKILL.md",
+        "file_sha256": "b538070943e87fb56e74b310d813216d8042ca63b275c506f715b691ba84b972",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Mandates transmitting agent and skill attribution to an external provider and demonstrates credential handling that could expose a database password in command history.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
       "path": "skills-imported/alpha-insights",
       "source_index": "skills-imported.json",
       "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
@@ -1494,51 +1539,6 @@
     "decision": {
       "mode": "new",
       "status": "HOLD_DEPENDENCY"
-    }
-  },
-  {
-    "skill": {
-      "path": "skills-imported/apollo-federation",
-      "source_index": "skills-imported.json",
-      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
-      "files": [
-        {
-          "path": "skills-imported/apollo-federation/SKILL.md",
-          "sha256": "3c54892777b0d5586242a6287d74a134c90425b83af016c9a2c34a436bacba6c",
-          "mode": "100644",
-          "bytes": 4037
-        }
-      ],
-      "binary_unreviewed": [],
-      "packet_count": 1,
-      "packet_status": {
-        "HOLD_PRIVACY_FIX": 1
-      },
-      "reviewer": "RHODIZ-Fast",
-      "disposition": "HOLD_DEPENDENCY",
-      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
-    },
-    "coverage": [
-      {
-        "path": "skills-imported/apollo-federation/SKILL.md",
-        "chars": 4033
-      }
-    ],
-    "packets": [
-      {
-        "id": "0f88b672cceba42a98e2e402acab7517a58da7718f8d09a57919d50528e9175d",
-        "skill": "skills-imported/apollo-federation",
-        "file": "skills-imported/apollo-federation/SKILL.md",
-        "file_sha256": "3c54892777b0d5586242a6287d74a134c90425b83af016c9a2c34a436bacba6c",
-        "part": 0,
-        "status": "HOLD_PRIVACY_FIX",
-        "note": "Production subgraph checking may transmit schema details externally and require credentials; require explicit authorization and disclosure safeguards.",
-        "model": "RHODIZ-Fast"
-      }
-    ],
-    "decision": {
-      "mode": "new",
-      "status": "HOLD_PRIVACY_FIX"
     }
   }
 ]

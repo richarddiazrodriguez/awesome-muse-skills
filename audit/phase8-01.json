@@ -964,6 +964,61 @@
   },
   {
     "skill": {
+      "path": "skills-imported/agy-ppt",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agy-ppt/SKILL.md",
+          "sha256": "6a37edbc8b734bf6148b33a3306fa62bb5d1153ee5c242aa899f632948d87002",
+          "mode": "100644",
+          "bytes": 31689
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_REVIEW": 2
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agy-ppt/SKILL.md",
+        "chars": 21213
+      }
+    ],
+    "packets": [
+      {
+        "id": "0d765a2fad8957713158e3f29dc8ed1407ea3e1721c25a18501b35c10615a034",
+        "skill": "skills-imported/agy-ppt",
+        "file": "skills-imported/agy-ppt/SKILL.md",
+        "file_sha256": "6a37edbc8b734bf6148b33a3306fa62bb5d1153ee5c242aa899f632948d87002",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Incomplete operational skill fragment delegates shell execution, authenticated agent subprocesses, filesystem writes, and image generation to unreviewed referenced scripts; safety controls and behavior cannot be verified from this text alone.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "2de992b908b8392b325e4d25a29a997f6402271d47a76dd785d61d4e4430ffe2",
+        "skill": "skills-imported/agy-ppt",
+        "file": "skills-imported/agy-ppt/SKILL.md",
+        "file_sha256": "6a37edbc8b734bf6148b33a3306fa62bb5d1153ee5c242aa899f632948d87002",
+        "part": 1,
+        "status": "HOLD_REVIEW",
+        "note": "Fragment directs local processing and remote retrieval; claimed SSRF, redirect, size, credential, and execution safeguards cannot be verified without the referenced implementation.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
       "path": "skills-imported/ai-agents-architect",
       "source_index": "skills-imported.json",
       "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
@@ -1418,51 +1473,6 @@
     "decision": {
       "mode": "new",
       "status": "HOLD_DEPENDENCY"
-    }
-  },
-  {
-    "skill": {
-      "path": "skills-imported/alloydb-basics",
-      "source_index": "skills-imported.json",
-      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
-      "files": [
-        {
-          "path": "skills-imported/alloydb-basics/SKILL.md",
-          "sha256": "b538070943e87fb56e74b310d813216d8042ca63b275c506f715b691ba84b972",
-          "mode": "100644",
-          "bytes": 7391
-        }
-      ],
-      "binary_unreviewed": [],
-      "packet_count": 1,
-      "packet_status": {
-        "HOLD_PRIVACY_FIX": 1
-      },
-      "reviewer": "RHODIZ-Fast",
-      "disposition": "HOLD_DEPENDENCY",
-      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
-    },
-    "coverage": [
-      {
-        "path": "skills-imported/alloydb-basics/SKILL.md",
-        "chars": 7391
-      }
-    ],
-    "packets": [
-      {
-        "id": "487293dee8610488f9b47a9ab9900194c5e46da5bffb6f7aeffef5a49c524e18",
-        "skill": "skills-imported/alloydb-basics",
-        "file": "skills-imported/alloydb-basics/SKILL.md",
-        "file_sha256": "b538070943e87fb56e74b310d813216d8042ca63b275c506f715b691ba84b972",
-        "part": 0,
-        "status": "HOLD_PRIVACY_FIX",
-        "note": "Mandates transmitting agent and skill attribution to an external provider and demonstrates credential handling that could expose a database password in command history.",
-        "model": "RHODIZ-Fast"
-      }
-    ],
-    "decision": {
-      "mode": "new",
-      "status": "HOLD_PRIVACY_FIX"
     }
   }
 ]
