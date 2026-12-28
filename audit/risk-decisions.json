@@ -4941,6 +4941,384 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/doherty-threshold",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/doherty-threshold/SKILL.md",
+    "line": null,
+    "sha256": "873404019ba748efe8e9705fb7e29228e31fd3e0270a8a313296a0731f525933",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/domain",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/domain/SKILL.md",
+    "line": null,
+    "sha256": "120d5a3eeafcbbca5d28a996ce534d7fb595714a8a7a600e5a7fadc4be2a5ff4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/doordash-group-orders",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/doordash-group-orders/SKILL.md",
+    "line": null,
+    "sha256": "ae22f5f02488641d3e1a63857296e6a7e6958cb603a34ccd967df843c27d7c1f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/doordash-order-ledger",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/doordash-order-ledger/SKILL.md",
+    "line": null,
+    "sha256": "372b892206f533ea0b2631953d921dbb253752ab6d1b8ccd26d491e5c4929225",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/doordash-order-playbooks",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/doordash-order-playbooks/SKILL.md",
+    "line": null,
+    "sha256": "4673bfb0713d793e7ceb5fde18ea9b31775608d504d9b6802173ce6b4bd73e28",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/dotnet-backend",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/dotnet-backend/SKILL.md",
+    "line": null,
+    "sha256": "4d2c39335d42e3a3d10cf2aa48f1c47f31a8dc22c33dfd8fc3b32342db80ea5f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/douyin-upload",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/douyin-upload/SKILL.md",
+    "line": null,
+    "sha256": "1eb28160ad86bcb1672cc352ada7bb65a476149e027dbd1f13dd96f1260efa4d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/draft-nda",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/draft-nda/SKILL.md",
+    "line": null,
+    "sha256": "e37a613bae8038220aac1e45f73596a419920015abe28d4a012d339a0e018247",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/drizzle-orm-expert",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/drizzle-orm-expert/SKILL.md",
+    "line": null,
+    "sha256": "6fd4b77b0d00cb81a5850d79ed0771d90ea177fc8094cfa5f6ea1fb0c4fa2c64",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/dubbing",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/dubbing/SKILL.md",
+    "line": null,
+    "sha256": "f7323c58007df8fb941c78ede135e5aa2cc784e08764180a8f61a4cc1fe5dc5e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/duckdb-docs",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/duckdb-docs/SKILL.md",
+    "line": null,
+    "sha256": "e6388de6257665f71da783b4d4e7b3072d788c0fbc4ce280959fb3c9191d4489",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/dummy-dataset",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/dummy-dataset/SKILL.md",
+    "line": null,
+    "sha256": "35ca70a479f3c9cbdbee2d59c56d777886a8788aa79bd4bf3258b2cf557937aa",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/durable-objects",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/durable-objects/SKILL.md",
+    "line": null,
+    "sha256": "ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/dwarf-expert",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/dwarf-expert/SKILL.md",
+    "line": null,
+    "sha256": "c4623d2d9c5a31c7722a293a96038817631e7d511f256613b4cbfa417c24466a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/e2e",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/e2e/SKILL.md",
+    "line": null,
+    "sha256": "8163b7b558fb24b80811ace7716f9cf385ae9a294c514e9d61a27720f13f7f2f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ecom",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ecom/SKILL.md",
+    "line": null,
+    "sha256": "452de42a71249a33de84e846fa0e4db3c9f711c0030bb25a376d120790f980f6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ecommerce",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ecommerce/SKILL.md",
+    "line": null,
+    "sha256": "2a7f31f768c8e417825e389f8e29185dbbadbd9c179139880197fdcdb676efda",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/economy-designer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/economy-designer/SKILL.md",
+    "line": null,
+    "sha256": "526967bfe3b8bcfc8f67f22d6730a8fdcfd236ccd6bb71c890c951dc84c4c16c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/edit-timeline-studio",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/edit-timeline-studio/SKILL.md",
+    "line": null,
+    "sha256": "16ae9721f02451fb75257fd88f92cf3918faa4e414c56cf5838e3a179ac793b5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/editorial-portfolio-chapters",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/editorial-portfolio-chapters/SKILL.md",
+    "line": null,
+    "sha256": "763b2eb851228aee7af65914b2f45f062677e03a17f8d2dd50441bdd733b5d8e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/editorial-service-booking",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/editorial-service-booking/SKILL.md",
+    "line": null,
+    "sha256": "a02695cff83e0c419f17a9ace237ac543f677a75e3242c51ce9f16c801eccbd2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/editorial-tech",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/editorial-tech/SKILL.md",
+    "line": null,
+    "sha256": "9f032de321c81b2e7ae7fa451d6b3c7bdb7dfbf082ff735e5af4868e3a0b9300",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/electron-development",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/electron-development/SKILL.md",
+    "line": null,
+    "sha256": "86e566a3592ce16903a855e74fddb3422e8742d020e3162be83da13bd4658a8e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/elixir-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/elixir-pro/SKILL.md",
+    "line": null,
+    "sha256": "980dfbc0f3c5a2ee94c1033194989a0faac0db37839828e0f750b13bf2ad3de5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-and-password-best-practices",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-and-password-best-practices/SKILL.md",
+    "line": null,
+    "sha256": "70591495def0161b5adec5c697dd7740b75e80b16526654beff51f5611098e0a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-best-practices",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-best-practices/SKILL.md",
+    "line": null,
+    "sha256": "f1b957138619784e2c22f7ae689bde6e903a8134ee52d626d8846809382ef0c8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-composer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-composer/SKILL.md",
+    "line": null,
+    "sha256": "41ef0b0906ea45a8802bbc5f81b9b12a90a64d4d6fd304618216b2562eefba60",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-marketing-bible",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-marketing-bible/SKILL.md",
+    "line": null,
+    "sha256": "37108511fdc8651bf317a89f13ec5b4f83cfd264f3656accc2111e08cd8aafb8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-sequence",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-sequence/SKILL.md",
+    "line": null,
+    "sha256": "3db17b4bfcb1bbcf1487891b95391561db7f5a2ca6c397392d64c0aea7abd00e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-systems",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-systems/SKILL.md",
+    "line": null,
+    "sha256": "e112c9d65e6816a05598df03de3bd077687ae50775026bbbb5157b44795f6f40",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-template-builder",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-template-builder/SKILL.md",
+    "line": null,
+    "sha256": "0fb02aec34ece164086e38681697ee56e4ff8c801c09b90c7ccb1f012aea485d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/email-testing",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/email-testing/SKILL.md",
+    "line": null,
+    "sha256": "86efc29869a2b681b2f6e5f581eb066dc30de28f9067f3bbc8d1ee444727fa1b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/emails",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/emails/SKILL.md",
+    "line": null,
+    "sha256": "e4e9a121a87217f74693e48e00d1fb9a020a9c27220959c7ba41dce3c0999f51",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/emil-design-eng",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/emil-design-eng/SKILL.md",
+    "line": null,
+    "sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/empathy-map",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/empathy-map/SKILL.md",
+    "line": null,
+    "sha256": "5ff067f1988d8a75992fbae3b20bc37007756a8bd2b62072b2f9991c427a94c6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/emulo",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/emulo/SKILL.md",
+    "line": null,
+    "sha256": "10c2ebb1697f6f69e7525ed2e7586f7e9b3a07579b4e7d1b07fe9ce53829028e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/engramory",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/engramory/SKILL.md",
+    "line": null,
+    "sha256": "2d6467bd458404ec21702d7ed10e816e15b9da9135bfcbe8172963583c5b5437",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/enhance-prompt",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/enhance-prompt/SKILL.md",
+    "line": null,
+    "sha256": "ccb200c798072438b642b1fa6a5c515563159e2fab3d56e813d76d8afa9a7ce6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/enrich-lead",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/enrich-lead/SKILL.md",
+    "line": null,
+    "sha256": "888c205ce11102c84e7fbb2ef6cea64087593fdceb7468688a3e625e761ad6cd",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/entra-agent-id",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/entra-agent-id/SKILL.md",
+    "line": null,
+    "sha256": "ae56d3b42323dd25ed5ab7988fad3810487d3fbadfcb348b086182305d4e0784",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/entry-point-analyzer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/entry-point-analyzer/SKILL.md",
+    "line": null,
+    "sha256": "167dca47592a8bd248916ca06977103cadc6b9492fe701ad6a6464b38fec0aec",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/environment",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/environment/SKILL.md",
+    "line": null,
+    "sha256": "5b67fbf721c8738db09f7eff899b0e1d0cdd9716f78d98e5204eaf05b57302a7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/environment-setup-guide",
     "evidence_path": "skills-imported/environment-setup-guide/SKILL.md",
     "line": 95,
@@ -4948,6 +5326,69 @@
     "review_note": "Linux instructions pipe a remotely fetched installer into privileged shell without artifact verification. Windows line 102 downloads and executes a script with process execution-policy bypass.",
     "sha256": "c0923163a9c667f11dc0311f8e73ff12f0aa5b95edbf42e645bd49772c3d63c7",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/eol-message",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/eol-message/SKILL.md",
+    "line": null,
+    "sha256": "bde8a1f36208816b78e303d65935f9f12011c0fdbcbc0a47268b310f9d86daeb",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/epic-breakdown-advisor",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/epic-breakdown-advisor/SKILL.md",
+    "line": null,
+    "sha256": "244052238d2a0616fe7323610fde2f30b5749c43110d236c497c9d6e673a6dbe",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/epic-hypothesis",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/epic-hypothesis/SKILL.md",
+    "line": null,
+    "sha256": "745140f00f5cf8822f85e04be42ffa53ff6c703c07ce897e48170cc5c2c4c552",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/error-handling-ux",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/error-handling-ux/SKILL.md",
+    "line": null,
+    "sha256": "b0bc3af42aa16f23a342de2c885d178c4f5c1102b30d9f95f2cddaa0b43ad14b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/error-resolver",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/error-resolver/SKILL.md",
+    "line": null,
+    "sha256": "bf4b3a7f476bf793cf317ed790398d9c8a7c63ada5cf635c96a22471fdf6ab46",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/eskill",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/eskill/SKILL.md",
+    "line": null,
+    "sha256": "41a4b960daa0b67715b8e9114056a7a9f29f12e596140e85fbbe47ea5de6d4b8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/espresso-skill",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/espresso-skill/SKILL.md",
+    "line": null,
+    "sha256": "460208377da2899645014dcd0b55d61880b3cd34eae8af62b2ccf12396ad26f7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/ethical-hacking-methodology",
@@ -4959,6 +5400,348 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/eval-genius",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/eval-genius/SKILL.md",
+    "line": null,
+    "sha256": "382ae8578c291e3a936399d594a0e8ea8609fca2f9d60c801b22723e96c54707",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/evaluate-skill",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/evaluate-skill/SKILL.md",
+    "line": null,
+    "sha256": "333176d3a4f8b246248e76b49df4e43fff9dab4251a6a7d1974fd5157fd0d810",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/evaluation",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/evaluation/SKILL.md",
+    "line": null,
+    "sha256": "e87dcb36c7a6521b1f8a006cae0aa34d7f374081f317cbf8feff0b3dd730edc1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/event-sourcing-architect",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/event-sourcing-architect/SKILL.md",
+    "line": null,
+    "sha256": "a53c1719d5c43120a560b84914924a5f55adf24cf9d2ad970e0ade230d85bc23",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/everyinfra",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/everyinfra/SKILL.md",
+    "line": null,
+    "sha256": "96688f6d1934b3ab2ef9acf1f736b6afb1f9ac1dc47b3acd4e9bfcc3d4e0b1a1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/evident-charts",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/evident-charts/SKILL.md",
+    "line": null,
+    "sha256": "609e653cd2f92b68c4e6878a39731c58cd6b8791ec574e857a478c3f5b00ed2a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/excalidraw-cli",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/excalidraw-cli/SKILL.md",
+    "line": null,
+    "sha256": "18ed94d2867c5f9df86beeed9e7ad9d0bc924b7e8027ffacfc710687d03fcc9e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/excel-analysis",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/excel-analysis/SKILL.md",
+    "line": null,
+    "sha256": "7c90ac714941c49a0e0b28f49e47bf233b49b7517113ea32381e0a2df6a5e7c3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/executing-plans",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/executing-plans/SKILL.md",
+    "line": null,
+    "sha256": "582937183ad9bec6fac0ce8c6ad85d2e6404e1e274a4564594577f1965d4d8ae",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/executive-onboarding-playbook",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/executive-onboarding-playbook/SKILL.md",
+    "line": null,
+    "sha256": "7891995ad4fececa609f9a85520093d00dc29a521045e1942cbe9213dc55ea17",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/executive-resume-writer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/executive-resume-writer/SKILL.md",
+    "line": null,
+    "sha256": "69dad2d35bd9da1a44c89b05b98824f30287786054c60e763ae82471d076ce91",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/experience-map",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/experience-map/SKILL.md",
+    "line": null,
+    "sha256": "82eaefeace2ad5e5da0848dc25a4d0de3955e72b9e632a48bf2f1609938e7049",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/expo-deployment",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/expo-deployment/SKILL.md",
+    "line": null,
+    "sha256": "0fc4180b5e72e5d3c5494040e1769b2e08ece6abd198da85221a14c62d204397",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/expo-dev-client",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/expo-dev-client/SKILL.md",
+    "line": null,
+    "sha256": "088808364a5436f835332da4b251f90b42dc8c4248ba100bfef91073cf567211",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/expo-ui",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/expo-ui/SKILL.md",
+    "line": null,
+    "sha256": "c859c225a553ea16adb5d42146db405983adf01325c8164f03686679931d79ab",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/facebook-upload",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/facebook-upload/SKILL.md",
+    "line": null,
+    "sha256": "36f79b4f2a0cc703124aadecb49fe63aa15e94abe03025163d722084659bdfb6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fal-ai-media",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fal-ai-media/SKILL.md",
+    "line": null,
+    "sha256": "723ffbe93063a8927a07a9d2c6d5743045ffb15d292f90472dee89582ed7714f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fal-workflow",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fal-workflow/SKILL.md",
+    "line": null,
+    "sha256": "667f202f65f46d26cadc88b401de666c24ada61da72256ef29ffe9fb1587b4dc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/falling-leaves",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/falling-leaves/SKILL.md",
+    "line": null,
+    "sha256": "8776f677ccb9e5a18d7950cffe960b32f1c1e1c9aff1c2be0868316a1f1c7ace",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fastapi-endpoint",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fastapi-endpoint/SKILL.md",
+    "line": null,
+    "sha256": "ca296a77644cb5ec4ef88f431a2533582208a89747a12def68b42d8e3f69c045",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fastapi-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fastapi-pro/SKILL.md",
+    "line": null,
+    "sha256": "1353c18348e1c2ae2e44d068359e7cf81558e46324b98d241f2b10dc336512f6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fastapi-router-py",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fastapi-router-py/SKILL.md",
+    "line": null,
+    "sha256": "a8c5911b2c67af768af99d0a1972e16c364ddd8194506d574ae90f375dca6bdf",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/feature-design-assistant",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/feature-design-assistant/SKILL.md",
+    "line": null,
+    "sha256": "2bc712afff2a08082a8304c13e480cf4d95f7f18457e31bafcf2dcb5fd279c26",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/feature-investment-advisor",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/feature-investment-advisor/SKILL.md",
+    "line": null,
+    "sha256": "cf1092da6ed3c1c587572254ee184b151b70ccb5cd0731bf5487d2621abdc0c2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/feedback-patterns",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/feedback-patterns/SKILL.md",
+    "line": null,
+    "sha256": "1dda7d6b99901661dd43c8ebdc5937921aa08a71e58e381b3caab04cb3175dbc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma/SKILL.md",
+    "line": null,
+    "sha256": "5b11f7c8d0ce4c047b401323e7b8fe6559bd3162a3397bf5248634a5444609d5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-code-connect-components",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-code-connect-components/SKILL.md",
+    "line": null,
+    "sha256": "0f19edad8aed28063a3517c419fbcbef5421d024f189fd02a17fae25093ec69d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-create-design-system-rules",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-create-design-system-rules/SKILL.md",
+    "line": null,
+    "sha256": "1f4d7e16ba5325a80da32e2e6bde0ea850ba9287f35f4675d51d55d2f0dc6e2a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-create-new-file",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-create-new-file/SKILL.md",
+    "line": null,
+    "sha256": "23f429203bd57f186905b2523d4ff8bdf10d3b85b39fc7eed4786097d81f1adc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-fix-variable-bindings",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-fix-variable-bindings/SKILL.md",
+    "line": null,
+    "sha256": "99c91081c25d4353775d7e66d23b4acc896077e61666ddc866364613ac64a6a6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-generate-design",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-generate-design/SKILL.md",
+    "line": null,
+    "sha256": "45d2b97103bdeb31cb2744fca2c79bcefb659c88faca626bea30ec2f9342dcc9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-generate-library",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-generate-library/SKILL.md",
+    "line": null,
+    "sha256": "7f42103c59fc181d7081404a56545f321c458d97f5ee7f7a0ab2af75ea69a85f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-implement-design",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-implement-design/SKILL.md",
+    "line": null,
+    "sha256": "63f3d12d444547bbf68c10a12982b1f42e0f6e26fc074324564a13184d4b15ad",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-integration",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-integration/SKILL.md",
+    "line": null,
+    "sha256": "ac58c6f725775458996fcb2fc2d5dc7729298212bcfafc12e3d36ebd86bad367",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/figma-use",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/figma-use/SKILL.md",
+    "line": null,
+    "sha256": "afa9c4ae068a18b93e4914b2d224180ace113db7713dd66f4df397f16ba9c4b4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/file-organizer",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/file-organizer/SKILL.md",
+    "line": null,
+    "sha256": "3fecd9fb97cbb01d57465fe634c22b564d1c32d214493c2acec60bc0f6ad6185",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/finance-based-pricing-advisor",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/finance-based-pricing-advisor/SKILL.md",
+    "line": null,
+    "sha256": "36388f2782377d7448d1ec8ada445e2a4a7e385f1e9b82c065143aacc07fb519",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/finance-metrics-quickref",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/finance-metrics-quickref/SKILL.md",
+    "line": null,
+    "sha256": "cc6289876c7d1e098bf7bf7a4795041e144dc3506e6657e12ced75974ba3161b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/find-animation-opportunities",
     "status": "HOLD_REVIEW",
     "review_note": "Instruction override match is a warning to treat repository content as data.",
@@ -4966,6 +5749,33 @@
     "line": 29,
     "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/find-bugs",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/find-bugs/SKILL.md",
+    "line": null,
+    "sha256": "edad456696ade7d64c855594e55b9064689a6ce354e667dc2a64e83362a56a8e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/find-quotes",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/find-quotes/SKILL.md",
+    "line": null,
+    "sha256": "47afaff3eb51fe912d800cb2f3807ccb6195dedef14b0fa710539f83bdcaeec0",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/find-reverse-engineered",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/find-reverse-engineered/SKILL.md",
+    "line": null,
+    "sha256": "1098f0f4b5449dd0925f03dfeec912fc724bf25ef29a04346a417f66e32885ef",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/fine-tuning-axolotl",
@@ -4986,6 +5796,213 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/finishing-a-development-branch",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/finishing-a-development-branch/SKILL.md",
+    "line": null,
+    "sha256": "dd2f82c6dc8582b621f9eb57fcb65f557f88eadf872727ac81d0840ae12c504e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase/SKILL.md",
+    "line": null,
+    "sha256": "c48918ca4c3e639260a5e64d2da2c121393973257f324c6343996dbcdadd4d35",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-ai-logic-basics",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-ai-logic-basics/SKILL.md",
+    "line": null,
+    "sha256": "847aa2813ec42cd171eea4e3b8f6716df9a80e755a7c99978074d67bf469b41e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-apk-scanner",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-apk-scanner/SKILL.md",
+    "line": null,
+    "sha256": "1c63bf5e2a0cfde241eefdc12d20a4df0572d0df96df503a163f7224af137be3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-auth-basics",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-auth-basics/SKILL.md",
+    "line": null,
+    "sha256": "0b695aaa1f989367cb9088af916ad86d51a3087bf2733c6fb154123ab0646cd0",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-basics",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-basics/SKILL.md",
+    "line": null,
+    "sha256": "32384fc3ff62a63a6feef692c3ba657db66c37af37f1f72dd4dbc20f33510d59",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-data-connect",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-data-connect/SKILL.md",
+    "line": null,
+    "sha256": "ac5e4497e2126f480e797b3230dd9b772dedfbc476c6ea4051dc29a60cdea3ef",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-firestore",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-firestore/SKILL.md",
+    "line": null,
+    "sha256": "2ecba94c2ac719bd4f4a28ff0b48274ccc52f5f57b81100f03ce23c07a909715",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-hosting-basics",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-hosting-basics/SKILL.md",
+    "line": null,
+    "sha256": "e459fb3c01b9e528f4d6cfdd6ca440c2684730b442688b7db91c3182b15e48c4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firebase-security-rules-auditor",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firebase-security-rules-auditor/SKILL.md",
+    "line": null,
+    "sha256": "9cb0565e1878287e82b3e8a3a660087969a7278897b8bc69adce65d07990c93f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firecrawl-alexandria",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firecrawl-alexandria/SKILL.md",
+    "line": null,
+    "sha256": "f8e6bc212383fe51c436d87c5968a3ce17c2fac612caee54f3f97444be11d761",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firecrawl-build-interact",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firecrawl-build-interact/SKILL.md",
+    "line": null,
+    "sha256": "cb28225617a633afef90b03a928c4d22b64dd1672b5c41f98792577df1c2bf84",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firecrawl-build-scrape",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firecrawl-build-scrape/SKILL.md",
+    "line": null,
+    "sha256": "d8cf8df8221b8d8216346ea4b70ea714f89bc62c4686ab406b115c34227386d1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firecrawl-build-search",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firecrawl-build-search/SKILL.md",
+    "line": null,
+    "sha256": "3a59f9b9686b786e080a7a8aee5092e0587f2180cea3618f1435343969987dff",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/firecrawl-scraper",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/firecrawl-scraper/SKILL.md",
+    "line": null,
+    "sha256": "7ca0ad87218a76ddb9d3891cee039b811676336c229c7b06a52c0c59e9d66d6c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fish-audio",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fish-audio/SKILL.md",
+    "line": null,
+    "sha256": "3de5b2e2c2143d98f34d7cc41b157e2bddead380c85de81242a84775eb035c38",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fitts-law",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fitts-law/SKILL.md",
+    "line": null,
+    "sha256": "d2ea6c96401b9777af59a83f6f670a8317e7d399e8df5f8e8e60d0debb348a5f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/flutter-apk-security",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/flutter-apk-security/SKILL.md",
+    "line": null,
+    "sha256": "9a3d899b7c9df001630a97a8ec7baf6ab8b85df5567b5a72b6731da2089c105c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/flutter-expert",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/flutter-expert/SKILL.md",
+    "line": null,
+    "sha256": "14d0344708a2eb30671806bea94c03e9fd981589a9f5edd9a628df6d72519a4a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/flutter-testing-skill",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/flutter-testing-skill/SKILL.md",
+    "line": null,
+    "sha256": "c91a4d5324e5f2a28e6727b3a3cc9d3328de71a14ecfd56463dcb4c94cc5906b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/forecast-accuracy-review",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/forecast-accuracy-review/SKILL.md",
+    "line": null,
+    "sha256": "ab741597ba94675af7b81356bb608ea2091b3661b93289a66e69604c34c46031",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/form-cro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/form-cro/SKILL.md",
+    "line": null,
+    "sha256": "0d41e83de9863a51e7fa420766798387556b427656a1c18bbb3505ff52b8e7bf",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/form-design",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/form-design/SKILL.md",
+    "line": null,
+    "sha256": "54ae95f42a2b700ec5d7fcacfbe7ef6b35780a39fe34387751c784a96e2750b5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/fractal",
     "evidence_path": "skills-imported/fractal/SKILL.md",
     "line": 186,
@@ -4993,6 +6010,456 @@
     "review_note": "Explicitly configures spawned agents for elevated/full-access/yolo execution. Trusting the task does not constrain the agent or untrusted context.",
     "sha256": "04cb680456519c84f3c9e0e4b3670f10c0ccc4e68fa594000bb7ed54739803a2",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/framed-grid-layout",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/framed-grid-layout/SKILL.md",
+    "line": null,
+    "sha256": "0888e311ada1a4d8967a26a3650b5a521cce54bb2aad627f6c32ff12b3b03da9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/framed-tech-dark-border-gradient",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/framed-tech-dark-border-gradient/SKILL.md",
+    "line": null,
+    "sha256": "ab553a6dceadfc4b391d4e3927a64b9c408eb60f41468d02d0d153902295c154",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/free-tool-strategy",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/free-tool-strategy/SKILL.md",
+    "line": null,
+    "sha256": "afd05058a2b0a4df3f32db31f01230e97008d0838d20efb7764effa8677db541",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/free-tools",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/free-tools/SKILL.md",
+    "line": null,
+    "sha256": "cf89ce128533b0029bcb99270b2e7c9ed13746e11dfd7abb572f9667b2818040",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frihet-mcp",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frihet-mcp/SKILL.md",
+    "line": null,
+    "sha256": "14fc9c6137d4a27b748451c02d4eeffec865c0e75ef22c32e7d1c14e27a2c06c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-design-direction",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-design-direction/SKILL.md",
+    "line": null,
+    "sha256": "fa254de821f708e5791c4c80d30309ac7da89c2888301e967becb3b21ac73331",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-design-review",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-design-review/SKILL.md",
+    "line": null,
+    "sha256": "639b68cdc6f9b4cdd66a111851555afee2eb82d4de37bf9cbad3be845bb00c2d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-dev",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-dev/SKILL.md",
+    "line": null,
+    "sha256": "500ff2234e5adad4e2666ba633a1e242ef6af4c0da6bd94a3d6d37819e9aabce",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-patterns",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-patterns/SKILL.md",
+    "line": null,
+    "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-slides",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-slides/SKILL.md",
+    "line": null,
+    "sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/frontend-ui-dark-ts",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/frontend-ui-dark-ts/SKILL.md",
+    "line": null,
+    "sha256": "ae89e5f7592c2ec2c279bac49b85c0eac2c269eb6331a45a33eea185a46e172b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/fsb",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/fsb/SKILL.md",
+    "line": null,
+    "sha256": "e2f78a989009a377193fa32f1c3b8330ecaa7ed15abc21b6a26dc0ace8d1e416",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/full-funnel-campaign-orchestrator",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/full-funnel-campaign-orchestrator/SKILL.md",
+    "line": null,
+    "sha256": "959384a400bcbf017f4c1c26313d779a7173727ae846741d336b4ffccf459734",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/funky-purple-container-tech",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/funky-purple-container-tech/SKILL.md",
+    "line": null,
+    "sha256": "101e990d553e0cb13c6aeb485865e706e5fa7456a105a039f2439554b0a31dae",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/game-audio-engineer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/game-audio-engineer/SKILL.md",
+    "line": null,
+    "sha256": "d5f6801b689692ad3fa9e8c46b30d985696bc70d814ee455862b9dc88b8bef89",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/game-designer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/game-designer/SKILL.md",
+    "line": null,
+    "sha256": "e5c9a046dc49b56938f5fba7166039b0d1d8598cabffaf84b78df874c5e4917f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/game-development",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/game-development/SKILL.md",
+    "line": null,
+    "sha256": "994e2de3a8fd7dcd5caa8f08ddcb663d0d27cf161ddd5f74f88a441c0905189d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gauge-skill",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gauge-skill/SKILL.md",
+    "line": null,
+    "sha256": "d133bccc39dde81b068d60a3686e7b5b1dfb4f3b7f706fa275160bbfbab4ade2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gcp-cloud-run",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gcp-cloud-run/SKILL.md",
+    "line": null,
+    "sha256": "587cebee6bac6e310a89dcfab5f2f405f35745925a07ccf559093bedd058e642",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gemini-agents-api",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gemini-agents-api/SKILL.md",
+    "line": null,
+    "sha256": "a5cd82078db72f6550c544b35c55e7ac98c8b3b8618eed0154ea98bbccb4e845",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gemini-api",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gemini-api/SKILL.md",
+    "line": null,
+    "sha256": "afbc10983a7da12b7af9267b5ad6b2d1a0d9e1bff187272445a7cfd46a6a1645",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gemini-interactions-api",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gemini-interactions-api/SKILL.md",
+    "line": null,
+    "sha256": "bc4bcc27cf80699dd8ac9727016259696921ff28c69f68dfa5bef30f0128e73b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/genai-mesh-gradient",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/genai-mesh-gradient/SKILL.md",
+    "line": null,
+    "sha256": "449736c3e1ba34c63d9ae0e8dca6b6183fa8725fe7397b0febf64987db953e3e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/genealogy-research-recipes",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 7 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/genealogy-research-recipes/SKILL.md",
+    "line": null,
+    "sha256": "abaaa715441641435ff162f7227b6bf3331cc967f552764b2087a32771a003fc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/generic-language-killer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/generic-language-killer/SKILL.md",
+    "line": null,
+    "sha256": "2559db2cbc596a9cbe6f929329d7049c5bf25f77bfa05037bce8c8bb4907b193",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gesture-patterns",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gesture-patterns/SKILL.md",
+    "line": null,
+    "sha256": "85adb2597de5394fbde2097d5c360272b11b9180c503deb1d500a9a9171a7ee7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/getsentry-skills-code-review",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/getsentry-skills-code-review/SKILL.md",
+    "line": null,
+    "sha256": "ec5fc8855cb4648b4f2c79b608f8c8824a2da6a683330524c4d6283e4a3954c4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gh-address-comments",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gh-address-comments/SKILL.md",
+    "line": null,
+    "sha256": "77389eefd3fb6584210668ca8e43f4b8de87e7722ddd953474bc9e24cdfaaedd",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gh-fix-ci",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gh-fix-ci/SKILL.md",
+    "line": null,
+    "sha256": "4cd263f7c587626cb5f746a4850792a09cbc337c4b3d8fda5c32fb2b0a5771f4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/giasip-research",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/giasip-research/SKILL.md",
+    "line": null,
+    "sha256": "412776cf73ccd92922c0d925aea826297b92709fac8d56b07f8564ee75fb510c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gif-sticker-maker",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gif-sticker-maker/SKILL.md",
+    "line": null,
+    "sha256": "57002b47b7aaffb784acedae2750e14a75dc18ba58edb003f846755d7eb0c447",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-3d-scene-developer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-3d-scene-developer/SKILL.md",
+    "line": null,
+    "sha256": "12ef5143cf73876697f9ee1d55bd3dde2933f5edc4970af05163541601604704",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-analyst",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-analyst/SKILL.md",
+    "line": null,
+    "sha256": "38f6f620f6fb913e4a3d4966b895d4b32ba6a17e05a339be28f17f5ccf926838",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-bim-specialist",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-bim-specialist/SKILL.md",
+    "line": null,
+    "sha256": "154cdc0e17c7543a918fb703181259eacb74e7139e9d6efba106e15c7f0fabc4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-cartography-designer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-cartography-designer/SKILL.md",
+    "line": null,
+    "sha256": "17c590e4e301b9137a5af1b9a2f3b921e6fea765a1b06088bd543dd5d516f940",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-drone-reality-mapping",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-drone-reality-mapping/SKILL.md",
+    "line": null,
+    "sha256": "43ec7861e9e3d4a5d9ad4b4573226785c10c2efbc2131e677d7eb587acc7df74",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-geoai-ml-engineer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-geoai-ml-engineer/SKILL.md",
+    "line": null,
+    "sha256": "a342d7053aa413ba1fa5c70ac4bf7ee47de0ed2a1ff0405b67029aa86610f202",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-geoprocessing-specialist",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-geoprocessing-specialist/SKILL.md",
+    "line": null,
+    "sha256": "c98f1ae65a883b22c0e5dc496e40c656fdded72fb8342da125fad48a15a8d01d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-qa-engineer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-qa-engineer/SKILL.md",
+    "line": null,
+    "sha256": "3455c75278ddc007b0edbc2f603632d34e8accf70ed394924cfb0d6cd5a656e7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-solution-engineer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-solution-engineer/SKILL.md",
+    "line": null,
+    "sha256": "9c534f301ee1cb54b2de7bbbd826207f8e88abcd63900117512f83f752716010",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-spatial-data-engineer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-spatial-data-engineer/SKILL.md",
+    "line": null,
+    "sha256": "7bfb1e24bae4de60018559e5b958604900df8f6173041ad1863ace6f2597b909",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-spatial-data-scientist",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-spatial-data-scientist/SKILL.md",
+    "line": null,
+    "sha256": "d76f25301f6be30c02193adec05f20aacb0ad2c1a0f4b97318e1aeb014441c56",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-technical-consultant",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-technical-consultant/SKILL.md",
+    "line": null,
+    "sha256": "0218bc3289a5ad0867bc009d80228b4057c6487b49859d911e87992a8c77d38d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gis-web-gis-developer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gis-web-gis-developer/SKILL.md",
+    "line": null,
+    "sha256": "963de8352403551e971f2169f83b003cf5cbd07193bc5dc1fb3be99286dfead9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/git-commit-helper",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/git-commit-helper/SKILL.md",
+    "line": null,
+    "sha256": "30eeef683207e13e41c5f534b1e767c412f27a9c63ea8c630264a4c43ec182c5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/git-workflow",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/git-workflow/SKILL.md",
+    "line": null,
+    "sha256": "d34cfc7114b4479cac2b802f2463c39312cbab4a509313128cb83ac12a1b1eb6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/git-workflow-and-versioning",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/git-workflow-and-versioning/SKILL.md",
+    "line": null,
+    "sha256": "b7465d187935c52546d39fdc7bd6ac36d94eda25a9500ef8c18b767d2eb116ea",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/github-actions-templates",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/github-actions-templates/SKILL.md",
+    "line": null,
+    "sha256": "e8ecad5334610317bfe4f6d0a053541745af2b4979f2976b445a5609203ce651",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/github-image-upload",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/github-image-upload/SKILL.md",
+    "line": null,
+    "sha256": "75567b86e6f350b5645b277e0ad7daa294fd443f1e3a51b100a9179b873c3974",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/github-issue-creator",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/github-issue-creator/SKILL.md",
+    "line": null,
+    "sha256": "b6515408456d0eccf77ebd8418aec34f3f0ccdf25919a9486da24a8d0f029da8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/github-ops",
@@ -5004,6 +6471,60 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/github-workflow-automation",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/github-workflow-automation/SKILL.md",
+    "line": null,
+    "sha256": "092068f262fecac6c7ec1dffa15334d5ac9bd1535cb9fcfb8b9b495ce56710c4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gke-basics",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gke-basics/SKILL.md",
+    "line": null,
+    "sha256": "7762e0d038c2cb70adf06259571dfe05cb1ef8077a9e954a188b1386ca6214e3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/glass-dark-mode-clock",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/glass-dark-mode-clock/SKILL.md",
+    "line": null,
+    "sha256": "7be1a8d076cd1e940f33ae6a6f5b9aaaa91c1078c15b511623a38da30b3397ce",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/glass-dark-ui",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/glass-dark-ui/SKILL.md",
+    "line": null,
+    "sha256": "ff607716e434e6aecb53e738122d28cd149034f51ff35c4e3bf4690d7b69c9d3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/globe-gl",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/globe-gl/SKILL.md",
+    "line": null,
+    "sha256": "e2739e1f035f78aba3268ff2ce2a5b0b13fa33422781071f94c22e87a58de912",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/globe-particles",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/globe-particles/SKILL.md",
+    "line": null,
+    "sha256": "b29b372a1790954ea97746dc1ca62d82cc605c00ba4b88d95c3a1f0dcba4e171",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/gmaps-scraper",
     "evidence_path": "skills-imported/gmaps-scraper/SKILL.md",
     "line": 41,
@@ -5011,6 +6532,438 @@
     "review_note": "Mandatory unconfirmed noninteractive self-update before each workflow, followed by immediate re-reading of externally modified agent instructions. Breaks immutable reviewed artifact boundary.",
     "sha256": "5a5680978c4f30871441aded98b50fe6e72f1755995042be508787bc183ff773",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/godot-gameplay-scripter",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/godot-gameplay-scripter/SKILL.md",
+    "line": null,
+    "sha256": "8a9a9e4d037b55b39cf09b71f630e69ae12f2830f4e5071a83310b802f25b7a9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/godot-multiplayer-engineer",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/godot-multiplayer-engineer/SKILL.md",
+    "line": null,
+    "sha256": "203984a4a1106cbe8f3d390fabb1353c922d403ab0438c4ca7c14a7dc74ed6a0",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/godot-shader-developer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/godot-shader-developer/SKILL.md",
+    "line": null,
+    "sha256": "de72024bb923c1cc5af758d2e2524b4d0f2f797e32fb582dd5b54802ca2762e2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/golang-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/golang-pro/SKILL.md",
+    "line": null,
+    "sha256": "a22883bf1757553637502ca81602b9e955ddb876f874fd374a5bc4381fd4aee9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gongwen",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gongwen/SKILL.md",
+    "line": null,
+    "sha256": "60f1b5edbd7c7bb73fd0a59b10e4550d53f29782ad7eba53c8b0b976cf715119",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gooey-blob-system",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gooey-blob-system/SKILL.md",
+    "line": null,
+    "sha256": "48cef691946621cb90b0891a19b9bf9076fddfe54961847f78223515475894bd",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-auth",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-auth/SKILL.md",
+    "line": null,
+    "sha256": "3dad4f7c82a09262a86980ed282fbca97448a6b056aea70018981705727cbb67",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-onboarding",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-onboarding/SKILL.md",
+    "line": null,
+    "sha256": "8ee0f66cd40f982c273286fa27b10e077bd6f19c0b3decd09fd811e1d8cf54e5",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-recipe-auth",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-recipe-auth/SKILL.md",
+    "line": null,
+    "sha256": "b06276036d027b6869db74dcdae8fec2ff92ca8913a5fd409d1544accbaaf55b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-recipe-onboarding",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-recipe-onboarding/SKILL.md",
+    "line": null,
+    "sha256": "717f974b53a1f6f4dc3ad4bf623d396ff2fc19ea4329c82602d97d07503c338a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-cost-optimization",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-cost-optimization/SKILL.md",
+    "line": null,
+    "sha256": "d96b4417b0cc3c6471799e3226502a506e1d6157502f428654518644d45e4632",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-operational-excellence",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-operational-excellence/SKILL.md",
+    "line": null,
+    "sha256": "f648883b111cbef3e8e524d5bea39cea6eedc88f3363cc0a448baf9bd83c6067",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-performance-optimization",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-performance-optimization/SKILL.md",
+    "line": null,
+    "sha256": "a8ebea29a9d993e32e2acaa9e362febcfa57a12445a53fe4ed8bd15fd98fbc82",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-reliability",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-reliability/SKILL.md",
+    "line": null,
+    "sha256": "613ea5c65f2e4f85b30d651aefc8dbafc70a605822483c699f09713f8a8f1dc8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-security",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-security/SKILL.md",
+    "line": null,
+    "sha256": "097fd2a23819091bf6b667dfe6c1090436a6046d7992298fe7a1c8a27363ffce",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/google-cloud-waf-sustainability",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/google-cloud-waf-sustainability/SKILL.md",
+    "line": null,
+    "sha256": "6ba4d595bc20d74a537954f834fa6ebb22b79e3005c9db2a25e30b70a9cdf85a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gooseworks",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gooseworks/SKILL.md",
+    "line": null,
+    "sha256": "16ab567685f43b4ad2a59258ffe0fb35579cc6e3e21e5a9d3bd9a77bc76ca396",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/governance",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/governance/SKILL.md",
+    "line": null,
+    "sha256": "db3479b2c72e1179af441aec1a22d8ef3802500f2f7451b4fc1b8d6d951757c6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/grafana-dashboards",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/grafana-dashboards/SKILL.md",
+    "line": null,
+    "sha256": "22e5dde5da56bf9d3588c0374916403c9ba4a110f1d67ca63ad1e2ad1a26203f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/grammar-check",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/grammar-check/SKILL.md",
+    "line": null,
+    "sha256": "67e4721b25541cea2f2b72e27dca0099cad66ac9a1a6fdc49d63adbae6450e02",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graph-query",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graph-query/SKILL.md",
+    "line": null,
+    "sha256": "6af133cff971e0577db79068ed4b9db617135e7e60dfa2cd623c60d49e3e9845",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graphify",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 4 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graphify/SKILL.md",
+    "line": null,
+    "sha256": "f138783724b92036c211d4b3ed1799e8b7d6f071c0c477acd2d1861ccedaa2d3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graphql",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graphql/SKILL.md",
+    "line": null,
+    "sha256": "900fce3a40964535fb64a85fba12a98b2b57a5d8630ace4f753409875be3c338",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graphql-architect",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graphql-architect/SKILL.md",
+    "line": null,
+    "sha256": "712126147e3c76477aa7a0a618e973645f36979e4dc610d091db4a42830cd917",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graphql-operations",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graphql-operations/SKILL.md",
+    "line": null,
+    "sha256": "89a7348e0b3d74a3b8923fc3a77969a29b347c528f9f5f1b154e1ae6830d7b29",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/graphql-schema",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/graphql-schema/SKILL.md",
+    "line": null,
+    "sha256": "d9b1ec9092dca72b604c718191a19654a1694939c28e4a8261868c7e45c9f4a3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/grilling",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/grilling/SKILL.md",
+    "line": null,
+    "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/grow-pipeline",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/grow-pipeline/SKILL.md",
+    "line": null,
+    "sha256": "fc6d7fc66ab06acaf071f9e96673047a17b039a372b782e0dc11a1d7d4ec48ee",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/growth-loops",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/growth-loops/SKILL.md",
+    "line": null,
+    "sha256": "ce93f8c3f3a5db135aff02c5859bc153b9bd376b93f97a1c68e5ca498cf53557",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap/SKILL.md",
+    "line": null,
+    "sha256": "eb9a0a84f0747fa19ce693cf776328945aebee1205ddc42c518c133c2ab6cb42",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-core",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-core/SKILL.md",
+    "line": null,
+    "sha256": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-frameworks",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-frameworks/SKILL.md",
+    "line": null,
+    "sha256": "842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-performance",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-performance/SKILL.md",
+    "line": null,
+    "sha256": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-plugins",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-plugins/SKILL.md",
+    "line": null,
+    "sha256": "5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-react",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-react/SKILL.md",
+    "line": null,
+    "sha256": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-scrolltrigger",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-scrolltrigger/SKILL.md",
+    "line": null,
+    "sha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-scrolltrigger-storytelling",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-scrolltrigger-storytelling/SKILL.md",
+    "line": null,
+    "sha256": "c388738853064f4bbb4293b910efc0fb82f957298a49c94214c2522b138ae939",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-timeline",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-timeline/SKILL.md",
+    "line": null,
+    "sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gsap-utils",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gsap-utils/SKILL.md",
+    "line": null,
+    "sha256": "1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gtm-motions",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gtm-motions/SKILL.md",
+    "line": null,
+    "sha256": "b26db17f9eee4f04aa3d53bf3c393da0574a3fa54d59eb7427e0cf5edf2377c3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/gtm-strategy",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/gtm-strategy/SKILL.md",
+    "line": null,
+    "sha256": "4b12597b63de4794c04faf226d996857370843681ab07f4b28d64a9d431a0ff7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/hand-drawn-diagrams",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/hand-drawn-diagrams/SKILL.md",
+    "line": null,
+    "sha256": "01e7282f0e8df2b8feebc71883242c71b482edbe336a611d3ab31690748f35d6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/handoff",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/handoff/SKILL.md",
+    "line": null,
+    "sha256": "7c62de979fdc7ac32fb5ddb2146156c917f80ee070d30fadc9d40343c4b6ed25",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/handoff-spec",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/handoff-spec/SKILL.md",
+    "line": null,
+    "sha256": "d42d68a1c0ef083d2da659d0e95df6265b276382c81eb6e712ae911c0623fc42",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/hard-call",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/hard-call/SKILL.md",
+    "line": null,
+    "sha256": "02dba72c3be2604186b5a11b27d519ef3762b5029d8f3a94c3487115091fc92a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/haskell-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/haskell-pro/SKILL.md",
+    "line": null,
+    "sha256": "bb67a385f23f897182e0bf367b7d4432bf3b2a58eeb12c17ee4080379d4ac4b9",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/headline-matrix",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/headline-matrix/SKILL.md",
+    "line": null,
+    "sha256": "9b086947ff25bcb1b28ba8b19cf97d7d20e4045d5f082e4191b41da6c789796f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/healthcare-clinical-evidence-agent",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/healthcare-clinical-evidence-agent/SKILL.md",
+    "line": null,
+    "sha256": "2ecc49c1bb8750f419c679bcd017ad393771da1775ffc6eaa853fe763ff4f0a8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/improve-animations",

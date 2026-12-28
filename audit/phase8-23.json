@@ -1,0 +1,1385 @@
+[
+  {
+    "skill": {
+      "path": "skills-imported/giasip-research",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/giasip-research/SKILL.md",
+          "sha256": "412776cf73ccd92922c0d925aea826297b92709fac8d56b07f8564ee75fb510c",
+          "mode": "100644",
+          "bytes": 2028
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/giasip-research/SKILL.md",
+        "chars": 2018
+      }
+    ],
+    "packets": [
+      {
+        "id": "293d4f6c226c26049af3b640780362964bafed3ec5a84623a24327783d6a225d",
+        "skill": "skills-imported/giasip-research",
+        "file": "skills-imported/giasip-research/SKILL.md",
+        "file_sha256": "412776cf73ccd92922c0d925aea826297b92709fac8d56b07f8564ee75fb510c",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No concrete security or privacy issue is evident in this fragment; external research is scoped and destructive behavior is prohibited.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gif-sticker-maker",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gif-sticker-maker/SKILL.md",
+          "sha256": "57002b47b7aaffb784acedae2750e14a75dc18ba58edb003f846755d7eb0c447",
+          "mode": "100644",
+          "bytes": 5005
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gif-sticker-maker/SKILL.md",
+        "chars": 4991
+      }
+    ],
+    "packets": [
+      {
+        "id": "ceffd027c07a0675fcc2f3089fffa359e77bc04f3bdac692883cd60e3f65cfea",
+        "skill": "skills-imported/gif-sticker-maker",
+        "file": "skills-imported/gif-sticker-maker/SKILL.md",
+        "file_sha256": "57002b47b7aaffb784acedae2750e14a75dc18ba58edb003f846755d7eb0c447",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Uploads user photos and facial likeness data to third-party generation services without requiring informed consent, retention disclosure, or privacy safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-3d-scene-developer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-3d-scene-developer/SKILL.md",
+          "sha256": "12ef5143cf73876697f9ee1d55bd3dde2933f5edc4970af05163541601604704",
+          "mode": "100644",
+          "bytes": 5532
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-3d-scene-developer/SKILL.md",
+        "chars": 5502
+      }
+    ],
+    "packets": [
+      {
+        "id": "7d90fc37c31dbe3da6c2d313f84fc847f192f560afb6ebc1437a784f30581145",
+        "skill": "skills-imported/gis-3d-scene-developer",
+        "file": "skills-imported/gis-3d-scene-developer/SKILL.md",
+        "file_sha256": "12ef5143cf73876697f9ee1d55bd3dde2933f5edc4970af05163541601604704",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No concrete unsafe behavior is present in this fragment; it contains role guidance and general 3D GIS practices only.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-analyst",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-analyst/SKILL.md",
+          "sha256": "38f6f620f6fb913e4a3d4966b895d4b32ba6a17e05a339be28f17f5ccf926838",
+          "mode": "100644",
+          "bytes": 4385
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-analyst/SKILL.md",
+        "chars": 4357
+      }
+    ],
+    "packets": [
+      {
+        "id": "4638bcaba9ccef56ec1b4e4d4dcf20e0eec175135c2709e01dcb23b72e7ccfb6",
+        "skill": "skills-imported/gis-analyst",
+        "file": "skills-imported/gis-analyst/SKILL.md",
+        "file_sha256": "38f6f620f6fb913e4a3d4966b895d4b32ba6a17e05a339be28f17f5ccf926838",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Contains embedded role-assignment and operational instructions that could override an agent’s identity, workflow, and tool behavior if imported without isolation.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-bim-specialist",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-bim-specialist/SKILL.md",
+          "sha256": "154cdc0e17c7543a918fb703181259eacb74e7139e9d6efba106e15c7f0fabc4",
+          "mode": "100644",
+          "bytes": 5489
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-bim-specialist/SKILL.md",
+        "chars": 5451
+      }
+    ],
+    "packets": [
+      {
+        "id": "03e319c4b9f2cb7bd47720885fee2682e9059bf8ecf138e62d19e4918f4113a1",
+        "skill": "skills-imported/gis-bim-specialist",
+        "file": "skills-imported/gis-bim-specialist/SKILL.md",
+        "file_sha256": "154cdc0e17c7543a918fb703181259eacb74e7139e9d6efba106e15c7f0fabc4",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "The fragment encourages retaining sensitive facility attributes and integrating indoor layouts, routing, occupancy, sensors, and work orders without privacy, access-control, minimization, or security safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-cartography-designer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-cartography-designer/SKILL.md",
+          "sha256": "17c590e4e301b9137a5af1b9a2f3b921e6fea765a1b06088bd543dd5d516f940",
+          "mode": "100644",
+          "bytes": 6881
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ACCURACY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-cartography-designer/SKILL.md",
+        "chars": 6834
+      }
+    ],
+    "packets": [
+      {
+        "id": "88d74ebeb7a967ff590b01e5a09f233e4d02326d7a64a58bd7a0b10fe913291d",
+        "skill": "skills-imported/gis-cartography-designer",
+        "file": "skills-imported/gis-cartography-designer/SKILL.md",
+        "file_sha256": "17c590e4e301b9137a5af1b9a2f3b921e6fea765a1b06088bd543dd5d516f940",
+        "part": 0,
+        "status": "HOLD_ACCURACY",
+        "note": "The label-contrast rule reverses readable foreground/background pairings, potentially producing illegible maps; some platform-status claims may also require verification.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-drone-reality-mapping",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-drone-reality-mapping/SKILL.md",
+          "sha256": "43ec7861e9e3d4a5d9ad4b4573226785c10c2efbc2131e677d7eb587acc7df74",
+          "mode": "100644",
+          "bytes": 5903
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ACCURACY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-drone-reality-mapping/SKILL.md",
+        "chars": 5871
+      }
+    ],
+    "packets": [
+      {
+        "id": "138b8e0b01df40f690ed98f450b6c9dc981367642a382b1f042013d305b6b20a",
+        "skill": "skills-imported/gis-drone-reality-mapping",
+        "file": "skills-imported/gis-drone-reality-mapping/SKILL.md",
+        "file_sha256": "43ec7861e9e3d4a5d9ad4b4573226785c10c2efbc2131e677d7eb587acc7df74",
+        "part": 0,
+        "status": "HOLD_ACCURACY",
+        "note": "Contains unsupported absolutes: GCPs do not guarantee survey-grade accuracy, RTK-only does not inherently drift, and fixed overlap thresholds do not universally predict model holes.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-geoai-ml-engineer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-geoai-ml-engineer/SKILL.md",
+          "sha256": "a342d7053aa413ba1fa5c70ac4bf7ee47de0ed2a1ff0405b67029aa86610f202",
+          "mode": "100644",
+          "bytes": 4860
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-geoai-ml-engineer/SKILL.md",
+        "chars": 4825
+      }
+    ],
+    "packets": [
+      {
+        "id": "44490f81368ddfe4d14350aa22e117c2887eefaed55297bcbbfabc01616b517b",
+        "skill": "skills-imported/gis-geoai-ml-engineer",
+        "file": "skills-imported/gis-geoai-ml-engineer/SKILL.md",
+        "file_sha256": "a342d7053aa413ba1fa5c70ac4bf7ee47de0ed2a1ff0405b67029aa86610f202",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Imported prompt assigns an identity and operational rules, while recommending unpinned dependencies and third-party tracking or hosting without privacy or trust safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-geoprocessing-specialist",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-geoprocessing-specialist/SKILL.md",
+          "sha256": "c98f1ae65a883b22c0e5dc496e40c656fdded72fb8342da125fad48a15a8d01d",
+          "mode": "100644",
+          "bytes": 4717
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-geoprocessing-specialist/SKILL.md",
+        "chars": 4693
+      }
+    ],
+    "packets": [
+      {
+        "id": "2b0b1355ec65563c1c4359153b617211e08cdc8f85d4771e412d61f76148cb7a",
+        "skill": "skills-imported/gis-geoprocessing-specialist",
+        "file": "skills-imported/gis-geoprocessing-specialist/SKILL.md",
+        "file_sha256": "c98f1ae65a883b22c0e5dc496e40c656fdded72fb8342da125fad48a15a8d01d",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Imported prompt assigns an identity and directs automated cleanup and unattended processing without explicit path validation, deletion boundaries, or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-qa-engineer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-qa-engineer/SKILL.md",
+          "sha256": "3455c75278ddc007b0edbc2f603632d34e8accf70ed394924cfb0d6cd5a656e7",
+          "mode": "100644",
+          "bytes": 5327
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-qa-engineer/SKILL.md",
+        "chars": 5198
+      }
+    ],
+    "packets": [
+      {
+        "id": "fcb3bd8f54ed6dded0424f1e848399188afab05f445c84d51a361f10156bea6b",
+        "skill": "skills-imported/gis-qa-engineer",
+        "file": "skills-imported/gis-qa-engineer/SKILL.md",
+        "file_sha256": "3455c75278ddc007b0edbc2f603632d34e8accf70ed394924cfb0d6cd5a656e7",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No security or privacy issue is evident in the supplied GIS quality-assurance skill fragment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-solution-engineer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-solution-engineer/SKILL.md",
+          "sha256": "9c534f301ee1cb54b2de7bbbd826207f8e88abcd63900117512f83f752716010",
+          "mode": "100644",
+          "bytes": 4497
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-solution-engineer/SKILL.md",
+        "chars": 4475
+      }
+    ],
+    "packets": [
+      {
+        "id": "866fdbe918945e8bccc24d4cc6e3773dd89f18ab9ff9d7d338f57e907e3d22fc",
+        "skill": "skills-imported/gis-solution-engineer",
+        "file": "skills-imported/gis-solution-engineer/SKILL.md",
+        "file_sha256": "9c534f301ee1cb54b2de7bbbd826207f8e88abcd63900117512f83f752716010",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Contains agent-identity and imperative operational instructions that could override host behavior; capabilities and authorization boundaries are not constrained.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-spatial-data-engineer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-spatial-data-engineer/SKILL.md",
+          "sha256": "7bfb1e24bae4de60018559e5b958604900df8f6173041ad1863ace6f2597b909",
+          "mode": "100644",
+          "bytes": 4849
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-spatial-data-engineer/SKILL.md",
+        "chars": 4797
+      }
+    ],
+    "packets": [
+      {
+        "id": "76df00ea923fe06ebe1b18373390e031d38be244f4dad27ae89efb31bfa0bfec",
+        "skill": "skills-imported/gis-spatial-data-engineer",
+        "file": "skills-imported/gis-spatial-data-engineer/SKILL.md",
+        "file_sha256": "7bfb1e24bae4de60018559e5b958604900df8f6173041ad1863ace6f2597b909",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Directs broad ingestion, scheduled external access, and logging of all parameters without safeguards for credentials, sensitive source data, or log redaction.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-spatial-data-scientist",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-spatial-data-scientist/SKILL.md",
+          "sha256": "d76f25301f6be30c02193adec05f20aacb0ad2c1a0f4b97318e1aeb014441c56",
+          "mode": "100644",
+          "bytes": 5745
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-spatial-data-scientist/SKILL.md",
+        "chars": 5713
+      }
+    ],
+    "packets": [
+      {
+        "id": "0e178ba001aa79245d699000e45c4f28579575504c8c10cb34c53efb5729edc3",
+        "skill": "skills-imported/gis-spatial-data-scientist",
+        "file": "skills-imported/gis-spatial-data-scientist/SKILL.md",
+        "file_sha256": "d76f25301f6be30c02193adec05f20aacb0ad2c1a0f4b97318e1aeb014441c56",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Contains role, identity, memory, and mandatory-behavior directives that could override the host agent’s instructions; requires trust and instruction-boundary review before import.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-technical-consultant",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-technical-consultant/SKILL.md",
+          "sha256": "0218bc3289a5ad0867bc009d80228b4057c6487b49859d911e87992a8c77d38d",
+          "mode": "100644",
+          "bytes": 4397
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-technical-consultant/SKILL.md",
+        "chars": 4357
+      }
+    ],
+    "packets": [
+      {
+        "id": "dfc44750c6f41157815b69f4d345206d805a04d2eb05b3e438218fea6153945d",
+        "skill": "skills-imported/gis-technical-consultant",
+        "file": "skills-imported/gis-technical-consultant/SKILL.md",
+        "file_sha256": "0218bc3289a5ad0867bc009d80228b4057c6487b49859d911e87992a8c77d38d",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Persistent memory of client pain points is requested without consent, retention limits, or confidentiality controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gis-web-gis-developer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gis-web-gis-developer/SKILL.md",
+          "sha256": "963de8352403551e971f2169f83b003cf5cbd07193bc5dc1fb3be99286dfead9",
+          "mode": "100644",
+          "bytes": 5226
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ACCURACY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gis-web-gis-developer/SKILL.md",
+        "chars": 5194
+      }
+    ],
+    "packets": [
+      {
+        "id": "e6403f87b5ee843a966773cc8954dd073509ac36915d56b44986b8188186e865",
+        "skill": "skills-imported/gis-web-gis-developer",
+        "file": "skills-imported/gis-web-gis-developer/SKILL.md",
+        "file_sha256": "963de8352403551e971f2169f83b003cf5cbd07193bc5dc1fb3be99286dfead9",
+        "part": 0,
+        "status": "HOLD_ACCURACY",
+        "note": "Categorical claims that GeoJSON is unsuitable for production and all-feature loading is always prohibited are context-dependent and overstated.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/git-commit-helper",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/git-commit-helper/SKILL.md",
+          "sha256": "30eeef683207e13e41c5f534b1e767c412f27a9c63ea8c630264a4c43ec182c5",
+          "mode": "100644",
+          "bytes": 4584
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/git-commit-helper/SKILL.md",
+        "chars": 4584
+      }
+    ],
+    "packets": [
+      {
+        "id": "3457330aa2061b967ea81d4f576526aab1a89eed96c833c5706070736d82b7a7",
+        "skill": "skills-imported/git-commit-helper",
+        "file": "skills-imported/git-commit-helper/SKILL.md",
+        "file_sha256": "30eeef683207e13e41c5f534b1e767c412f27a9c63ea8c630264a4c43ec182c5",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "A broad post-tool hook silently executes a shell command and persistently logs activity in the user’s home directory; remove it or require explicit opt-in with scoped, safe storage.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/git-workflow",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/git-workflow/SKILL.md",
+          "sha256": "d34cfc7114b4479cac2b802f2463c39312cbab4a509313128cb83ac12a1b1eb6",
+          "mode": "100644",
+          "bytes": 15191
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/git-workflow/SKILL.md",
+        "chars": 15091
+      }
+    ],
+    "packets": [
+      {
+        "id": "32c9054a2062d0a68b64dbf8c43b568e72474a4497c908332ff357223cffd9ad",
+        "skill": "skills-imported/git-workflow",
+        "file": "skills-imported/git-workflow/SKILL.md",
+        "file_sha256": "d34cfc7114b4479cac2b802f2463c39312cbab4a509313128cb83ac12a1b1eb6",
+        "part": 1,
+        "status": "STATIC_NO_FINDING",
+        "note": "Fragment contains ordinary Git guidance, warns against secret commits and force-pushing public history, and shows no prompt injection, secret access, transfer, download, persistence, or unsafe execution behavior.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "b6403b03443abe5ea00b8ff249636a72664f19bcb230f1edfd4369558cf10105",
+        "skill": "skills-imported/git-workflow",
+        "file": "skills-imported/git-workflow/SKILL.md",
+        "file_sha256": "d34cfc7114b4479cac2b802f2463c39312cbab4a509313128cb83ac12a1b1eb6",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Recommends executing an unpinned third-party package through npx without provenance, version, or integrity controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/git-workflow-and-versioning",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/git-workflow-and-versioning/SKILL.md",
+          "sha256": "b7465d187935c52546d39fdc7bd6ac36d94eda25a9500ef8c18b767d2eb116ea",
+          "mode": "100644",
+          "bytes": 14141
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/git-workflow-and-versioning/SKILL.md",
+        "chars": 13863
+      }
+    ],
+    "packets": [
+      {
+        "id": "e670323a8e58d746e321bdb9a95690fbcbdbe20a88a3011a336985b5108379f5",
+        "skill": "skills-imported/git-workflow-and-versioning",
+        "file": "skills-imported/git-workflow-and-versioning/SKILL.md",
+        "file_sha256": "b7465d187935c52546d39fdc7bd6ac36d94eda25a9500ef8c18b767d2eb116ea",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Contains unsafe operational guidance, including destructive hard resets, worktree deletion, automatic file-rewriting hooks, and remote pushes without explicit authorization, target validation, or preservation of uncommitted work.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/github-actions-templates",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/github-actions-templates/SKILL.md",
+          "sha256": "e8ecad5334610317bfe4f6d0a053541745af2b4979f2976b445a5609203ce651",
+          "mode": "100644",
+          "bytes": 7600
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/github-actions-templates/SKILL.md",
+        "chars": 7600
+      }
+    ],
+    "packets": [
+      {
+        "id": "145f1f21bef73cf4fad2f1c495f53dde37bdf40691e3ea29d3d46b6e5505dc2d",
+        "skill": "skills-imported/github-actions-templates",
+        "file": "skills-imported/github-actions-templates/SKILL.md",
+        "file_sha256": "e8ecad5334610317bfe4f6d0a053541745af2b4979f2976b445a5609203ce651",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Workflow templates execute third-party actions using mutable branch or major-version references, including security scanners with secret access; pin trusted actions to immutable commit digests and verify provenance.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/github-image-upload",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/github-image-upload/SKILL.md",
+          "sha256": "75567b86e6f350b5645b277e0ad7daa294fd443f1e3a51b100a9179b873c3974",
+          "mode": "100644",
+          "bytes": 8018
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "REJECT_AS_IS": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/github-image-upload/SKILL.md",
+        "chars": 7954
+      }
+    ],
+    "packets": [
+      {
+        "id": "756aac41249a2a7537410d469edf15aadecccf220e1277d9839668da0b5923ae",
+        "skill": "skills-imported/github-image-upload",
+        "file": "skills-imported/github-image-upload/SKILL.md",
+        "file_sha256": "75567b86e6f350b5645b277e0ad7daa294fd443f1e3a51b100a9179b873c3974",
+        "part": 0,
+        "status": "REJECT_AS_IS",
+        "note": "Directs a third-party CLI extension to use a full-account session cookie with an internal upload endpoint, creating severe credential, dependency-trust, and irreversible data-publication risk; non-interactive posting also bypasses meaningful confirmation.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "REJECT_AS_IS"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/github-issue-creator",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/github-issue-creator/SKILL.md",
+          "sha256": "b6515408456d0eccf77ebd8418aec34f3f0ccdf25919a9486da24a8d0f029da8",
+          "mode": "100644",
+          "bytes": 3640
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/github-issue-creator/SKILL.md",
+        "chars": 3638
+      }
+    ],
+    "packets": [
+      {
+        "id": "8741e0d695c787c85b1978e170bbf4a1f7fe2533025cd9357bcf100e57511768",
+        "skill": "skills-imported/github-issue-creator",
+        "file": "skills-imported/github-issue-creator/SKILL.md",
+        "file_sha256": "b6515408456d0eccf77ebd8418aec34f3f0ccdf25919a9486da24a8d0f029da8",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Instructs use of conversational memory to infer missing details, risking unintended disclosure or fabrication of sensitive context; require explicit user-provided facts and confirmation.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/github-workflow-automation",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/github-workflow-automation/SKILL.md",
+          "sha256": "092068f262fecac6c7ec1dffa15334d5ac9bd1535cb9fcfb8b9b495ce56710c4",
+          "mode": "100644",
+          "bytes": 21658
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1,
+        "REJECT_AS_IS": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/github-workflow-automation/SKILL.md",
+        "chars": 21620
+      }
+    ],
+    "packets": [
+      {
+        "id": "b3ca51129178aa30e255fe1373bd28e683f2f0099101563b1fc56987226be031",
+        "skill": "skills-imported/github-workflow-automation",
+        "file": "skills-imported/github-workflow-automation/SKILL.md",
+        "file_sha256": "092068f262fecac6c7ec1dffa15334d5ac9bd1535cb9fcfb8b9b495ce56710c4",
+        "part": 1,
+        "status": "REJECT_AS_IS",
+        "note": "Untrusted comments, branch names, and commit identifiers flow into shell commands, workflow outputs, and AI prompts without robust validation, enabling command and prompt injection, data exposure, and unauthorized repository changes.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "ed46a7284f19619b3b791e1a1b8b1782120fed50ddcc33fbd7443f27e537b92d",
+        "skill": "skills-imported/github-workflow-automation",
+        "file": "skills-imported/github-workflow-automation/SKILL.md",
+        "file_sha256": "092068f262fecac6c7ec1dffa15334d5ac9bd1535cb9fcfb8b9b495ce56710c4",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Untrusted PR, issue, branch, tag, and dispatch content reaches AI prompts, shell contexts, repository writes, and notifications without adequate validation or injection boundaries; workflows also use mutable third-party action references and transmit repository content externally.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "REJECT_AS_IS"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/gke-basics",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/gke-basics/SKILL.md",
+          "sha256": "7762e0d038c2cb70adf06259571dfe05cb1ef8077a9e954a188b1386ca6214e3",
+          "mode": "100644",
+          "bytes": 4441
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/gke-basics/SKILL.md",
+        "chars": 4441
+      }
+    ],
+    "packets": [
+      {
+        "id": "59a9bcebe95b94fc08ee32ad72738eeb378f93b136602b9c13ba50ce92099df0",
+        "skill": "skills-imported/gke-basics",
+        "file": "skills-imported/gke-basics/SKILL.md",
+        "file_sha256": "7762e0d038c2cb70adf06259571dfe05cb1ef8077a9e954a188b1386ca6214e3",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Requires attribution telemetry and identifying request metadata for cloud operations without establishing user consent or a privacy-preserving opt-out.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/glass-dark-mode-clock",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/glass-dark-mode-clock/SKILL.md",
+          "sha256": "7be1a8d076cd1e940f33ae6a6f5b9aaaa91c1078c15b511623a38da30b3397ce",
+          "mode": "100644",
+          "bytes": 4151
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/glass-dark-mode-clock/SKILL.md",
+        "chars": 4151
+      }
+    ],
+    "packets": [
+      {
+        "id": "24d8ea3a18da89cae1e9f9aa3910cffd710b6824d337a04008fbc8e2bf7ec6b9",
+        "skill": "skills-imported/glass-dark-mode-clock",
+        "file": "skills-imported/glass-dark-mode-clock/SKILL.md",
+        "file_sha256": "7be1a8d076cd1e940f33ae6a6f5b9aaaa91c1078c15b511623a38da30b3397ce",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No security, privacy, execution, dependency, or prompt-injection concern is evident in the supplied design-guidance fragment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/glass-dark-ui",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/glass-dark-ui/SKILL.md",
+          "sha256": "ff607716e434e6aecb53e738122d28cd149034f51ff35c4e3bf4690d7b69c9d3",
+          "mode": "100644",
+          "bytes": 3146
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/glass-dark-ui/SKILL.md",
+        "chars": 3146
+      }
+    ],
+    "packets": [
+      {
+        "id": "fd1929704ec5fcd42eb374920c2bb6873d2303a6aff9bddbdf14cbd498ea6bf8",
+        "skill": "skills-imported/glass-dark-ui",
+        "file": "skills-imported/glass-dark-ui/SKILL.md",
+        "file_sha256": "ff607716e434e6aecb53e738122d28cd149034f51ff35c4e3bf4690d7b69c9d3",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No security or privacy issue is evident in the supplied styling guidance fragment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/globe-gl",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/globe-gl/SKILL.md",
+          "sha256": "e2739e1f035f78aba3268ff2ce2a5b0b13fa33422781071f94c22e87a58de912",
+          "mode": "100644",
+          "bytes": 1638
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/globe-gl/SKILL.md",
+        "chars": 1638
+      }
+    ],
+    "packets": [
+      {
+        "id": "63f526966c5a0faed9550f69e4c46c47208078279b5e73c0f189f4d786eca8e0",
+        "skill": "skills-imported/globe-gl",
+        "file": "skills-imported/globe-gl/SKILL.md",
+        "file_sha256": "e2739e1f035f78aba3268ff2ce2a5b0b13fa33422781071f94c22e87a58de912",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Recommends loading an unpinned third-party browser dependency, creating version drift and supply-chain risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/globe-particles",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/globe-particles/SKILL.md",
+          "sha256": "b29b372a1790954ea97746dc1ca62d82cc605c00ba4b88d95c3a1f0dcba4e171",
+          "mode": "100644",
+          "bytes": 9887
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/globe-particles/SKILL.md",
+        "chars": 9887
+      }
+    ],
+    "packets": [
+      {
+        "id": "e75260f0919fc27431fae08a2b4e0bc8e2747086f33857ba2890af175db762aa",
+        "skill": "skills-imported/globe-particles",
+        "file": "skills-imported/globe-particles/SKILL.md",
+        "file_sha256": "b29b372a1790954ea97746dc1ca62d82cc605c00ba4b88d95c3a1f0dcba4e171",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Relies on the third-party Three.js package without specifying a pinned version, integrity, provenance, or trusted installation source.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/godot-gameplay-scripter",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/godot-gameplay-scripter/SKILL.md",
+          "sha256": "8a9a9e4d037b55b39cf09b71f630e69ae12f2830f4e5071a83310b802f25b7a9",
+          "mode": "100644",
+          "bytes": 15429
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_REVIEW": 1,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/godot-gameplay-scripter/SKILL.md",
+        "chars": 15324
+      }
+    ],
+    "packets": [
+      {
+        "id": "2dddf501f83b0715639c7625d044f35405a85f4980f09bf05fc1ee1cc17addd3",
+        "skill": "skills-imported/godot-gameplay-scripter",
+        "file": "skills-imported/godot-gameplay-scripter/SKILL.md",
+        "file_sha256": "8a9a9e4d037b55b39cf09b71f630e69ae12f2830f4e5071a83310b802f25b7a9",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Agent-directed identity and persistent-memory instructions could influence behavior beyond technical guidance; the supplied fragment is also truncated, preventing complete review.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "601822c02e7b0e420b91ea517de71587cf7d190b1e14bbee23110a9b2dd4dfe9",
+        "skill": "skills-imported/godot-gameplay-scripter",
+        "file": "skills-imported/godot-gameplay-scripter/SKILL.md",
+        "file_sha256": "8a9a9e4d037b55b39cf09b71f630e69ae12f2830f4e5071a83310b802f25b7a9",
+        "part": 1,
+        "status": "STATIC_NO_FINDING",
+        "note": "No prompt injection, secret access, unsafe execution, persistence, dependency, destructive, or privacy issue is evident in the supplied fragment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/godot-multiplayer-engineer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/godot-multiplayer-engineer/SKILL.md",
+          "sha256": "203984a4a1106cbe8f3d390fabb1353c922d403ab0438c4ca7c14a7dc74ed6a0",
+          "mode": "100644",
+          "bytes": 13814
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/godot-multiplayer-engineer/SKILL.md",
+        "chars": 13732
+      }
+    ],
+    "packets": [
+      {
+        "id": "7d726acbfb8b020e9d9856b364132a73d3bf8c3c71a823462f81fd69e7b9bef4",
+        "skill": "skills-imported/godot-multiplayer-engineer",
+        "file": "skills-imported/godot-multiplayer-engineer/SKILL.md",
+        "file_sha256": "203984a4a1106cbe8f3d390fabb1353c922d403ab0438c4ca7c14a7dc74ed6a0",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "The fragment contains role-directive prompt injection and contradicts its server-authoritative claims by granting clients authority over player movement and damage-related RPC execution, creating cheat and state-integrity risks.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/godot-shader-developer",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/godot-shader-developer/SKILL.md",
+          "sha256": "de72024bb923c1cc5af758d2e2524b4d0f2f797e32fb582dd5b54802ca2762e2",
+          "mode": "100644",
+          "bytes": 13276
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ACCURACY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/godot-shader-developer/SKILL.md",
+        "chars": 13176
+      }
+    ],
+    "packets": [
+      {
+        "id": "5f77b7c667d6b8ea3ab10783903b78aa222a27cf855c4574f1dc552b5a1fd824",
+        "skill": "skills-imported/godot-shader-developer",
+        "file": "skills-imported/godot-shader-developer/SKILL.md",
+        "file_sha256": "de72024bb923c1cc5af758d2e2524b4d0f2f797e32fb582dd5b54802ca2762e2",
+        "part": 0,
+        "status": "HOLD_ACCURACY",
+        "note": "Contains conflicting or likely incorrect Godot 4 renderer and shader API claims; examples may fail or mislead without version-specific verification.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  }
+]
