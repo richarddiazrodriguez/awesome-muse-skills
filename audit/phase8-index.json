@@ -26,10 +26,12 @@
     "phase8-22.json",
     "phase8-23.json",
     "phase8-24.json",
-    "phase8-25.json"
+    "phase8-25.json",
+    "phase8-26.json",
+    "phase8-27.json"
   ],
-  "skills": 766,
-  "packets": 967,
-  "new_decisions": 758,
+  "skills": 835,
+  "packets": 1061,
+  "new_decisions": 827,
   "scope": "All tracked textual source packets; binary artifacts explicitly unreviewed. Source-bound preliminary static holds only, no import admission."
 }
