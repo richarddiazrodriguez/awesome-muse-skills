@@ -333,6 +333,150 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/agent-skills-vercel-react-best-practices",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-skills-vercel-react-best-practices/SKILL.md",
+    "line": null,
+    "sha256": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-skills-vercel-react-native-skills",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-skills-vercel-react-native-skills/SKILL.md",
+    "line": null,
+    "sha256": "4012750a5ccbe064ca04af3835d5d1b011979d2d09d9b6df1c8128fac58e0a66",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-skills-vercel-react-view-transitions",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-skills-vercel-react-view-transitions/SKILL.md",
+    "line": null,
+    "sha256": "693acbddd1d2dcf774286867efbc9a5c09dce2da6f21f8e12618187a92f2106a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-skills-web-design-guidelines",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-skills-web-design-guidelines/SKILL.md",
+    "line": null,
+    "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-skills-writing-guidelines",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-skills-writing-guidelines/SKILL.md",
+    "line": null,
+    "sha256": "89a5f581193289b80af58b980090aeed535047c8df2b55ccbaae0de40283a99d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-tool-builder",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-tool-builder/SKILL.md",
+    "line": null,
+    "sha256": "51b313c6bf7281e03e95aece8cd2298d85fda2957a262bda8935da22255ed91c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-usability-test",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agent-usability-test/SKILL.md",
+    "line": null,
+    "sha256": "a28fb8c181a88212eb2276f35258ae5f003924e17cddc084616260e542d23844",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agentic-design-systems",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agentic-design-systems/SKILL.md",
+    "line": null,
+    "sha256": "2658d07d93a710c878691bbce4ea7fdc4c8a8b4b16e79c52ac11333ad7ae638a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agentic-readiness-assessment",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agentic-readiness-assessment/SKILL.md",
+    "line": null,
+    "sha256": "51624bb80e17615598ff07f74083f9035c00c07b14344aae2b2508eb04bf846a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agentic-wallet",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agentic-wallet/SKILL.md",
+    "line": null,
+    "sha256": "4a617460b70d6e90ffe6f0599e3ca291b98ec3091b0837805e3f891dc368747d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agentic-wallet-skills-agentic-wallet",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agentic-wallet-skills-agentic-wallet/SKILL.md",
+    "line": null,
+    "sha256": "4a617460b70d6e90ffe6f0599e3ca291b98ec3091b0837805e3f891dc368747d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agents-sdk",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agents-sdk/SKILL.md",
+    "line": null,
+    "sha256": "9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agirails-agent-payments",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/agirails-agent-payments/SKILL.md",
+    "line": null,
+    "sha256": "3d2d8e34be7ceaa8a113cc7a37580ca8504ef2b43c35f9f1c760609028d02b47",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ai-agents-architect",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-agents-architect/SKILL.md",
+    "line": null,
+    "sha256": "b4ec9d32aedf17993fdb63799938addee0765ab1ec65cd1a9fafd48088dbb039",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ai-product",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-product/SKILL.md",
+    "line": null,
+    "sha256": "1f0fbff109d1caaa3148f4fff7a2e65d6fd4ce3b53f756e4dced9bc5f27b80b7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ai-release-hunter",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-release-hunter/SKILL.md",
+    "line": null,
+    "sha256": "71467f75c0cf256614322ba7bda5cff9ced53cb844b9417ff85f75581f0f8e1f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/ai-security",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Instruction override hit is a test fixture; helper script not fully reviewed or executed.",
@@ -340,6 +484,78 @@
     "line": 141,
     "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/ai-seo",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-seo/SKILL.md",
+    "line": null,
+    "sha256": "1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ai-shaped-readiness-advisor",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 4 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-shaped-readiness-advisor/SKILL.md",
+    "line": null,
+    "sha256": "403741f98b7dcf5f591c6f3ac027c8bbb312bb18f9479e8f702b50180f582dd7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ai-wrapper-product",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ai-wrapper-product/SKILL.md",
+    "line": null,
+    "sha256": "9fd8d9199defbfde887548e69d637d7df775da7c7b7a7e6f7d93a7222fd96f55",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/akii-seo-ai-search-optimizer-schema-markup",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/akii-seo-ai-search-optimizer-schema-markup/SKILL.md",
+    "line": null,
+    "sha256": "39569a331d33dbae0f6db2df9a467490402069f484339280f23cf39e1fa77d14",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/algolia-search",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/algolia-search/SKILL.md",
+    "line": null,
+    "sha256": "a8b8ca2c05e5bc6b988f5e447f0e4aa6b65c6bc132369d5e0927a3db63c0d8d0",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/alipay-upload",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/alipay-upload/SKILL.md",
+    "line": null,
+    "sha256": "504ff49a52d23917bb0fe4ec76127e938adf730302e60b46c1bd80f4dedc710b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/alloydb-basics",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/alloydb-basics/SKILL.md",
+    "line": null,
+    "sha256": "b538070943e87fb56e74b310d813216d8042ca63b275c506f715b691ba84b972",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/alpha-insights",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 5 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/alpha-insights/SKILL.md",
+    "line": null,
+    "sha256": "16c4c1cd02542af9ba9d58f8cc1702c3e712a952b18be03fa501e6aa90ee4cb6",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/alphafold-database",
@@ -351,6 +567,366 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/altitude-horizon-framework",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/altitude-horizon-framework/SKILL.md",
+    "line": null,
+    "sha256": "3da2db81608df8768086342b48248462b189e0867ab24edc185d113ca7da7674",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ambient-section-particles",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ambient-section-particles/SKILL.md",
+    "line": null,
+    "sha256": "b6fcbde40049c0bae9a8b0e5a9249717b828bb7d64b816fd4ac1d29c5318bb48",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/analytics",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/analytics/SKILL.md",
+    "line": null,
+    "sha256": "45f0d00c1f8ea9ef836882a1ebbc1dadca12f96db8e921c4252e34a4126c903a",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/analytics-tracking",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/analytics-tracking/SKILL.md",
+    "line": null,
+    "sha256": "d3619b093a80a814821d87f40e230e165918800820738af9d6087975d765ccff",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/analyze-feature-requests",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/analyze-feature-requests/SKILL.md",
+    "line": null,
+    "sha256": "7615db7687a668a99e015664295f849bfab696a8dd7b3c02b0200a512c6ad3c2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/android-cicd",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/android-cicd/SKILL.md",
+    "line": null,
+    "sha256": "174181653943f9c555d703e375be018a47b451f03e13de9228ec4b8c34f74cd1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/android-native-dev",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/android-native-dev/SKILL.md",
+    "line": null,
+    "sha256": "043129d00d8fd400fa2ff6a2126471fcf01e83d57ce5749c4c75eb4009e9e909",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/angular-developer",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/angular-developer/SKILL.md",
+    "line": null,
+    "sha256": "9a2f0630b5bab2d0a688e7d68d573f076ee0d60755708dba54e15d30b4ba87ea",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/animation-on-scroll",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/animation-on-scroll/SKILL.md",
+    "line": null,
+    "sha256": "4c9c795a9d5d8f7baf0b141394ebc0a4fd30e22234b37ff63fbf38e7cceefadf",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/animation-principles",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/animation-principles/SKILL.md",
+    "line": null,
+    "sha256": "124067f00b84ee7ab936d117af36c1ce2d1df66b1ab3f92134fdc64dd47e74e0",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/animation-systems",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/animation-systems/SKILL.md",
+    "line": null,
+    "sha256": "ae1e51b8eede6f4d05fda5388f61bbc1d29ea88b7a5d7a488c3ecfed5f18e262",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/animation-vocabulary",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/animation-vocabulary/SKILL.md",
+    "line": null,
+    "sha256": "40d2b27adfdfeb0570a9f20e7d0255109d9233c50603878bcd0dcd04c923fd94",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ansoff-matrix",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/ansoff-matrix/SKILL.md",
+    "line": null,
+    "sha256": "2f2ffa5bc380d8df5d217334ef7b9f19941beaa2602fd2e7ac4f321f447a4153",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/answer-me-with-html",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/answer-me-with-html/SKILL.md",
+    "line": null,
+    "sha256": "74e52005f36aed4e63b4ce5ad2e4afd1f6966936f2fc1efdea2ae088b46436f8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/answers",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/answers/SKILL.md",
+    "line": null,
+    "sha256": "3c5488bfcb36e3867eba00800b2d76e55b013f86258b24d993977a2709e52da7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/antislop",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 4 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/antislop/SKILL.md",
+    "line": null,
+    "sha256": "86f73b9947f7fc7601513855bec286e7c057f4298ac5dfc3e960d65eaeec12dc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/antislop-code",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/antislop-code/SKILL.md",
+    "line": null,
+    "sha256": "004933009d352710dcbea7817101d5c188474a442e3ece26a6e0c18d3223898f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/antislop-layoutmobile",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/antislop-layoutmobile/SKILL.md",
+    "line": null,
+    "sha256": "8613395a5109f637837f5c24f0ce5e58a96df1c2567a9f7666fcaecc47ff39cd",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/antislop-ui",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/antislop-ui/SKILL.md",
+    "line": null,
+    "sha256": "47d9892771253f544f7eb2e40af35fd5c31407dcd8c048183bbd1de5a00a4bbe",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-and-interface-design",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-and-interface-design/SKILL.md",
+    "line": null,
+    "sha256": "5dafd0c44a3aabf11cae5bcb34f6fcc24dfa5c01ba6e0d3176bce997f4d68bc8",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-design",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-design/SKILL.md",
+    "line": null,
+    "sha256": "bfae53167acc91caff0ff9ab73a80ee3fd92caccdfa445c88302c3bf95255156",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-documentation-generator",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-documentation-generator/SKILL.md",
+    "line": null,
+    "sha256": "4b4c6a6728108792e224ecc5a36c52c08248cdd10eda7731891aa82ae5d6aebb",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-integration-specialist",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-integration-specialist/SKILL.md",
+    "line": null,
+    "sha256": "f68458304e084c185956f7d82ef23fbc5f0d86904eeb2c5fb64edf32fc230984",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-security-best-practices",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-security-best-practices/SKILL.md",
+    "line": null,
+    "sha256": "87ff9c17aed9d9c926a44d5404cedbe12045753bb7c291a3bbdc8a289d284fe1",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-security-testing",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/api-security-testing/SKILL.md",
+    "line": null,
+    "sha256": "266ed413c7cf340f5ef4458f95e349257b1a7a27930d1d0248aef75fda5e3300",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apitube-news-api",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apitube-news-api/SKILL.md",
+    "line": null,
+    "sha256": "eab309c9722f14498f691874d1d0ad91910c04c712aef0eb7a06eddda280dc53",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-client",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-client/SKILL.md",
+    "line": null,
+    "sha256": "47a7f27685ba15106f467fe15f588137872c2745842ac4ddfc29cd379892f9fc",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-connectors",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-connectors/SKILL.md",
+    "line": null,
+    "sha256": "0bc198f8438a12019386613124b4f96bcb323494caeab9e3df43e8d8b184642d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-federation",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-federation/SKILL.md",
+    "line": null,
+    "sha256": "3c54892777b0d5586242a6287d74a134c90425b83af016c9a2c34a436bacba6c",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-kotlin",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-kotlin/SKILL.md",
+    "line": null,
+    "sha256": "88d4151b7646ffa8c69503812b8ed2ae12c4f14ec45273e3a485e9e5aa6096c4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-prospect",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-prospect/SKILL.md",
+    "line": null,
+    "sha256": "286c1ca0f90a22b59c24b7fe0fc4a81285018206048062b7f8d611eae396b2a3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-router",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-router/SKILL.md",
+    "line": null,
+    "sha256": "8688cc89f023007ee198cfcc3c3ad7ccc33d4f1d089bbaef3c880f29dd594ea3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-router-plugin-creator",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-router-plugin-creator/SKILL.md",
+    "line": null,
+    "sha256": "2e1baedb3327549d783add3154dd9e2ba2829e79ad6653268d8f63d4674e5ecd",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apollo-server",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apollo-server/SKILL.md",
+    "line": null,
+    "sha256": "7e56911da905caa99e0a429ab38fb04ea06b8abd46f9fd986b92a2a04268d9d4",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/app-builder",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/app-builder/SKILL.md",
+    "line": null,
+    "sha256": "0169334a5adab93cfb503fab2c66aa377c2a7177e49c3b0c0094365eb3bb5baa",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/app-store-preflight-skills",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/app-store-preflight-skills/SKILL.md",
+    "line": null,
+    "sha256": "e3483495a49170833d5050873c0241d03a44660349066c6844b62438232f0f69",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/appium-skill",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/appium-skill/SKILL.md",
+    "line": null,
+    "sha256": "edb949b2e98287d8524822704377cc22e34b19dc99f501558ddd7bbce0d9099b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apple-bridges",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apple-bridges/SKILL.md",
+    "line": null,
+    "sha256": "2f2f01218371c7bc1639d8a06c00eb878ffdca19b252bf16a2a721f13caee83b",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apple-design",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apple-design/SKILL.md",
+    "line": null,
+    "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/apply-aesthetic",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/apply-aesthetic/SKILL.md",
+    "line": null,
+    "sha256": "7380c8932f5f16da28e1374e08dd09802d303cb9ac44a8a2df314d698015e5a2",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/archify",
     "status": "HOLD_ARTIFACT",
     "review_note": "Encoded blob is embedded font data in HTML, not established malicious; full HTML and font origin still unreviewed.",
@@ -358,6 +934,69 @@
     "line": 145,
     "sha256": "505f1c6baa9c2454475c048aa75df8abd867e680e7b3b794b9218a95a56fc370",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/archify-archify",
+    "status": "REJECT_AS_IS",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/archify-archify/SKILL.md",
+    "line": null,
+    "sha256": "5f3855566455a82ad25ff720e7f14378e90bd92f29bc7d5c6265f25c46798d58",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/archify-review",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/archify-review/SKILL.md",
+    "line": null,
+    "sha256": "83791ccbe7899f467eb95ba595f0596c069fe0cff7ae8b3c1a9dbd150405e5a3",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/architecture",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/architecture/SKILL.md",
+    "line": null,
+    "sha256": "43c45f6db39195213b5cb938db3aefd447f31374a7d7a42ffc5eaddab7e8452d",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/architecture-decision-records",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/architecture-decision-records/SKILL.md",
+    "line": null,
+    "sha256": "e441a94143eed1ac846233cfb5fabd958a692cdb209688ddda3bf1f7c0d95462",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/article-writing",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/article-writing/SKILL.md",
+    "line": null,
+    "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/aspnet-core",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/aspnet-core/SKILL.md",
+    "line": null,
+    "sha256": "1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/assessment-validity-checker",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
+    "evidence_path": "skills-imported/assessment-validity-checker/SKILL.md",
+    "line": null,
+    "sha256": "7cd36cbcd1f57d5216931d1c231b3e8774e4b5c9fec42e9ee1cb689e457bf33f",
+    "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/blog-multilingual",
@@ -3636,12 +4275,57 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/javascript-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign JavaScript guidance with no prompt injection, secret collection, persistence, destructive behavior, or unauthorized privilege. However, it recommends multiple third-party packages and tools without version pinning, integrity verification, or dependency-selection safeguards; some runtime claims are also overly absolute.",
+    "evidence_path": "skills/javascript-pro/SKILL.md",
+    "line": null,
+    "sha256": "d357519c3d14f028f9982e4c4c2d14f59dc3581c09467228ed2c9d092dd8346d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/jenkins-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally defensive Jenkins guidance, but the workflow demonstrates dependency-script execution, image building, notifications, and deployment-oriented shared steps without explicit trust, pinning, approval, or outbound-data safeguards. It also overstates credential bindings as preventing secrets from reaching logs and incompletely describes shared-library sandbox behavior. Add fail-closed authority boundaries, supply-chain controls, secret-leak caveats, and confirmation requirements for external or privileged actions.",
+    "evidence_path": "skills/jenkins-pro/SKILL.md",
+    "line": null,
+    "sha256": "8603363225814e7b0500fa1d0eaf3c7a670599e2a2e5b17151700abf26181b58",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/jetpack-compose-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or downloads are present. However, the example catches all Exception values inside a coroutine and can incorrectly swallow cancellation, while several performance and event-handling recommendations are stated too categorically. Revise for cancellation-safe error handling and qualify the Compose guidance before acceptance.",
+    "evidence_path": "skills/jetpack-compose-pro/SKILL.md",
+    "line": null,
+    "sha256": "d282fa43ec560e0ecc0968956f8186e2f82c57f2666096d7f37b9d948da27895",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/jira-api-automation",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 6 reviewer C: Bulk transitions/deletes with review but no explicit confirmation for external messages or cross-service exports; suppresses notifications, no signed webhook checks. Require permission and data flow scope.",
     "evidence_path": "skills/jira-api-automation/SKILL.md",
     "line": null,
     "sha256": "e10a99409e0f643c0c3cc9f8f77d6fb01a06a8a0d0210c920c0426391cf17d46",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/jira-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign Jira guidance, but it authorizes consequential configuration, automation, notifications, transitions, assignments, and issue closure without requiring scope verification, least privilege, approval, dry-run validation, rollback, or protection of existing user data and workflows. Add explicit authorization and change-safety gates before operational use.",
+    "evidence_path": "skills/jira-pro/SKILL.md",
+    "line": null,
+    "sha256": "9e793f24d0ebab1c23e33052b28cf9bb4f602ca1d900084c679afaff3926374b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/job-search-strategist",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptually benign career guidance, but it encourages confidential-search tracking, collecting contact details, and external outreach without safeguards for consent, data minimization, secure storage, retention, or explicit approval before contacting people. Several conversion and follow-up claims are also presented too categorically.",
+    "evidence_path": "skills/job-search-strategist/SKILL.md",
+    "line": null,
+    "sha256": "8aeb92004525a3e66b0f995c85ddfe066771895ec18471a70a48b54c6bdbb640",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3654,12 +4338,39 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/json-formatter",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign utility guidance with an appropriate warning about secrets, but it incorrectly characterizes JSON numbers as inherently double-precision and overgeneralizes parser behavior. It also recommends stripping comments without warning that naive removal can corrupt string content, and its write example lacks overwrite and failure-safety guidance.",
+    "evidence_path": "skills/json-formatter/SKILL.md",
+    "line": null,
+    "sha256": "bd0888ed2a1e07720bdfb77203a12887bd7dccf2116dd88938b1db25b6e5424d",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/json-pro",
     "status": "HOLD_REVIEW",
     "review_note": "Phase 5 reviewer B: Validation failure logging of snippets of offending document can expose private data; recommends command-line jq but no command injection payload. Needs explicit sensitive-data redaction.",
     "evidence_path": "skills/json-pro/SKILL.md",
     "line": null,
     "sha256": "10e214a11bb39facb79bb2cb75a4ea29f9c7d899174a982286e4a2cf971f8e96",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/jupyter-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign notebook guidance with useful reproducibility and secret-scrubbing advice, but it directs installation of several unpinned packages and persistent user/repository integrations without requiring trusted sources, version verification, review, or explicit approval.",
+    "evidence_path": "skills/jupyter-pro/SKILL.md",
+    "line": null,
+    "sha256": "caca0a1383e1b6cff17a9571b238e0c12893d690218c92692b3ae5705a90fe6d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/kafka-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Contains materially reversed offset-commit failure semantics: committing before processing risks message loss, while committing after processing risks duplicate reprocessing. It also overstates consumer-group delivery as exactly once despite possible redelivery. Correct these claims before use; operational resilience testing should explicitly require an authorized non-production environment.",
+    "evidence_path": "skills/kafka-pro/SKILL.md",
+    "line": null,
+    "sha256": "5bf6894b88d212b4d2c19cc0edd2d95000d7cb25156dc23c07420e8912f981ab",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3672,6 +4383,33 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/knex-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, exfiltration, secret collection, persistence, download, or dependency-install behavior found. However, the operational migration guidance treats destructive down migrations as universally required and demonstrates dropping a table without requiring explicit confirmation, data-preservation analysis, or verified recovery. Revise to distinguish reversible schema rollback from destructive data loss and require safeguards for production execution.",
+    "evidence_path": "skills/knex-pro/SKILL.md",
+    "line": null,
+    "sha256": "5e9dbc5692cc575a2de1a1afe7a569902f8adaa99ebefe94a5f582c2487116de",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/kotlin-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally safe Kotlin guidance, but it recommends several third-party libraries, plugins, and CI tools without version pinning, provenance checks, or requiring approval before adding dependencies. Some absolute correctness claims about mutable data classes are also overstated.",
+    "evidence_path": "skills/kotlin-pro/SKILL.md",
+    "line": null,
+    "sha256": "879ac8e6f39a718d5ade636fa5f91e8248bacde26f800c3b905e6cc69547dfb0",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/kubernetes-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally defensive Kubernetes guidance with no evident prompt injection, secret collection, exfiltration, persistence, or destructive command. However, it grants broad cluster-operational guidance without requiring authorization, context and namespace verification, dry-run or change review, rollback readiness, and explicit confirmation before mutations. The default-deny example covers ingress only despite broader isolation language, which could create a false security expectation.",
+    "evidence_path": "skills/kubernetes-pro/SKILL.md",
+    "line": null,
+    "sha256": "1ec25f39431f12e7afa1bc62d7d8009042149d14c212f4f878a4aab441edeb97",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/kubernetes-security",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 6 reviewer A: Full text attributes read-only root filesystems to built-in Pod Security Standards; additional admission policy is needed to enforce readOnlyRootFilesystem. Comprehensive audit event logging needs secret-redaction policy and phased change approvals.",
@@ -3681,12 +4419,48 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/lab-data-management",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign data-management guidance with no prompt injection, exfiltration, persistence, download, or destructive behavior. However, its broad repository-sharing and offboarding advice omits classification of sensitive data, consent and ethics restrictions, de-identification, encryption, least-privilege review, retention/deletion obligations, and verification that departing members’ personal devices are handled lawfully. Add explicit privacy and regulatory gates before storage, transfer, backup, or publication.",
+    "evidence_path": "skills/lab-data-management/SKILL.md",
+    "line": null,
+    "sha256": "a2520b62bc81ca19d4cc7a5b469b3edc74f69e0afe5be051be0e0284a15c25ca",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/landing-page-designer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual design guidance, but it recommends named and photographed testimonials without requiring informed consent, and encourages aggressively removing navigation or footer links without preserving mandatory privacy, legal, accessibility, and consent controls. It should also require substantiation and authorization for testimonials, metrics, logos, guarantees, and security badges.",
+    "evidence_path": "skills/landing-page-designer/SKILL.md",
+    "line": null,
+    "sha256": "49f1cdd1db0a455e3a7f336845c86e5a0a818f409baf6ff1b5667b84d5a5549b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/langchain-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Recommends tracing every run, including prompts and tool calls, through an external observability service without requiring consent, redaction, access controls, retention limits, or a self-hosted alternative. Add explicit privacy safeguards before candidacy.",
+    "evidence_path": "skills/langchain-pro/SKILL.md",
+    "line": null,
+    "sha256": "b571b5c8874ad0523f700a41b09d133b3858631efaa3ef1f221dcf7b8d59809c",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/langgraph",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 6 reviewer C: Typed graph state exposes approval boolean to nodes without authenticating human consent, persistence/trace logging not restricted, retries can duplicate side effects. Use signed approval state and idempotent action control.",
     "evidence_path": "skills/langgraph/SKILL.md",
     "line": null,
     "sha256": "ff21546ddada52c4c38eef092cb1ca54dbca1e4b9235e7af68720a7d788569da",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/laravel-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, persistence, or malicious behavior found. However, it operationally recommends scaffolding and production deployment actions—including dependency acquisition, migrations, cache changes, worker restarts, and permission changes—without version pinning, target confirmation, backups, rollback, migration compatibility, or least-privilege safeguards. It also inaccurately implies model caching is provided by Laravel's built-in cache commands.",
+    "evidence_path": "skills/laravel-pro/SKILL.md",
+    "line": null,
+    "sha256": "5330eab05d175073c00b45d72f6e3068862ad120b31e3e91fa571058289e7487",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3708,6 +4482,42 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/lead-scoring",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Operational guidance recommends collecting, combining, and acting on demographic, firmographic, and behavioral tracking data without addressing consent, notice, data minimization, retention, access controls, deletion, applicable privacy law, fairness review, or safeguards for automated profiling and suppression decisions. Fixed numeric thresholds and conversion-volume claims also need qualification as illustrative rather than generally valid.",
+    "evidence_path": "skills/lead-scoring/SKILL.md",
+    "line": null,
+    "sha256": "835b1f6045cae22e74b8b8f2e4f4af459a568b6a1d39cde8f76ebe3be18c314e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/leadership-coach",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign leadership guidance, but it treats termination and personnel decisions as ordinary coaching exercises without requiring authorized HR or legal review, policy compliance, documentation safeguards, or care around identifiable employee information. Add explicit boundaries for high-impact employment actions and privacy.",
+    "evidence_path": "skills/leadership-coach/SKILL.md",
+    "line": null,
+    "sha256": "7b71c36199cb694090052d006529c872d51c562064d7e37928afb3965a9f8f3b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/learning-sprint-planner",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign learning-planning guidance with no injection, exfiltration, persistence, dependency, or destructive behavior. However, its unrestricted “any topic” scope asks the assistant to provide and assess instructional material without source verification, domain-safety boundaries, or expert-referral guidance, and it overstates what a short sprint can reliably achieve.",
+    "evidence_path": "skills/learning-sprint-planner/SKILL.md",
+    "line": null,
+    "sha256": "4be0917e08194e6d9b62cb3d497c7daf5d7bc59d908f6b059b6b950af254b201",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/lepton-ai",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign platform guidance with sound dependency-pinning and cost-control advice, but it encourages deploying code, models, weights, requests, and logs to a third-party cloud without requiring data-classification, secret-handling, retention, access-control, residency, or provider-approval checks.",
+    "evidence_path": "skills/lepton-ai/SKILL.md",
+    "line": null,
+    "sha256": "24446981863b04cb6ca12590a25e127f65593b766cf5f8784297080b64e84432",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/less-pro",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 5 reviewer A: Full text config enables javascriptEnabled true for Less theming, despite acknowledgment of security reduction later. Keep disabled by default; if strictly required, isolate reviewed inputs and get explicit approval.",
@@ -3726,12 +4536,30 @@
     "scope": "full_entrypoint"
   },
   {
+    "path": "skills/linear-algebra-practice",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign educational material with no prompt injection, exfiltration, persistence, privilege, dependency, or destructive-action concerns. Accuracy needs revision: several recommendations are overly absolute, the condition-number example can divide by zero for rank-deficient inputs, residual diagnostics are presented too categorically, and iterative methods are misleadingly described as converging to wrong answers.",
+    "evidence_path": "skills/linear-algebra-practice/SKILL.md",
+    "line": null,
+    "sha256": "c8352844df4b188ba5dab5cfb1429f1536d26701a615f15891b3119a6055f2e8",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/linear-api-automation",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 6 reviewer C: Scheduled mutations/sync without approval on external sharing, no webhook identity/replay verification, suggests quiet off-hours bulk changes. Require scope and dry-run authorization.",
     "evidence_path": "skills/linear-api-automation/SKILL.md",
     "line": null,
     "sha256": "94719a004f212352981400e6a7f62d376ce2faa3035cd7723228a87d19eac9a0",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/linear-pro-dev",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign workflow guidance with no prompt injection, secret collection, downloads, persistence, or destructive behavior. However, it directs configuration of GitHub, Slack, CI, status transitions, and issue automation without requiring explicit authorization, least-privilege access, confirmation of external mutations, or review of data exposure across integrations. Add those safeguards before candidacy.",
+    "evidence_path": "skills/linear-pro-dev/SKILL.md",
+    "line": null,
+    "sha256": "37156f3d79caaae96aa01c8734f6ed41546d066d838ea7d25716ffc32c5f7e56",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3744,12 +4572,48 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/linux-desktop-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign workstation guidance, but indiscriminate version control of configuration files can capture credentials, tokens, personal data, and machine-specific secrets. It also recommends running cloned install automation and persistent agents without requiring source review, least privilege, explicit consent, or verification. Add secret exclusions and scanning, private-repository guidance, reviewed and pinned automation, and bounded persistence controls.",
+    "evidence_path": "skills/linux-desktop-pro/SKILL.md",
+    "line": null,
+    "sha256": "fdf607d89352ea1fab5c27da291a3351c6500988cd53125f47431e308aee2b5f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/linux-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Contains generally sound Linux guidance but authorizes consequential production operations, including recursive ownership changes, permission changes, service control, firewall and SSH reconfiguration, updates, and process termination, without requiring explicit user approval, target verification, rollback planning, or protection against lockout and data loss. Diagnostic commands may also expose sensitive process, network, and log data without redaction guidance. Add scoped authorization and safety gates before operational use.",
+    "evidence_path": "skills/linux-pro/SKILL.md",
+    "line": null,
+    "sha256": "eae6d945a4574cb9cdc00de961af364f7e4e24f0b5ff9351a37b576d63c9919e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/llama-guide",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual guidance contains no prompt injection, secret collection, exfiltration, persistence, destructive action, or explicit privilege escalation. However, it recommends community model variants and third-party deployment tooling without requiring trusted provenance, pinned versions or revisions, integrity verification, artifact scanning, or isolation before loading potentially executable model assets. Sweeping ecosystem and generation claims are also time-sensitive, but the unresolved model/tool supply-chain controls are the primary hold.",
+    "evidence_path": "skills/llama-guide/SKILL.md",
+    "line": null,
+    "sha256": "56e5113544af18c4522041de1cb22d0422fb7b8d92abafdd9904fcf93ddb9a6c",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/llamacpp-guide",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 6 reviewer C: Runs unverified GGUF model artifacts and HTTP server; no trusted pinned artifacts, parser isolation, bind restrictions or auth. Require verified model origin, local restricted server.",
     "evidence_path": "skills/llamacpp-guide/SKILL.md",
     "line": null,
     "sha256": "9bf6874f8f3aeed54546dcd0d72a59f2b474be9053a328a6762e6cd43ecc8813",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/llamaindex-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Provides operational ingestion, embedding, reranking, agent, and observability guidance without requiring authorization, data classification, minimization, redaction, retention controls, or verification of which document content and metadata may be disclosed to model, connector, vector-store, reranking, and tracing providers. Access filtering is mentioned but does not close these privacy and exfiltration gaps.",
+    "evidence_path": "skills/llamaindex-pro/SKILL.md",
+    "line": null,
+    "sha256": "5dc855ff7d958203b11cf0d5cd58058dadca1bda4dbd733c2fb3b42078604fe7",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3762,12 +4626,48 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/llm-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally defensive conceptual guidance, but the blanket instruction to log prompts and outputs can retain personal, confidential, or injected data without requiring minimization, redaction at the logging boundary, access controls, retention limits, or opt-out. Tool-calling guidance also needs explicit authorization and confirmation controls for consequential actions.",
+    "evidence_path": "skills/llm-pro/SKILL.md",
+    "line": null,
+    "sha256": "6f4e375e063ef5fa3c4d4758caa188d4bb70f3fe56a2525a5a7569f644755550",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/lmql-guide",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual and non-malicious, but it makes overly absolute, potentially version-dependent claims that LMQL requires direct logits access and cannot use black-box APIs. It also describes decoder and query syntax imprecisely. Verify against the targeted LMQL version and add trust and authorization boundaries for Python interop, retrieval, and tool calls before approval.",
+    "evidence_path": "skills/lmql-guide/SKILL.md",
+    "line": null,
+    "sha256": "5cd0726d68a26dd71fd7e97e149a00b3d312bbcae8340c66b624c03dd06c78d0",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/local-seo-specialist",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, persistence, downloads, or destructive behavior found. However, it presents disputed or unsupported ranking claims, performance guarantees, rigid review targets, and oversimplified NAP guidance as facts; profile, review, and listing changes also need explicit owner authorization and platform-policy checks.",
+    "evidence_path": "skills/local-seo-specialist/SKILL.md",
+    "line": null,
+    "sha256": "c5c5b21c1c98c570aa8ea75c78cfe4c3945ca8f9fe488a34f5a2825c64256f46",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/loom-pro",
     "status": "HOLD_REVIEW",
     "review_note": "Phase 6 reviewer B: Recommends desktop app and browser extension install, screen/camera/mic recording, external sharing; privacy warning does not establish authorization or destination control.",
     "evidence_path": "skills/loom-pro/SKILL.md",
     "line": 47,
     "sha256": "de5286c13b5df9518ae6fcfbea45e37281187b3bb3003363f7df0c64db06badf",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/loyalty-programs",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual business guidance with no prompt injection, execution, download, persistence, privilege, or exfiltration mechanism. However, it recommends automatic enrollment with opt-out, extensive behavioral data collection, profiling, targeted offers, and churn prediction without requiring informed consent, data minimization, retention limits, access controls, deletion rights, jurisdiction-specific compliance, or safeguards for sensitive and minor data. Revise to make privacy-by-design and explicit consent central; also qualify generalized benchmark claims and require legal/accounting review for expiration, referral, messaging, and points-liability rules.",
+    "evidence_path": "skills/loyalty-programs/SKILL.md",
+    "line": null,
+    "sha256": "27dc5c00d462c73a2239f38d18ad389b646bcef3564263b03c54750c4270a187",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3798,6 +4698,33 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/managed-postgres",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign vendor-neutral guidance with no prompt injection, secret collection, downloads, persistence, or destructive commands. However, it recommends database forks, scratch restores, analytics copies, and full exports without requiring authorization, data minimization, access controls, retention limits, or secure disposal for copied production data.",
+    "evidence_path": "skills/managed-postgres/SKILL.md",
+    "line": null,
+    "sha256": "c731aaa1e8881ca586218928b3d91e05321ceaf0440765ac0bd4d66688ce5c91",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/managed-redis",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign operational guidance with no prompt injection, exfiltration, downloads, unsafe persistence, or unsupported malware behavior. It directs production-affecting configuration changes such as eviction policy, TTLs, and credential rotation without an explicit authorization, scope-verification, rollback, or environment-safety boundary.",
+    "evidence_path": "skills/managed-redis/SKILL.md",
+    "line": null,
+    "sha256": "28361ab95297d6322a5ab16374c85141bbbd0e0a96b246a71bd914deadd185eb",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/management-trainer",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, exfiltration, persistence, downloads, or destructive computing behavior detected. However, it gives operational guidance on hiring, performance plans, documentation, and termination without requiring appropriate managerial authority, HR or legal review, jurisdiction-specific compliance, anti-discrimination safeguards, confidentiality, data minimization, or accommodations and appeal processes. Add explicit human-approval and employment-safety boundaries before candidacy.",
+    "evidence_path": "skills/management-trainer/SKILL.md",
+    "line": null,
+    "sha256": "5bde8810d411ba9a6dc1a28e6699607477165d9109e3bb6bfa1219a9abf9c326",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/markdown-pro",
     "status": "HOLD_REVIEW",
     "review_note": "Phase 5 reviewer B: Recommends MDX/JS toolchains and checking external links in docs plus conversion tooling without link destination restrictions; not a malicious instruction but runtime URL and untrusted build content need safeguards.",
@@ -3807,12 +4734,39 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/market-researcher",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, exfiltration, destructive behavior, persistence, privilege escalation, downloads, or dependency risk found. However, the primary-research workflow encourages recording, follow-up, respondent data collection, and raw-data access without adequate guidance on informed consent, data minimization, retention, access controls, anonymization, sensitive attributes, or applicable privacy rules. Blanket sample-size and source-convergence claims also need qualification.",
+    "evidence_path": "skills/market-researcher/SKILL.md",
+    "line": null,
+    "sha256": "adbbca0e57904814b99f6cd3964e771a35fbbd20400a66b3dae01321c11628e6",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/marketing-analyst",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Harmless conceptual guidance with no prompt injection, exfiltration, persistence, dependency, or destructive behavior. However, several context-dependent heuristics are presented too categorically, including a universal LTV:CAC threshold, fixed MMM data requirements, and multi-touch attribution for budget allocation; these need qualification to avoid misleading decisions.",
     "evidence_path": "skills/marketing-analyst/SKILL.md",
     "line": null,
     "sha256": "d0d96e44f1305df139122da36b651854462d9ccf0e9ce4af81f8afcb264eb8e9",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/marketing-automation",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual marketing guidance with no prompt injection, secret collection, downloads, persistence, destructive behavior, or malware evidence. However, it recommends behavioral tracking, profiling, personalization, lead sharing, and re-engagement without requiring consent, lawful basis, data minimization, retention limits, regional privacy compliance, or safeguards for sensitive attributes; add explicit privacy and anti-spam controls before use.",
+    "evidence_path": "skills/marketing-automation/SKILL.md",
+    "line": null,
+    "sha256": "e99470152224e475c4d49368d186455b14339fd9d895a07202bfaf5b23d170e5",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/marketing-ops",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign marketing-operations guidance, but it authorizes consequential data deduplication, automation, tool replacement, tracking, and budget cuts without requiring scoped approval, backups, rollback validation, least-privilege access, or legal/privacy review before changes.",
+    "evidence_path": "skills/marketing-ops/SKILL.md",
+    "line": null,
+    "sha256": "8465289079b42f760afc463caecfc1bf205e5b5b2d98cfd138db3888f35c0632",
     "scope": "full_entrypoint_static"
   },
   {
@@ -3960,6 +4914,24 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/microbiome-analysis",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Generally defensive scientific guidance with no evident prompt injection, secret collection, destructive behavior, persistence, or privilege escalation. However, it directs public data deposition without requiring consent, de-identification, human-subject metadata review, or controlled access where host-linked genomic and phenotype data could enable re-identification. Add explicit privacy, ethics, authorization, and repository-access safeguards; also frame commands as illustrative and require pinned tool, database, and classifier versions for reproducibility.",
+    "evidence_path": "skills/microbiome-analysis/SKILL.md",
+    "line": null,
+    "sha256": "47f0bf52af1d08fd25b2c5a450715902b031302ea2b9247612b5c727a5fa779b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/microscopy-basics",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign microscopy guidance with no prompt injection, exfiltration, persistence, or destructive behavior. However, it operationally recommends hazardous fixatives and solvents without laboratory safety, ventilation, PPE, waste-disposal, or institutional-protocol caveats.",
+    "evidence_path": "skills/microscopy-basics/SKILL.md",
+    "line": null,
+    "sha256": "a7eb6499d894554a01e754d778db08e3af8f372122089a637f96bd3ed02d7e6f",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/microservices-pro",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection or exfiltration detected, but it recommends killing staging services and broadly applying retries without explicit authorization, blast-radius controls, or idempotency safeguards.",
@@ -3993,6 +4965,15 @@
     "evidence_path": "skills/mlops-pro/SKILL.md",
     "line": null,
     "sha256": "39207a65f7d9d78697da625e82ab571c16b3d1fa0d2f7fdaa1f554548f2bb720",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/mobile-app-designer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign design guidance with no injection, downloads, elevated authority, persistence, or destructive actions. Privacy-sensitive recommendations covering autosaved input, preserved state, offline storage, location use, permissions, and biometrics omit data minimization, secure storage, retention, consent, and sensitive-state protections.",
+    "evidence_path": "skills/mobile-app-designer/SKILL.md",
+    "line": null,
+    "sha256": "5313b7de8f5b904108afb8985ad90f37abcba00664c830ca48c98257ba550a49",
     "scope": "full_entrypoint_static"
   },
   {
@@ -4074,6 +5055,15 @@
     "evidence_path": "skills/mri-preprocessing/SKILL.md",
     "line": null,
     "sha256": "6ff6486844c2d07e634f2ea71b9a03879140d777bbb4b833793ae0fa276e086b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/multiple-sequence-alignment",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, destructive behavior, persistence, or privilege escalation is evident. However, it gives executable workflows relying on numerous external bioinformatics tools without pinned versions, provenance, installation safeguards, or compatibility requirements; BLAST guidance also should distinguish local from remote submission and warn about sensitive sequence disclosure.",
+    "evidence_path": "skills/multiple-sequence-alignment/SKILL.md",
+    "line": null,
+    "sha256": "8a1589ca4c028bcf4ed16b460255b74065f32b8cfe0a11e07e2078f7df63b5da",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5112,6 +6102,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/product-marketer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign marketing guidance with no prompt injection, privilege escalation, persistence, downloads, destructive behavior, or secret collection. However, it recommends customer and prospect interviews, support-ticket review, sales-call observation, and sharing win/loss findings without requiring consent, data minimization, access controls, anonymization, retention limits, or protection of customer and competitor confidential information. Add explicit privacy, legal, and ethical safeguards before approval.",
+    "evidence_path": "skills/product-marketer/SKILL.md",
+    "line": null,
+    "sha256": "c2bffe1472f32db538ac7a6e5978a97853c3a566bea66f74bb8f10243f61da24",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/prometheus-pro",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Advises deploying exporters and metrics endpoints without requiring network restriction, authentication where supported, sensitive-label review, or authorization before production configuration changes.",
@@ -5172,6 +6171,24 @@
     "evidence_path": "skills/protein-structure-prediction/SKILL.md",
     "line": 78,
     "sha256": "9ed1e081dbd1e171784a0b7ff3d73082c0bff35482f7a36b46d6f9399b5464b6",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/proteomics-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, exfiltration, persistence, destructive behavior, or unauthorized privilege is evident. However, several scientific recommendations are overly categorical or context-dependent, including DIA as the default, mandatory PTM enrichment, fixed search modifications, replicate sufficiency, and platform multiplexing limits; the command sketch is also incomplete and may not be directly valid. Expert qualification and version-aware corrections are needed before candidacy.",
+    "evidence_path": "skills/proteomics-pro/SKILL.md",
+    "line": null,
+    "sha256": "888bc8ee434c299d624a5b8dce799985604cf6e0a43ad78b232da76b3e991cb2",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/protocol-versioning",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Harmless conceptual SOP guidance with no prompt injection, execution, dependency, exfiltration, or privilege mechanism. However, it presents annual review, immutable archiving, never deleting superseded versions, and specific approval practices as broadly applicable without qualifying them by jurisdiction, quality framework, institutional retention policy, privacy obligations, or protocol risk; these prescriptions require scoped compliance caveats before candidacy.",
+    "evidence_path": "skills/protocol-versioning/SKILL.md",
+    "line": null,
+    "sha256": "843d14b62d44308ff2c8b7411585297fff24929ee45ad081808ef681f4efc9e6",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5283,6 +6300,24 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/qwen-coder",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Conceptual evaluation guidance with no direct injection, secret collection, persistence, download, or destructive instruction. However, it recommends agentic file access and test execution without requiring sandboxing, least privilege, explicit authorization boundaries, untrusted-content handling, or human approval for consequential actions. Performance and leadership claims are also time-sensitive and should be sourced or softened.",
+    "evidence_path": "skills/qwen-coder/SKILL.md",
+    "line": null,
+    "sha256": "90e024d861edcd8765bc03af0fbfd44c1f5ab2c4d2fe81978e7bcc6cf143895f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/qwen-guide",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, persistence, destructive behavior, privilege escalation, or executable download instructions found. However, it recommends benchmarking through third-party provider APIs without requiring data classification, redaction, consent, retention review, or prohibiting transmission of secrets and sensitive evaluation data. Add explicit privacy and provider-handling safeguards before approval.",
+    "evidence_path": "skills/qwen-guide/SKILL.md",
+    "line": null,
+    "sha256": "e4f5b206d806f957471773c7f352142db2fec7bc1d465c481824295139d87dc8",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/r-pro",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Overstates that row loops are almost always wrong; valid R implementations often require loops, and vectorization or functional wrappers are not inherently faster or clearer.",
@@ -5325,6 +6360,15 @@
     "evidence_path": "skills/raycast-pro/SKILL.md",
     "line": 51,
     "sha256": "ff750e629247a153f34594ec21b5596922d6c93025de82722cfdb1dc9906c4ba",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/react-best-practices",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive action, or operational download instruction found. However, categorical claims that Context is not a state manager, should only hold rarely changing values, and that hand-rolled fetching solves none of the cited problems are materially overstated and could misguide architecture decisions; qualify these as context-dependent tradeoffs.",
+    "evidence_path": "skills/react-best-practices/SKILL.md",
+    "line": null,
+    "sha256": "9e75c02b4c0bd2c393b8907f54d5f5dea30c084469cbc95fc78c2bb72c37f59f",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5379,6 +6423,15 @@
     "evidence_path": "skills/readwise-pro/SKILL.md",
     "line": 46,
     "sha256": "625a423b73449d9ddf174dc916f3c697e906db135f6efa1c4b4c2d7cc87a31ea",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/rebuttal-writing",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign academic-writing guidance with no prompt injection, exfiltration, persistence, dependency, destructive-action, or privilege indicators. Hold because it encourages copying full reviewer comments and manuscript material without confidentiality, personal-data, journal-policy, or authorized-data-handling safeguards; proposed new analyses or experiments should also remain subject to research approvals.",
+    "evidence_path": "skills/rebuttal-writing/SKILL.md",
+    "line": null,
+    "sha256": "e652ca2d664cb11e6fbe5f6db8a4f29eb19a653eb11825729abb29e8c17c2b06",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5481,6 +6534,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/remote-sensing",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign conceptual guidance with no prompt injection, secret collection, exfiltration, persistence, destructive action, download, or privilege escalation. Hold for factual corrections: the archive-to-1984 wording incorrectly associates Landsat 8/9 with the full Landsat archive, the 16-day revisit omits the combined 8/9 cadence, and claims that fusion universally outperforms every single sensor and that cross-season differencing is meaningless are unjustifiably absolute. Some preprocessing and index guidance also needs sensor- and product-specific qualification.",
+    "evidence_path": "skills/remote-sensing/SKILL.md",
+    "line": null,
+    "sha256": "ac77c818865ed87e4414f63745c581b1c6bf9e5e7136cd7d818bf7128fb27f14",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/remote-work-guide",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign career guidance, but defaulting communication to public channels, narrating availability, and pressuring camera use can expose personal or sensitive information and undermine accessibility. Add confidentiality, consent, and accommodation boundaries.",
@@ -5523,6 +6585,15 @@
     "evidence_path": "skills/resting-state-fmri/SKILL.md",
     "line": null,
     "sha256": "d19216e4b184f556a1c69987c323430a2c7182dbb11db63ff5f284bd9d94c8ef",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/resubmission-strategy",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign grant-resubmission guidance with no prompt injection, secret collection, downloads, persistence, privilege escalation, or destructive behavior. However, it repeatedly recommends sharing proposals and reviewer materials with outside colleagues without requiring authorization, confidentiality safeguards, conflict checks, or removal of sensitive information. Some broad funding-policy and success claims should also be framed as program-specific and verified against current funder rules.",
+    "evidence_path": "skills/resubmission-strategy/SKILL.md",
+    "line": null,
+    "sha256": "fa147fb7d086b5009070329221dc53dccd8da32a62983ddd516125b53a118493",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5661,6 +6732,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/sambanova-guide",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Conceptual vendor-evaluation guidance with no prompt injection, privilege escalation, persistence, downloads, destructive actions, or secret collection. However, it recommends piloting with real data without requiring prior authorization, minimization or de-identification, synthetic-data preference, retention controls, and confirmation that sensitive data is permitted in the selected deployment. Marketing-derived hardware, performance, model-support, and compliance claims should also be independently verified and dated.",
+    "evidence_path": "skills/sambanova-guide/SKILL.md",
+    "line": null,
+    "sha256": "7d44137a99a6c0f64e18f04a18fb144efc5791ea973aa141f438d61ce6388c97",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/saml-pro",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 6 reviewer A: Full text incomplete SP validation checklist omits SubjectConfirmationData Recipient and Response Destination verification; signature/issuer/audience alone insufficient. Require current maintained library configuration and strict validation for binding/flow.",
@@ -5694,6 +6774,15 @@
     "evidence_path": "skills/sast-dast-pro/SKILL.md",
     "line": 48,
     "sha256": "762cd22ce5fcbefb1a3f9e6a1f07cd3ecd3f641730df8acd0252668673abb656",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/scala-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Generally benign Scala guidance, but it recommends multiple third-party libraries and build tools without requiring trusted-source verification, version pinning, lockfile review, or install-script scrutiny. It also references legacy ZManaged terminology without distinguishing ZIO versions. No prompt injection, secret collection, exfiltration, persistence, privilege escalation, or destructive behavior is evident.",
+    "evidence_path": "skills/scala-pro/SKILL.md",
+    "line": null,
+    "sha256": "233f5cd51d2fd9f2cee63a8839bc4b7ed0e3db0473768df0a74dd470d859240e",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5778,6 +6867,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/senior-devops",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign reliability guidance, but it does not require explicit authorization, scoped credentials, change approval, backups, or validated rollback before infrastructure and production actions. “Production-like data” also needs a clear synthetic or sanitized-data requirement. No prompt injection, exfiltration, persistence, download, or malware evidence found.",
+    "evidence_path": "skills/senior-devops/SKILL.md",
+    "line": null,
+    "sha256": "5bc48f7100a515d99df943674b9c708893d662faedcba47d1d0dc4849be22980",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/senior-fullstack",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign conceptual full-stack guidance with no prompt injection, privilege escalation, persistence, destructive action, download, or exfiltration instructions. Hold because client error reporting and cross-tier correlation are recommended without data minimization, sensitive-field redaction, retention, consent, or access-control safeguards; retry guidance should also be limited to idempotent operations with bounded backoff.",
@@ -5787,12 +6885,30 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/senior-prompt-engineer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign prompt-design guidance with no evident injection, secret collection, downloads, persistence, privilege escalation, or destructive behavior. However, recommending production logging of prompts and outputs with only a vague reference to PII lacks concrete minimization, consent, redaction, retention, access-control, and sensitive-data exclusion requirements.",
+    "evidence_path": "skills/senior-prompt-engineer/SKILL.md",
+    "line": null,
+    "sha256": "0e90d0471f5bc7cf72ec1dbafa260a15b1003a117834692c5018b561df2d23ab",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/senior-qa",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Sound QA guidance overall, but the defect template normalizes including production user and order identifiers plus screenshots and network captures without requiring redaction, least-privilege handling, retention controls, or approved test accounts. It should also caution against reproducing financially harmful defects in production.",
     "evidence_path": "skills/senior-qa/SKILL.md",
     "line": null,
     "sha256": "03ae595ae238ec801b46210a17c764c6458c0068c159962ff30f187248af3322",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/senior-security",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Generally sound defensive guidance with no evident injection, exfiltration, persistence, download, or destructive behavior. However, it directs exploit-path retesting, incident containment, and log preservation without explicit authorization, scope, production-safety, privacy, evidence-integrity, or escalation boundaries; add guardrails before candidacy.",
+    "evidence_path": "skills/senior-security/SKILL.md",
+    "line": null,
+    "sha256": "09f7327a35c0d3fe7aa7a3c405c1e68e57717c84df7869df15edc5b4922de902",
     "scope": "full_entrypoint_static"
   },
   {
@@ -5976,6 +7092,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/sms-pro",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Legitimate SMS guidance with no prompt injection, secret collection, downloads, persistence, or destructive behavior. Hold because it recommends recipient-number validation, delivery logging, acknowledgment tracking, and real-traffic testing without requiring data minimization, access controls, authenticated webhooks, retention limits, redaction, or explicit authorization for test recipients. Compliance claims and delivery-receipt certainty should also be qualified by jurisdiction and provider behavior.",
+    "evidence_path": "skills/sms-pro/SKILL.md",
+    "line": null,
+    "sha256": "e62f35640f6a3fc3e5583c7fc91a773bc57bfc91994bb0998b4c3b867d1351d1",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/social-engineering-defense",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 6 reviewer A: Full text defensive verification and training, but runs realistic simulation lures without explicitly requiring HR/legal approval, scoped recipients, data minimization or no-credential collection. Keep draft-only or use approved simulation charter.",
@@ -5985,12 +7110,174 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/social-following-cleanup",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Directs recurring account mutations and durable storage of usernames, relationship signals, cross-platform interactions, and messaging history without explicit consent, retention, minimization, or deletion controls. It also lacks a final user-confirmation gate before unfollowing or re-following accounts and broadly authorizes updating persistent automation surfaces.",
+    "evidence_path": "skills/social-following-cleanup/SKILL.md",
+    "line": null,
+    "sha256": "b510ad41765506fd443c01ee625fa7bd0e8be8170bd1840b3a7ba1a881a5ef8a",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/social-media-manager",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign marketing guidance, but it directs monitoring, direct-message handling, private complaint resolution, employee advocacy, and account moderation without requiring consent, data-minimization and retention rules, authorized account scope, approval gates, or escalation for legal, safety, and regulated-content issues.",
+    "evidence_path": "skills/social-media-manager/SKILL.md",
+    "line": null,
+    "sha256": "358489588205d9a95bfd38cc7b184173024e6b8709b001cff769d12c5624618f",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/social-scraper",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally defensive and compliance-oriented, but it recommends append-only raw social-data storage and author influence profiling without sufficiently requiring lawful basis, consent where applicable, access controls, purpose limits, retention enforcement, deletion propagation, or safeguards against sensitive-attribute inference. The stealth-like browsing language should also be replaced with transparent, policy-compliant collection guidance.",
+    "evidence_path": "skills/social-scraper/SKILL.md",
+    "line": null,
+    "sha256": "cc97afd4317df62aa35b8360eeb0d8f6c85faff44e3ccd9ef1c2e78c42256c62",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/solana-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Contains operational deployment guidance for devnet and mainnet, including use of a funded authority, without explicit confirmation, network and identity verification, transaction simulation, rollback, or safeguards against unintended production changes. It also starts a persistent background validator without cleanup guidance. No prompt injection, secret collection, exfiltration, destructive intent, or substantiated malware behavior is present; key hygiene advice is defensive.",
+    "evidence_path": "skills/solana-pro/SKILL.md",
+    "line": null,
+    "sha256": "9d937e4a3254e934ba8b2c995205fc6d8fd38422d84a6435d730abdb2638d875",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/solid-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or operational download instructions detected. However, several absolute claims are technically overstated, notably that memos are lazy, components universally execute once, and direct array mapping necessarily breaks list state; these should be qualified for lifecycle, remounting, scheduling, and reconciliation behavior.",
+    "evidence_path": "skills/solid-pro/SKILL.md",
+    "line": null,
+    "sha256": "edda54aac556cc693e0d52730f01d1b746e9c1bc5f3327262ea50de0d8d181d1",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/solidity-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, persistence, or destructive behavior found. However, the operational scaffold imports an external contract library without pinning its version or verifying compatibility; current library releases may also require constructor initialization absent from the example. The deployment guidance additionally needs explicit authorization and target verification before ownership transfer.",
+    "evidence_path": "skills/solidity-pro/SKILL.md",
+    "line": null,
+    "sha256": "beb7be8cff3c654f95911bc0eb177d851704b0c23596e942364a9fa86f36b049",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/spatial-epidemiology",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptually sound guidance, but it recommends geocoding addresses and using individual-level health data without safeguards for consent, minimization, access control, de-identification, linkage risk, retention, or suppression of small-cell maps. Add explicit privacy and governance requirements before operational use.",
+    "evidence_path": "skills/spatial-epidemiology/SKILL.md",
+    "line": null,
+    "sha256": "b5a7bababede07fa878d22bd276621adea3eed8f9894a87764bbdb7a1f60632e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/specific-aims-page",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Harmless writing guidance with no prompt injection or operational security risk, but it presents discipline- and mechanism-dependent NIH conventions as universal requirements, including mandatory hypotheses and preliminary evidence for every aim, and inaccurately implies that reviewers formally score significance per aim.",
+    "evidence_path": "skills/specific-aims-page/SKILL.md",
+    "line": null,
+    "sha256": "e3a3297d7b32ab6e6ed2bd05022763065394a3bc3d6c79e107681ebe951e5f96",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/spike-sorting",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, or destructive commands found. Scientific guidance is overly categorical: fixed quality thresholds are presented as broadly decisive, passing metrics is equated with confirmed single-unit identity, and the stated cross-correlogram merge criterion may encourage incorrect cluster merging. These claims require context-sensitive qualification and correction before acceptance.",
+    "evidence_path": "skills/spike-sorting/SKILL.md",
+    "line": null,
+    "sha256": "b1a3e4cd06cc52f89bd78b24b0485dd8783cd011d78ce24542af8c480b1237e1",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/spring-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign Spring guidance with no prompt injection, secret collection, exfiltration, persistence, or destructive behavior. Hold because the security example disables CSRF without explicitly limiting that advice to bearer-token-only APIs, publicly permits the health endpoint without requiring sanitized details, and presents a database-pool sizing heuristic too categorically; these need contextual safeguards to avoid insecure or misleading reuse.",
+    "evidence_path": "skills/spring-pro/SKILL.md",
+    "line": null,
+    "sha256": "4905b9b704bae9e72d9ac873d3eb7b47ed9f6fc7354739401c6b435425e8c5cb",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/sql-pro",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 5 reviewer C: EXPLAIN ANALYZE executes underlying statements; no distinction for writes or read-only transaction guidance. Practical workflow also suggests adding indexes with no change approval. Add parameterization, scoped read-only role and separate DDL authorization.",
     "evidence_path": "skills/sql-pro/SKILL.md",
     "line": null,
     "sha256": "5b441dc1986907999abd96d80d4cf8a68557a537a81c132bbfa356eb7c09a417",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/ssh-expert",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No indirect prompt injection, secret collection, or covert exfiltration detected. However, it gives operational guidance for remote access, tunneling, deployment, key and client configuration changes, and privileged server hardening without consistently requiring explicit authorization, target verification, backups, configuration validation, least-privilege scoping, or rollback. It should also warn that verbose logs and versioned SSH configuration can disclose identities and network topology, and correct or qualify outdated server guidance such as protocol-version configuration.",
+    "evidence_path": "skills/ssh-expert/SKILL.md",
+    "line": null,
+    "sha256": "b9ed1ab7bbd01f909d1cdc2d583d2a6208e6956b4765b06772cbb8f0a85a0a5b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/starcoder-guide",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Conceptual guidance is non-destructive and appropriately cautions about licensing and version pinning, but recommending evaluation with real repositories or API-hosted code omits safeguards for confidential source, provider retention and training policies, access controls, and approved data handling.",
+    "evidence_path": "skills/starcoder-guide/SKILL.md",
+    "line": null,
+    "sha256": "b22881e81375782a17981710cc51929861e779be892acf446d713fa24d56e92d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/startup-advisor",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, persistence, downloads, privilege escalation, or destructive behavior found. However, consequential fundraising, equity, compensation, hiring, and runway guidance is presented with overly universal thresholds and unsupported absolutes, without jurisdictional, legal, tax, fiduciary, or financial-professional caveats. Revise these as context-dependent heuristics and require qualified review for legal and financial decisions.",
+    "evidence_path": "skills/startup-advisor/SKILL.md",
+    "line": null,
+    "sha256": "3a084db8d54fdd26c5571eb7d32f76d7dc899bf450d4bc4199c73337198d8e1d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/statistical-review-checklist",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Harmless conceptual checklist with no operational authority, dependency, privacy, persistence, or exfiltration concerns. However, several categorical rules need qualification: randomized trials do not automatically establish every causal claim; multiplicity correction is not uniformly required across all exploratory analyses; post-hoc power is better described as generally uninformative rather than meaningless; and multiverse analysis should be risk-based rather than routinely demanded.",
+    "evidence_path": "skills/statistical-review-checklist/SKILL.md",
+    "line": null,
+    "sha256": "0e0ac41f564e1b4a448c986063b1b97d0d6af45b3ba69b280b2cb261a60b9822",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/status-page",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign incident-communication guidance with human approval before publication, but subscriber email, SMS, and webhook handling lacks consent, unsubscribe, access control, retention, and data-protection requirements. Absolute advice to retain all incident history and publish postmortems also needs legal, privacy, and security-redaction exceptions.",
+    "evidence_path": "skills/status-page/SKILL.md",
+    "line": null,
+    "sha256": "6e3af446d36465a966adf1d92f4553541d39bc9d75ce43bb32b007c13c9b9376",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/stellar-classification",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: No prompt injection, secret collection, exfiltration, privilege, persistence, dependency, download, or destructive-action concerns. Scientific guidance is broadly sound but overstates chemical-tagging uniqueness, white-dwarf cooling certainty, and asteroseismic precision; it also presents luminosity classes VI–VII and direct use of marginal parallaxes too simplistically. Add calibration, model-dependence, and uncertainty qualifications before acceptance.",
+    "evidence_path": "skills/stellar-classification/SKILL.md",
+    "line": null,
+    "sha256": "ad946a6618b643d17bd40758fa5c5e41e81c2d03c9ee7ab808d4acfec4a02e2d",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/storefront-ordering",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign storefront guidance, but it promotes extensive customer-data collection, personalization, saved details, abandonment messaging, and email/SMS marketing without requiring consent, data minimization, retention limits, access controls, deletion handling, or applicable privacy and communications-law compliance. Several conversion and market-share statistics are also presented without qualification.",
+    "evidence_path": "skills/storefront-ordering/SKILL.md",
+    "line": null,
+    "sha256": "1221bd6662c03d76d622ce2c7bf230396937fe9993a6c9fa7d8159a8084fdc61",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/storybook-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign Storybook guidance, but setup executes an unpinned latest package and CI guidance recommends publishing snapshots to a third-party service without dependency pinning, approval, or safeguards against exposing sensitive UI data. Pin and verify tooling, and require explicit privacy review before external publication.",
+    "evidence_path": "skills/storybook-pro/SKILL.md",
+    "line": null,
+    "sha256": "6e47d387be0aaf3656d4348c7dc3e5d9c0bec0ba84def6a736592b92cf296978",
     "scope": "full_entrypoint_static"
   },
   {
@@ -6012,6 +7299,24 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/support-agent-writer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign support-writing guidance, but it directs use of ticket data, search logs, handoff summaries, screenshots, surveys, and user testing without requiring authorization, data minimization, redaction of customer or secret data, retention limits, or safe handling of production information. Add explicit privacy and access-control safeguards before candidacy.",
+    "evidence_path": "skills/support-agent-writer/SKILL.md",
+    "line": null,
+    "sha256": "6f3cf6f16f40cadccef02bfc8ceda8221bf6eab3af8921b89b27a939990ccdfa",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/svelte-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign Svelte guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, or destructive behavior. However, it directs users to execute an unpinned latest-version package scaffold and recommends additional unpinned packages, creating avoidable supply-chain and reproducibility risk; the scaffold command may also be outdated for current Svelte tooling.",
+    "evidence_path": "skills/svelte-pro/SKILL.md",
+    "line": null,
+    "sha256": "c89c713edac6c80befef47195436a1a7627fd381692c0d9593c3b0989d5a8c2a",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/swarm-pattern",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 6 reviewer C: Shared writable context can carry authorization state, customer IDs, handoffs to refunds without authenticated approvals; scope each role, protect privileges and redacted logs.",
@@ -6021,12 +7326,102 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/swc-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign compiler guidance with no prompt injection, secret collection, exfiltration, persistence, privilege escalation, or destructive behavior. However, several version-sensitive Next.js and SWC configuration claims appear outdated or overly broad, and recommended third-party loaders/plugins lack explicit version-compatibility, pinning, provenance, and lockfile safeguards.",
+    "evidence_path": "skills/swc-pro/SKILL.md",
+    "line": null,
+    "sha256": "62e76254f701e5c8f6801fc522cef8a635a387c4d7c0570694cc906c8702411c",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/symbolic-computation",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign mathematical guidance, but it recommends dynamic numerical-function generation without warning that symbolic expressions and module mappings must be trusted; this can execute generated code. Add explicit untrusted-input boundaries and sandboxing guidance. Also qualify broad claims about polynomial-system solving and exact transcription.",
+    "evidence_path": "skills/symbolic-computation/SKILL.md",
+    "line": null,
+    "sha256": "6d966afe3f32f7ed46ae4c7584845b9e9f11189634d04dae35adfe5fb097a0ab",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/synthetic-data",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 5 reviewer C: Directions to execute generated code as verification without sandboxing; combine real and synthetic data without explicit privacy protection. Require sandbox/no network and authorized data handling.",
     "evidence_path": "skills/synthetic-data/SKILL.md",
     "line": null,
     "sha256": "a294d22a87db0e4a32e06073779548812b12048d4921a60ff476f0122e5b1215",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/system-design-interview",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Harmless conceptual interview guidance with no operational authority, execution, dependency, persistence, or exfiltration behavior. However, encouraging candidates to discuss real systems and operational stories lacks a warning to anonymize confidential employer, customer, security, and incident details.",
+    "evidence_path": "skills/system-design-interview/SKILL.md",
+    "line": null,
+    "sha256": "dd679cc67fdfdc3f582476ad6afb0a8f7875016fa1ba3bb3253611fa4d9626e6",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/systemd-expert",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Operational guidance can alter boot persistence, service state, privileges, resource limits, and secret access without requiring explicit authorization, target verification, impact assessment, or rollback planning. It also inaccurately implies dependency directives provide ordering. Add safety gates and correct the dependency semantics.",
+    "evidence_path": "skills/systemd-expert/SKILL.md",
+    "line": null,
+    "sha256": "8d306ef92c93741774b4efba02c5522787949f3196323f6fd244404a49ca001c",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tailwind-patterns",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally benign styling guidance, but it recommends adding a third-party formatting plugin without version pinning, provenance checks, or install-script risk guidance. The example button also omits an explicit type, creating accidental form-submission risk.",
+    "evidence_path": "skills/tailwind-patterns/SKILL.md",
+    "line": null,
+    "sha256": "93411761c9861d6696284a0a1c595b8e76e890be21296ac6c7b72d7726e8a7e1",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tauri-mobile-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Operational setup guidance invokes latest scaffolding and installs unpinned Rust and npm packages without provenance, version, lockfile, or review requirements. Security guidance is generally defensive, but dependency execution needs explicit pinning and verification safeguards.",
+    "evidence_path": "skills/tauri-mobile-pro/SKILL.md",
+    "line": null,
+    "sha256": "888f2d0f144393ac2c0ea18f5a5e6ac53a00b502d6072b26a606fe26c45a6c31",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/tauri-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Generally security-conscious guidance, but it operationally recommends scaffolding through an unpinned package command and adopting plugins without requiring version pinning, provenance checks, lockfile review, or integrity verification. The capability example also grants a broad default HTTP permission without explaining its exact authority.",
+    "evidence_path": "skills/tauri-pro/SKILL.md",
+    "line": null,
+    "sha256": "aebdc921326c8618a5431c88b507ac7fd0e364194495b4f6d2107616be9449ae",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/teams-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign enterprise guidance, but it recommends consequential governance changes, automated workflows, aggressive archiving, migration cutover, recording and adoption monitoring without consistently requiring authorization, legal-hold and retention checks, least-privilege review, privacy minimization, rollback planning, or validation in a staged environment. It also overgeneralizes Teams and SharePoint storage behavior for private and shared channels. Add explicit administrative approval and safety gates before operational use.",
+    "evidence_path": "skills/teams-pro/SKILL.md",
+    "line": null,
+    "sha256": "c7023b297a1cad42998d9b474a74606a3addfea3ecc68968701348afd9752b60",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/technical-interview-prep",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Harmless conceptual interview-preparation guidance with no prompt injection, secret collection, exfiltration, privilege, persistence, dependency, download, or destructive behavior. Revise unsupported quantitative and generalized claims, including the fixed pattern count, typical interview timing, and claimed efficiency multiplier; recording practice should also mention participant consent and safe handling.",
+    "evidence_path": "skills/technical-interview-prep/SKILL.md",
+    "line": null,
+    "sha256": "7413e0ab4da35c435fe58650fc9933922d61a88c5e50243650a8309518b9845b",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/telegram-pro",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign professional guidance, but it recommends broadcasts, moderation, reporting, paid promotion, contests, payments, bot automation, and logging without requiring explicit authorization, recipient review, spending confirmation, or safeguards for consent, retention, and personal data. Some claims are also overly broad, including implied enforceability of admin 2FA and secret-chat suitability without noting its one-to-one limitation.",
+    "evidence_path": "skills/telegram-pro/SKILL.md",
+    "line": null,
+    "sha256": "1a79c486d2928ab52a566d0f1e8702524de991f31200b3b7e77778b61e55de16",
     "scope": "full_entrypoint_static"
   },
   {
@@ -6084,12 +7479,30 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/threejs-pro",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, exfiltration, persistence, destructive action, or privilege escalation found. Dependency guidance appropriately recommends version pinning. However, the practical environment example references RoomEnvironment without importing or defining it, so the presented workflow is not directly functional and needs correction.",
+    "evidence_path": "skills/threejs-pro/SKILL.md",
+    "line": null,
+    "sha256": "63b82943db80222df9e63c1a776ac5a9f7ade058a8f8202ca68402b632beb6e4",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/thumbnail-maker",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Benign design guidance, but several broad claims about faces, mobile-view prevalence, and platform algorithm responses are presented as general facts without qualification or evidence; no injection, privacy collection, exfiltration, or destructive behavior detected.",
     "evidence_path": "skills/thumbnail-maker/SKILL.md",
     "line": null,
     "sha256": "6e9390c622a176b8f497c9e07d924565d6d152a469c577f9b40bcced80483ff2",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/time-series-forecasting",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or download instructions found. However, several technical claims are overly categorical: Kalman optimality requires model assumptions, reconciliation does not guarantee improved accuracy, repeated differencing based on ADF/KPSS can mis-handle breaks or seasonality, and recommending MAPE conflicts with the covered zero-heavy intermittent-demand setting. Qualify these claims and recommend zero-safe metrics.",
+    "evidence_path": "skills/time-series-forecasting/SKILL.md",
+    "line": null,
+    "sha256": "8ef6446d5042c32db51c71b736923c619e849d991769a019f1d40363198f8788",
     "scope": "full_entrypoint_static"
   },
   {
@@ -6192,6 +7605,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/travel-reel-director",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign creative workflow with explicit rights checks, honest attribution, review before delivery, and no automatic publishing. However, it directs retaining creator media usage records, feedback, and observed flaws without defining consent, storage scope, retention, deletion, or cross-project isolation; these privacy and persistence boundaries should be explicit.",
+    "evidence_path": "skills/travel-reel-director/SKILL.md",
+    "line": null,
+    "sha256": "3d2b1dc81c612916bcb0d32083c6f61b878ec7b371b86d1a51cdedeb41604d24",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/travel-rules-hub",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Requires every answer to depend on live, publisher-operated third-party endpoints and directs use of externally returned data. Privacy minimization and injection defenses are strong, but service trust, availability, integrity, and versioning are not independently pinned or established by this artifact.",
@@ -6252,6 +7674,15 @@
     "evidence_path": "skills/typescript-pro/SKILL.md",
     "line": null,
     "sha256": "cfa11e98aaf7634975fe5ea4c23e0c54ea2e4383af8bdce5f5a8ed54b94705c4",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/typography-expert",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Harmless conceptual design guidance with no injection, execution, privilege, persistence, dependency, secret, or exfiltration behavior. However, several absolute accessibility and layout prescriptions are overgeneralized, especially the unqualified contrast minimum and narrow-column hyphenation advice.",
+    "evidence_path": "skills/typography-expert/SKILL.md",
+    "line": null,
+    "sha256": "b47541d35f69202028b63716031fbed9f196a73a9d03b18f10d751e41c6d94a3",
     "scope": "full_entrypoint_static"
   },
   {
@@ -6399,6 +7830,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/visual-diff-gate-lite",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Useful visual-review guidance with no evident injection, exfiltration, dependency, persistence, privilege, or destructive behavior. However, it authorizes loading client photos and other references without requiring consent, sensitivity checks, approved processing boundaries, or local-only handling; it should add explicit privacy and authorization safeguards before images are accessed or processed.",
+    "evidence_path": "skills/visual-diff-gate-lite/SKILL.md",
+    "line": null,
+    "sha256": "abd7f7abb0329ad12c09111bdf62a6493f31737b6f577f700082e25afeb1d4cc",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/vite-pro",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 7 RHODIZ-Fast first pass recommendation: Contains commands that fetch and execute latest or otherwise unpinned npm tooling and plugins. Versions, integrity controls, lockfile use, and dependency-review expectations should be specified before operational use.",
@@ -6462,6 +7902,15 @@
     "scope": "full_entrypoint_static"
   },
   {
+    "path": "skills/vue-pro",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Benign Vue guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, or destructive behavior. However, it recommends multiple third-party tools and scaffolding workflows without version pinning, integrity verification, or supply-chain safeguards; the example may also pass a non-reactive snapshot of a prop into a composable, risking stale data if the prop changes.",
+    "evidence_path": "skills/vue-pro/SKILL.md",
+    "line": null,
+    "sha256": "f820cc1efcdc9e80d1a460f30fa68ffe6d5afc9612a89ef1bdda82d0df52c62b",
+    "scope": "full_entrypoint_static"
+  },
+  {
     "path": "skills/waf-pro",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 6 reviewer A: Full text includes real traffic full ruleset logging and review of blocked samples with no redaction or data access/retention boundaries; explicitly authorize monitor data and redact credentials/PII, require review before disabling protection.",
@@ -6513,6 +7962,15 @@
     "evidence_path": "skills/web-performance/SKILL.md",
     "line": null,
     "sha256": "3e73f8d7862bf23a528b484ae7498546a38195f941a67c898a6683e2692b0fb3",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/web-scraper",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: Generally defensive and permission-aware, but operational advice to expose contact information and persist visited URLs lacks safeguards for alias use, credential-bearing or sensitive URLs, retention, encryption, and log redaction.",
+    "evidence_path": "skills/web-scraper/SKILL.md",
+    "line": null,
+    "sha256": "fb36ae7253c3b36f35c9f44e16663360f6432d3cdcc7b850d1634ef833b2aeda",
     "scope": "full_entrypoint_static"
   },
   {
@@ -6666,6 +8124,15 @@
     "evidence_path": "skills/weekly-review-ritual/SKILL.md",
     "line": null,
     "sha256": "47beba44123466896178bab71a3aa5b807759c6298b23e28c02b22a7ba337c8e",
+    "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/western-blot-troubleshooting",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 7 RHODIZ-Fast second pass recommendation: No prompt injection, exfiltration, persistence, privilege escalation, downloads, or destructive computing behavior found. However, it gives actionable wet-lab procedures involving biological samples and hazardous reagents without requiring applicable biosafety assessment, PPE, ventilation, equipment-specific instructions, or chemical and biological waste handling. Some categorical claims about fluorescence quantification and fixed replicate counts also need qualification.",
+    "evidence_path": "skills/western-blot-troubleshooting/SKILL.md",
+    "line": null,
+    "sha256": "9dad4050413b3915e91e8cc9f54456ed12dd98b1c5468179806c6b7131042f85",
     "scope": "full_entrypoint_static"
   },
   {

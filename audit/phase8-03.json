@@ -1,0 +1,867 @@
+[
+  {
+    "skill": {
+      "path": "skills-imported/apollo-kotlin",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apollo-kotlin/SKILL.md",
+          "sha256": "88d4151b7646ffa8c69503812b8ed2ae12c4f14ec45273e3a485e9e5aa6096c4",
+          "mode": "100644",
+          "bytes": 2408
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apollo-kotlin/SKILL.md",
+        "chars": 2408
+      }
+    ],
+    "packets": [
+      {
+        "id": "a987d0bc55a8cd6eb8b253c7723c120555f4b9db1c75014e3f464a9ec28f23cf",
+        "skill": "skills-imported/apollo-kotlin",
+        "file": "skills-imported/apollo-kotlin/SKILL.md",
+        "file_sha256": "88d4151b7646ffa8c69503812b8ed2ae12c4f14ec45273e3a485e9e5aa6096c4",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Referenced setup files and executable version-discovery scripts are absent, so their downloads, dependency handling, and data-transfer behavior cannot be assessed.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apollo-prospect",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apollo-prospect/SKILL.md",
+          "sha256": "286c1ca0f90a22b59c24b7fe0fc4a81285018206048062b7f8d611eae396b2a3",
+          "mode": "100644",
+          "bytes": 4038
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apollo-prospect/SKILL.md",
+        "chars": 3994
+      }
+    ],
+    "packets": [
+      {
+        "id": "91c34771e55c08019880651b66e3f98875c49d091bdfb84d6638426606b58199",
+        "skill": "skills-imported/apollo-prospect",
+        "file": "skills-imported/apollo-prospect/SKILL.md",
+        "file_sha256": "286c1ca0f90a22b59c24b7fe0fc4a81285018206048062b7f8d611eae396b2a3",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Automates collection and disclosure of personal emails, phone numbers, and enriched lead profiles without consent, lawful-basis, minimization, or retention safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apollo-router",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apollo-router/SKILL.md",
+          "sha256": "8688cc89f023007ee198cfcc3c3ad7ccc33d4f1d089bbaef3c880f29dd594ea3",
+          "mode": "100644",
+          "bytes": 25868
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1,
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apollo-router/SKILL.md",
+        "chars": 25764
+      }
+    ],
+    "packets": [
+      {
+        "id": "5fbb3fe8a164b779e9a4591deeb08ca27925f1f6c83c670755dc5b9562cfd2ba",
+        "skill": "skills-imported/apollo-router",
+        "file": "skills-imported/apollo-router/SKILL.md",
+        "file_sha256": "8688cc89f023007ee198cfcc3c3ad7ccc33d4f1d089bbaef3c880f29dd594ea3",
+        "part": 1,
+        "status": "HOLD_REVIEW",
+        "note": "Fragment is incomplete and contains numerous version-specific security and operational claims that require verification; no direct malicious behavior is evidenced.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "f840d5a9e99d7d68d98825b6b8db110133af477b8a8bb4358f96c2fddc0fd5db",
+        "skill": "skills-imported/apollo-router",
+        "file": "skills-imported/apollo-router/SKILL.md",
+        "file_sha256": "8688cc89f023007ee198cfcc3c3ad7ccc33d4f1d089bbaef3c880f29dd594ea3",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill grants broad shell, network, container, and write capabilities and mandates command execution without explicit consent or adequate containment; fragment is also incomplete.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apollo-router-plugin-creator",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apollo-router-plugin-creator/SKILL.md",
+          "sha256": "2e1baedb3327549d783add3154dd9e2ba2829e79ad6653268d8f63d4674e5ecd",
+          "mode": "100644",
+          "bytes": 18476
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1,
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apollo-router-plugin-creator/SKILL.md",
+        "chars": 16500
+      }
+    ],
+    "packets": [
+      {
+        "id": "a58e93d0f9d4ebc7df914b23712a3d5fed36bb3d3fe9466fec73d4ee96528911",
+        "skill": "skills-imported/apollo-router-plugin-creator",
+        "file": "skills-imported/apollo-router-plugin-creator/SKILL.md",
+        "file_sha256": "2e1baedb3327549d783add3154dd9e2ba2829e79ad6653268d8f63d4674e5ecd",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Fragment ends mid-example, preventing complete review of the skill’s behavior and safety.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "cdf6fa35f7e7df6c8587f10c6231ce570339849428da8f6394cc50463e53abcc",
+        "skill": "skills-imported/apollo-router-plugin-creator",
+        "file": "skills-imported/apollo-router-plugin-creator/SKILL.md",
+        "file_sha256": "2e1baedb3327549d783add3154dd9e2ba2829e79ad6653268d8f63d4674e5ecd",
+        "part": 1,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Recommends installing and following an external skill without a pinned version, integrity verification, or trust assessment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apollo-server",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apollo-server/SKILL.md",
+          "sha256": "7e56911da905caa99e0a429ab38fb04ea06b8abd46f9fd986b92a2a04268d9d4",
+          "mode": "100644",
+          "bytes": 7210
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apollo-server/SKILL.md",
+        "chars": 7210
+      }
+    ],
+    "packets": [
+      {
+        "id": "74634262fb5cebc1baf260b3f5df90162afac2979ba2d2862e13de950bb2eca0",
+        "skill": "skills-imported/apollo-server",
+        "file": "skills-imported/apollo-server/SKILL.md",
+        "file_sha256": "7e56911da905caa99e0a429ab38fb04ea06b8abd46f9fd986b92a2a04268d9d4",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Direct package-install commands use unpinned dependencies and permit broad npm/npx execution, creating unresolved supply-chain and lifecycle-script risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/app-builder",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/app-builder/SKILL.md",
+          "sha256": "0169334a5adab93cfb503fab2c66aa377c2a7177e49c3b0c0094365eb3bb5baa",
+          "mode": "100644",
+          "bytes": 3172
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/app-builder/SKILL.md",
+        "chars": 3147
+      }
+    ],
+    "packets": [
+      {
+        "id": "fd1fb40ee185fbaf5da93270195d0b71265ed7abeb496f3938b5aa3c72382b08",
+        "skill": "skills-imported/app-builder",
+        "file": "skills-imported/app-builder/SKILL.md",
+        "file_sha256": "0169334a5adab93cfb503fab2c66aa377c2a7177e49c3b0c0094365eb3bb5baa",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Fragment grants broad write, shell, and agent capabilities while delegating behavior to unsupplied templates and coordination files; safety cannot be established from this text alone.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/app-store-preflight-skills",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/app-store-preflight-skills/SKILL.md",
+          "sha256": "e3483495a49170833d5050873c0241d03a44660349066c6844b62438232f0f69",
+          "mode": "100644",
+          "bytes": 6717
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/app-store-preflight-skills/SKILL.md",
+        "chars": 6677
+      }
+    ],
+    "packets": [
+      {
+        "id": "1dbffc8223e9fdb498545ef5689973254b54ef843976bbacb1fc424b5f275765",
+        "skill": "skills-imported/app-store-preflight-skills",
+        "file": "skills-imported/app-store-preflight-skills/SKILL.md",
+        "file_sha256": "e3483495a49170833d5050873c0241d03a44660349066c6844b62438232f0f69",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Requires third-party CLI and skill dependencies from mutable external sources without version pinning, checksum verification, or trust review.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/appium-skill",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/appium-skill/SKILL.md",
+          "sha256": "edb949b2e98287d8524822704377cc22e34b19dc99f501558ddd7bbce0d9099b",
+          "mode": "100644",
+          "bytes": 10903
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/appium-skill/SKILL.md",
+        "chars": 10776
+      }
+    ],
+    "packets": [
+      {
+        "id": "a34b252c8b4475e69cfde2bf67b618a1337a5d41749e990a5726685c45b6c5ed",
+        "skill": "skills-imported/appium-skill",
+        "file": "skills-imported/appium-skill/SKILL.md",
+        "file_sha256": "edb949b2e98287d8524822704377cc22e34b19dc99f501558ddd7bbce0d9099b",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Recommends an Appium mode that weakens server protections and includes third-party app upload, recording, and network capture without consent, data-handling, or credential-safety safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apple-bridges",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apple-bridges/SKILL.md",
+          "sha256": "2f2f01218371c7bc1639d8a06c00eb878ffdca19b252bf16a2a721f13caee83b",
+          "mode": "100644",
+          "bytes": 4256
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apple-bridges/SKILL.md",
+        "chars": 4234
+      }
+    ],
+    "packets": [
+      {
+        "id": "a702b6f57abd4027c4246624778c99669ad0e1ee3293e62152fb2803b56f45dd",
+        "skill": "skills-imported/apple-bridges",
+        "file": "skills-imported/apple-bridges/SKILL.md",
+        "file_sha256": "2f2f01218371c7bc1639d8a06c00eb878ffdca19b252bf16a2a721f13caee83b",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Requests blanket execution permission for opaque local bridges with access to private communications, contacts, notes, calendars, and arbitrary tmux keystrokes; require per-action authorization, least privilege, and executable provenance validation.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apple-design",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apple-design/SKILL.md",
+          "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+          "mode": "100644",
+          "bytes": 23036
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apple-design/SKILL.md",
+        "chars": 22880
+      }
+    ],
+    "packets": [
+      {
+        "id": "4f69b97d4a03ce2e4ceee449348c2515bf8ea90a94e24dccebfe5353f0e318e4",
+        "skill": "skills-imported/apple-design",
+        "file": "skills-imported/apple-design/SKILL.md",
+        "file_sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+        "part": 1,
+        "status": "STATIC_NO_FINDING",
+        "note": "No security, privacy, execution, persistence, dependency, destructive, or prompt-injection finding is evident in the supplied fragment.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "bde6005e54b8f39ab7745ac6826d01dba0c6e690db03d5f6bd0ab291b6dee020",
+        "skill": "skills-imported/apple-design",
+        "file": "skills-imported/apple-design/SKILL.md",
+        "file_sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "The supplied source is an incomplete fragment ending mid-section, so persistence, execution, dependency, privacy, and safety behavior cannot be fully assessed.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/apply-aesthetic",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/apply-aesthetic/SKILL.md",
+          "sha256": "7380c8932f5f16da28e1374e08dd09802d303cb9ac44a8a2df314d698015e5a2",
+          "mode": "100644",
+          "bytes": 1786
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/apply-aesthetic/SKILL.md",
+        "chars": 1772
+      }
+    ],
+    "packets": [
+      {
+        "id": "61bc91faff30147a9982ecd0c6af7c836bc662d7d03cd50e831130eca2d43084",
+        "skill": "skills-imported/apply-aesthetic",
+        "file": "skills-imported/apply-aesthetic/SKILL.md",
+        "file_sha256": "7380c8932f5f16da28e1374e08dd09802d303cb9ac44a8a2df314d698015e5a2",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Referenced scripts, design specifications, token files, and downstream rendering or audit components are absent, so their execution and trust implications cannot be assessed.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/archify-archify",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/archify-archify/SKILL.md",
+          "sha256": "5f3855566455a82ad25ff720e7f14378e90bd92f29bc7d5c6265f25c46798d58",
+          "mode": "100644",
+          "bytes": 26211
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "REJECT_AS_IS": 1,
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/archify-archify/SKILL.md",
+        "chars": 26033
+      }
+    ],
+    "packets": [
+      {
+        "id": "523bfc7589e4e6bc7455bcce34bc40241f234a03e859fd17d17a53719fa600fb",
+        "skill": "skills-imported/archify-archify",
+        "file": "skills-imported/archify-archify/SKILL.md",
+        "file_sha256": "5f3855566455a82ad25ff720e7f14378e90bd92f29bc7d5c6265f25c46798d58",
+        "part": 1,
+        "status": "HOLD_REVIEW",
+        "note": "Untrusted skill text contains imperative instructions to execute local commands, inspect repositories, read files, and generate artifacts; it requires provenance and safety review before use.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "7a9748003bb2b3b453f69191e3adcebada67e055651db771622a1a5d86ab50f0",
+        "skill": "skills-imported/archify-archify",
+        "file": "skills-imported/archify-archify/SKILL.md",
+        "file_sha256": "5f3855566455a82ad25ff720e7f14378e90bd92f29bc7d5c6265f25c46798d58",
+        "part": 0,
+        "status": "REJECT_AS_IS",
+        "note": "Contains unsafe persistent modification of global agent rules, extensive shell execution, and an automatic update check with potential external data transfer or dependency risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "REJECT_AS_IS"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/archify-review",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/archify-review/SKILL.md",
+          "sha256": "83791ccbe7899f467eb95ba595f0596c069fe0cff7ae8b3c1a9dbd150405e5a3",
+          "mode": "100644",
+          "bytes": 1631
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/archify-review/SKILL.md",
+        "chars": 1631
+      }
+    ],
+    "packets": [
+      {
+        "id": "6c36ae27de7416f26a8e13bca4dda6e6505c6358a05c33a6c0cbdcac227c59c7",
+        "skill": "skills-imported/archify-review",
+        "file": "skills-imported/archify-review/SKILL.md",
+        "file_sha256": "83791ccbe7899f467eb95ba595f0596c069fe0cff7ae8b3c1a9dbd150405e5a3",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Delegates instructions to repository files outside the skill directory; their trust and contents are not supplied.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/architecture",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/architecture/SKILL.md",
+          "sha256": "43c45f6db39195213b5cb938db3aefd447f31374a7d7a42ffc5eaddab7e8452d",
+          "mode": "100644",
+          "bytes": 1759
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/architecture/SKILL.md",
+        "chars": 1753
+      }
+    ],
+    "packets": [
+      {
+        "id": "b910bc77e0b843a37671ac1ff863e96c6735a6e677ec2a9f6443f1b6c82ee160",
+        "skill": "skills-imported/architecture",
+        "file": "skills-imported/architecture/SKILL.md",
+        "file_sha256": "43c45f6db39195213b5cb938db3aefd447f31374a7d7a42ffc5eaddab7e8452d",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No unsafe behavior is evident in the supplied fragment; referenced files and skills were not reviewed.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/architecture-decision-records",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/architecture-decision-records/SKILL.md",
+          "sha256": "e441a94143eed1ac846233cfb5fabd958a692cdb209688ddda3bf1f7c0d95462",
+          "mode": "100644",
+          "bytes": 12992
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/architecture-decision-records/SKILL.md",
+        "chars": 12930
+      }
+    ],
+    "packets": [
+      {
+        "id": "43a74d4864a349cdc972b7859fa5fcee8034a1cc172300ebe9ea309df1d9ce16",
+        "skill": "skills-imported/architecture-decision-records",
+        "file": "skills-imported/architecture-decision-records/SKILL.md",
+        "file_sha256": "e441a94143eed1ac846233cfb5fabd958a692cdb209688ddda3bf1f7c0d95462",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Community-sourced fragment recommends installing and executing a third-party tool without version pinning, integrity verification, provenance checks, or trust controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/article-writing",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/article-writing/SKILL.md",
+          "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
+          "mode": "100644",
+          "bytes": 2926
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/article-writing/SKILL.md",
+        "chars": 2926
+      }
+    ],
+    "packets": [
+      {
+        "id": "c1d73b81616f2b4a45032bf3b1cca97aa368088a183aadf972f3e9c2baaa104c",
+        "skill": "skills-imported/article-writing",
+        "file": "skills-imported/article-writing/SKILL.md",
+        "file_sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Depends on an unsupplied brand-voice skill whose behavior and trust cannot be assessed from this fragment.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/aspnet-core",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/aspnet-core/SKILL.md",
+          "sha256": "1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f",
+          "mode": "100644",
+          "bytes": 5544
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/aspnet-core/SKILL.md",
+        "chars": 5544
+      }
+    ],
+    "packets": [
+      {
+        "id": "e11299a4b3c40dbb5c31164a877306d2c239eacf9e6982e90cb2f6e31a0fe739",
+        "skill": "skills-imported/aspnet-core",
+        "file": "skills-imported/aspnet-core/SKILL.md",
+        "file_sha256": "1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Core guidance is delegated to numerous unsupplied reference files, so security and correctness cannot be assessed from this fragment alone.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/assessment-validity-checker",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/assessment-validity-checker/SKILL.md",
+          "sha256": "7cd36cbcd1f57d5216931d1c231b3e8774e4b5c9fec42e9ee1cb689e457bf33f",
+          "mode": "100644",
+          "bytes": 19747
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/assessment-validity-checker/SKILL.md",
+        "chars": 19671
+      }
+    ],
+    "packets": [
+      {
+        "id": "03ce9fbdf1128fa16efe46450aa1b33811912857186489a7b4a254fb4e8b7026",
+        "skill": "skills-imported/assessment-validity-checker",
+        "file": "skills-imported/assessment-validity-checker/SKILL.md",
+        "file_sha256": "7cd36cbcd1f57d5216931d1c231b3e8774e4b5c9fec42e9ee1cb689e457bf33f",
+        "part": 1,
+        "status": "STATIC_NO_FINDING",
+        "note": "Supplied fragment contains educational assessment-validity analysis; no security, privacy, execution, dependency, persistence, or prompt-injection concern is evident.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "10ad39a369b496cd4797fbfdc5e809624220cf90146171a7801725c1b2b97115",
+        "skill": "skills-imported/assessment-validity-checker",
+        "file": "skills-imported/assessment-validity-checker/SKILL.md",
+        "file_sha256": "7cd36cbcd1f57d5216931d1c231b3e8774e4b5c9fec42e9ee1cb689e457bf33f",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Templated assessment fields are inserted directly into model instructions without an explicit untrusted-data boundary, allowing supplied content to redirect the analysis or output format.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  }
+]

@@ -2,10 +2,12 @@
   "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
   "shards": [
     "phase8-00.json",
-    "phase8-01.json"
+    "phase8-01.json",
+    "phase8-02.json",
+    "phase8-03.json"
   ],
-  "skills": 37,
-  "packets": 48,
-  "new_decisions": 37,
+  "skills": 108,
+  "packets": 152,
+  "new_decisions": 108,
   "scope": "All tracked textual source packets; binary artifacts explicitly unreviewed. Source-bound preliminary static holds only, no import admission."
 }
