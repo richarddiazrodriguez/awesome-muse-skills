@@ -146,3 +146,7 @@ Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 
 ### Phase 7 closure and exceptional original
 
 The 40 separate RHODIZ-Fast publication-gate reviews are source-bound third-pass records, not independent model families. Thirteen concordant candidates passed exact metadata/text validation and are static candidates only; 27 were held or rejected. The final pending second-pass original was held for privacy. Phase 7 has no pending proposals. The original `skills/skill-catalog-health-check/SKILL.md` (SHA-256 `5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf`) was reviewed as a narrow, exact-identity Phase 8 exception: three complete packets including two overlapping-fragment packets; artifact hold, not admission. The regular queue remains 2,538 imports/multifile skills. Full tracked text and fragment SHA-256 identities were reconstructed against the pinned baseline before publication. No AV, independent runtime, dependency or sandbox certification.
+
+## Phase 8 — full tracked-file import/multifile queue checkpoint
+
+545 skills, 694 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 541 new precautionary source-bound holds/rejections; no imports admitted. Totals: 135 static candidates, 58 rejected as-is, 1333 held, 1959 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
