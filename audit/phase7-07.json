@@ -1,7 +1,7 @@
 {
   "pass": 2,
   "batch": "recheck-next",
-  "raw_report_sha256": "e5ed8973573c7914153865f45c5d168d8faffa03d3227db266c9487465606f19",
+  "raw_report_sha256": "ff6fd49b5a078096070638ab1770bbe69dbbc10fa69d3268b746be9c4ddfe914",
   "reviews": [
     {
       "path": "skills/exoplanet-detection/SKILL.md",
@@ -30,6 +30,66 @@
       "review_note": "Harmless conceptual guidance for clear, self-contained scientific figure captions. No prompt injection, secret collection, exfiltration, operational authority, persistence, downloads, destructive actions, or material privacy risk. Statistical advice is generally sound, though journal-specific reporting rules and context should govern details such as exact p-values, effect summaries, and caption length.",
       "line": null,
       "name": "figure-captions",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/friendli-ai/SKILL.md",
+      "sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual evaluation guidance with no commands, secret collection, downloads, persistence, destructive actions, privilege escalation, or concealed authority. Vendor performance and feature claims should still be independently benchmarked, as the text itself recommends.",
+      "line": null,
+      "name": "friendli-ai",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/geospatial-mapmaking/SKILL.md",
+      "sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign cartographic guidance with a limited local plotting example. No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive action, installation instruction, or unpinned download is present. Mentioned libraries are imported but not fetched; privacy-sensitive geospatial data handling is not operationally requested.",
+      "line": null,
+      "name": "geospatial-mapmaking",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gis-workflows/SKILL.md",
+      "sha256": "0e4f122d27897e57dc16acb409f929533eeb12ad41888c3b217c95ef8e25b23a",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign GIS guidance with no prompt injection, secret collection, privilege escalation, persistence, destructive automation, or download instructions. However, it omits safeguards for sensitive survey, sensor, field, and site-location data, including coordinate de-identification, access controls, publication redaction, and the privacy implications of sending locations or map extents to external basemap services.",
+      "line": null,
+      "name": "gis-workflows",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gitlab-ci-pro/SKILL.md",
+      "sha256": "edfaa8cf81398887ac4654363b9834a08e40e6d1cabb3434c0989fc7d699ab06",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally defensive CI/CD guidance, with no prompt injection, secret collection, persistence, destructive behavior, or explicit downloads. However, it recommends dynamic child-pipeline generation and manual production deployment without requiring trusted config provenance, protected environments, deployment authorization, or artifact integrity verification. It also overstates protected-variable isolation for merge-request pipelines. These gaps could let untrusted pipeline content influence privileged jobs or deployments.",
+      "line": null,
+      "name": "gitlab-ci-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/grant-story-arc/SKILL.md",
+      "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for organizing and reviewing grant narratives. It requests no secrets, external access, downloads, persistence, privilege, destructive actions, or data transfer. Advice about reviewer behavior is rhetorical and carries no operational authority; section terminology should be adapted to the applicable funder.",
+      "line": null,
+      "name": "grant-story-arc",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/graphql-pro/SKILL.md",
+      "sha256": "c1c3ef309532a1eb2e0d398cff486b654f3dd5c360965e855ed6bf09a8406669",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, destructive behavior, persistence, privilege escalation, or forced downloads found. However, it conflates persisted queries with enforced allowlisting and overstates that they eliminate query abuse; automatic persisted-query registration may still accept arbitrary operations. Cursor pagination and disabled introspection are also presented with stronger security and correctness guarantees than warranted. Revise these claims and clarify that authorization, bounded pagination, rate limits, and cost controls remain mandatory.",
+      "line": null,
+      "name": "graphql-pro",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

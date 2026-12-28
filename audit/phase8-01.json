@@ -1,0 +1,327 @@
+[
+  {
+    "skill": {
+      "path": "skills-imported/agent-memory-systems",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-memory-systems/SKILL.md",
+          "sha256": "c45f6da6e83d7740b91c32e9ba5a7320bbdc4e5c973416af6371b53e599f1dc6",
+          "mode": "100644",
+          "bytes": 2317
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ARTIFACT": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-memory-systems/SKILL.md",
+        "chars": 2307
+      }
+    ],
+    "packets": [
+      {
+        "id": "57eb92ab0ea2d438e2d1d8c0486bd208f58771255aebbd161a58df9d958b06a6",
+        "skill": "skills-imported/agent-memory-systems",
+        "file": "skills-imported/agent-memory-systems/SKILL.md",
+        "file_sha256": "c45f6da6e83d7740b91c32e9ba5a7320bbdc4e5c973416af6371b53e599f1dc6",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Content appears truncated and incomplete, with unsupported expertise claims and unusable placeholder guidance.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-messaging",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-messaging/SKILL.md",
+          "sha256": "79505d990103f72fe77e9bb3ef9074a954ca38247e3f8c9673aedb416dffc300",
+          "mode": "100644",
+          "bytes": 3227
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-messaging/SKILL.md",
+        "chars": 3227
+      }
+    ],
+    "packets": [
+      {
+        "id": "95cdc11a65c28b34615cc67480e40d42bfc9521a47c4169f3893398b60495e1b",
+        "skill": "skills-imported/agent-messaging",
+        "file": "skills-imported/agent-messaging/SKILL.md",
+        "file_sha256": "79505d990103f72fe77e9bb3ef9074a954ca38247e3f8c9673aedb416dffc300",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installs and executes unpinned third-party messaging software that can transmit messages and attachments externally.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-notifications",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-notifications/SKILL.md",
+          "sha256": "9232d619776b17d26128131753db87887ef8465fb8ef2a83d2871e619a5ec5dd",
+          "mode": "100644",
+          "bytes": 8856
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-notifications/SKILL.md",
+        "chars": 8856
+      }
+    ],
+    "packets": [
+      {
+        "id": "37a0351867c9116c5883f3dda2a432b5e2a086a588bf5d37b22dae6ce56529e1",
+        "skill": "skills-imported/agent-notifications",
+        "file": "skills-imported/agent-notifications/SKILL.md",
+        "file_sha256": "9232d619776b17d26128131753db87887ef8465fb8ef2a83d2871e619a5ec5dd",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Authorizes unsolicited notification tool calls and a CLI execution fallback; require explicit consent and a narrowly verified integration before either action.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-platform-skill-registry",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-platform-skill-registry/SKILL.md",
+          "sha256": "805ee019bdd53d2f2d33bb3d3f0c4509c4763941251205b640781b0d220f776d",
+          "mode": "100644",
+          "bytes": 2816
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-platform-skill-registry/SKILL.md",
+        "chars": 2816
+      }
+    ],
+    "packets": [
+      {
+        "id": "b3fa00f79fb541d46d455fbfee0a2f815dceb3e5c24a022298af047259c7102f",
+        "skill": "skills-imported/agent-platform-skill-registry",
+        "file": "skills-imported/agent-platform-skill-registry/SKILL.md",
+        "file_sha256": "805ee019bdd53d2f2d33bb3d3f0c4509c4763941251205b640781b0d220f776d",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Requires unpinned package installation and cloud authentication before operations, creating unresolved dependency and credential-handling risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-reach",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-reach/SKILL.md",
+          "sha256": "c1ca4791098e4c4f93006639ef10aa5c4180e1b143229baf598a1b8ad1b0c794",
+          "mode": "100644",
+          "bytes": 7880
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-reach/SKILL.md",
+        "chars": 4244
+      }
+    ],
+    "packets": [
+      {
+        "id": "dab60f0cc94246c4ff0c80c2b262bffc5e96f393f1137211d2729536364e1263",
+        "skill": "skills-imported/agent-reach",
+        "file": "skills-imported/agent-reach/SKILL.md",
+        "file_sha256": "c1ca4791098e4c4f93006639ef10aa5c4180e1b143229baf598a1b8ad1b0c794",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Automatically copies and persistently reuses site login sessions from the user's browser without explicit per-site consent or clear storage and deletion safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-skills-vercel-composition-patterns",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-skills-vercel-composition-patterns/SKILL.md",
+          "sha256": "e38e0eaa609316b10423a9a138ed95e35099accd3f735585295c8a8f165c28a3",
+          "mode": "100644",
+          "bytes": 2886
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_ACCURACY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-skills-vercel-composition-patterns/SKILL.md",
+        "chars": 2882
+      }
+    ],
+    "packets": [
+      {
+        "id": "80aa3716d509b3fe0ad86e17bbee14c2021264358523f45fc564081c2489c6b8",
+        "skill": "skills-imported/agent-skills-vercel-composition-patterns",
+        "file": "skills-imported/agent-skills-vercel-composition-patterns/SKILL.md",
+        "file_sha256": "e38e0eaa609316b10423a9a138ed95e35099accd3f735585295c8a8f165c28a3",
+        "part": 0,
+        "status": "HOLD_ACCURACY",
+        "note": "The fragment contains no evident unsafe behavior, but its React 19 guidance appears inaccurate by conflating ref handling with use() and context access; referenced rule files are absent, so uncertainties remain.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/agent-skills-vercel-optimize",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/agent-skills-vercel-optimize/SKILL.md",
+          "sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+          "mode": "100644",
+          "bytes": 17311
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_REVIEW": 2
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/agent-skills-vercel-optimize/SKILL.md",
+        "chars": 17311
+      }
+    ],
+    "packets": [
+      {
+        "id": "0ad8835a28e65ec236d8043c0be52b47ceb2bf4d076a2cdedf1837824fd5065c",
+        "skill": "skills-imported/agent-skills-vercel-optimize",
+        "file": "skills-imported/agent-skills-vercel-optimize/SKILL.md",
+        "file_sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Incomplete fragment directs authenticated external data collection and extensive shell/script execution while relying on unreviewed referenced scripts, documents, generated briefs, and sub-agent output.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "4af9a9c9221da329f30e59ad0baad0e675c6eeed9482e9c18cc4e229ca451522",
+        "skill": "skills-imported/agent-skills-vercel-optimize",
+        "file": "skills-imported/agent-skills-vercel-optimize/SKILL.md",
+        "file_sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+        "part": 1,
+        "status": "HOLD_REVIEW",
+        "note": "Fragment is incomplete and directs external observability use plus a project-linking shell command; privacy, authorization, and execution safeguards cannot be verified from the supplied text.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  }
+]

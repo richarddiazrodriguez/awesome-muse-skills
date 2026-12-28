@@ -104,3 +104,15 @@ Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 
 ## Phase 8 — full tracked-file import/multifile queue checkpoint
 
 21 skills, 29 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 21 new precautionary source-bound holds/rejections; no imports admitted. Totals: 121 static candidates, 27 rejected as-is, 573 held, 2764 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
+
+## Phase 7 continued — publisher adjudication
+
+Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 558 unique first-pass records and 48 second-pass records; all original SHA-256 verified. 25 second-pass concurrences read in full by publisher, with 11 static candidate admissions and 14 holds, subject to exact metadata validation. Distinct sessions use the same RHODIZ-Fast model, not independent model families. Phase 7 dispositions: {'REVIEWED_STATIC_CANDIDATE': 11, 'HOLD_DEPENDENCY': 69, 'HOLD_REDUNDANT': 7, 'HOLD_ACCURACY': 140, 'HOLD_PRIVACY_FIX': 155, 'HOLD_SAFETY_FIX': 110, 'HOLD_ARTIFACT': 2, 'REJECT_AS_IS': 8}. Total 122 static candidates, 30 rejected, 713 held, 2620 not individually adjudicated; 56 proposals are excluded pending second pass. No runtime, AV or dependency certification.
+
+## Phase 8 — full tracked-file import/multifile queue checkpoint
+
+37 skills, 48 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 37 new precautionary source-bound holds/rejections; no imports admitted. Totals: 122 static candidates, 30 rejected as-is, 729 held, 2604 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
+
+## Supplementary source-only threat indicators
+
+The deterministic scanner reverified all 9,853 baseline Git blobs and SHA-256 identity, 9,834 UTF-8 textual files and 19 binary/non-UTF8 artifacts. 589 files matched one or more source-only indicators, including 19 instruction-override, 52 concealment, 16 role-delimiter, 80 hidden HTML/CSS, 26 Unicode-control, 19 authority-escalation, 30 credential-access, 58 network-transfer, 12 remote-execution, 36 unsafe-deserialization, 222 dynamic-execution, 18 persistence, 58 untrusted-supply-chain and one workflow-event indicator. Counts overlap; legitimate examples and ordinary code can match. No encoded text indicator was reported by the bounded decoder; this does not establish absence of encoded or other malicious content. No source code executed, no archives unpacked, no network or AV/advisory scan, no malware verdict. The gate reconciles source hash, coverage digest and signal counts with the baseline inventory.

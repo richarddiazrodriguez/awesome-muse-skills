@@ -35,3 +35,7 @@
 - Phase 7 extended: 380 first-pass, 39 second-pass and 20 publisher full-entrypoint reviews; 120 static candidates total. Production blocked.
 
 - Phase 7 extended: 392 first-pass, 42 second-pass and 22 publisher full-entrypoint reviews; 121 static candidates total. Production blocked.
+
+- Phase 7 extended: 558 first-pass, 48 second-pass and 25 publisher full-entrypoint reviews; 122 static candidates total. Production blocked.
+
+- Supplementary source-only injection/hidden-text/execution indicator scan over all 9,853 tracked files, with source-bound evidence and gate consistency checks.

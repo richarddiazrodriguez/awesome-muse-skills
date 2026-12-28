@@ -1,10 +1,10 @@
 # RHODIZ — Awesome Muse Skills (audit candidate)
 
-**Not certified for production.** This fork is being curated under a fail-closed admission policy. 121 original Markdown skills are retained as static-review candidates. All other upstream skills are excluded from this candidate's installable catalog pending individual review. Exclusion does not imply malware.
+**Not certified for production.** This fork is being curated under a fail-closed admission policy. 122 original Markdown skills are retained as static-review candidates. All other upstream skills are excluded from this candidate's installable catalog pending individual review. Exclusion does not imply malware.
 
 The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/e879b5fdf396ac9ed5d5955d14970ac549b35d64). No history is rewritten. The old upstream website, bundles, scripts and deploy automation are not included in this candidate; the old catalog remains in that snapshot.
 
-## Admitted candidates (121)
+## Admitted candidates (122)
 
 - [3d-designer](skills/3d-designer/SKILL.md)
 - [active-learning](skills/active-learning/SKILL.md)
@@ -59,6 +59,7 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [firewall-pro](skills/firewall-pro/SKILL.md)
 - [goal-setter](skills/goal-setter/SKILL.md)
 - [google-workspace-studio-flows](skills/google-workspace-studio-flows/SKILL.md)
+- [grant-story-arc](skills/grant-story-arc/SKILL.md)
 - [graphrag](skills/graphrag/SKILL.md)
 - [grc-analyst](skills/grc-analyst/SKILL.md)
 - [habit-tracker](skills/habit-tracker/SKILL.md)
@@ -135,12 +136,13 @@ A skill is guidance, not permission to invoke tools. Do not load the catalog as 
 - [Audit report](audit/REPORT.md)
 - [Full baseline inventory](audit/baseline/index.json): per-file SHA-256, flags and per-skill disposition.
 - [Hash-bound candidate list](audit/admitted.json).
-- [Targeted risk decisions](audit/risk-decisions.json): 27 rejected as-is, 573 held for remediation or additional review.
+- [Targeted risk decisions](audit/risk-decisions.json): 30 rejected as-is, 729 held for remediation or additional review.
 - [Python AST triage](audit/python-ast-index.json) and [license/duplicate policy triage](audit/policy-triage-index.json).
 - [Phase 5 independent reviews and dependency provenance](audit/phase5-index.json).
 - [Phase 6 independent reviews](audit/phase6-index.json) and [Shell/JS static triage](audit/script-triage-index.json).
 - [Phase 7 RHODIZ-Fast provisional reviews](audit/phase7-index.json).
 - [Phase 8 full tracked textual review](audit/phase8-index.json).
+- [Supplementary injection, hidden-text and execution indicators](audit/text-risk-index.json).
 - [Security policy](SECURITY.md).
 - [Independent audit evidence](audit/independent/index.json).
 - [Agent consumption contract — production blocked](audit/AGENT-CONSUMPTION.md).

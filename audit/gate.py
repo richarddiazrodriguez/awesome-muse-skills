@@ -8,7 +8,7 @@ META_KEYS = {"name","description","category","path","github_url","author","licen
 STATIC_FILES = {".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
                 ".github/workflows/admission.yml","audit/REPORT.md","audit/admitted.json","audit/gate.py",
                 "audit/test_gate.py","audit/scan_baseline.py","audit/baseline/index.json","audit/risk-decisions.json",
-                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/scan_scripts.py","audit/test_scan_scripts.py","audit/AGENT-CONSUMPTION.md","skills.json","skills-imported.json"}
+                "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/scan_scripts.py","audit/test_scan_scripts.py","audit/AGENT-CONSUMPTION.md","audit/scan_text_risks.py","audit/test_scan_text_risks.py","skills.json","skills-imported.json"}
 
 def digest(data): return hashlib.sha256(data).hexdigest()
 
@@ -212,6 +212,32 @@ def reconcile_phase8(root, baseline, source, admitted, decisions):
             elif decision["mode"]!="prior" or d["review_note"].startswith("Phase 8 RHODIZ-Fast "):raise ValueError("phase8 prior mismatch")
     if len(seen)!=index["skills"] or packet_count!=index["packets"] or len(new)!=index["new_decisions"] or {p for p,r in decisions.items() if r["review_note"].startswith("Phase 8 RHODIZ-Fast ")}!=new:raise ValueError("phase8 total coverage")
 
+def reconcile_text_risk(root, baseline):
+    from scan_text_risks import RULES, EXTRA_RULES, inventory_digest
+    index=load(root/"audit/text-risk-index.json")
+    if index["rules"]!=sorted(set(RULES)|EXTRA_RULES):raise ValueError("text risk rule inventory")
+    files={r["path"]:r for name in baseline["files"] for r in load(root/"audit/baseline"/name)}
+    if index["coverage_sha256"]!=inventory_digest(files.values()):raise ValueError("text risk baseline coverage")
+    binary={p for p,r in files.items() if any(f["rule"]=="binary_or_non_utf8" for f in r.get("flags",[]))}
+    seen=set();counts=collections.Counter()
+    for shard in index["shards"]:
+        for row in load(root/"audit"/shard):
+            p=row["path"]
+            if set(row)!={"path","sha256","findings"} or p in seen or p in binary or files[p]["sha256"]!=row["sha256"] or not row["findings"]:raise ValueError("text risk source identity")
+            seen.add(p)
+            kinds=set()
+            for f in row["findings"]:
+                kind=f["rule"];line=f["line"]
+                if kind not in set(RULES)|EXTRA_RULES or (line is not None and (type(line) is not int or line<1)):raise ValueError("text risk finding")
+                if kind in {"normalization_only","encoded_text_indicator"}:
+                    if set(f)!={"rule","line","detail"} or not isinstance(f["detail"],str) or not f["detail"] or not set(f["detail"].split(","))<=set(RULES):raise ValueError("text risk detail")
+                    if (kind=="normalization_only")!=(line is None):raise ValueError("text risk detail line")
+                elif set(f)!={"rule","line"} or line is None:raise ValueError("text risk finding schema")
+                kinds.add(kind)
+            counts.update(kinds)
+    expected={"tracked_files":len(files),"utf8_files":len(files)-len(binary),"binary_or_non_utf8":len(binary),"flagged_files":len(seen)}
+    if index["counts"]!=expected or index["rule_file_counts"]!=dict(counts):raise ValueError("text risk count mismatch")
+
 def reconcile_script_triage(root, baseline_index):
     index=load(root/"audit/script-triage-index.json")
     source={}
@@ -255,7 +281,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","script-triage"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","script-triage","text-risk"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -295,6 +321,7 @@ def validate(root):
             source[key]=row
     if len(source)!=3485: raise ValueError("baseline inventory count mismatch")
     reconcile_script_triage(root,index)
+    reconcile_text_risk(root,index)
     manifest=load(root/"audit/admitted.json")
     if not isinstance(manifest,list) or not manifest: raise ValueError("empty admission list")
     expected={}

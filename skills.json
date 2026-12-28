@@ -477,6 +477,15 @@
     "license": "MIT"
   },
   {
+    "name": "grant-story-arc",
+    "description": "Designing a grant's narrative arc — significance, innovation, and approach woven into a compelling whole.",
+    "category": "scientific",
+    "path": "skills/grant-story-arc",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/grant-story-arc",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "graphrag",
     "description": "Combine knowledge graphs with retrieval-augmented generation — graph construction, community summaries, and graph-guided retrieval. Use when RAG needs to answer questions spanning many documents.",
     "category": "ai-research",

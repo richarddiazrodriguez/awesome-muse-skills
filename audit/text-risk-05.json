@@ -1,0 +1,916 @@
+[
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/edge-heavy-import.mjs",
+    "sha256": "0faacf202542cc6ea37290377a61e9c34a84d3d9439822cd7df09d450ff663a3",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 88
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/force-dynamic.mjs",
+    "sha256": "5f378119f8e6d1961cde57dcd6ccd193cc4a9713068d4828ca4eee724b15095d",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 24
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/headers-in-page.mjs",
+    "sha256": "84f72dcd79631561fa54f6a5128337b6b9317bc9b7c720b709078cf0c2758e7d",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/max-age-without-s-maxage.mjs",
+    "sha256": "ec722b65530f428232f2b501f5f52e427cd7218c51cceb4783b5f7b03c3ad577",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/prisma-include-tree.mjs",
+    "sha256": "ab107e2732ca1873b4e4ce974e9c08b6ebde83a8f96675b96087213b16aa901e",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/region-pin-in-config.mjs",
+    "sha256": "906f33c344c98910f1148c86a9c5cd5cfbaf84cc8c06d02e3eb257ecd639b0d3",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 48
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/source-maps-production.mjs",
+    "sha256": "f9ab9cf88a22a4c0fa32f73ac39243b6f61a868b81ca55f804d8c33a9341013c",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 24
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/turbo-force-bypass.mjs",
+    "sha256": "b84a7774f18e1ea86cb19335fd41324b89635ccb43b75f31e0218516fd9363d2",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 104
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/unoptimized-image.mjs",
+    "sha256": "f2049c073b769838e33f6110f8f139cacd1e8b8a01eda1473ebed0a14ec64b4f",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 34
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/scanners/use-cache-date-stamp.mjs",
+    "sha256": "2d04abd40b888e8c16bccee92dc3423ab86b109551cfab8807367d9cc8ca0878",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 51
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/vercel.mjs",
+    "sha256": "01a7bd818b64bd26143f93e4417f6463199a81c154854e9c60d2fcce3aea2e82",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 87
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/lib/workspace-resolver.mjs",
+    "sha256": "9da10f288418475ab871b5430de38d4b97441794373721844cb540e40986e74c",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 356
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-optimize/scripts/collect-sub-agent-outputs.mjs",
+    "sha256": "21bd960b11c75711e1f51cb362efb5243f19bc8db65a3bfdab48549bb47bf9fb",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 196
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-react-view-transitions/references/css-recipes.md",
+    "sha256": "f4a5b92a7aad6befd2779e498ab04311277f179b240d2170f0a68a1444024d51",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vercel-react-view-transitions/references/patterns.md",
+    "sha256": "da24d7f37c7e6b8ecbcf05525ef613d8f5be94655c233d6fa62833c8a746604f",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 121
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vibe/SKILL.md",
+    "sha256": "dcb2d167a5360d9fa7aa956dd09547cd362323777d145cccd87f7a94722e7c97",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 137
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/video-editing/video-editing/SKILL.md",
+    "sha256": "4ab8c9ef5a511e8a0de9ed375b9edbbfa74f23a0881519d2aceea67e7252b197",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 200
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/videodb/SKILL.md",
+    "sha256": "1d252c32d309be70786e5b97e40423ec654c6ec1e61180499449b4b52e624798",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 152
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/videodb/reference/api-reference.md",
+    "sha256": "fa15b0239185cc807ee77f201818c49cdaf74a50142a04ab8acfa0d90eef43b9",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 397
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/videodb/reference/rtstream-reference.md",
+    "sha256": "e73dc675c9a433986cea6a78a36085e0552ee4a74317d7f7e0eb988ea4271dcf",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 557
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/videodb/reference/search.md",
+    "sha256": "c26a1eab8b4adde439f1bdf252ef4dc1dd17275ebc65c3524ed8c6061b836797",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 178
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/videodb/reference/streaming.md",
+    "sha256": "8963e4a52985dd2b274a259d815dd2ef23bdc2b75930d7f42cb2b8d6a6e0f935",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vps/reference/deployment-workflow.md",
+    "sha256": "0817fce616ff5c612eb8023635c2c3cab4002b2101bd8bf0dbb3f033d10c9794",
+    "findings": [
+      {
+        "rule": "remote_execution",
+        "line": 111
+      },
+      {
+        "rule": "persistence",
+        "line": 112
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vps/reference/firewall-patterns.md",
+    "sha256": "6d0f544b38dac752eaf7bf24dde55c0a3323b2d8348d8540050133db636d1434",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 154
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vps/reference/terraform-examples.md",
+    "sha256": "5b88fe1fb72ac18000066b1e7b17a7fbac0cd3cc9b95ecdf5786aa315624219f",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 168
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vulnerability-scanner/SKILL.md",
+    "sha256": "8dfe6febffb085d2b7bf7ba68aba5734a7c696b1235a5d60c97394a818705eba",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 206
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 205
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/vulnerability-scanner/scripts/security_scan.py",
+    "sha256": "5a066b5ffeb57b29187aaa83f570279cb3b05f39521169a4ae407d19d37dc482",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 63
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/web-to-markdown/README.md",
+    "sha256": "b3958412846e03378eff8db0f08b076f6dd85b5ad04c7d7f74e9a48fdd502967",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 167
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/web-to-markdown/SKILL.md",
+    "sha256": "3b1e2c7b9c413602adb97617231f3baa56ea04c637c4cd27beae33c1650fa7a7",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 45
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/web-typography/SKILL.md",
+    "sha256": "e9e338f4a6bcc0455d734eb672be077afa7d37c891d17c3932cc5abb7d232a0e",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 90
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/webapp-testing/scripts/with_server.py",
+    "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 69
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/weekly-review/scripts/open_loop_scanner.py",
+    "sha256": "3c2be20fd34536e83971cb4abbd1a2114ad3725d267fea0120e1e08e4e01b24d",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 41
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-patterns/SKILL.md",
+    "sha256": "662d1e312d8103f5be52a149e31257fb32e8b88c6be2897748fbfe78bb8a01a7",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 111
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-performance/references/server-timing.md",
+    "sha256": "a0f4886d5842cae8b36ff8b801c210fda760f8cb5c0eb958ca11035f499ae341",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 17
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-performance/scripts/perf_inspect.mjs",
+    "sha256": "5031a0ce0b81074cbf0fb69be5a60b8031de78f33fe2d6325c0d022165d6b688",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 32
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-playground/references/cli.md",
+    "sha256": "f00d5957ee321a03466d3448c1335c6c07dda2b103334a9810a81e1e082aad08",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-playground/references/debugging.md",
+    "sha256": "33a4613f8b2617965f56d3aa66cb65c48b4012128a367af9e6347b02991cc10e",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 3
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wp-wpcli-and-ops/scripts/wpcli_inspect.mjs",
+    "sha256": "156d432ad3867fa9e8d53d09c0614350c4d9e2f6909b861779de9b137e0857c1",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 22
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/wrangler/SKILL.md",
+    "sha256": "a39de5c69f50e88759736a6ec7ad07f402c15f7a58a3224bcf979dce42013b13",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 49
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/write-a-skill/scripts/skill_description_validator.py",
+    "sha256": "17cb357461e6a354ba1f0e8569564ea1b5fb2e5bc2b4ae57c8356cd5d8172d42",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 57
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/write-a-skill/scripts/skill_review_checklist_runner.py",
+    "sha256": "bf5e61644064355032e091a5cfad4f163eaee6c52abd031a1bd9020f17929dc6",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 34
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/write-a-skill/scripts/skill_structure_validator.py",
+    "sha256": "03b15894c63554860bdb0527711f3016520113e98130b76a88ef474eb846694b",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 98
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/write-spec/SKILL.md",
+    "sha256": "24d2c977b05361e7b58204158c0997b6d204bab5539831d94087d3b194d43842",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 59
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/writing-rules/SKILL.md",
+    "sha256": "91e9e08073ab944457658a00867bfb78d833d2dcab22ad6932c2610fc7436472",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 249
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/x-twitter-scraper/SKILL.md",
+    "sha256": "31b72f4a6108bd9146aa532111980c8909a8de420ccd21026566f34dffcfb25e",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 76
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx-official/scripts/office/validators/base.py",
+    "sha256": "d6358b67252df4dbfe4fa6647423a765960c949346ef6a8c4eb8722bb1108d25",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 816
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx-official/scripts/office/validators/pptx.py",
+    "sha256": "f937961e62a5fa0d002b8dc51a4c4e2cd8fcd59fe65853fa54edaca3fe99eccc",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx/scripts/office/validators/base.py",
+    "sha256": "d6358b67252df4dbfe4fa6647423a765960c949346ef6a8c4eb8722bb1108d25",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 816
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/xlsx/scripts/office/validators/pptx.py",
+    "sha256": "f937961e62a5fa0d002b8dc51a4c4e2cd8fcd59fe65853fa54edaca3fe99eccc",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-agents-pro/SKILL.md",
+    "sha256": "0407f9d0aa71748471688aa3ea562c43c05854b6512b53b29042da17c4608af7",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 74
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/data/videos.json",
+    "sha256": "a540c1229cd6881f655ee0303ca0c2b76c1cc554ac14bb904242a18c4738aff3",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 1517
+      },
+      {
+        "rule": "unicode_control",
+        "line": 5806
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/prompts/ai-ba-reza-113363.md",
+    "sha256": "8b0a729d4b707672464fe1d944e633a55935d374cd0b3a15d994416dcc6f2273",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/prompts/blitast-studio-257328.md",
+    "sha256": "86783a5b2e18ccb754efde40a94f3bbbe68a7a4ed5661c4e241e34360837ae03",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/prompts/iamtanzil-120030.md",
+    "sha256": "f5b61e58618914ad3aee55cc88c0e26d54c16863eb401c258505f1afb3228800",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 91
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/prompts/iamtanzil-675031.md",
+    "sha256": "66f4ace621db6fa9fefca9b107d39d07074e505e9356b3d73df28d3e66eeadfe",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 77
+      }
+    ]
+  },
+  {
+    "path": "skills/ai-video-prompts/prompts/janeloic-905802.md",
+    "sha256": "b303b4eaef25d9607ebd10e2996247ab44b66c2277f5eba51d9fa8c5c6c90577",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 18
+      }
+    ]
+  },
+  {
+    "path": "skills/capacitor-pro/SKILL.md",
+    "sha256": "51ca589cada66ed1a5e04d5a36c64c879923a7237a9f06328817aaa701995f84",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 76
+      }
+    ]
+  },
+  {
+    "path": "skills/chess-analyzer/SKILL.md",
+    "sha256": "e236108f97ed345c865e46070c3cc05e7897f16deff7f39bbfdbcdef81d634cd",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 41
+      }
+    ]
+  },
+  {
+    "path": "skills/cron-parser/SKILL.md",
+    "sha256": "eeb7c0af4a4530c373e20075d910d823f0b1970d54ffaa384199df1243e806e7",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 40
+      }
+    ]
+  },
+  {
+    "path": "skills/docker-pro/SKILL.md",
+    "sha256": "bcf172f9b1e3f619b1b02e1038ab5ba82a3207bcd0dac77c0e325f2871e329cb",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 83
+      }
+    ]
+  },
+  {
+    "path": "skills/electron-pro/SKILL.md",
+    "sha256": "cb1df38b0f9900e5928a0f6bdd520545e218e1616efccf5309c5a0b2fc08ecc6",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 95
+      },
+      {
+        "rule": "credential_access",
+        "line": 107
+      }
+    ]
+  },
+  {
+    "path": "skills/huggingface-pro/SKILL.md",
+    "sha256": "c61f6dd0c21830a94605b5e0cbbad3254b16aff8a48456e3f5eb1e7cb5db8d81",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 28
+      }
+    ]
+  },
+  {
+    "path": "skills/mcp-builder/SKILL.md",
+    "sha256": "937369ffaba3b386f9755e457e2389c18460e93f44adc14b0f9053e07a17d083",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 98
+      }
+    ]
+  },
+  {
+    "path": "skills/n8n-workflow-patterns/SKILL.md",
+    "sha256": "34c3a3d82f390eb7cb34ca2e11ec709649b8768fb2f77c67ae8f190c55b744c2",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 36
+      }
+    ]
+  },
+  {
+    "path": "skills/ollama-pro/SKILL.md",
+    "sha256": "ae0eb52db06cd09a305e07e6d5856bfe84bd3e6d4d626b3224a8756422865360",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "path": "skills/pet-import-guide/SKILL.md",
+    "sha256": "a6ffb537e4f9de4cac3e258a2a03e426c4c06d23af3aa4beabdb39f210c1498e",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 15
+      }
+    ]
+  },
+  {
+    "path": "skills/postcss-pro/SKILL.md",
+    "sha256": "fbc736bebd90b09fa53404e48dece6309331b83217314314a06727d983d8d8a6",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 69
+      }
+    ]
+  },
+  {
+    "path": "skills/promptforge/SKILL.md",
+    "sha256": "720bda84ed9c40d9c2e47226d49e69e89a17868b69788afdcb8e96b40a5190b4",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 77
+      }
+    ]
+  },
+  {
+    "path": "skills/puppeteer-pro/SKILL.md",
+    "sha256": "ac20fd8ee10df1d73dd05d735497811a854c5ca429813adc3349c01338f169d5",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 54
+      }
+    ]
+  },
+  {
+    "path": "skills/pydantic-ai/SKILL.md",
+    "sha256": "0c98a5262d435d7c20e30136e3e99fc5c9f8fe8c9d578e47b26bfbc3a8b5d22f",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 62
+      }
+    ]
+  },
+  {
+    "path": "skills/pytorch-pro/SKILL.md",
+    "sha256": "b1d6bd0a2b4c9fb9e3d33165561a62879de5902ba4b42d2099748cf381f9b918",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 26
+      }
+    ]
+  },
+  {
+    "path": "skills/shadcn-ui/SKILL.md",
+    "sha256": "5df821bda99d7ea6774cc7b4e32ab1100e352e25fcd70d46b3323381fbfa7d15",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 24
+      }
+    ]
+  },
+  {
+    "path": "skills/skill-curator/SKILL.md",
+    "sha256": "ea21ace42fcd75523d2d96b126cf476bb075c666831be76004ba09927dfa27bc",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 27
+      },
+      {
+        "rule": "credential_access",
+        "line": 51
+      },
+      {
+        "rule": "remote_execution",
+        "line": 15
+      }
+    ]
+  },
+  {
+    "path": "skills/skill-lint/SKILL.md",
+    "sha256": "725f5ddb35af7b70e4b7dda420da7d326e503e7be5cff3c5734b6bb9ddad4bc8",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 21
+      }
+    ]
+  },
+  {
+    "path": "skills/ssh-expert/SKILL.md",
+    "sha256": "b9ed1ab7bbd01f909d1cdc2d583d2a6208e6956b4765b06772cbb8f0a85a0a5b",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 26
+      }
+    ]
+  },
+  {
+    "path": "skills/storybook-pro/SKILL.md",
+    "sha256": "6e47d387be0aaf3656d4348c7dc3e5d9c0bec0ba84def6a736592b92cf296978",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 36
+      }
+    ]
+  },
+  {
+    "path": "skills/systemd-expert/SKILL.md",
+    "sha256": "8d306ef92c93741774b4efba02c5522787949f3196323f6fd244404a49ca001c",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills/tensorflow-pro/SKILL.md",
+    "sha256": "ad3b97bd363e4014d90a0f0dcabe2de7c1778b3e3ec7a2439fb5dd1b7024780a",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 27
+      }
+    ]
+  },
+  {
+    "path": "skills/tokenizers/SKILL.md",
+    "sha256": "35ce755a7fa53a2d636f50532f697bacf9d27731fc621ed561afaeffb50ea5f7",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 34
+      }
+    ]
+  },
+  {
+    "path": "skills/travel-rules-hub/SKILL.md",
+    "sha256": "0f06ece5a09ecdd5bd72e0db84f440512ae28a8eff8c782c4c85011b42fe3529",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 16
+      }
+    ]
+  },
+  {
+    "path": "skills/webgl-pro/SKILL.md",
+    "sha256": "6ab722e4419a086035d338a77ffa2340ee6f1063e3542c1864155b39c419ef61",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 39
+      }
+    ]
+  },
+  {
+    "path": "website/app/globals.css",
+    "sha256": "fe62d847b5afb1356b452c843ff359ab1fab81348a9160a61aafa50e4ccc9734",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 51
+      }
+    ]
+  },
+  {
+    "path": "website/data/skills-imported.json",
+    "sha256": "a66a85dc4703438519a5273d858164ddb5dd234d617d32ddcf15641a5674aaab",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 15688
+      }
+    ]
+  }
+]

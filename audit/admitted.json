@@ -477,6 +477,15 @@
     "metadata_sha256": "62cb0ea4b954c5d7207ad669f7f6ea57499fca3a89672c4929a2328cbfd75d4c"
   },
   {
+    "name": "grant-story-arc",
+    "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: grant narrative organization, evidence alignment and internal coherence; no embedded executable, credential access or operational authority. Factual claims must remain evidence-based.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3826a1560566a93e92ff17fa76bb58e993f19a4b823f806ed9ac5984c7e78b8c"
+  },
+  {
     "name": "graphrag",
     "sha256": "c700c14183c7db1cdeed57dd67fa5c4f5193a9f89404f35628de66de63c492ef",
     "license": "MIT",

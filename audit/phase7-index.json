@@ -10,8 +10,8 @@
     "phase7-06.json",
     "phase7-07.json"
   ],
-  "first_pass": 392,
-  "second_pass": 42,
+  "first_pass": 558,
+  "second_pass": 48,
   "publisher_reviews": [
     {
       "name": "3d-designer",
@@ -166,15 +166,30 @@
       "status": "REVIEWED_STATIC_CANDIDATE",
       "review_note": "Full entrypoint reviewed: figure-caption writing, statistical disclosure, accessibility and consistency checks. No operational authority, embedded execution or data transfer mandate. Claims must match supplied data.",
       "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "friendli-ai",
+      "sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full entrypoint reviewed: recommends benchmarking real models and prompt shapes on a managed inference service without explicit data classification, authorization or external processing controls.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "geospatial-mapmaking",
+      "sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full entrypoint reviewed: example invokes Cartopy coastline datasets which may be obtained externally when unavailable; provenance and offline dependency policy are not specified. Sensitive sample locations also need separate handling.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "grant-story-arc",
+      "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: grant narrative organization, evidence alignment and internal coherence; no embedded executable, credential access or operational authority. Factual claims must remain evidence-based.",
+      "scope": "publisher_full_entrypoint_static"
     }
   ],
   "pending_candidates": [
-    "skills/friendli-ai/SKILL.md",
-    "skills/geospatial-mapmaking/SKILL.md",
-    "skills/gis-workflows/SKILL.md",
-    "skills/gitlab-ci-pro/SKILL.md",
-    "skills/grant-story-arc/SKILL.md",
-    "skills/graphql-pro/SKILL.md",
     "skills/hash-generator/SKILL.md",
     "skills/haskell-pro/SKILL.md",
     "skills/hydrological-modeling/SKILL.md",
@@ -182,6 +197,14 @@
     "skills/illustrator/SKILL.md",
     "skills/image-retoucher/SKILL.md",
     "skills/infographic-designer/SKILL.md",
+    "skills/internlm-guide/SKILL.md",
+    "skills/methods-writing/SKILL.md",
+    "skills/microbiome-analysis/SKILL.md",
+    "skills/microscopy-basics/SKILL.md",
+    "skills/mobile-app-designer/SKILL.md",
+    "skills/motion-designer/SKILL.md",
+    "skills/multiple-sequence-alignment/SKILL.md",
+    "skills/octoai-guide/SKILL.md",
     "skills/product-marketer/SKILL.md",
     "skills/prompt-to-design/SKILL.md",
     "skills/proposal-figures/SKILL.md",
@@ -192,6 +215,9 @@
     "skills/qwen-coder/SKILL.md",
     "skills/qwen-guide/SKILL.md",
     "skills/radio-astronomy-basics/SKILL.md",
+    "skills/react-best-practices/SKILL.md",
+    "skills/rebuttal-writing/SKILL.md",
+    "skills/remote-sensing/SKILL.md",
     "skills/resubmission-strategy/SKILL.md",
     "skills/sambanova-guide/SKILL.md",
     "skills/scala-pro/SKILL.md",
@@ -202,17 +228,34 @@
     "skills/senior-devops/SKILL.md",
     "skills/senior-frontend/SKILL.md",
     "skills/senior-prompt-engineer/SKILL.md",
-    "skills/senior-security/SKILL.md"
+    "skills/senior-security/SKILL.md",
+    "skills/skill-creator/SKILL.md",
+    "skills/skywork-guide/SKILL.md",
+    "skills/threejs-for-the-web/SKILL.md",
+    "skills/threejs-pro/SKILL.md",
+    "skills/threejs-scenes/SKILL.md",
+    "skills/time-series-forecasting/SKILL.md",
+    "skills/travel-day-planner/SKILL.md",
+    "skills/travel-reel-director/SKILL.md",
+    "skills/trpc-pro/SKILL.md",
+    "skills/typography-expert/SKILL.md",
+    "skills/video-editor/SKILL.md",
+    "skills/visual-diff-gate-lite/SKILL.md",
+    "skills/vue-pro/SKILL.md",
+    "skills/web-designer/SKILL.md",
+    "skills/web-scraper/SKILL.md",
+    "skills/western-blot-troubleshooting/SKILL.md",
+    "skills/zettelkasten/SKILL.md"
   ],
   "dispositions": {
-    "REVIEWED_STATIC_CANDIDATE": 10,
-    "HOLD_DEPENDENCY": 48,
-    "HOLD_REDUNDANT": 5,
-    "HOLD_ACCURACY": 106,
-    "HOLD_PRIVACY_FIX": 108,
-    "HOLD_SAFETY_FIX": 74,
+    "REVIEWED_STATIC_CANDIDATE": 11,
+    "HOLD_DEPENDENCY": 69,
+    "HOLD_REDUNDANT": 7,
+    "HOLD_ACCURACY": 140,
+    "HOLD_PRIVACY_FIX": 155,
+    "HOLD_SAFETY_FIX": 110,
     "HOLD_ARTIFACT": 2,
-    "REJECT_AS_IS": 5
+    "REJECT_AS_IS": 8
   },
   "scope": "Source-bound static model recommendations; second pass is same model in separate session, publisher full-entrypoint review for recorded concordant subset; other candidates remain excluded. No production certification."
 }

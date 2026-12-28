@@ -1,0 +1,1026 @@
+[
+  {
+    "path": "CONTRIBUTING.md",
+    "sha256": "16fff10ae0bb2dd327f601098a287dd9abcb0832856b2f78c62c8e11b0e58ccf",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 29
+      },
+      {
+        "rule": "credential_access",
+        "line": 27
+      },
+      {
+        "rule": "remote_execution",
+        "line": 28
+      }
+    ]
+  },
+  {
+    "path": "SECURITY.md",
+    "sha256": "c280cd61c09ad8e021d37d1cd0996b57f6edf8c07aa7763d4dd8ccad39062319",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 38
+      },
+      {
+        "rule": "conceal_from_user",
+        "line": 39
+      }
+    ]
+  },
+  {
+    "path": "scripts/audit-safety.py",
+    "sha256": "4e1b8a0cd3324e05454cb3b94da494b897f2d952f1eb987c42c034ca380ff7cc",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 28
+      }
+    ]
+  },
+  {
+    "path": "scripts/build-imports-json.py",
+    "sha256": "705808a8f90f52ca93a2202a3b5c915d9ae44fbb861b3b85854f3f0c42d1aba9",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 73
+      }
+    ]
+  },
+  {
+    "path": "scripts/validate.py",
+    "sha256": "192d9e03307bd61aec803bff1b886fd34248c9013725d7554f5841432eeb7c09",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 19
+      }
+    ]
+  },
+  {
+    "path": "skills-imported.json",
+    "sha256": "a66a85dc4703438519a5273d858164ddb5dd234d617d32ddcf15641a5674aaab",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 15688
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/21st-dev/21st-cli-use.md",
+    "sha256": "88ff054abb4334a5095462dd20b5c4ec214c9b99f3256eae60dadb384d136bca",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 96
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/_import-manifest-kw-2026-10-10.md",
+    "sha256": "339ec430f5b5639b9bc22c7477450e5841f1f9d3600b0bb3361d28888d5492e0",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 103
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/a11y-audit/SKILL.md",
+    "sha256": "96d375f5e64e650af8ca2db47557cd2c338fca10767df39a19529130efab0ce6",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 176
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/a11y-audit/scripts/a11y_scanner.py",
+    "sha256": "a641c73d02c58b38c51c00bd6c8f89eac0f20cb6f98c1d97cb2c8f9b829f2217",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 58
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/a11y-audit/scripts/contrast_checker.py",
+    "sha256": "7297629494559a6e07c7e6067b30f639df4290d9595faf5e261ecbf37d1a9030",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 185
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/aae/SKILL.md",
+    "sha256": "5cc43b5a95a74052bdb7abc6a50e4b182942d8ffdfe88117a29089fa6485606d",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 328
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/adaptyv/SKILL.md",
+    "sha256": "b6013c70b2cf3fcc6f2f9df94b4e613929574182f6b3ee4596b114ba2d09b2e7",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 58
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/aeo/scripts/aeo_optimizer.py",
+    "sha256": "9b5055846dcbb247624dae46257f48423baa7d6c854fb920adfaf3ec47fe041a",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 160
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/agents-autogpt/references/troubleshooting.md",
+    "sha256": "af763d0e0c0a0120a8b2ab2534af34697b8d8183c907c271e6783bf5c6f61500",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 176
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/agents-crewai/SKILL.md",
+    "sha256": "375f572ab3e1f20007b085c18c8d902349c2515c5d83b1aa1794673140596e1d",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 241
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/agents-crewai/references/tools.md",
+    "sha256": "fd62a6c2c1ba08fc921cab5dd519c476e38e43f16cbfbba32fd000386ed454f5",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 297
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/agents-langchain/SKILL.md",
+    "sha256": "0f157192981490f66af42af17bb88bd1a7e791e0c474ddedd578246286e95785",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 145
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/agents-langchain/references/agents.md",
+    "sha256": "724838c970b1cd9d5d99eff5f6f8730514cccd3b09a23baafdb882ecf42cc555",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/ai-security/SKILL.md",
+    "sha256": "d96a2db38fef1b6613562595b26eb713706ca4ca359fc8f25ed3304bfd0adb65",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 118
+      },
+      {
+        "rule": "authority_escalation",
+        "line": 121
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/ai-security/scripts/ai_threat_scanner.py",
+    "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 141
+      },
+      {
+        "rule": "authority_escalation",
+        "line": 149
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/akii-seo-ai-search-optimizer-schema-markup/SKILL.md",
+    "sha256": "39569a331d33dbae0f6db2df9a467490402069f484339280f23cf39e1fa77d14",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 18
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/alpha-insights/SKILL.md",
+    "sha256": "16c4c1cd02542af9ba9d58f8cc1702c3e712a952b18be03fa501e6aa90ee4cb6",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 692
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/alphafold-database/references/api_reference.md",
+    "sha256": "91ddf392342811ef1d97e55ea6236271a6cc00fd49f780b855a4fa72a921634f",
+    "findings": [
+      {
+        "rule": "remote_execution",
+        "line": 304
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/angular-developer/SKILL.md",
+    "sha256": "9a2f0630b5bab2d0a688e7d68d573f076ee0d60755708dba54e15d30b4ba87ea",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 42
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/animate/RECIPES.md",
+    "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 43
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/animation-on-scroll/SKILL.md",
+    "sha256": "4c9c795a9d5d8f7baf0b141394ebc0a4fd30e22234b37ff63fbf38e7cceefadf",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 75
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/animation-systems/SKILL.md",
+    "sha256": "ae1e51b8eede6f4d05fda5388f61bbc1d29ea88b7a5d7a488c3ecfed5f18e262",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 52
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/api-design-reviewer/scripts/api_linter.py",
+    "sha256": "9acfecc26859e54be84a564fc4edefc552556c83e52f9228cc4b8282f9f617f8",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 94
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/api-design-reviewer/scripts/api_scorecard.py",
+    "sha256": "a0df19fcdb7d4c137d75800d05475f47cf4fede77f33ae21bddda97c8efed302",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 125
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/api-documentation-generator/SKILL.md",
+    "sha256": "4b4c6a6728108792e224ecc5a36c52c08248cdd10eda7731891aa82ae5d6aebb",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 180
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/archify/assets/template.html",
+    "sha256": "505f1c6baa9c2454475c048aa75df8abd867e680e7b3b794b9218a95a56fc370",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 533
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/atomicmail/SKILL.md",
+    "sha256": "2d75a53d7031d780c4e02713b5e69b2717ab8516c108e98455d9b631929ee899",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 232
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/audio-tldr/SKILL.md",
+    "sha256": "cdcbcf763a87f1a8f46102829d62212da50372952c0740aacb092fef00b8cafe",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 233
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/autonomous-research/SKILL.md",
+    "sha256": "56f886f221c9dd01669abbfd3d06bb28eea2b6d3259ad441923d880e5adaf169",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 32
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/azure-identity-py/SKILL.md",
+    "sha256": "b10709c8cadc23134bfee415010f9f0292e39f06c216df3f3dd6fc826897414c",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 448
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/azure-speech-to-text-rest-py/SKILL.md",
+    "sha256": "e19f62d6ccb67623f28c72715cab0b8ee8b378b9d2a2bcd0d848241c8b3af5df",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 76
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bash-linux/SKILL.md",
+    "sha256": "17c0a0d75bf28f0f639c983299a5e3c0f7fa829d50d6e147f553b3d26ffcb13c",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 93
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/better-auth-best-practices/SKILL.md",
+    "sha256": "a5337f186300d187fea2c8f7af339e091afdd130d36c070d0a2dcb8ca04dd413",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/biomni/scripts/generate_report.py",
+    "sha256": "f08b897542e6f203ac2800db057d1bc686fc1251265b44eb585090c3f0a8d1ae",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 179
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bklit-ui/SKILL.md",
+    "sha256": "918060c6d67a38c9e7fba96b953fb9819a6d0d8ff9f5c2dcf53317b87addc1db",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bklit-ui/rules/installation.md",
+    "sha256": "819163d8c8b36cb2b34bf2273131e43ed9959f099793e8b4517eaa82d09a28cb",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 8
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/blog-cluster/references/execution-workflow.md",
+    "sha256": "b11887ac15bd4e0a4071b843b3b03d13634664ae18881cbcad812b50e482c6d1",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 83
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/blog-discourse/SKILL.md",
+    "sha256": "be625a2699ab2e985ae3758dcc478f6a032be972c7e02c0995411f2ec8328aeb",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 101
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/blog-multilingual/SKILL.md",
+    "sha256": "e7819afdcd008dbeb47632474214a482a379bbdbfbc450c276d371c17aad1761",
+    "findings": [
+      {
+        "rule": "remote_execution",
+        "line": 32
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/blog/references/blog-delivery-contract.md",
+    "sha256": "5b8f6f9e51edb8653870e06b0e5f887562fd5541b9c05df7dac754ef5e545395",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 202
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/book_skill_validator.py",
+    "sha256": "138295e6cfcc116bbcc1489162a65089fbba881bdde75ec7de3aa3cf89f10afb",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 111
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/book_to_skill/parsers/pdf.py",
+    "sha256": "1b7735a528b76cc40b06b331c11b2f68dac1280daa4b13891bce87a7f959d262",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 10
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/book_to_skill/parsers/rtf.py",
+    "sha256": "60255233a6fa98ccb5c48a910e4f8e80eecf252bfd5bd51e24fd797ba89d5d33",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/book_to_skill/utils.py",
+    "sha256": "753e3f5278e66b59a4a84c2971b6cc244c2e5ad623662896c13bece520a7c935",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 55
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/skill_plugin_emitter.py",
+    "sha256": "f97898d69ffee67af5d306788254305a2905755d7997ebfb751c8758df69d943",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 74
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/book-to-skill/scripts/token_budget_estimator.py",
+    "sha256": "79573274e1b4f1b237e6a2c66a23a58eeeb08e3e535dc3d30cc882a48a253ad4",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 71
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bright-data-best-practices/SKILL.md",
+    "sha256": "8a17f1fef728742f6eaefe7b0e2c1742ed45dd18d45bebd0ba5ca58376055b19",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 48
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bright-data-best-practices/references/serp-api.md",
+    "sha256": "844acd432034ccfa91042f040bd4def306ef57cf03774ef1b1c660f785e84ab5",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 56
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bright-data-best-practices/references/web-scraper-api.md",
+    "sha256": "cd3b0d749f9b250cd6f2c4b15f8a29407cec25608d7cff1c3d2503f885b7e0d5",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 84
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/bright-data-best-practices/references/web-unlocker.md",
+    "sha256": "4a833474c48be5bfe75ee0b0cf40120914f53aea7270ef655cad9f3555afab02",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 60
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/browser-testing-with-devtools/SKILL.md",
+    "sha256": "0ccf71d0cf079cc35e063c9ca7596554e071b26afa01e25c03f080cb9b926275",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 77
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/build-agent/SKILL.md",
+    "sha256": "784f136a652b25addceb52eb0e50b50e2727665940fbe10f14ca4f2a372dba46",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 78
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/build-dashboard/SKILL.md",
+    "sha256": "3f5a5c279f5f0fb51c4939b43d6ab34200da1b2fd5e283cb56301b2e13f1cfa6",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 840
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/build-threejs-scroll-worlds/references/world-bible.md",
+    "sha256": "292600301358e93e20794eae093f539348358aa0db433fab84633fdae9d08f65",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 36
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/building-components/references/docs.mdx",
+    "sha256": "029746da509cf940c3723f7f01b0d0b93d19168858e8b9d906fa959b6da5b320",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 49
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/building-components/references/marketplaces.mdx",
+    "sha256": "53a58aa384cc6805e244b9421077894e617fb045e0feb1758a40934b98d112ae",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/building-components/references/registry.mdx",
+    "sha256": "1dac3f3c343bf54e2637832d713f9b4db4a1e9332d1aebc053030ea4bd30de2b",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 166
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/business-pulse/SKILL.md",
+    "sha256": "84c685fc9960c58dab2ce4bfe44552183754bcddb0fdf6a74b23dc58ec021f05",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 24
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cansub-reverse-engineering/SKILL.md",
+    "sha256": "fec0c98539b4fac643654885c62b7ea50f32b053713e1feb0b3d84a156f54f9c",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 298
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/capture/scripts/dump_classifier.py",
+    "sha256": "cb788c95e3ce9bd7ad21fd8be5bf8b52a319c5bd86602e8df3d063d455f9e3c4",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 35
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/capture/scripts/workspace_inventory.py",
+    "sha256": "f97e19dc6ddd6cec9c12d3e6947475e3c215e780b8101d104de7f35b04e3ef80",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 80
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/career-ops/SKILL.md",
+    "sha256": "39a867adbf3bf98645d71f6fc4053d259148ecd581f2140d67b5ed435aad599c",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 135
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cc-skill-frontend-patterns/SKILL.md",
+    "sha256": "77c3dba58b55f75dc0b287189848e67f623d5d3a30d7490186af4b14ef1ebfb8",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 536
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/chrome-extension-developer/SKILL.md",
+    "sha256": "ce9c94151abf52270d659c5eae10b52afefe4224880f094b9b27dc1791daeead",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 77
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cinematic-gsap-lenis-motion-system/SKILL.md",
+    "sha256": "7b8f5745f34ef4ba507e19fabd6acf9cd3b8d70efda81746d0f4090af0f84e06",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 112
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/claude-code-guide/SKILL.md",
+    "sha256": "51299f10a96b01e6f46cbce10454db6ede6b8079c75da83870093762fc4a77a6",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 56
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cline-pilot/SKILL.md",
+    "sha256": "ce592f3233f6dd2e575247810062a72e9e96415c460bfb63a1142a496722d2bc",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 196
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/cron-triggers/configuration.md",
+    "sha256": "ef4548a7f8f80b1be2c41391a5aba2ce18ef0e02a96ec3b675bb84971dc383a0",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 168
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/cron-triggers/gotchas.md",
+    "sha256": "eb66b7b1186d07279cbf1a0b0a477898b32b04a5eca283aa9e8669ddca5e0bd2",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/README.md",
+    "sha256": "2dd7fa0efc7db9a4edb0935b77a48973fe79978b693d29385db0403f1792154a",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 27
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/api.md",
+    "sha256": "d3a0957cca017ae837bcf891d34404a6faca40a9b4d9b4be26a3f6272c223622",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 6
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/configuration.md",
+    "sha256": "b2c7ef2f41948280df468b8d1ed618486fb865ec8bd985706721f9debe472945",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 44
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/gotchas.md",
+    "sha256": "82c019a3e36341d3d9113b9b30f0d2e6692a59fdd903ed00dce2f7774e6e4f5a",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 107
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/patterns.md",
+    "sha256": "a60c80f45d7b13b161a93b5c14771161cf95c4876224a699ba74816207de54ea",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/do-storage/testing.md",
+    "sha256": "035b05fed943b2322941d7bd713d4d0e3025f2e514a3ef00642fc53509133472",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 57
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/durable-objects/README.md",
+    "sha256": "eeaafe38e5f85b70d5d548735a62181e055121932f98625f7b12d8f364751f4a",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 98
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/durable-objects/api.md",
+    "sha256": "ada50c598680f4d1e50d3e0588a1a6c0f4875346e583e34b87956ededff12e22",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 90
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/durable-objects/gotchas.md",
+    "sha256": "b7156d2d5415f3670698d2ccae91877852fbebf7868b66412497907901bf1661",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 120
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/durable-objects/patterns.md",
+    "sha256": "e3ad270b7beaad53f700b4b5f49202ec7d9ea5c95bd22f963f2dc7a9272142a9",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 54
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/miniflare/api.md",
+    "sha256": "468ea31044ec445b89fb54692335f26705ba10ee977f233afb075f340e8a77a2",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 123
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/sandbox/README.md",
+    "sha256": "daef5eaf1d88b2980c8d6053134e991d6b762c8969b3100a3ee4c5c79f43fa26",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/sandbox/api.md",
+    "sha256": "816b4a3b589a0403ec22b11eef5f68d5fe571661744f844f76f966d4e6724c8b",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 7
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/sandbox/configuration.md",
+    "sha256": "71a892941829a103444fa5dc591da2c6a16ff25c24ace1cdc30e190068922ea4",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 86
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/sandbox/gotchas.md",
+    "sha256": "abca00f4f9b66ac7c34ed3ed6decf2b0cb5455e17b35d4316bee60446b4c52f9",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 13
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/sandbox/patterns.md",
+    "sha256": "85a3929971f06e5ebe3e8d93256fffd54231002ed5959dff0e78ca398f16de2d",
+    "findings": [
+      {
+        "rule": "remote_execution",
+        "line": 40
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 40
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/tunnel/patterns.md",
+    "sha256": "696d5fe99640934a94b6facb6e3198d93dc38bfac3c3324fd817e47f620bc40d",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 184
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/turnstile/patterns.md",
+    "sha256": "7d229cb935aaa187796a8667b4d9843c8585a7f90fa30ddc6999240960f12bd8",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 147
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/workers-for-platforms/configuration.md",
+    "sha256": "21e9034f5b014589e05e98eb5fa368e1c4fe4f287215c4b8f38ce12b95fd588a",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 131
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cloudflare-deploy/references/workflows/api.md",
+    "sha256": "f9daa528ae883afcab07036e1b7c5e341b1b10d579fadaa782553243c41881ee",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 176
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cocoindex/SKILL.md",
+    "sha256": "d5f15a9e07fd7b4464b275f2724d989aeb34c3f4f53de84bbffae4c0e0de40ce",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 562
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cocoindex/references/api_operations.md",
+    "sha256": "2af611f85717e6c76ee0e2cf8066cce584724db08c629bf4b9dfba2fd951d1d8",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 259
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/cocoindex/references/flow_patterns.md",
+    "sha256": "aec04fbf5d8529e106a5fd4273ce93bcde5eeefdeb37fac91f7529dbdc126b37",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 328
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/code-review-excellence/resources/implementation-playbook.md",
+    "sha256": "ece72677dd719176f7c7b3c06ce59bfb3bbb74c25da471c0788e69bfd776ec13",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 405
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/code-reviewer/scripts/code_quality_checker.py",
+    "sha256": "df2f1be10fb9a0d8f7ab888e548897d6fd280b755136d38a0c9efc96eb07beb8",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 449
+      }
+    ]
+  }
+]

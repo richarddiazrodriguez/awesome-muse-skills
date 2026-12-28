@@ -126,6 +126,15 @@ class GateTests(unittest.TestCase):
     def test_phase8_count_relocked(self):
         p="audit/phase8-index.json"
         self.mutate_json(p,lambda a:a.update(skills=1));self.relock(p);self.rejects()
+    def test_text_risk_coverage_relocked(self):
+        p="audit/text-risk-index.json"
+        self.mutate_json(p,lambda a:a.update(coverage_sha256="0"*64));self.relock(p);self.rejects()
+    def test_text_risk_count_relocked(self):
+        p="audit/text-risk-index.json"
+        self.mutate_json(p,lambda a:a["counts"].update(flagged_files=0));self.relock(p);self.rejects()
+    def test_text_risk_source_hash_relocked(self):
+        p="audit/text-risk-00.json"
+        self.mutate_json(p,lambda a:a[0].update(sha256="0"*64));self.relock(p);self.rejects()
     def test_script_triage_hash_relocked(self):
         p="audit/script-triage-00.json"
         self.mutate_json(p,lambda a:a[0].update(sha256="0"*64));self.relock(p);self.rejects()
