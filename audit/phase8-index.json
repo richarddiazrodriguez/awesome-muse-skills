@@ -3,8 +3,8 @@
   "shards": [
     "phase8-00.json"
   ],
-  "skills": 5,
-  "packets": 9,
-  "new_decisions": 5,
+  "skills": 13,
+  "packets": 19,
+  "new_decisions": 13,
   "scope": "All tracked textual source packets; binary artifacts explicitly unreviewed. Source-bound preliminary static holds only, no import admission."
 }

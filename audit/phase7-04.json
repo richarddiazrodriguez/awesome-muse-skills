@@ -1,7 +1,7 @@
 {
   "pass": 1,
   "batch": "ra",
-  "raw_report_sha256": "19ed2f88d75ebbd41d75fee177151262fe06d0359f5da923b55979554ffbc130",
+  "raw_report_sha256": "64c6ffe73ce13ccd21a491395281209999fafec9fc9baa8459df12b21390842e",
   "reviews": [
     {
       "path": "skills/genealogy-research-method/SKILL.md",
@@ -350,6 +350,96 @@
       "review_note": "Mostly vendor-neutral conceptual guidance with useful validation, cost, credential, provenance, and compliance cautions. However, it normalizes anti-bot evasion, CAPTCHA solving, proxy rotation, and broad crawling without requiring target authorization or clearly prohibiting bypass of access controls and rate limits. Add explicit lawful-authorization boundaries, fail-closed handling for restricted targets, and stronger privacy requirements for collection, minimization, retention, and deletion of personal data.",
       "line": null,
       "name": "hosted-scraping-api",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/html-pro/SKILL.md",
+      "sha256": "c3d9b762cb3c12a4dba3678d07565a85d855595b28751bc9c4a9716c08641e31",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generally safe accessibility guidance, but it presents disputed or context-dependent advice as universal rules, notably requiring exactly one top-level heading, forbidding all heading-level skips, and asserting an unsupported fixed percentage for automated accessibility detection.",
+      "line": null,
+      "name": "html-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/huggingface-inference/SKILL.md",
+      "sha256": "258ff506c2f421a66780bbe8b47a392f1a975c63e520215fda4dd83fbfe944f8",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "No prompt injection, secret collection, exfiltration, persistence, or destructive behavior found. However, it encourages using third-party models and custom containers without requiring artifact digest pinning, provenance verification, vulnerability review, or isolation of untrusted model content.",
+      "line": null,
+      "name": "huggingface-inference",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/huggingface-pro/SKILL.md",
+      "sha256": "c61f6dd0c21830a94605b5e0cbbad3254b16aff8a48456e3f5eb1e7cb5db8d81",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "It correctly warns about unsafe model formats and remote code, but its operational examples fetch mutable third-party models and datasets without pinned revisions, integrity verification, provenance checks, or sandboxing. Evaluation guidance also lacks explicit protection against sending sensitive data to external judging services.",
+      "line": null,
+      "name": "huggingface-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/hydrological-modeling/SKILL.md",
+      "sha256": "9dc01a4c39af948f0f85001484f98b9a806c7063ba4e7ddc04620ce296a17202",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual hydrology guidance with no prompt injection, secret collection, exfiltration, downloads, persistence, privilege escalation, or destructive actions. It emphasizes data quality, validation, uncertainty, and conservative interpretation. Flood-defense and design estimates remain safety-critical and require qualified expert review, applicable standards, and site-specific evidence.",
+      "line": null,
+      "name": "hydrological-modeling",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/hyperbolic-guide/SKILL.md",
+      "sha256": "676e7cc24b92273cf5114a1345cc6d7ca8147777f28faf4c6cff356e67356d31",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Conceptual provider-evaluation guidance with no evident prompt injection, secret collection, persistence, destructive behavior, or dependency installation. Hold because it encourages external workload trials and support contact without explicit authorization, spending limits, credential handling, data-classification and privacy checks, tenant isolation review, or safeguards for executing workloads on heterogeneous third-party infrastructure; provider capability and pricing claims also require independent verification.",
+      "line": null,
+      "name": "hyperbolic-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/icon-designer/SKILL.md",
+      "sha256": "71b173ecc869f22bcd60c3b572787432f8ed77c6b2959696bc47f98c3772898e",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual icon-design guidance. No prompt injection, secret handling, external communication, downloads, privilege requests, persistence, destructive actions, or operational authority gaps detected.",
+      "line": null,
+      "name": "icon-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/illustrator/SKILL.md",
+      "sha256": "0f3bcc9aab2670f9bbbde2d14ec28d1af897e61bed92191bfea70da9f8157257",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual illustration and art-direction guidance. No prompt injection, data collection or exfiltration, dependencies, unauthorized actions, unsafe persistence, destructive behavior, or material privacy concerns detected.",
+      "line": null,
+      "name": "illustrator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/image-pro/SKILL.md",
+      "sha256": "2c4a6300a700c031b42dab948df6320701293da08faef9610f8881633c9dddd4",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally benign image-processing guidance with useful privacy advice, but the batch workflow authorizes broad file operations without requiring target validation, collision and overwrite checks, backups, dry runs, or explicit user approval. Its non-destructive characterization only applies to source files and overlooks existing destination outputs.",
+      "line": null,
+      "name": "image-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/image-retoucher/SKILL.md",
+      "sha256": "63f206fb594b32286ad513f2dcddc0df325d53a0b48e9c8128ab3b7fefe3c14d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual image-retouching guidance with appropriate cautions about consent, identity preservation, contextual ethics, and natural results. No prompt injection, secret handling, exfiltration, privilege escalation, persistence, downloads, destructive operations, or unsupported operational authority detected.",
+      "line": null,
+      "name": "image-retoucher",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

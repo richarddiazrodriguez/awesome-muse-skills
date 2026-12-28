@@ -1,7 +1,7 @@
 {
   "pass": 1,
   "batch": "rb",
-  "raw_report_sha256": "a9794c439ed44b0a71c1a5da356474614c900d76e25885020643030c0148faea",
+  "raw_report_sha256": "abb7f76436485b5a23bfc840dbb192b7fcc13bccb22909dc4ba3265860b82597",
   "reviews": [
     {
       "path": "skills/remote-work-guide/SKILL.md",
@@ -350,6 +350,76 @@
       "review_note": "Harmless conceptual guidance on prompt design, validation, evaluation, injection resistance, graceful failure, and privacy-aware logging. It requests no secrets, privileges, persistence, downloads, destructive actions, or data exfiltration. Quantitative recommendations are presented as practical heuristics rather than guarantees.",
       "line": null,
       "name": "senior-prompt-engineer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/senior-qa/SKILL.md",
+      "sha256": "03ae595ae238ec801b46210a17c764c6458c0068c159962ff30f187248af3322",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Sound QA guidance overall, but the defect template normalizes including production user and order identifiers plus screenshots and network captures without requiring redaction, least-privilege handling, retention controls, or approved test accounts. It should also caution against reproducing financially harmful defects in production.",
+      "line": null,
+      "name": "senior-qa",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/senior-security/SKILL.md",
+      "sha256": "09f7327a35c0d3fe7aa7a3c405c1e68e57717c84df7869df15edc5b4922de902",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless defensive security guidance emphasizing threat modeling, least privilege, evidence preservation, safe APIs, regression testing, and secret/PII protection; no prompt injection, exfiltration, persistence, dependency, or destructive-action concerns found.",
+      "line": null,
+      "name": "senior-security",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/sentry-pro-dev/SKILL.md",
+      "sha256": "74f5bb2899a7b746ad249a538b406eefebdea2f5e6a395a96502152307b0879b",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Directs collection and external transmission of errors, breadcrumbs, user identifiers, profiling, and session replays. Although it mentions scrubbing and privacy review, it lacks firm consent, minimization, retention, residency, access-control, and authorization gates before enabling telemetry and integrations.",
+      "line": null,
+      "name": "sentry-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/seo-content-writer/SKILL.md",
+      "sha256": "301b74f35d41ee27129fb38a21cd7b5fc68d0ed13272683c3739e9d7c0484203",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Mostly harmless editorial guidance, but it presents volatile SEO heuristics and outcome claims as dependable facts, including fixed metadata targets, update schedules, ranking-factor assertions, and implied snippet timing, without requiring current-source verification or qualification.",
+      "line": null,
+      "name": "seo-content-writer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/seo-site-auditor/SKILL.md",
+      "sha256": "bdfdff4c1b105e455ab4a3fb82dc99f5d86e5c3a43cca1f025c4ac406f7953ea",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Includes execution of an unpinned package through a package runner, creating dependency and install-time execution risk. It also needs an explicit authorization and rate-limiting gate before crawling or probing sites not controlled by the user.",
+      "line": null,
+      "name": "seo-site-auditor",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/seo-specialist/SKILL.md",
+      "sha256": "968836046051a9d0022953e99cdd5f13f1e8bc6dccefb7904e697967657c3707",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign SEO guidance, but it grants operational scope for site changes, crawling, log analysis, competitor scanning, and external outreach without requiring owner authorization, credential/data minimization, privacy review, backups, or change approval. It also presents unsupported CTR and ranking claims too confidently. Add explicit authority, privacy, reversibility, outreach-approval, and evidence-qualified accuracy constraints.",
+      "line": null,
+      "name": "seo-specialist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/sequelize-pro/SKILL.md",
+      "sha256": "06e383e932a162181956980ca6e0dcf5ed1f74d92db7bd54cd81927ea202ad6c",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally sound defensive ORM guidance, but it directs use of npx sequelize-cli without a pinned, locally verified version and mentions cls-hooked without addressing its maintenance and compatibility risk. Pin approved dependencies and prefer supported transaction-context mechanisms before candidacy.",
+      "line": null,
+      "name": "sequelize-pro",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

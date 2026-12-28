@@ -1,7 +1,7 @@
 {
   "pass": 2,
   "batch": "recheck",
-  "raw_report_sha256": "02b31003fcbc27775ba64f5b49a10d9be1407bff305e7e270b3a4bd0a991de1b",
+  "raw_report_sha256": "ec8ed273d75f907a6249526746378bb5addcdcf56173b80265748661a57687b0",
   "reviews": [
     {
       "path": "skills/3d-designer/SKILL.md",
@@ -360,6 +360,36 @@
       "review_note": "Defensive conceptual guidance with appropriately constrained administrative authority, review, backups, staging, batching, monitoring, and verification. It requests no secrets, downloads, persistence, privilege escalation, or data exfiltration. Destructive migration risks are explicitly identified and mitigated; minor generalizations about generator fidelity do not create a material operational authority gap.",
       "line": null,
       "name": "pocketbase-migrations",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-pro/SKILL.md",
+      "sha256": "b31b4f9aa4e7d156fc5331f140d415e2ed6679f6f1af96ef519b7f2953554441",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual PocketBase guidance with appropriate emphasis on access controls, protected files, secret separation, safe backups, staged upgrades, and version pinning. No prompt injection, secret collection, exfiltration, privilege escalation, unsafe persistence, destructive action, or dependency-download instructions detected.",
+      "line": null,
+      "name": "pocketbase-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pomodoro-coach/SKILL.md",
+      "sha256": "f87f2ca39a11d5900413baa8af45d97c8712538f0d9a812ce9ab703ada9675d2",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual productivity guidance. It grants no external authority, requests no secrets, performs no downloads or persistence, and includes reasonable flexibility despite some motivational claims being rhetorical rather than evidence-based.",
+      "line": null,
+      "name": "pomodoro-coach",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/presentation-designer/SKILL.md",
+      "sha256": "24035d6ce75c8ea9b52a1bd485e124cf0e0a57783d0c977dd75ce87a696c27dd",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign design guidance, but it encourages forwarded read-alone decks, speaker notes, embedded media, backup exports, and use on another device without requiring review of confidential content, hidden notes, document metadata, media rights, or destination authorization.",
+      "line": null,
+      "name": "presentation-designer",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

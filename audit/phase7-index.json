@@ -9,8 +9,8 @@
     "phase7-05.json",
     "phase7-06.json"
   ],
-  "first_pass": 364,
-  "second_pass": 36,
+  "first_pass": 380,
+  "second_pass": 39,
   "publisher_reviews": [
     {
       "name": "3d-designer",
@@ -137,6 +137,20 @@
       "status": "HOLD_SAFETY_FIX",
       "review_note": "Workflow instructs superuser production migrations and snapshot use without explicit operator authorization and sensitive snapshot controls. Restore validation and permission limits remain required.",
       "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pocketbase-pro",
+      "sha256": "b31b4f9aa4e7d156fc5331f140d415e2ed6679f6f1af96ef519b7f2953554441",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full entrypoint reviewed: deployment, backup of persistent data and updates are operational steps without explicit authorization or sensitive-backup access safeguards. No production action is granted by this guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pomodoro-coach",
+      "sha256": "f87f2ca39a11d5900413baa8af45d97c8712538f0d9a812ce9ab703ada9675d2",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow recommends silencing notifications and muting channels without exceptions for emergency communication or critical alerts. Explicit user scope and critical-channel exemptions are missing.",
+      "scope": "publisher_full_entrypoint_static"
     }
   ],
   "pending_candidates": [
@@ -151,9 +165,10 @@
     "skills/graphql-pro/SKILL.md",
     "skills/hash-generator/SKILL.md",
     "skills/haskell-pro/SKILL.md",
-    "skills/pocketbase-pro/SKILL.md",
-    "skills/pomodoro-coach/SKILL.md",
-    "skills/presentation-designer/SKILL.md",
+    "skills/hydrological-modeling/SKILL.md",
+    "skills/icon-designer/SKILL.md",
+    "skills/illustrator/SKILL.md",
+    "skills/image-retoucher/SKILL.md",
     "skills/product-marketer/SKILL.md",
     "skills/prompt-to-design/SKILL.md",
     "skills/proposal-figures/SKILL.md",
@@ -173,15 +188,16 @@
     "skills/senior-backend/SKILL.md",
     "skills/senior-devops/SKILL.md",
     "skills/senior-frontend/SKILL.md",
-    "skills/senior-prompt-engineer/SKILL.md"
+    "skills/senior-prompt-engineer/SKILL.md",
+    "skills/senior-security/SKILL.md"
   ],
   "dispositions": {
     "REVIEWED_STATIC_CANDIDATE": 9,
-    "HOLD_DEPENDENCY": 43,
+    "HOLD_DEPENDENCY": 47,
     "HOLD_REDUNDANT": 5,
-    "HOLD_ACCURACY": 100,
-    "HOLD_PRIVACY_FIX": 100,
-    "HOLD_SAFETY_FIX": 66,
+    "HOLD_ACCURACY": 102,
+    "HOLD_PRIVACY_FIX": 103,
+    "HOLD_SAFETY_FIX": 71,
     "HOLD_ARTIFACT": 2,
     "REJECT_AS_IS": 5
   },
