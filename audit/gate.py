@@ -106,6 +106,41 @@ def reconcile_reviews(root, stem, source, admitted, decisions, previous):
         raise ValueError("review evidence coverage or counts mismatch: "+stem)
     return seen
 
+def reconcile_phase7(root, source, admitted, decisions, previous):
+    index=load(root/"audit/phase7-index.json")
+    passes={1:{},2:{}}
+    batches=set()
+    allowed={"REVIEWED_STATIC_CANDIDATE","REJECT_AS_IS","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW"}
+    for shard in index["shards"]:
+        part=load(root/"audit"/shard)
+        if set(part)!={"pass","batch","raw_report_sha256","reviews"} or type(part["pass"]) is not int or part["pass"] not in passes or part["batch"] in batches or not HEX.fullmatch(part["raw_report_sha256"]):
+            raise ValueError("invalid phase7 shard")
+        batches.add(part["batch"])
+        dest=passes[part["pass"]]
+        for r in part["reviews"]:
+            n=r["name"];path="skills/"+n;entry=path+"/SKILL.md"
+            orig=source[path]
+            if set(r)!={"path","sha256","status","review_note","line","name","reviewer","scope"} or not NAME.fullmatch(n) or r["path"]!=entry or path in dest or path in previous or orig["license"]!="MIT" or orig["files"]!=1 or orig["file_hashes"]!={entry:r["sha256"]} or r["reviewer"]!="RHODIZ-Fast" or r["scope"]!="full_single_file_static" or r["status"] not in allowed or not isinstance(r["review_note"],str) or not r["review_note"].strip() or len(r["review_note"])>1200 or (r["line"] is not None and (type(r["line"]) is not int or r["line"]<1)):
+                raise ValueError("invalid phase7 record: "+path)
+            dest[path]=r
+    first,second=passes[1],passes[2]
+    if len(first)!=index["first_pass"] or len(second)!=index["second_pass"] or not set(second)<=set(first):
+        raise ValueError("phase7 coverage")
+    counts=collections.Counter();pending=[];overlaid=set()
+    for path,r in first.items():
+        v=second.get(path,r)
+        if path in second and (r["status"]!="REVIEWED_STATIC_CANDIDATE" or v["sha256"]!=r["sha256"]):
+            raise ValueError("invalid phase7 second pass")
+        if r["name"] in admitted:raise ValueError("phase7 admission prohibited")
+        if v["status"]=="REVIEWED_STATIC_CANDIDATE":
+            if path in decisions:raise ValueError("unexpected pending decision")
+            pending.append(r["path"]);continue
+        expected={"path":path,"status":v["status"],"review_note":"Phase 7 RHODIZ-Fast "+("second" if path in second else "first")+" pass recommendation: "+v["review_note"],"evidence_path":r["path"],"line":v["line"],"sha256":r["sha256"],"scope":"full_entrypoint_static"}
+        if decisions.get(path)!=expected:raise ValueError("phase7 decision mismatch")
+        counts[v["status"]]+=1;overlaid.add(path)
+    if sorted(pending)!=index["pending_candidates"] or dict(counts)!=index["dispositions"] or {p for p,d in decisions.items() if d["review_note"].startswith("Phase 7 RHODIZ-Fast ")}!=overlaid:
+        raise ValueError("phase7 overlay mismatch")
+
 def reconcile_script_triage(root, baseline_index):
     index=load(root/"audit/script-triage-index.json")
     source={}
@@ -149,7 +184,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","script-triage"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","script-triage"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -211,6 +246,7 @@ def validate(root):
     if not decided:raise ValueError("missing negative decision inventory")
     reviewed=reconcile_reviews(root,"phase5",source,expected,decided,set())
     reviewed |= reconcile_reviews(root,"phase6",source,expected,decided,reviewed)
+    reconcile_phase7(root,source,expected,decided,reviewed)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}

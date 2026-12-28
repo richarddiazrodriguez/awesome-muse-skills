@@ -26,3 +26,6 @@
 - 130 additional independently reviewed original entrypoints: 111 static candidates, 20 rejected and 211 held total.
 - Shell/JavaScript-family static triage of 205 tracked files; gate reconciles reviewer decisions with evidence.
 - Production remains blocked.
+
+## RHODIZ audit candidate 7 (checkpoint)
+- 314 source-bound RHODIZ-Fast first-pass records and eight second-pass records. No new admissions; all model proposals remain excluded.

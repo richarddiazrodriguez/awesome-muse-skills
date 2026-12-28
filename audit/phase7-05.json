@@ -1,0 +1,107 @@
+{
+  "pass": 1,
+  "batch": "rb",
+  "raw_report_sha256": "050cd3ba6910e1a6275997ff0caf06d2bcd9c6cb4b42569bddc60f2eb0c4ac26",
+  "reviews": [
+    {
+      "path": "skills/remote-work-guide/SKILL.md",
+      "sha256": "0244f5eb64ab5dfe9b950c6627a6755ccca6e251cd070c61da67a80d0efefbe5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign career guidance, but defaulting communication to public channels, narrating availability, and pressuring camera use can expose personal or sensitive information and undermine accessibility. Add confidentiality, consent, and accommodation boundaries.",
+      "line": null,
+      "name": "remote-work-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/renewable-resource-assessment/SKILL.md",
+      "sha256": "9135cb131586909d8858e48ed96cf04ace4ecffc217fcd07c76ee6c9e9c40643",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Useful domain overview, but several claims are overly absolute or simplified. Wind-energy scaling, distribution choice, mandatory MCP, uncertainty aggregation, loss ranges, and degradation assumptions require qualifications about model validity, correlation, covariance, and site-specific evidence before supporting bankable decisions.",
+      "line": null,
+      "name": "renewable-resource-assessment",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/replicate-guide/SKILL.md",
+      "sha256": "fe824e8a30ec9c052d01ae4e6c22105d8e318c724ca29e8992201eb4c57b6dee",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages submitting inputs and proprietary models to a third-party cloud without requiring data-classification, retention, residency, licensing, access-control, or secret-handling review. It also omits webhook authentication and replay protections and does not pin the packaging toolchain.",
+      "line": null,
+      "name": "replicate-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/rest-api-pro/SKILL.md",
+      "sha256": "61736c41e176cd51cf4e1699cd95736dc85c2bc492f7908efee37d180d11464d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly sound design guidance, but the idempotency example is unsafe under concurrent requests and does not enforce principal scoping, request-fingerprint matching, atomic reservation, or deliberate response caching. Webhook guidance also lacks timestamp and replay defenses; authentication choices need safer qualification.",
+      "line": null,
+      "name": "rest-api-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/resting-state-fmri/SKILL.md",
+      "sha256": "d19216e4b184f556a1c69987c323430a2c7182dbb11db63ff5f284bd9d94c8ef",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally responsible scientific guidance, but its executable example and workflow rely on external neuroimaging packages and tools without version pinning, provenance, environment isolation, or compatibility checks. Some categorical methodological claims should also be softened and validated against current study-specific standards.",
+      "line": null,
+      "name": "resting-state-fmri",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/resubmission-strategy/SKILL.md",
+      "sha256": "fa147fb7d086b5009070329221dc53dccd8da32a62983ddd516125b53a118493",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual grant-resubmission guidance with appropriate emphasis on evidence, independent review, and consultation with the responsible program officer. It requests no secrets, external execution, elevated authority, persistence, or destructive action.",
+      "line": null,
+      "name": "resubmission-strategy",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/resume-writer/SKILL.md",
+      "sha256": "f0b1e10efdb49e9c917aa2e2588f2605bd394e798b7413d933f141a7e8454aa5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The intake process solicits substantial employment history and direct contact identifiers but provides no data-minimization, redaction, consent, retention, or safe-handling guidance. Add explicit safeguards before collecting or processing resume data.",
+      "line": null,
+      "name": "resume-writer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/retail-marketer/SKILL.md",
+      "sha256": "a087727e4761debcd3f55e22f48779976813624b57a56ad3bb26774fd4a0f1f7",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The marketing guidance includes geofenced offers, retargeting, cross-channel measurement, loyalty integration, and review-generation activity without consent, minimization, retention, platform-policy, or applicable privacy-law safeguards. Operational authority and approval boundaries should also be stated.",
+      "line": null,
+      "name": "retail-marketer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/review-manager/SKILL.md",
+      "sha256": "7982027e4aa66828656d90aca5ed07960f26bdb7f4e9671021cd0bf628f86969",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally legitimate guidance, but it recommends publishing direct contact details and moving complaints into private channels without safeguards for personal data, sensitive complaints, consent, retention, or authorized account access. It also inconsistently endorses satisfaction-triggered requests while warning against review gating.",
+      "line": null,
+      "name": "review-manager",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/reviewing-code-for-science/SKILL.md",
+      "sha256": "1cd098c59ae52d5dbdca9f7526db1be602f865fc10dca2044cb75e3b25248e03",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Sound review guidance overall, but it directs reviewers to set up environments and execute tests and pipelines without requiring isolation, prior trust assessment, resource limits, or protection against untrusted code and dependency installation. Add explicit safe-execution boundaries before candidacy.",
+      "line": null,
+      "name": "reviewing-code-for-science",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

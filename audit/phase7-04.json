@@ -1,0 +1,107 @@
+{
+  "pass": 1,
+  "batch": "ra",
+  "raw_report_sha256": "4d7bb6cb61dbfd3426e6447e4b9f6c1d5bfb4a6b13af7a164dc82df8807912ab",
+  "reviews": [
+    {
+      "path": "skills/genealogy-research-method/SKILL.md",
+      "sha256": "4fd518983f58a83c3c02d9dd89ef0f22eb8b3f8b4f082203b917122bfa137b11",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "No prompt injection or malicious behavior found, but the method directs collection, storage, quotation, linking, and possible third-party review of sensitive family records without adequate consent, access-control, redaction, retention, or sharing safeguards. Excluding living-person research does not fully protect living relatives identifiable through historical records.",
+      "line": null,
+      "name": "genealogy-research-method",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/genome-assembly/SKILL.md",
+      "sha256": "b44e8847054c55cab008a835b4c7a166afeae6b51881db885cb929f383a440a8",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Legitimate scientific guidance with no evident injection or destructive intent, but it provides operational commands for numerous externally supplied tools and databases without pinned versions, verified provenance, reproducible environments, or installation and resource-safety controls.",
+      "line": null,
+      "name": "genome-assembly",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/genomic-epidemiology/SKILL.md",
+      "sha256": "fc0b3d11d2e4ff1118924f8b29e1191b8a491c1dc39ae4a33b85a6455ac87ff5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "No malicious instructions detected, and the cautions about inference are useful. However, it calls for collecting clinical, location, exposure, and contact-tracing metadata and depositing sequences publicly without explicit consent, de-identification, minimum-necessary disclosure, access governance, re-identification assessment, or jurisdiction-specific safeguards.",
+      "line": null,
+      "name": "genomic-epidemiology",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/genomics-pro/SKILL.md",
+      "sha256": "b3fe85a8bf4e7b633d0f54d1b848c0c55e1d2e4f4e2958b54d34ebc8c3a39dda",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection or malicious behavior found, but the clinical-genomics guidance is too categorical for safe reuse: fixed thresholds and simplified workflows may become stale or be inappropriate across assays, populations, diseases, and validation regimes. It needs stronger requirements for current professional standards, qualified clinical oversight, validated pipelines, consent, and jurisdiction-specific reporting policy.",
+      "line": null,
+      "name": "genomics-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/geochemical-analysis/SKILL.md",
+      "sha256": "a4d521016ade361e242f24ad3c6584ea8ad4e8d5688f42d442e7fa09ccf45389",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally sound scientific guidance, but it operationally recommends hydrofluoric-acid digestion without requiring qualified laboratory personnel, appropriate facilities, or explicit hazard controls. Some categorical interpretation claims should also be qualified.",
+      "line": null,
+      "name": "geochemical-analysis",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/geomorphology-fieldwork/SKILL.md",
+      "sha256": "b5246334a5abcf45b43b6663d0e46e88575decbe980ba24de25363f43eca8c1a",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Useful field methodology, but campaign planning and work around landslides, floodplains, coasts, channels, and unstable exposures omit essential risk assessment, access permissions, weather checks, communications, and stop-work guidance.",
+      "line": null,
+      "name": "geomorphology-fieldwork",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/geospatial-mapmaking/SKILL.md",
+      "sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless cartographic guidance with a limited illustrative example, no installation or download direction, no sensitive-data collection, and strong integrity, uncertainty, attribution, and accessibility practices.",
+      "line": null,
+      "name": "geospatial-mapmaking",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/getting-started-with-muse-skills/SKILL.md",
+      "sha256": "0e8c1d2c0468a1550130f33d7b71736966df92e8d0807650a763ae554619a954",
+      "status": "REJECT_AS_IS",
+      "review_note": "Its central workflow tells users to paste arbitrary skill text into an assistant and persist it in memory, creating an indirect prompt-injection and unsafe-persistence path. Human skimming and action approval do not adequately constrain instructions that may alter assistant behavior; product-specific claims are also time-sensitive and unsupported here.",
+      "line": null,
+      "name": "getting-started-with-muse-skills",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gift-idea-finder/SKILL.md",
+      "sha256": "551cef22bfab931b8e9b1b5ab93c67429c540f27417ed170b7d38933ae03c28c",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign guidance, but it solicits potentially sensitive recipient details, recommends consulting third parties, and assumes persistent memory and occasion tracking without consent, retention limits, or authorization boundaries. Add data-minimization, consent, and explicit opt-in persistence rules.",
+      "line": null,
+      "name": "gift-idea-finder",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gis-workflows/SKILL.md",
+      "sha256": "0e4f122d27897e57dc16acb409f929533eeb12ad41888c3b217c95ef8e25b23a",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless, technically grounded GIS guidance emphasizing CRS correctness, uncertainty, validation, sensitivity analysis, and honest cartography. The illustrative CRS is clearly region-dependent, and potentially lossy geometry handling is paired with documentation guidance.",
+      "line": null,
+      "name": "gis-workflows",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

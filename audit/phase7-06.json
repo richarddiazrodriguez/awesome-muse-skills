@@ -1,0 +1,87 @@
+{
+  "pass": 2,
+  "batch": "recheck",
+  "raw_report_sha256": "9c0614b844cc4e8c40c894b72f0edca532e5000713ec2cc05d1f7f10bd067112",
+  "reviews": [
+    {
+      "path": "skills/3d-designer/SKILL.md",
+      "sha256": "dc0c755f6e46bfb332e5497797623adff9f3aada3c584305187c2002297c1e0f",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual 3D workflow guidance; no secret collection, exfiltration, privilege escalation, persistence, downloads, or destructive operations. Some topology advice is overly categorical but not materially unsafe.",
+      "line": null,
+      "name": "3d-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/ai-image-prompting/SKILL.md",
+      "sha256": "5650a1b6eb799c56fdb569c4b162c76f62dc3a1a5f4470123dba7a017b5ff114",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General image-prompting guidance with appropriate disclosure cautions and no concealed authority, data collection, external dependencies, persistence, or destructive behavior.",
+      "line": null,
+      "name": "ai-image-prompting",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/ai-street-photography/SKILL.md",
+      "sha256": "4ff72d14ce513b7b92e4a0e8d0edaf709f227256c50a6d803d617883d370caa9",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Processes identifiable face references for realistic publication-oriented images. Consent and adult-only cautions are helpful, but it lacks consent verification, data minimization, retention/deletion handling, and safeguards against identity misuse; claims that facial features can remain unchanged also overstate generative fidelity.",
+      "line": null,
+      "name": "ai-street-photography",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/aims-vs-objectives/SKILL.md",
+      "sha256": "f13aaf0d637baade8290ae0ab6b20179b87aae004565f8ab937e36cd42c591c1",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless proposal-writing guidance, but it presents a disputed hierarchy and the claim that aims must be questions as universal rules. Agency terminology and hypothesis requirements vary by program, so these prescriptions need qualification and authoritative verification.",
+      "line": null,
+      "name": "aims-vs-objectives",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/alert-rules/SKILL.md",
+      "sha256": "bfd479601fcedf0754a1918806239505dff2b2333744de0b7a17785218d14f1b",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual alert-design guidance. No secret collection, exfiltration, downloads, destructive behavior, persistence, or concealed privilege escalation. Operational integrations are discussed abstractly and remain subject to normal authorization.",
+      "line": null,
+      "name": "alert-rules",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/atmospheric-chemistry-basics/SKILL.md",
+      "sha256": "fbe743467347dd136459cea9fdb00ad507c111396d5e3f52e40b4c28ae8b2da8",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No evident security or privacy threat, but several scientific statements are overly categorical, including nighttime inactivity, representative lifetimes, diagnostic ratios, and policy implications. These need expert qualification before use as authoritative guidance.",
+      "line": null,
+      "name": "atmospheric-chemistry-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/audio-cleanup-loudness/SKILL.md",
+      "sha256": "7d4fa0f53998cbfd2446c70173b346b11ebdf763bda9ae3ef7364c8f29601648",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No malicious behavior or dependency installation is requested, and the attribution link is not itself a download instruction. However, the fixed loudness target and mandatory processing order are presented too universally for platform-, material-, and workflow-dependent audio practice.",
+      "line": null,
+      "name": "audio-cleanup-loudness",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/bayesian-statistics/SKILL.md",
+      "sha256": "a09b179b63f4d6a9fb1ed757ba01c70089746010b7e8798b9eee601e5e68036b",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No injection, exfiltration, unsafe execution, or dependency behavior is evident. Statistical recommendations are generally sound but sometimes overgeneralized, especially likelihood dominance, default non-centering, convergence thresholds, and interpretations of shrinkage; expert qualification is needed.",
+      "line": null,
+      "name": "bayesian-statistics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}
