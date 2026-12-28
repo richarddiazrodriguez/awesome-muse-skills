@@ -441,6 +441,15 @@
     "license": "MIT"
   },
   {
+    "name": "figure-captions",
+    "description": "Writing figure captions that make figures self-contained — what to include, ordering, and statistical reporting.",
+    "category": "scientific",
+    "path": "skills/figure-captions",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/figure-captions",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "firewall-pro",
     "description": "Design, implement, and audit firewall policy — rule hygiene, segmentation, change control, and continuous compliance.",
     "category": "security",

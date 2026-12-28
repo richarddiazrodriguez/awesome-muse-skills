@@ -1,7 +1,7 @@
 {
   "pass": 1,
   "batch": "rb",
-  "raw_report_sha256": "abb7f76436485b5a23bfc840dbb192b7fcc13bccb22909dc4ba3265860b82597",
+  "raw_report_sha256": "7eefecb035490dde5980a85e3580fbb65069facb090a536e9087129599796f2f",
   "reviews": [
     {
       "path": "skills/remote-work-guide/SKILL.md",
@@ -420,6 +420,56 @@
       "review_note": "Generally sound defensive ORM guidance, but it directs use of npx sequelize-cli without a pinned, locally verified version and mentions cls-hooked without addressing its maintenance and compatibility risk. Pin approved dependencies and prefer supported transaction-context mechanisms before candidacy.",
       "line": null,
       "name": "sequelize-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/seroprevalence-surveys/SKILL.md",
+      "sha256": "fc81fb697b0d7cad5ab37ea2211985100a64dbae94c3cac538cd1f0d0099be73",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, exfiltration, privilege, persistence, dependency, or destructive-action concerns. Scientific guidance is broadly sound, but the unconditional instruction to always use Rogan–Gladen omits denominator-validity, boundary, complex-survey, and identifiability limitations; describing waning-adjusted estimates as lower bounds is also not generally guaranteed. Add qualified model-selection and expert statistical-review guidance.",
+      "line": null,
+      "name": "seroprevalence-surveys",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/serp-api-pro/SKILL.md",
+      "sha256": "ea4eb4162938de95ca4c72e0e1bdbd56322d1d83b9697d434dadc4250a9ddad5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual guidance is generally benign, but it recommends retaining raw responses and detailed query/location histories without requiring data minimization, access controls, sensitive-query handling, or a defined deletion policy. Its compliance claims about third-party SERP APIs also need qualification because provider use does not inherently establish search-engine authorization or legal compliance.",
+      "line": null,
+      "name": "serp-api-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/service-worker-pro/SKILL.md",
+      "sha256": "5e0a588884064240640c76892aefebc424903ae0781727cc19a9951f65dfb811",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No prompt injection or secret collection detected. Hold because activation guidance deletes every origin cache except one named cache, potentially destroying unrelated application data; API caching and replayed mutations also lack safeguards for sensitive responses, authorization, idempotency, and cache ownership boundaries.",
+      "line": null,
+      "name": "service-worker-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/shadcn-ui/SKILL.md",
+      "sha256": "5df821bda99d7ea6774cc7b4e32ab1100e352e25fcd70d46b3323381fbfa7d15",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "No prompt injection, secret collection, or destructive behavior detected. Hold because it directs execution of an unpinned latest-version package through npx, which may download and run changing third-party code without provenance, integrity, or version controls.",
+      "line": null,
+      "name": "shadcn-ui",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/shell-pro/SKILL.md",
+      "sha256": "63db97e2117528d4529ea4d731097da38517ae02c55f35dc18e1984f49bf06b1",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Defensive guidance overall, with no prompt injection, secret collection, exfiltration, persistence, privilege escalation, or download instruction. However, the skeleton installs an EXIT trap that references a function-local temporary-directory variable after the function returns; under undefined-variable checking, cleanup can fail and leave artifacts. Several absolute recommendations are also overstated and should be qualified.",
+      "line": null,
+      "name": "shell-pro",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

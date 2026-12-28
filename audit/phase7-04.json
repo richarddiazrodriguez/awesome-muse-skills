@@ -1,7 +1,7 @@
 {
   "pass": 1,
   "batch": "ra",
-  "raw_report_sha256": "64c6ffe73ce13ccd21a491395281209999fafec9fc9baa8459df12b21390842e",
+  "raw_report_sha256": "73dad94cc56d11588a9db9dd3d1e5258b99b074d4955ffd968300d5f5758f11f",
   "reviews": [
     {
       "path": "skills/genealogy-research-method/SKILL.md",
@@ -440,6 +440,76 @@
       "review_note": "Harmless conceptual image-retouching guidance with appropriate cautions about consent, identity preservation, contextual ethics, and natural results. No prompt injection, secret handling, exfiltration, privilege escalation, persistence, downloads, destructive operations, or unsupported operational authority detected.",
       "line": null,
       "name": "image-retoucher",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/in-app-messaging/SKILL.md",
+      "sha256": "a25974031d3fcf99c14c224aa139350173d9340340122d1598fd04703078e9d2",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual product guidance, but it endorses behavioral targeting using usage, support, payment, inactivity, and survey data without requiring consent, data minimization, retention limits, access controls, or sensitive-trait exclusions. It also inconsistently treats dismissal preferences and frames attention as captive. Add privacy safeguards and unequivocal preference-respect requirements.",
+      "line": null,
+      "name": "in-app-messaging",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/inbox-zero-coach/SKILL.md",
+      "sha256": "3890d460b1adffa66ab6790e8d775bfaa68d9a2dffaf24091a071f89f72bc57a",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The workflow asks users to disclose email metadata, message contents, workplace relationships, priorities, and calendar context without warning them to redact secrets, personal data, privileged communications, or regulated information. Add data-minimization guidance, safe summarization options, and explicit user review before forwarding, replying, scheduling, deleting, or unsubscribing.",
+      "line": null,
+      "name": "inbox-zero-coach",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/incident-comms/SKILL.md",
+      "sha256": "84cd0d8558c25012be18085ec9eab3ee92a75272fd7277901e5cf214e2cb6b35",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Operationally directs public updates, customer outreach, executive escalation, contact-list use, and disclosures without requiring explicit authorization, fact verification, confidentiality review, or jurisdiction-specific legal approval; regulatory timing is also oversimplified.",
+      "line": null,
+      "name": "incident-comms",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/influencer-outreach/SKILL.md",
+      "sha256": "d0f7532bdb30586d58e99d23a1c1922df6661bebb48f7d447d93ac9ddca7822c",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Directs creator profiling, demographic analysis, historical-content scanning, outreach, contracting, product shipment, advertising, and payment without consent, data-minimization, retention, authorization, or jurisdiction-specific compliance safeguards; legal claims are overly broad.",
+      "line": null,
+      "name": "influencer-outreach",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/infographic-designer/SKILL.md",
+      "sha256": "45358e994c905ece7652aac5bec1166cc8d81337cc7f105a9e09e23ee2f99cab",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance emphasizing accuracy, source verification, accessibility, and honest presentation; no operational authority, persistence, dependency, secret-collection, or exfiltration behavior.",
+      "line": null,
+      "name": "infographic-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/instructor-library/SKILL.md",
+      "sha256": "3e2cf85663ac410796d684578664b38671ee8bfc3697d45daaa15c29e06ecff2",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptually useful, but it recommends transmitting source data and validation feedback through external model providers without requiring data classification, minimization, redaction, retention controls, or safeguards against sensitive content being echoed during retries.",
+      "line": null,
+      "name": "instructor-library",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/integration-patterns/SKILL.md",
+      "sha256": "62c7d6c10bc05dfc0e470322b27ce6402b084e99bd6f3f07b951b401ed880606",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign integration-design guidance, but operational debugging advice permits inspecting payloads and directly testing remote APIs without requiring authorization, data minimization, secret redaction, or production safeguards. Retry guidance also omits bounded exponential backoff and jitter, risking amplification during outages.",
+      "line": null,
+      "name": "integration-patterns",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }

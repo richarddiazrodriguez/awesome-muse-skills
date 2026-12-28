@@ -7,10 +7,11 @@
     "phase7-03.json",
     "phase7-04.json",
     "phase7-05.json",
-    "phase7-06.json"
+    "phase7-06.json",
+    "phase7-07.json"
   ],
-  "first_pass": 380,
-  "second_pass": 39,
+  "first_pass": 392,
+  "second_pass": 42,
   "publisher_reviews": [
     {
       "name": "3d-designer",
@@ -111,6 +112,13 @@
       "scope": "publisher_full_entrypoint_static"
     },
     {
+      "name": "exoplanet-detection",
+      "sha256": "403c99ed23cbe2ee2d17bc3a37ae35fe0f279a47be0d40150079ad33e737c5ed",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full entrypoint reviewed: radial-velocity example confuses a Jupiter-mass planet at 1 AU with the approximate amplitude of Jupiter on its actual wider orbit. Scientific numeric examples and single-transit claims require source verification before admission.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
       "name": "pandas-pro",
       "sha256": "717a5023be7f9891c2796cd03756bcad5372d3c8f163b45ecb5804314e8f44af",
       "status": "HOLD_SAFETY_FIX",
@@ -151,12 +159,16 @@
       "status": "HOLD_SAFETY_FIX",
       "review_note": "Workflow recommends silencing notifications and muting channels without exceptions for emergency communication or critical alerts. Explicit user scope and critical-channel exemptions are missing.",
       "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "figure-captions",
+      "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: figure-caption writing, statistical disclosure, accessibility and consistency checks. No operational authority, embedded execution or data transfer mandate. Claims must match supplied data.",
+      "scope": "publisher_full_entrypoint_static"
     }
   ],
   "pending_candidates": [
-    "skills/exoplanet-detection/SKILL.md",
-    "skills/figma-pro-dev/SKILL.md",
-    "skills/figure-captions/SKILL.md",
     "skills/friendli-ai/SKILL.md",
     "skills/geospatial-mapmaking/SKILL.md",
     "skills/gis-workflows/SKILL.md",
@@ -169,6 +181,7 @@
     "skills/icon-designer/SKILL.md",
     "skills/illustrator/SKILL.md",
     "skills/image-retoucher/SKILL.md",
+    "skills/infographic-designer/SKILL.md",
     "skills/product-marketer/SKILL.md",
     "skills/prompt-to-design/SKILL.md",
     "skills/proposal-figures/SKILL.md",
@@ -192,14 +205,14 @@
     "skills/senior-security/SKILL.md"
   ],
   "dispositions": {
-    "REVIEWED_STATIC_CANDIDATE": 9,
-    "HOLD_DEPENDENCY": 47,
+    "REVIEWED_STATIC_CANDIDATE": 10,
+    "HOLD_DEPENDENCY": 48,
     "HOLD_REDUNDANT": 5,
-    "HOLD_ACCURACY": 102,
-    "HOLD_PRIVACY_FIX": 103,
-    "HOLD_SAFETY_FIX": 71,
+    "HOLD_ACCURACY": 106,
+    "HOLD_PRIVACY_FIX": 108,
+    "HOLD_SAFETY_FIX": 74,
     "HOLD_ARTIFACT": 2,
     "REJECT_AS_IS": 5
   },
-  "scope": "Source-bound static model recommendations; second pass is same model in separate session, publisher full-entrypoint review for all concordant entries. No production certification."
+  "scope": "Source-bound static model recommendations; second pass is same model in separate session, publisher full-entrypoint review for recorded concordant subset; other candidates remain excluded. No production certification."
 }

@@ -1,0 +1,37 @@
+{
+  "pass": 2,
+  "batch": "recheck-next",
+  "raw_report_sha256": "e5ed8973573c7914153865f45c5d168d8faffa03d3227db266c9487465606f19",
+  "reviews": [
+    {
+      "path": "skills/exoplanet-detection/SKILL.md",
+      "sha256": "403c99ed23cbe2ee2d17bc3a37ae35fe0f279a47be0d40150079ad33e737c5ed",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless scientific guidance with appropriate false-positive checks and uncertainty cautions. It contains no prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or dependency-installation instructions. Named analysis tools and observational methods are contextual rather than unauthorized execution directives; a few simplified diagnostic statements are acceptable as introductory guidance.",
+      "line": null,
+      "name": "exoplanet-detection",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/figma-pro-dev/SKILL.md",
+      "sha256": "edb7de04888787939edc9852ad24ca7b05676386bd341f099f75c9d853c393ad",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign design-handoff guidance with no prompt injection, secret collection, exfiltration, destructive action, persistence, or download instructions. However, categorical claims that Figma is the source of truth, components should map one-to-one, and tokens must be the only styling input are overly rigid and can conflict with product requirements, accessibility, platform conventions, and legitimate implementation abstractions. Dependency tools are mentioned conceptually without installation authority.",
+      "line": null,
+      "name": "figma-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/figure-captions/SKILL.md",
+      "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for clear, self-contained scientific figure captions. No prompt injection, secret collection, exfiltration, operational authority, persistence, downloads, destructive actions, or material privacy risk. Statistical advice is generally sound, though journal-specific reporting rules and context should govern details such as exact p-values, effect summaries, and caption length.",
+      "line": null,
+      "name": "figure-captions",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

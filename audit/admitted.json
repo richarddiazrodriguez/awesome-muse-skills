@@ -441,6 +441,15 @@
     "metadata_sha256": "b1d8ed4921a37d810aaa81d938ecac68b501caf07cffe1da613dd475dc7ff39c"
   },
   {
+    "name": "figure-captions",
+    "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: figure-caption writing, statistical disclosure, accessibility and consistency checks. No operational authority, embedded execution or data transfer mandate. Claims must match supplied data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "975f49a1eb36665f2fe092c0d16489e0ad5894758816c1f9135e8f3dd437cb64"
+  },
+  {
     "name": "firewall-pro",
     "sha256": "b1c853aed7b9e772e8a8f5f8f4ec8b509ac8510bf94dba64c9b66855e594c917",
     "license": "MIT",
