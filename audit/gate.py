@@ -110,7 +110,7 @@ def reconcile_reviews(root, stem, source, admitted, decisions, previous):
 
 def reconcile_phase7(root, source, admitted, decisions, previous):
     index=load(root/"audit/phase7-index.json")
-    passes={1:{},2:{}}
+    passes={1:{},2:{},3:{}}
     batches=set()
     allowed={"REVIEWED_STATIC_CANDIDATE","REJECT_AS_IS","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW"}
     for shard in index["shards"]:
@@ -125,15 +125,21 @@ def reconcile_phase7(root, source, admitted, decisions, previous):
             if set(r)!={"path","sha256","status","review_note","line","name","reviewer","scope"} or not NAME.fullmatch(n) or r["path"]!=entry or path in dest or path in previous or orig["license"]!="MIT" or orig["files"]!=1 or orig["file_hashes"]!={entry:r["sha256"]} or r["reviewer"]!="RHODIZ-Fast" or r["scope"]!="full_single_file_static" or r["status"] not in allowed or not isinstance(r["review_note"],str) or not r["review_note"].strip() or len(r["review_note"])>1200 or (r["line"] is not None and (type(r["line"]) is not int or r["line"]<1)):
                 raise ValueError("invalid phase7 record: "+path)
             dest[path]=r
-    first,second=passes[1],passes[2]
-    if len(first)!=index["first_pass"] or len(second)!=index["second_pass"] or not set(second)<=set(first):
+    first,second,third=passes[1],passes[2],passes[3]
+    if len(first)!=index["first_pass"] or len(second)!=index["second_pass"] or len(third)!=index["third_pass"] or not set(third)<=set(second)<=set(first):
         raise ValueError("phase7 coverage")
     publisher={}
     for r in index["publisher_reviews"]:
         n=r["name"];path="skills/"+n
-        if set(r)!={"name","sha256","status","review_note","scope"} or not NAME.fullmatch(n) or path in publisher or path not in first or path not in second or first[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or second[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or r["sha256"]!=first[path]["sha256"] or r["status"] not in allowed or r["scope"]!="publisher_full_entrypoint_static" or not isinstance(r["review_note"],str) or not r["review_note"].strip():
+        if set(r)!={"name","sha256","status","review_note","scope"} or not NAME.fullmatch(n) or path in publisher or path not in first or path not in second or first[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or second[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or r["sha256"]!=first[path]["sha256"] or r["status"] not in allowed or r["scope"] not in ("publisher_full_entrypoint_static","publisher_rhodiz_fast_third_pass_static") or not isinstance(r["review_note"],str) or not r["review_note"].strip():
             raise ValueError("invalid publisher review")
+        if r["scope"]=="publisher_rhodiz_fast_third_pass_static":
+            t=third.get(path)
+            if not t or t["sha256"]!=r["sha256"] or not ((r["status"],r["review_note"])==(t["status"],t["review_note"]) or (t["status"]=="REVIEWED_STATIC_CANDIDATE" and r["status"]=="HOLD_ARTIFACT" and r["review_note"]==t["review_note"]+" Publisher text or metadata validation failed.")):
+                raise ValueError("phase7 third-pass publisher mismatch")
+        elif path in third:raise ValueError("phase7 third pass lacks remote scope")
         publisher[path]=r
+    if set(third)!={p for p,r in publisher.items() if r["scope"]=="publisher_rhodiz_fast_third_pass_static"}:raise ValueError("phase7 third-pass coverage")
     counts=collections.Counter();pending=[];overlaid=set();new_admitted=set()
     for path,r in first.items():
         v=second.get(path,r)
@@ -168,7 +174,7 @@ def reconcile_phase8(root, baseline, source, admitted, decisions):
         for row in load(root/"audit"/shard):
             if set(row)!={"skill","coverage","packets","decision"}:raise ValueError("phase8 schema")
             r=row["skill"];path=r["path"];orig=source[path];entry=path+"/SKILL.md"
-            if path in seen or (path.startswith("skills/") and orig["name"] in admitted) or r["baseline"]!=BASE or r["reviewer"]!="RHODIZ-Fast" or not ((r["source_index"]=="skills-imported.json" and path.startswith("skills-imported/")) or (r["source_index"]=="skills.json" and orig["files"]>1 and path.startswith("skills/"))):raise ValueError("phase8 skill identity")
+            if path in seen or (path.startswith("skills/") and orig["name"] in admitted) or r["baseline"]!=BASE or r["reviewer"]!="RHODIZ-Fast" or not ((r["source_index"]=="skills-imported.json" and path.startswith("skills-imported/")) or (r["source_index"]=="skills.json" and (orig["files"]>1 or (path=="skills/skill-catalog-health-check" and orig["files"]==1 and orig["file_hashes"]=={entry:"5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf"})) and path.startswith("skills/"))):raise ValueError("phase8 skill identity")
             seen.add(path)
             fs=r["files"];fm={f["path"]:f for f in fs}
             if len(fm)!=len(fs) or len(fs)!=orig["files"] or {p:f["sha256"] for p,f in fm.items()}!=orig["file_hashes"]:raise ValueError("phase8 full file coverage")

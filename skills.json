@@ -531,11 +531,38 @@
     "license": "MIT"
   },
   {
+    "name": "image-retoucher",
+    "description": "Retouch images to professional standards with frequency separation, dodge and burn, and natural results.",
+    "category": "creative-design",
+    "path": "skills/image-retoucher",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/image-retoucher",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "incident-responder",
     "description": "Lead security incident response end to end — preparation, detection, containment, eradication, recovery, and lessons learned.",
     "category": "security",
     "path": "skills/incident-responder",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/incident-responder",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "infographic-designer",
+    "description": "Turn complex data and processes into clear, honest infographics with strong visual storytelling.",
+    "category": "creative-design",
+    "path": "skills/infographic-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/infographic-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "internlm-guide",
+    "description": "Build with Shanghai AI Lab's InternLM models — open models strong in reasoning, code, and Chinese.",
+    "category": "ai-research",
+    "path": "skills/internlm-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/internlm-guide",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -594,11 +621,47 @@
     "license": "MIT"
   },
   {
+    "name": "literature-review-writing",
+    "description": "Writing literature reviews that synthesize — search strategy, thematic organization, critical synthesis, and gap identification.",
+    "category": "scientific",
+    "path": "skills/literature-review-writing",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/literature-review-writing",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "llm-benchmarks",
     "description": "Use LLM benchmarks wisely — what major benchmarks measure, their limits, contamination risks, and how to interpret scores. Use when evaluating models or reading benchmark claims critically.",
     "category": "ai-research",
     "path": "skills/llm-benchmarks",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/llm-benchmarks",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "logo-designer",
+    "description": "Design distinctive, versatile logos through research, concept exploration, and systematic refinement.",
+    "category": "creative-design",
+    "path": "skills/logo-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/logo-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "marketing-plan-generator",
+    "description": "Generate complete marketing plans — situation analysis, objectives, strategy, tactics, budgets, and measurement frameworks.",
+    "category": "business-marketing",
+    "path": "skills/marketing-plan-generator",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/marketing-plan-generator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "methods-writing",
+    "description": "Writing reproducible Methods sections — detail calibration, reporting standards, and the reproducibility checklist.",
+    "category": "scientific",
+    "path": "skills/methods-writing",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/methods-writing",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -644,6 +707,15 @@
     "category": "security",
     "path": "skills/oauth-oidc-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/oauth-oidc-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "octoai-guide",
+    "description": "Efficient inference on OctoAI — optimized serving for open models with a focus on price-performance.",
+    "category": "ai-research",
+    "path": "skills/octoai-guide",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/octoai-guide",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -725,6 +797,15 @@
     "category": "ai-research",
     "path": "skills/prompt-injection-defense",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/prompt-injection-defense",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "publication-figures",
+    "description": "Designing publication-quality scientific figures — layout, typography, data-ink, and journal-ready export.",
+    "category": "scientific",
+    "path": "skills/publication-figures",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/publication-figures",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -936,6 +1017,15 @@
     "license": "MIT"
   },
   {
+    "name": "senior-frontend",
+    "description": "Senior frontend engineer perspective: component architecture, state management, rendering performance, and UX trade-offs. Use when designing UI features, reviewing frontend code, or choosing client-side patterns.",
+    "category": "development",
+    "path": "skills/senior-frontend",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/senior-frontend",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "soar-pro",
     "description": "Build security orchestration and automation — playbooks that enrich, contain, and close the loop on repetitive response work.",
     "category": "security",
@@ -977,6 +1067,15 @@
     "category": "ai-research",
     "path": "skills/statistical-modeling",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/statistical-modeling",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "storyboard-artist",
+    "description": "Visualize scripts and concepts with storyboards covering shot composition, pacing, and camera language.",
+    "category": "creative-design",
+    "path": "skills/storyboard-artist",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/storyboard-artist",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -1031,6 +1130,15 @@
     "category": "ai-research",
     "path": "skills/time-series-analysis",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/time-series-analysis",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "travel-day-planner",
+    "description": "Plan day trips and travel days with an AI assistant: build itineraries around real open hours and transit, make packing checklists, set a daily budget, and prepare rain-day backup plans. Use for day trips, city days, or any single travel day.",
+    "category": "everyday-assistant",
+    "path": "skills/travel-day-planner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/travel-day-planner",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -1094,6 +1202,15 @@
     "category": "security",
     "path": "skills/zero-trust-architect",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/zero-trust-architect",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "zettelkasten",
+    "description": "Practice the Zettelkasten method: atomic notes, unique IDs, linking, and building a thinking partner from your notes. Use when doing research, writing, or long-term knowledge work.",
+    "category": "productivity",
+    "path": "skills/zettelkasten",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/zettelkasten",
     "author": "awesome-muse-skills",
     "license": "MIT"
   }

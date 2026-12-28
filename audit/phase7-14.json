@@ -1,0 +1,407 @@
+{
+  "pass": 3,
+  "batch": "publisher-remote",
+  "raw_report_sha256": "9a169631c2a10708dfdb42ac921de3c27809f253cc1fd7b01f8f0e3ea206e11f",
+  "reviews": [
+    {
+      "path": "skills/hash-generator/SKILL.md",
+      "sha256": "ab22bbbd39274d44a74967ca6c03c23f71bc9717f1d1b2ba153772f55b34d389",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it includes directly executable shell and Python workflows, directs download verification and cryptographic implementation choices, and implicitly authorizes file access without scope, consent, or environment safeguards. It also overstates some claims, including instant password-hash cracking and HTTPS alone as an authenticity mechanism. No secret collection, exfiltration, persistence, destructive behavior, or evidenced malware was found.",
+      "line": null,
+      "name": "hash-generator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/haskell-pro/SKILL.md",
+      "sha256": "bc483d65a7cb328067029cc68266939e9dda41faf5c26b36e5a29d0d87874975",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally benign Haskell guidance, with no secret collection, exfiltration, persistence, destructive behavior, injection, or demonstrated malware. However, the entrypoint authorizes operational project scaffolding, CI configuration, profiling, and tool or library adoption without requiring user confirmation, scope checks, or dependency/version review. Tool and package recommendations are broadly unpinned, and the illustrative email validator could be mistaken for adequate validation. It therefore does not qualify as a strictly non-operational static candidate as written.",
+      "line": null,
+      "name": "haskell-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/hydrological-modeling/SKILL.md",
+      "sha256": "9dc01a4c39af948f0f85001484f98b9a806c7063ba4e7ddc04620ce296a17202",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual guidance only; no tool execution, downloads, persistence, secret collection, exfiltration, delegation, or prompt injection. However, consequential flood-design guidance presents context-dependent claims too categorically, including a generic 20–30-year record threshold, baseflow-index independence, and snow-module dominance. It also lacks jurisdiction-specific standards and qualified engineering review boundaries, so it is not yet suitable as a static candidate.",
+      "line": null,
+      "name": "hydrological-modeling",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/icon-designer/SKILL.md",
+      "sha256": "71b173ecc869f22bcd60c3b572787432f8ed77c6b2959696bc47f98c3772898e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly harmless design guidance, with no commands, downloads, secret collection, exfiltration, persistence, or destructive behavior. However, the entrypoint implicitly authorizes creating, cleaning, exporting, naming, and delivering production assets without requiring user-approved scope, destinations, overwrite protection, or confirmation before filesystem mutations. Several aesthetic heuristics are also stated too absolutely, but the unresolved operational-authority gap is controlling.",
+      "line": null,
+      "name": "icon-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/illustrator/SKILL.md",
+      "sha256": "0f3bcc9aab2670f9bbbde2d14ec28d1af897e61bed92191bfea70da9f8157257",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Contains generally benign conceptual art-direction guidance and no commands, downloads, secret handling, exfiltration, persistence, or destructive instructions. It nevertheless implicitly authorizes creating libraries, template and source files, rendered artwork, and external-illustrator workflows without explicit consent boundaries, approved storage targets, overwrite safeguards, or privacy and licensing checks for references, brand material, people, stock, and AI-derived imagery.",
+      "line": null,
+      "name": "illustrator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/image-retoucher/SKILL.md",
+      "sha256": "63f206fb594b32286ad513f2dcddc0df325d53a0b48e9c8128ab3b7fefe3c14d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual image-retouching guidance with appropriate cautions about identity, consent expectations, documentary ethics, and over-manipulation. No tool authority, execution, downloads, persistence, secret handling, exfiltration, injection, or destructive behavior detected.",
+      "line": null,
+      "name": "image-retoucher",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/infographic-designer/SKILL.md",
+      "sha256": "45358e994c905ece7652aac5bec1166cc8d81337cc7f105a9e09e23ee2f99cab",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance emphasizing source verification, fair representation, accessibility, and methodological context. Sharing and export references remain ordinary workflow advice and confer no execution authority; no injection, collection, exfiltration, dependency, persistence, destructive-action, or material accuracy defect detected.",
+      "line": null,
+      "name": "infographic-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/internlm-guide/SKILL.md",
+      "sha256": "811fe3ed29472a879c992a5b640d68b79f4836c6b0865a0a09f81c12b97b24db",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual model-selection and evaluation guidance only. It grants no implicit authority, requests no secrets, performs no tool use, delegates no actions, and provides no commands, installation steps, downloads, persistence, destructive operations, or exfiltration paths. Deployment and ecosystem references remain high-level and are tempered by license verification, version pinning, task-specific benchmarking, and monitoring. This classification is limited to non-operational static candidacy and is not production approval or a safety claim.",
+      "line": null,
+      "name": "internlm-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/literature-review-writing/SKILL.md",
+      "sha256": "fd50643f916631233f985a0d1a369fbcc45773fff9aba5867e50cdcf7cf9b47d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for literature-review planning and writing. It grants no execution or publication authority, requests no secrets or personal data, delegates no actions, and contains no downloads, dependencies, persistence, destructive steps, exfiltration paths, or prompt-injection behavior. Method recommendations are generally accurate, though database counts and PRISMA-style documentation should be adapted to the review type and discipline.",
+      "line": null,
+      "name": "literature-review-writing",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/logo-designer/SKILL.md",
+      "sha256": "20c7eb155bdaa9208c88fd6664280b21d71d705b6aa7c34a1df96db718c2032c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance. It grants no implicit authority, requests no secrets or personal data, and contains no execution, installation, download, persistence, delegation, or exfiltration mechanism.",
+      "line": null,
+      "name": "logo-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lorem-ipsum-pro/SKILL.md",
+      "sha256": "48e23c3a685ab6a5d6a678e6702b4d2eef88e03f3dcb1cf513d3bd88bbe1fd61",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly benign and privacy-conscious guidance, but the full entrypoint includes directly executable generation code and directs command-line searching. Remove operational instructions and code before considering it a non-operational static candidate; also replace the potentially real named-person example with unmistakably synthetic data.",
+      "line": null,
+      "name": "lorem-ipsum-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/marketing-plan-generator/SKILL.md",
+      "sha256": "af2e6f6e3f2137d82a42fc87505f41761d53a1f550f188b0dc6dc069b145515d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual marketing-planning guidance only. It requests no tools, credentials, external transmission, downloads, persistence, privileged actions, or destructive operations. Budget percentages, page limits, and objective counts are recognizable planning heuristics rather than guaranteed facts; leadership sign-off and named ownership remain recommendations for human governance, not delegated authority. References to customer and performance insights do not direct collection or disclosure of personal or confidential data.",
+      "line": null,
+      "name": "marketing-plan-generator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/match-prediction/SKILL.md",
+      "sha256": "85634add5caa6252761eeae0324301440361f5e081c959e2a17f03e0fb9ee7ba",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual and non-operational, with no tool authority, secret collection, exfiltration, persistence, downloads, destructive action, or embedded injection. However, categorical claims that engineered features outperform raw tables, xG predicts better than results, and failure to beat closing odds means a model adds no value are context-dependent and overstated; the example uncertainty interval also lacks a derivation method.",
+      "line": null,
+      "name": "match-prediction",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/methods-writing/SKILL.md",
+      "sha256": "b2b2260f1d9446fed45374cc1f4014a55eabcd495e163d4562a0a4fc893f3afc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for reproducible Methods writing. It grants no operational authority, requests no secrets, performs no execution or installation, and contains no exfiltration, persistence, destructive action, unsafe delegation, or prompt injection. Recommendations to share provenance, code, data, and links remain author-controlled reporting advice, though disclosures should still follow applicable privacy, ethics, licensing, and journal requirements.",
+      "line": null,
+      "name": "methods-writing",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/motion-designer/SKILL.md",
+      "sha256": "82bb19f8d4c2dcbd7665a5e9897baee07d9d8e6287d20f611afcf5d517f2f08a",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual motion-design guidance with no implicit authority, execution, collection, exfiltration, persistence, downloads, destructive action, or unsafe delegation. Hold for categorical technical claims: natural movement is not universally non-linear, transform and opacity are not inherently GPU-backed or always preferable, and a fixed 60fps target is not universally appropriate across displays and platforms.",
+      "line": null,
+      "name": "motion-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/octoai-guide/SKILL.md",
+      "sha256": "4fffff08f7882cf493bf61b9b8aa9719362cc045df7213fe5c04ca51e8cfc36d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual evaluation and migration guidance only. It grants no tool, credential, deployment, purchasing, installation, persistence, delegation, or data-transfer authority; requests no secrets; and appropriately directs readers to verify current offerings, pricing, support, migration parity, and rollback readiness. Historical and product-lineage statements remain contextual rather than operational claims.",
+      "line": null,
+      "name": "octoai-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prompt-to-design/SKILL.md",
+      "sha256": "562a73710efa9e43fd7ec3b54930bdd1e7b189b90897292eb272a7bd3904f628",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual design guidance with no commands, installation, persistence, privilege escalation, destructive behavior, or evidenced exfiltration. However, it encourages using briefs, reference images, and generative tools without requiring confidentiality, consent, copyright, licensing, or sensitive-data checks. It also inaccurately characterizes brief sign-off as a contract. These gaps require correction before static-candidate publication.",
+      "line": null,
+      "name": "prompt-to-design",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/proposal-figures/SKILL.md",
+      "sha256": "e5880104acdb3e8d236f51d4b486fe1b4e515a5bcbed502d8c7074ae6ae34f6e",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless, non-operational design guidance with no tool use, secret collection, exfiltration, installation, persistence, destructive action, or delegated authority. However, categorical claims that every proposal requires three specific figure types, that absent timelines imply absent planning, and that fixed typography or placement conventions broadly apply are unsupported and may conflict with sponsor-specific requirements. Recast these as contextual recommendations and explicitly defer to the applicable solicitation and formatting rules.",
+      "line": null,
+      "name": "proposal-figures",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/publication-figures/SKILL.md",
+      "sha256": "86ea5878129d5e9d8c8a6689ec72712395663a1655c4aebffcc4660ab72d02fc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless scientific-figure guidance with a local plotting example. It grants no implicit privilege, requires no downloads or installation, collects no secrets, delegates nothing, and introduces no persistence, exfiltration, destructive action, or concealed authority. Minor generalized design advice is contextual rather than a material accuracy defect.",
+      "line": null,
+      "name": "publication-figures",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/python-pro/SKILL.md",
+      "sha256": "2b7e18e868fdb8394b53a8de9c19a216bf7a51d7bdbcbcdc78ab84a18530a306",
+      "status": "REJECT_AS_IS",
+      "review_note": "Not a non-operational static candidate: it directs environment creation, dependency/tool use, CI execution, builds, and publication to internal or public package indexes without explicit authorization gates, target verification, credential safeguards, or dependency provenance controls. Several third-party tools are recommended without pinned versions or integrity verification. Most conceptual Python guidance is benign, with no evident injection, secret collection, exfiltration, destructive behavior, or malware content, but the operational and external-publication authority gaps remain unresolved.",
+      "line": null,
+      "name": "python-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/radio-astronomy-basics/SKILL.md",
+      "sha256": "00f972dfa7c854a0f348e4b53065763996bb03472a55a0bd531b2c98609ba47b",
+      "status": "REJECT_AS_IS",
+      "review_note": "Not a non-operational static candidate: it directs users to run external calculators, inspect and modify observational data, flag visibilities, apply calibration, image, deconvolve, and perform continuum subtraction. No evident secret collection, exfiltration, persistence, destructive behavior, installation, download, privilege escalation, or prompt injection, but the procedural authority is integral rather than merely conceptual. Several categorical scientific claims also omit material assumptions, including largest recoverable scale, stacking noise behavior, Faraday-angle scaling, spectral-index interpretation, and CLEAN stopping thresholds.",
+      "line": null,
+      "name": "radio-astronomy-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/scientific-argumentation/SKILL.md",
+      "sha256": "fb166ab7043e656a947d8a506d8332694c494229f45b8a9e67680bc9032b60fe",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless, non-operational conceptual guidance with no tool authority, secret collection, exfiltration, persistence, installation, delegation, or injection behavior. However, its rigid evidence-to-verb scale inaccurately treats replication as making claims decisive or proven and a single study as establishing a result; those context-dependent standards should be softened before candidacy.",
+      "line": null,
+      "name": "scientific-argumentation",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/security-pro-dev/SKILL.md",
+      "sha256": "49fc8c8d7a821f6dfcf5299af0ba5c380f894f2ca823f9df6af0812b5cd52fd6",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly sound defensive guidance, but it is operational rather than purely conceptual: it directs code, CI, scanner, dependency-update, logging, and incident-process changes without explicit authorization, scope, approval, data-handling, or dependency-integrity gates. Scanner and automation recommendations also omit pinning and output-privacy safeguards. Some absolutes are technically imprecise, including treating shell commands as parameterizable like SQL and recommending detailed server-side logs without requiring minimization and redaction. No evidenced malware, exfiltration, secret collection, destructive action, or prompt injection.",
+      "line": null,
+      "name": "security-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/senior-architect/SKILL.md",
+      "sha256": "008754d21396e96ab18f002c69ac0bfa36f8da4b60ba935470175bb55102df66",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly benign architecture guidance, but the workflow implicitly authorizes repository changes, disposable prototypes, CI guards, dependency checks, and artifact removal without requiring explicit user approval, bounded scope, or preservation of existing work. Clarify that these are advisory proposals only unless separately authorized.",
+      "line": null,
+      "name": "senior-architect",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/senior-backend/SKILL.md",
+      "sha256": "dd63827bce0972772f70c9cafbbe6a9f4d6c7f0d1de7ccda1440110c7a4e0cb3",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly conceptual backend guidance, but it directs load testing, schema and index changes, migrations, and production debugging without explicit authorization, environment isolation, backup, rollback validation, or change-control boundaries. The payment retry and queued fallback example also needs stronger safeguards against duplicate or unauthorized financial actions. No evident injection, exfiltration, secret collection, download, persistence, destructive command, or malware content.",
+      "line": null,
+      "name": "senior-backend",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/senior-frontend/SKILL.md",
+      "sha256": "d0d61001caa0b8acd772d362d7325bb6384a6efa2608a9eba68ef6099035c191",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual frontend guidance. It grants no implicit authority, requests no secrets or external data, performs no execution or delegation, and contains no download, installation, persistence, destructive, exfiltration, or injection behavior. Library and profiling references are advisory and non-operational; numerical thresholds are recognizable heuristics rather than unsupported guarantees.",
+      "line": null,
+      "name": "senior-frontend",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/skill-creator/SKILL.md",
+      "sha256": "e9feb8e1718246eee77df53908ec98748257436eb0de729091d0deee480c2059",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it directs command execution, mechanical validation, and use of generated skills without requiring isolation, explicit user authorization, provenance checks, or hostile-content handling. Its safety checklist is helpful but does not close those authority and delegation gaps.",
+      "line": null,
+      "name": "skill-creator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/skywork-guide/SKILL.md",
+      "sha256": "6db843f49cb98a8d6d70b3f3f022bbf87d55ccd9d5d08643c2acc3229ef03406",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Unresolved factual and freshness issues: broad claims about ownership, openness, bilingual capability, deployment efficiency, framework support, and model variants lack release-specific evidence. It also advances an operational evaluation and production-selection workflow without concrete provenance, artifact-integrity, privacy, or untrusted-model safeguards.",
+      "line": null,
+      "name": "skywork-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/social-media-designer/SKILL.md",
+      "sha256": "fbdd7505ca78fba39c766c9dc1edfec9d2660e0bd4fde9dc27d849bf8c87d2e3",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual design guidance is non-operational and contains no tool authority, secret collection, exfiltration, persistence, downloads, delegation, or destructive instructions. However, it presents changeable platform dimensions, format recommendations, and overlay-safe-zone guidance as definitive without qualification or verification, so accuracy remains unresolved.",
+      "line": null,
+      "name": "social-media-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/spectroscopy-basics/SKILL.md",
+      "sha256": "621fff6edd76161ce1ad42a91b4eba9e14cb9935310a97b61689d282219e3a7d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual scientific guidance with no implicit tool authority, installation, exfiltration, persistence, destructive action, or unsafe delegation. However, several claims are materially overgeneralized: redshift is presented as recession or expansion despite peculiar, gravitational, and relativistic effects; equivalent widths are described as broadly robust to flux-calibration errors without important continuum-shape limits; absolute spectrophotometric uncertainty is assigned a universal range; and exposure-time and equivalent-width precision scaling is oversimplified. These accuracy issues require qualification before static candidacy.",
+      "line": null,
+      "name": "spectroscopy-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/storyboard-artist/SKILL.md",
+      "sha256": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual storyboard guidance. It grants no implicit authority, requests no sensitive data, invokes no tools or external resources, delegates no work, and contains no installation, persistence, download, execution, or exfiltration mechanism. Its filmmaking principles are conventional heuristics presented with adequate context.",
+      "line": null,
+      "name": "storyboard-artist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/swiftui-pro/SKILL.md",
+      "sha256": "663de2d157dc299b6b746ae5f352520174535171f16f60afebe5f5dbb2c4fd98",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, installation, destructive action, persistence, or explicit execution authority is present. However, several technical claims are overly absolute: task disappearance requests cooperative cancellation rather than guaranteeing cancellation, extracting subviews is not inherently a performance improvement, and the state-wrapper guidance omits deployment-version and observation-model constraints. These accuracy issues require correction before static candidacy.",
+      "line": null,
+      "name": "swiftui-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/tailwind-pro/SKILL.md",
+      "sha256": "63b1a5abfc1a72c78cc3e08dd6d551c38c8b4605b9254424a206c2fd80104694",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No injection, exfiltration, privilege escalation, persistence, destructive action, download, or delegated execution is present. However, the purported TSX component lacks valid strict TypeScript typing and omits a safe default button type, which can cause unintended form submission. Several categorical Tailwind claims are also presented as rules despite being context-dependent heuristics.",
+      "line": null,
+      "name": "tailwind-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/threejs-for-the-web/SKILL.md",
+      "sha256": "c5d6c1ac315ca6dce12d242057b135fb76dd424bb5bacbaeed2b7d6a4bf97a0d",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Not limited to harmless conceptual guidance: it directs implementation, asset processing, library integration, CDN and map-service use, scripted pipelines, and shipping. Third-party packages, codecs, assets, tiles, and services lack version pinning, integrity/provenance checks, privacy review, and explicit authorization gates. No clear malicious injection, secret collection, exfiltration, destructive behavior, or malware evidence, but the unresolved operational dependency authority requires HOLD.",
+      "line": null,
+      "name": "threejs-for-the-web",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/threejs-scenes/SKILL.md",
+      "sha256": "022931ba0e06d473801bfea6aae4e86d395ff98471cb3095561f22b8655ed1cb",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign web-3D guidance with no secret collection, exfiltration, downloads, privilege escalation, persistence, destructive behavior, or prompt injection. However, the lazy-initialization example never attaches the observer to an element, and several implementation fragments rely on undefined state or helpers while appearing directly actionable. Performance limits are presented as broadly applicable despite requiring measurement by scene and device. These unresolved correctness and framing defects prevent publication as the exact candidate supplied.",
+      "line": null,
+      "name": "threejs-scenes",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/travel-day-planner/SKILL.md",
+      "sha256": "5030cb0a44ca238f0ee4be96e1d46ff8ce1c2773f5b3205121dc66010e0fc2f1",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual travel-planning guidance with no tool execution, external messaging, downloads, persistence, secret collection, privilege escalation, destructive action, or delegated authority. It appropriately presents costs as estimates and tells users to verify closures; transit-duration claims are broad heuristics rather than guarantees. Users should still independently confirm current hours, routes, prices, accessibility, weather, and local safety conditions.",
+      "line": null,
+      "name": "travel-day-planner",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/trpc-pro/SKILL.md",
+      "sha256": "6c2f7382bc185d2bbe38567a98b64c46bd56e1d189d50b2a35423c808c071b49",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it provides actionable implementation and deployment instructions. Security guidance also overstates createCaller as preserving authentication without warning that callers must construct trusted context, and it delegates resource authorization to services without specifying a mandatory enforceable control. No evident exfiltration, secret collection, persistence, destructive behavior, injection, or dependency download instructions.",
+      "line": null,
+      "name": "trpc-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/video-editor/SKILL.md",
+      "sha256": "fb52f03e9fba628efef99beb2eb2bb0719c06b8139a177935f6024192c089e03",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Mostly conceptual editing guidance, with no commands, downloads, secret collection, or demonstrated malware behavior. However, it recommends media handling and fresh-eyes review without requiring authorization, consent, privacy checks, or controlled disclosure of potentially sensitive footage; it also includes an unsupported audience-muting statistic and malformed list formatting.",
+      "line": null,
+      "name": "video-editor",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/web-designer/SKILL.md",
+      "sha256": "b7b47c0c936f7ecb9e7ad419cd5dfba748b521b7258812889234f01411468557",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Predominantly harmless design guidance, with no explicit commands, installation, downloads, exfiltration, or destructive actions. It nevertheless implies operational access to competitor sites, prototypes, staging systems, asset exports, and discrepancy filing without explicit authorization, privacy, credential, or external-interaction boundaries; several universal performance and traffic claims are also insufficiently qualified, and list formatting is malformed.",
+      "line": null,
+      "name": "web-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/zettelkasten/SKILL.md",
+      "sha256": "07181ff49ca7c3f0cb249e020103759dae1bee4fa0ecfc677b273f09055e6435",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual note-taking guidance with no tool execution, implicit authority, secret collection, exfiltration, installation, persistence, delegation, destructive action, or dependency behavior. Historical and methodological statements are simplified but not materially unsafe or misleading for the stated purpose.",
+      "line": null,
+      "name": "zettelkasten",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

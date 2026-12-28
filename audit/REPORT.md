@@ -134,3 +134,15 @@ Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 
 ## Phase 8 — full tracked-file import/multifile queue checkpoint
 
 141 skills, 193 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 141 new precautionary source-bound holds/rejections; no imports admitted. Totals: 122 static candidates, 39 rejected as-is, 924 held, 2400 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
+
+## Phase 7 continued — publisher adjudication
+
+Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 643 unique first-pass records and 122 second-pass records; all original SHA-256 verified. 65 second-pass concurrences reviewed in full at publication gate (including 40 separate RHODIZ-Fast third-pass records), with 24 static candidate admissions and 41 holds, subject to exact metadata validation. Distinct sessions use the same RHODIZ-Fast model, not independent model families. Phase 7 dispositions: {'REVIEWED_STATIC_CANDIDATE': 24, 'HOLD_DEPENDENCY': 83, 'HOLD_REDUNDANT': 7, 'HOLD_ACCURACY': 178, 'HOLD_PRIVACY_FIX': 194, 'HOLD_SAFETY_FIX': 144, 'HOLD_ARTIFACT': 3, 'REJECT_AS_IS': 10}. Total 135 static candidates, 41 rejected, 950 held, 2359 not individually adjudicated; 0 proposals are excluded pending additional review. No runtime, AV or dependency certification.
+
+## Phase 8 — full tracked-file import/multifile queue checkpoint
+
+321 skills, 407 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 319 new precautionary source-bound holds/rejections; no imports admitted. Totals: 135 static candidates, 47 rejected as-is, 1122 held, 2181 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.
+
+### Phase 7 closure and exceptional original
+
+The 40 separate RHODIZ-Fast publication-gate reviews are source-bound third-pass records, not independent model families. Thirteen concordant candidates passed exact metadata/text validation and are static candidates only; 27 were held or rejected. The final pending second-pass original was held for privacy. Phase 7 has no pending proposals. The original `skills/skill-catalog-health-check/SKILL.md` (SHA-256 `5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf`) was reviewed as a narrow, exact-identity Phase 8 exception: three complete packets including two overlapping-fragment packets; artifact hold, not admission. The regular queue remains 2,538 imports/multifile skills. Full tracked text and fragment SHA-256 identities were reconstructed against the pinned baseline before publication. No AV, independent runtime, dependency or sandbox certification.

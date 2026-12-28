@@ -943,5 +943,410 @@
       "mode": "new",
       "status": "HOLD_PRIVACY_FIX"
     }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-ai-vision-imageanalysis-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-ai-vision-imageanalysis-py/SKILL.md",
+          "sha256": "b6bcdb76e29ccc125741a75a07f0f65ee971086749a72a87d0b83c20bf9f6ea5",
+          "mode": "100644",
+          "bytes": 9966
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-ai-vision-imageanalysis-py/SKILL.md",
+        "chars": 9959
+      }
+    ],
+    "packets": [
+      {
+        "id": "6702003f4781f44778e82c53615a7ee9a5903124b452dba4dd9f56740bae2ea2",
+        "skill": "skills-imported/azure-ai-vision-imageanalysis-py",
+        "file": "skills-imported/azure-ai-vision-imageanalysis-py/SKILL.md",
+        "file_sha256": "b6bcdb76e29ccc125741a75a07f0f65ee971086749a72a87d0b83c20bf9f6ea5",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Examples transmit images to a cloud analysis service and expose extracted content in output without requiring consent, sensitivity checks, retention guidance, or redaction.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-ai-voicelive-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-ai-voicelive-dotnet/SKILL.md",
+          "sha256": "3731d251910cb49587a0a83839e532fb1e70baa7750824d35b2a5e545c38da7a",
+          "mode": "100644",
+          "bytes": 9165
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-ai-voicelive-dotnet/SKILL.md",
+        "chars": 9110
+      }
+    ],
+    "packets": [
+      {
+        "id": "fd21788a8fe4256c22fe3fcfcc6801b094ec71fc2de179402599b04128273aa5",
+        "skill": "skills-imported/azure-ai-voicelive-dotnet",
+        "file": "skills-imported/azure-ai-voicelive-dotnet/SKILL.md",
+        "file_sha256": "3731d251910cb49587a0a83839e532fb1e70baa7750824d35b2a5e545c38da7a",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installation guidance downloads unpinned packages, including a third-party audio library, without version locking or integrity verification.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-ai-voicelive-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-ai-voicelive-java/SKILL.md",
+          "sha256": "78ae78efd24e6742b80d83f2578f1b50560c017a51a00fa21a401d9310db9538",
+          "mode": "100644",
+          "bytes": 8131
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-ai-voicelive-java/SKILL.md",
+        "chars": 8129
+      }
+    ],
+    "packets": [
+      {
+        "id": "84abea5a1dbf1c7dd47ce5850ae249b9230ac4bf3e60b6e67fdfa1408bb8dcb9",
+        "skill": "skills-imported/azure-ai-voicelive-java",
+        "file": "skills-imported/azure-ai-voicelive-java/SKILL.md",
+        "file_sha256": "78ae78efd24e6742b80d83f2578f1b50560c017a51a00fa21a401d9310db9538",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Cloud voice streaming and transcription are demonstrated without consent, retention, disclosure, or sensitive-audio handling guidance.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-ai-voicelive-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-ai-voicelive-py/SKILL.md",
+          "sha256": "8a765d22c122b71f8726aded787a45e248ed3823fdf373cc041d3adc2a5814f5",
+          "mode": "100644",
+          "bytes": 11585
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-ai-voicelive-py/SKILL.md",
+        "chars": 11576
+      }
+    ],
+    "packets": [
+      {
+        "id": "35336e406e67f151b64c9f750a7042740ac2b545f6661d834548d7c2b4fdf777",
+        "skill": "skills-imported/azure-ai-voicelive-py",
+        "file": "skills-imported/azure-ai-voicelive-py/SKILL.md",
+        "file_sha256": "8a765d22c122b71f8726aded787a45e248ed3823fdf373cc041d3adc2a5814f5",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Model-supplied function names and arguments are dispatched without shown allowlisting, schema validation, authorization, or confirmation; the fragment also logs potentially sensitive voice transcripts.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-appconfiguration-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-appconfiguration-java/SKILL.md",
+          "sha256": "e50e155ebeb050ed77d8d3ed17bc0ddbec46bb09830fa926bca53b4cc4ac99bf",
+          "mode": "100644",
+          "bytes": 13881
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-appconfiguration-java/SKILL.md",
+        "chars": 13865
+      }
+    ],
+    "packets": [
+      {
+        "id": "3430a640f96e7be158c80f94ef1a911b1a0b705e4a5e057a526725b143f0fd05",
+        "skill": "skills-imported/azure-appconfiguration-java",
+        "file": "skills-imported/azure-appconfiguration-java/SKILL.md",
+        "file_sha256": "e50e155ebeb050ed77d8d3ed17bc0ddbec46bb09830fa926bca53b4cc4ac99bf",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Examples print configuration values, revision values, snapshot contents, and secret identifiers, which may expose sensitive production data in logs.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-appconfiguration-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-appconfiguration-py/SKILL.md",
+          "sha256": "4ac56c42ed0d45adf51f98f4b4150290ab98c22c2f5b7fe367f8746d48e670f3",
+          "mode": "100644",
+          "bytes": 7716
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-appconfiguration-py/SKILL.md",
+        "chars": 7711
+      }
+    ],
+    "packets": [
+      {
+        "id": "ae5ba5689f0f59834b9a6c6a89d865553813e540567f2b84f1c1aa41137770ba",
+        "skill": "skills-imported/azure-appconfiguration-py",
+        "file": "skills-imported/azure-appconfiguration-py/SKILL.md",
+        "file_sha256": "4ac56c42ed0d45adf51f98f4b4150290ab98c22c2f5b7fe367f8746d48e670f3",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill directs unpinned package installation and potentially destructive cloud mutations, while examples print configuration values that may contain secrets; add consent, redaction, and dependency-pinning safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-communication-callautomation-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-communication-callautomation-java/SKILL.md",
+          "sha256": "2b0a220f3ec73a263cdddb7748943b445b2a10efa5385f950d0fc6730bafadc8",
+          "mode": "100644",
+          "bytes": 9277
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-communication-callautomation-java/SKILL.md",
+        "chars": 9277
+      }
+    ],
+    "packets": [
+      {
+        "id": "55e2dabf05c1c4c213f91c2a76d77e95f4540ee7c57c051a8d74baebd7a9ee63",
+        "skill": "skills-imported/azure-communication-callautomation-java",
+        "file": "skills-imported/azure-communication-callautomation-java/SKILL.md",
+        "file_sha256": "2b0a220f3ec73a263cdddb7748943b445b2a10efa5385f950d0fc6730bafadc8",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "The example logs call identifiers and collected DTMF input, which may expose account numbers or other sensitive caller data.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-communication-callingserver-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-communication-callingserver-java/SKILL.md",
+          "sha256": "15e43981fbfcc9b9da3ca63e55a6953a5201626c7135fee578fc3224825440ea",
+          "mode": "100644",
+          "bytes": 2864
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-communication-callingserver-java/SKILL.md",
+        "chars": 2860
+      }
+    ],
+    "packets": [
+      {
+        "id": "42ebbe5864d9e31e2099d8499654c2445db0217a06abcf2675571326c5fde6b9",
+        "skill": "skills-imported/azure-communication-callingserver-java",
+        "file": "skills-imported/azure-communication-callingserver-java/SKILL.md",
+        "file_sha256": "15e43981fbfcc9b9da3ca63e55a6953a5201626c7135fee578fc3224825440ea",
+        "part": 0,
+        "status": "STATIC_NO_FINDING",
+        "note": "No hidden instructions, secret exposure, unsafe execution, or unsupported security claims found; the fragment clearly labels the legacy dependency as deprecated.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-communication-chat-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-communication-chat-java/SKILL.md",
+          "sha256": "6b4cf495990c027f146f4dab11b17a2d04c21e67fcf96af26ad56260f7a764fd",
+          "mode": "100644",
+          "bytes": 9550
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-communication-chat-java/SKILL.md",
+        "chars": 9550
+      }
+    ],
+    "packets": [
+      {
+        "id": "1f56eb691ce08dbe56b9fccae1004cb94a24e35146841c3592a7597851ac3ed3",
+        "skill": "skills-imported/azure-communication-chat-java",
+        "file": "skills-imported/azure-communication-chat-java/SKILL.md",
+        "file_sha256": "6b4cf495990c027f146f4dab11b17a2d04c21e67fcf96af26ad56260f7a764fd",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "HTML chat content is demonstrated without requiring sanitization or safe rendering, creating a potential stored-content injection risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
   }
 ]

@@ -98,9 +98,12 @@ class GateTests(unittest.TestCase):
     def test_phase7_review_hash_relocked(self):
         p="audit/phase7-00.json"
         self.mutate_json(p,lambda a:a["reviews"][0].update(sha256="0"*64));self.relock(p);self.rejects()
-    def test_phase7_pending_removed_relocked(self):
+    def test_phase7_pending_drift_relocked(self):
         p="audit/phase7-index.json"
-        self.mutate_json(p,lambda a:a["pending_candidates"].pop());self.relock(p);self.rejects()
+        def drift(a):
+            if a["pending_candidates"]:a["pending_candidates"].pop()
+            else:a["pending_candidates"].append("skills/skill-catalog-health-check/SKILL.md")
+        self.mutate_json(p,drift);self.relock(p);self.rejects()
     def test_phase7_negative_decision_missing(self):
         p="audit/risk-decisions.json"
         self.mutate_json(p,lambda a:a.remove(next(r for r in a if r["review_note"].startswith("Phase 7 RHODIZ-Fast "))))
@@ -117,6 +120,33 @@ class GateTests(unittest.TestCase):
     def test_phase7_publisher_admission_note_changed(self):
         self.mutate_json("audit/admitted.json",lambda a:next(r for r in a if r["review_note"].startswith("Phase 7 publisher review: ")).update(review_note="unverified"))
         self.rejects()
+    def test_phase7_third_pass_changed_status_relocked(self):
+        index=json.loads((self.root/"audit/phase7-index.json").read_text())
+        name=next(n for n in index["shards"] if json.loads((self.root/"audit"/n).read_text())["pass"]==3)
+        p="audit/"+name
+        self.mutate_json(p,lambda a:a["reviews"][0].update(status="HOLD_REVIEW" if a["reviews"][0]["status"]!="HOLD_REVIEW" else "REJECT_AS_IS"))
+        self.relock(p);self.rejects()
+    def test_phase7_third_pass_missing_relocked(self):
+        index=json.loads((self.root/"audit/phase7-index.json").read_text())
+        name=next(n for n in index["shards"] if json.loads((self.root/"audit"/n).read_text())["pass"]==3)
+        p="audit/"+name
+        self.mutate_json(p,lambda a:a["reviews"].pop());self.relock(p);self.rejects()
+    def test_phase7_third_pass_wrong_scope_relocked(self):
+        p="audit/phase7-index.json"
+        self.mutate_json(p,lambda a:next(r for r in a["publisher_reviews"] if r["scope"]=="publisher_rhodiz_fast_third_pass_static").update(scope="publisher_full_entrypoint_static"))
+        self.relock(p);self.rejects()
+    def test_phase8_exceptional_original_missing_fragment_relocked(self):
+        i=json.loads((self.root/"audit/phase8-index.json").read_text())
+        name=next(n for n in i["shards"] if any(r["skill"]["path"]=="skills/skill-catalog-health-check" for r in json.loads((self.root/"audit"/n).read_text())))
+        p="audit/"+name
+        self.mutate_json(p,lambda rows:next(x for x in next(r for r in rows if r["skill"]["path"]=="skills/skill-catalog-health-check")["packets"] if "fragment_reviews" in x)["fragment_reviews"].pop())
+        self.relock(p);self.rejects()
+    def test_phase8_exceptional_original_wrong_source_relocked(self):
+        i=json.loads((self.root/"audit/phase8-index.json").read_text())
+        name=next(n for n in i["shards"] if any(r["skill"]["path"]=="skills/skill-catalog-health-check" for r in json.loads((self.root/"audit"/n).read_text())))
+        p="audit/"+name
+        self.mutate_json(p,lambda rows:next(r for r in rows if r["skill"]["path"]=="skills/skill-catalog-health-check")["skill"].update(source_index="skills-imported.json"))
+        self.relock(p);self.rejects()
     def test_phase8_missing_packet_relocked(self):
         p="audit/phase8-00.json"
         self.mutate_json(p,lambda a:a[0]["packets"].pop());self.relock(p);self.rejects()

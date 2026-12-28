@@ -1,10 +1,10 @@
 # RHODIZ — Awesome Muse Skills (audit candidate)
 
-**Not certified for production.** This fork is being curated under a fail-closed admission policy. 122 original Markdown skills are retained as static-review candidates. All other upstream skills are excluded from this candidate's installable catalog pending individual review. Exclusion does not imply malware.
+**Not certified for production.** This fork is being curated under a fail-closed admission policy. 135 original Markdown skills are retained as static-review candidates. All other upstream skills are excluded from this candidate's installable catalog pending individual review. Exclusion does not imply malware.
 
 The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/e879b5fdf396ac9ed5d5955d14970ac549b35d64). No history is rewritten. The old upstream website, bundles, scripts and deploy automation are not included in this candidate; the old catalog remains in that snapshot.
 
-## Admitted candidates (122)
+## Admitted candidates (135)
 
 - [3d-designer](skills/3d-designer/SKILL.md)
 - [active-learning](skills/active-learning/SKILL.md)
@@ -65,19 +65,27 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [habit-tracker](skills/habit-tracker/SKILL.md)
 - [humanizer](skills/humanizer/SKILL.md)
 - [hybrid-search](skills/hybrid-search/SKILL.md)
+- [image-retoucher](skills/image-retoucher/SKILL.md)
 - [incident-responder](skills/incident-responder/SKILL.md)
+- [infographic-designer](skills/infographic-designer/SKILL.md)
+- [internlm-guide](skills/internlm-guide/SKILL.md)
 - [interview-coach](skills/interview-coach/SKILL.md)
 - [interview-guide](skills/interview-guide/SKILL.md)
 - [jailbreak-analysis](skills/jailbreak-analysis/SKILL.md)
 - [kms-pro](skills/kms-pro/SKILL.md)
 - [knowledge-graphs](skills/knowledge-graphs/SKILL.md)
 - [literature-review](skills/literature-review/SKILL.md)
+- [literature-review-writing](skills/literature-review-writing/SKILL.md)
 - [llm-benchmarks](skills/llm-benchmarks/SKILL.md)
+- [logo-designer](skills/logo-designer/SKILL.md)
+- [marketing-plan-generator](skills/marketing-plan-generator/SKILL.md)
+- [methods-writing](skills/methods-writing/SKILL.md)
 - [mfa-rollout](skills/mfa-rollout/SKILL.md)
 - [mind-mapper](skills/mind-mapper/SKILL.md)
 - [model-context-protocol](skills/model-context-protocol/SKILL.md)
 - [multi-agent-architect](skills/multi-agent-architect/SKILL.md)
 - [oauth-oidc-pro](skills/oauth-oidc-pro/SKILL.md)
+- [octoai-guide](skills/octoai-guide/SKILL.md)
 - [on-call-guide](skills/on-call-guide/SKILL.md)
 - [paper-structure](skills/paper-structure/SKILL.md)
 - [pdf-pro](skills/pdf-pro/SKILL.md)
@@ -87,6 +95,7 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [prompt-engineering](skills/prompt-engineering/SKILL.md)
 - [prompt-engineering-guidance](skills/prompt-engineering-guidance/SKILL.md)
 - [prompt-injection-defense](skills/prompt-injection-defense/SKILL.md)
+- [publication-figures](skills/publication-figures/SKILL.md)
 - [purple-team](skills/purple-team/SKILL.md)
 - [qa-test-planner](skills/qa-test-planner/SKILL.md)
 - [quantization](skills/quantization/SKILL.md)
@@ -110,17 +119,20 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [scheduled-approval-gate](skills/scheduled-approval-gate/SKILL.md)
 - [security-auditor](skills/security-auditor/SKILL.md)
 - [semantic-versioning-pro](skills/semantic-versioning-pro/SKILL.md)
+- [senior-frontend](skills/senior-frontend/SKILL.md)
 - [soar-pro](skills/soar-pro/SKILL.md)
 - [soc-analyst](skills/soc-analyst/SKILL.md)
 - [speed-reader](skills/speed-reader/SKILL.md)
 - [sre-pro](skills/sre-pro/SKILL.md)
 - [statistical-modeling](skills/statistical-modeling/SKILL.md)
+- [storyboard-artist](skills/storyboard-artist/SKILL.md)
 - [study-planner](skills/study-planner/SKILL.md)
 - [survey-designer](skills/survey-designer/SKILL.md)
 - [tdd-pro](skills/tdd-pro/SKILL.md)
 - [testing-pro](skills/testing-pro/SKILL.md)
 - [threat-modeler](skills/threat-modeler/SKILL.md)
 - [time-series-analysis](skills/time-series-analysis/SKILL.md)
+- [travel-day-planner](skills/travel-day-planner/SKILL.md)
 - [vector-databases](skills/vector-databases/SKILL.md)
 - [vpn-architect](skills/vpn-architect/SKILL.md)
 - [vulnerability-management](skills/vulnerability-management/SKILL.md)
@@ -128,6 +140,7 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [xml-pro](skills/xml-pro/SKILL.md)
 - [yaml-pro](skills/yaml-pro/SKILL.md)
 - [zero-trust-architect](skills/zero-trust-architect/SKILL.md)
+- [zettelkasten](skills/zettelkasten/SKILL.md)
 
 A skill is guidance, not permission to invoke tools. Do not load the catalog as trusted system instructions. Any external access, sensitive data handling, or state-changing operation must remain subject to the host's permissions and authorization.
 
@@ -136,7 +149,7 @@ A skill is guidance, not permission to invoke tools. Do not load the catalog as 
 - [Audit report](audit/REPORT.md)
 - [Full baseline inventory](audit/baseline/index.json): per-file SHA-256, flags and per-skill disposition.
 - [Hash-bound candidate list](audit/admitted.json).
-- [Targeted risk decisions](audit/risk-decisions.json): 39 rejected as-is, 924 held for remediation or additional review.
+- [Targeted risk decisions](audit/risk-decisions.json): 47 rejected as-is, 1122 held for remediation or additional review.
 - [Python AST triage](audit/python-ast-index.json) and [license/duplicate policy triage](audit/policy-triage-index.json).
 - [Phase 5 independent reviews and dependency provenance](audit/phase5-index.json).
 - [Phase 6 independent reviews](audit/phase6-index.json) and [Shell/JS static triage](audit/script-triage-index.json).

@@ -5,10 +5,16 @@
     "phase8-01.json",
     "phase8-02.json",
     "phase8-03.json",
-    "phase8-04.json"
+    "phase8-04.json",
+    "phase8-05.json",
+    "phase8-06.json",
+    "phase8-07.json",
+    "phase8-08.json",
+    "phase8-09.json",
+    "phase8-10.json"
   ],
-  "skills": 141,
-  "packets": 193,
-  "new_decisions": 141,
+  "skills": 321,
+  "packets": 407,
+  "new_decisions": 319,
   "scope": "All tracked textual source packets; binary artifacts explicitly unreviewed. Source-bound preliminary static holds only, no import admission."
 }
