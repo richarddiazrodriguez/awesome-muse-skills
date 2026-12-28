@@ -126,6 +126,12 @@ class GateTests(unittest.TestCase):
     def test_phase8_count_relocked(self):
         p="audit/phase8-index.json"
         self.mutate_json(p,lambda a:a.update(skills=1));self.relock(p);self.rejects()
+    def test_gate_direct_cli_no_generated_bytecode(self):
+        import subprocess,sys
+        env=dict(os.environ);env.pop("PYTHONDONTWRITEBYTECODE",None)
+        result=subprocess.run([sys.executable,str(self.root/"audit/gate.py")],env=env,capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertFalse((self.root/"audit/__pycache__").exists())
     def test_text_risk_coverage_relocked(self):
         p="audit/text-risk-index.json"
         self.mutate_json(p,lambda a:a.update(coverage_sha256="0"*64));self.relock(p);self.rejects()

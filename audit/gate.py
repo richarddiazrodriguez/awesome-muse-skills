@@ -1,5 +1,7 @@
 """Fail closed on unreviewed skill content, routing metadata, and unexpected files."""
 import collections, hashlib, json, pathlib, re, stat, sys
+# Validation must not generate files inside the tree it validates.
+sys.dont_write_bytecode = True
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 HEX = re.compile(r"[0-9a-f]{64}")
