@@ -84,3 +84,7 @@ Gate now reconciles phase-5 and phase-6 review records, original file hashes, ex
 ## Phase 7 continued — publisher adjudication
 
 Supersedes the previous Phase 7 checkpoint counts, not its historical evidence. 364 unique first-pass records and 36 second-pass records; all original SHA-256 verified. 18 second-pass concurrences read in full by publisher, with 9 static candidate admissions and 9 holds, subject to exact metadata validation. Distinct sessions use the same RHODIZ-Fast model, not independent model families. Phase 7 dispositions: {'REVIEWED_STATIC_CANDIDATE': 9, 'HOLD_DEPENDENCY': 43, 'HOLD_REDUNDANT': 5, 'HOLD_ACCURACY': 100, 'HOLD_PRIVACY_FIX': 100, 'HOLD_SAFETY_FIX': 66, 'HOLD_ARTIFACT': 2, 'REJECT_AS_IS': 5}. Total 120 static candidates, 25 rejected, 527 held, 2813 not individually adjudicated; 34 proposals are excluded pending second pass. No runtime, AV or dependency certification.
+
+## Phase 8 — full tracked-file import/multifile queue checkpoint
+
+5 skills, 9 textual packets reviewed by RHODIZ-Fast, reconciled against all exact baseline file hashes and locally reconstructed packet identities. All binaries if present are separately blocked. 5 new precautionary source-bound holds/rejections; no imports admitted. Totals: 120 static candidates, 26 rejected as-is, 531 held, 2808 not individually adjudicated. Model recommendations are not malware determinations. Queue continues.

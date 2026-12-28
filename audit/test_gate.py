@@ -117,6 +117,15 @@ class GateTests(unittest.TestCase):
     def test_phase7_publisher_admission_note_changed(self):
         self.mutate_json("audit/admitted.json",lambda a:next(r for r in a if r["review_note"].startswith("Phase 7 publisher review: ")).update(review_note="unverified"))
         self.rejects()
+    def test_phase8_missing_packet_relocked(self):
+        p="audit/phase8-00.json"
+        self.mutate_json(p,lambda a:a[0]["packets"].pop());self.relock(p);self.rejects()
+    def test_phase8_file_hash_relocked(self):
+        p="audit/phase8-00.json"
+        self.mutate_json(p,lambda a:a[0]["skill"]["files"][0].update(sha256="0"*64));self.relock(p);self.rejects()
+    def test_phase8_count_relocked(self):
+        p="audit/phase8-index.json"
+        self.mutate_json(p,lambda a:a.update(skills=1));self.relock(p);self.rejects()
     def test_script_triage_hash_relocked(self):
         p="audit/script-triage-00.json"
         self.mutate_json(p,lambda a:a[0].update(sha256="0"*64));self.relock(p);self.rejects()

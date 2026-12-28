@@ -1,0 +1,10 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase8-00.json"
+  ],
+  "skills": 5,
+  "packets": 9,
+  "new_decisions": 5,
+  "scope": "All tracked textual source packets; binary artifacts explicitly unreviewed. Source-bound preliminary static holds only, no import admission."
+}

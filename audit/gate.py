@@ -157,6 +157,61 @@ def reconcile_phase7(root, source, admitted, decisions, previous):
         raise ValueError("phase7 overlay mismatch")
 
 
+def reconcile_phase8(root, baseline, source, admitted, decisions):
+    index=load(root/"audit/phase8-index.json")
+    files={r["path"]:r for name in baseline["files"] for r in load(root/"audit/baseline"/name)}
+    rank=["STATIC_NO_FINDING","HOLD_ACCURACY","HOLD_REVIEW","HOLD_DEPENDENCY","HOLD_ARTIFACT","HOLD_PRIVACY_FIX","HOLD_SAFETY_FIX","REJECT_AS_IS"]
+    seen=set();new=set();packet_count=0
+    for shard in index["shards"]:
+        for row in load(root/"audit"/shard):
+            if set(row)!={"skill","coverage","packets","decision"}:raise ValueError("phase8 schema")
+            r=row["skill"];path=r["path"];orig=source[path];entry=path+"/SKILL.md"
+            if path in seen or (path.startswith("skills/") and orig["name"] in admitted) or r["baseline"]!=BASE or r["reviewer"]!="RHODIZ-Fast" or not ((r["source_index"]=="skills-imported.json" and path.startswith("skills-imported/")) or (r["source_index"]=="skills.json" and orig["files"]>1 and path.startswith("skills/"))):raise ValueError("phase8 skill identity")
+            seen.add(path)
+            fs=r["files"];fm={f["path"]:f for f in fs}
+            if len(fm)!=len(fs) or len(fs)!=orig["files"] or {p:f["sha256"] for p,f in fm.items()}!=orig["file_hashes"]:raise ValueError("phase8 full file coverage")
+            for n,f in fm.items():
+                if set(f)!={"path","sha256","bytes","mode"} or any(files[n][k]!=v for k,v in f.items()):raise ValueError("phase8 file identity")
+            coverage={}
+            for c in row["coverage"]:
+                n=c["path"];chars=c["chars"]
+                if set(c)!={"path","chars"} or n not in fm or n in coverage or (chars is not None and (type(chars) is not int or not 0<=chars<=fm[n]["bytes"] or chars*4<fm[n]["bytes"])):raise ValueError("phase8 coverage metadata")
+                coverage[n]=chars
+            if set(coverage)!=set(fm):raise ValueError("phase8 missing coverage")
+            binary=sorted(n for n,c in coverage.items() if c is None)
+            if binary!=sorted(r["binary_unreviewed"]):raise ValueError("phase8 binary coverage")
+            expected={}
+            for n,chars in coverage.items():
+                if chars is None:continue
+                for start in range(0,max(1,chars),14000):
+                    part=start//14000
+                    pid=digest(json.dumps([path,n,fm[n]["sha256"],part],ensure_ascii=False).encode())
+                    expected[pid]=(n,part,min(chars,start+14000)-max(0,start-250))
+            actual={};counts=collections.Counter()
+            for p in row["packets"]:
+                pid=p["id"]
+                if pid in actual or pid not in expected:raise ValueError("phase8 packet identity")
+                n,part,chars=expected[pid]
+                if set(p)-{"id","skill","file","file_sha256","part","status","note","model","fragment_reviews"} or p["skill"]!=path or p["file"]!=n or p["file_sha256"]!=fm[n]["sha256"] or type(p["part"]) is not int or p["part"]!=part or p["model"]!="RHODIZ-Fast" or p["status"] not in rank or not isinstance(p["note"],str) or not 0<len(p["note"].strip())<=1200:raise ValueError("phase8 invalid packet")
+                if "fragment_reviews" in p:
+                    children=p["fragment_reviews"]
+                    if not children or len(children)!=(chars+3999)//4000:raise ValueError("phase8 fragment count")
+                    for j,c in enumerate(children):
+                        if set(c)!={"start","end","sha256","status","note"} or c["start"]!=max(0,j*4000-250) or c["end"]!=min(chars,j*4000+4000) or not HEX.fullmatch(c["sha256"]) or c["status"] not in rank or not isinstance(c["note"],str) or not 0<len(c["note"].strip())<=1200:raise ValueError("phase8 fragment identity")
+                    if p["status"]!=max((c["status"] for c in children),key=rank.index):raise ValueError("phase8 fragment status")
+                counts[p["status"]]+=1;actual[pid]=p
+            if set(actual)!=set(expected) or len(actual)!=r["packet_count"] or dict(counts)!=r["packet_status"]:raise ValueError("phase8 packet coverage")
+            packet_count+=len(actual)
+            status=max([*counts,"HOLD_ARTIFACT" if binary else "HOLD_DEPENDENCY" if path.startswith("skills-imported/") else "HOLD_REVIEW"],key=rank.index)
+            decision=row["decision"];d=decisions.get(path)
+            if not d or set(decision)!={"mode","status"} or decision["status"]!=d["status"]:raise ValueError("phase8 disposition")
+            if decision["mode"]=="new":
+                note="Phase 8 RHODIZ-Fast full tracked textual review: "+str(len(expected))+" verified packets; "+str(len(binary))+" binary artifacts not inspected. Static recommendation "+status+"; imported provenance/runtime not certified. No malware verdict."
+                if d!={"path":path,"status":status,"review_note":note,"evidence_path":entry,"line":None,"sha256":orig["file_hashes"][entry],"scope":"all_tracked_text_static_or_artifact_hold"}:raise ValueError("phase8 decision mismatch")
+                new.add(path)
+            elif decision["mode"]!="prior" or d["review_note"].startswith("Phase 8 RHODIZ-Fast "):raise ValueError("phase8 prior mismatch")
+    if len(seen)!=index["skills"] or packet_count!=index["packets"] or len(new)!=index["new_decisions"] or {p for p,r in decisions.items() if r["review_note"].startswith("Phase 8 RHODIZ-Fast ")}!=new:raise ValueError("phase8 total coverage")
+
 def reconcile_script_triage(root, baseline_index):
     index=load(root/"audit/script-triage-index.json")
     source={}
@@ -200,7 +255,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","script-triage"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","script-triage"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -263,6 +318,7 @@ def validate(root):
     reviewed=reconcile_reviews(root,"phase5",source,expected,decided,set())
     reviewed |= reconcile_reviews(root,"phase6",source,expected,decided,reviewed)
     reconcile_phase7(root,source,expected,decided,reviewed)
+    reconcile_phase8(root,index,source,expected,decided)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}
