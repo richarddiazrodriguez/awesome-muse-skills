@@ -108,6 +108,15 @@ class GateTests(unittest.TestCase):
     def test_phase7_second_pass_duplicate_relocked(self):
         p="audit/phase7-06.json"
         self.mutate_json(p,lambda a:a["reviews"].append(a["reviews"][0]));self.relock(p);self.rejects()
+    def test_phase7_publisher_review_missing_relocked(self):
+        p="audit/phase7-index.json"
+        self.mutate_json(p,lambda a:a["publisher_reviews"].pop());self.relock(p);self.rejects()
+    def test_phase7_publisher_sha_relocked(self):
+        p="audit/phase7-index.json"
+        self.mutate_json(p,lambda a:a["publisher_reviews"][0].update(sha256="0"*64));self.relock(p);self.rejects()
+    def test_phase7_publisher_admission_note_changed(self):
+        self.mutate_json("audit/admitted.json",lambda a:next(r for r in a if r["review_note"].startswith("Phase 7 publisher review: ")).update(review_note="unverified"))
+        self.rejects()
     def test_script_triage_hash_relocked(self):
         p="audit/script-triage-00.json"
         self.mutate_json(p,lambda a:a[0].update(sha256="0"*64));self.relock(p);self.rejects()

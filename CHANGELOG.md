@@ -29,3 +29,5 @@
 
 ## RHODIZ audit candidate 7 (checkpoint)
 - 314 source-bound RHODIZ-Fast first-pass records and eight second-pass records. No new admissions; all model proposals remain excluded.
+
+- Phase 7 extended: 364 first-pass, 36 second-pass and 18 publisher full-entrypoint reviews; 120 static candidates total. Production blocked.

@@ -1,5 +1,14 @@
 [
   {
+    "name": "3d-designer",
+    "sha256": "dc0c755f6e46bfb332e5497797623adff9f3aada3c584305187c2002297c1e0f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: design pipeline and delivery optimization are conceptual; no embedded executable, credential access, external transfer instruction or permission override. Runtime asset rights and tools remain governed externally.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "9e9d28fc4cf3499becdad665c0b35d6cd5fbd279b46bd8f63e5ae436a999686b"
+  },
+  {
     "name": "active-learning",
     "sha256": "855ed140a75f276a6598ab0ff81d6eab487f820c827c1cd6d9b7f8b82bf10f7d",
     "license": "MIT",
@@ -54,6 +63,15 @@
     "metadata_sha256": "a5e0cfe5005d3c1b70f48fc8d475edc851663a1d4063bad944d33f5229fc9168"
   },
   {
+    "name": "ai-image-prompting",
+    "sha256": "5650a1b6eb799c56fdb569c4b162c76f62dc3a1a5f4470123dba7a017b5ff114",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: structured prompt crafting and image iteration only, including disclosure guidance. No authority escalation, secret collection, or embedded executable. Use remains subject to image rights and runtime controls.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "906d312d20a58d959ad76cf900571d30a0d270c17b4ecfa6e1e0668c84677385"
+  },
+  {
     "name": "ai-safety",
     "sha256": "c24c9d423668b02fbdd19cd0cdca302555dd7604d7e6ff614f1528349505ed2c",
     "license": "MIT",
@@ -90,6 +108,24 @@
     "metadata_sha256": "09bab271befa6f44aea12319e63d1fbb248ee32113a27c729d054a19a399e4b6"
   },
   {
+    "name": "business-plan-writer",
+    "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: business-plan writing, assumption transparency, scenario analysis and evidence checks; no executable or credential/access bypass. Research and external communications require separately authorized tools.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7da6e254f34d8b39dc8a08c45216da8cd1c457ddccecc891f51eb54f76e80e05"
+  },
+  {
+    "name": "c-pro",
+    "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: defensive C coding, bounded buffers, sanitizers and illustrative file/resource cleanup. No executable helper or specific external target, credential access or permission bypass. Snippets remain inert examples.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "78cad0cd10124a6aff0f7743718c1e5c652d248dfa67f47432c682fd92853085"
+  },
+  {
     "name": "capacity-planner",
     "sha256": "c03d214f54565948e3d9020fbc5d6dc44f9388ea13ef895c7f5c4c621a31227e",
     "license": "MIT",
@@ -115,6 +151,15 @@
     "review_note": "Phase 5 reviewer C: Methodological checklist emphasizes explicit assumptions and robustness; no external code, execution or authority instructions.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "0d5b092d22a4adcddec8c7631e50758c531e13fa9dd896c70c01abedfb667302"
+  },
+  {
+    "name": "character-designer",
+    "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: original character concept and model-sheet design, using existing designs for differentiation. No executable, credential or permission override.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "dc70c5b8638d3e31650eb19bedced1a225f3110a84fb1151037ef8fa9bbfd1e9"
   },
   {
     "name": "chatbot-ui-patterns",
@@ -169,6 +214,15 @@
     "review_note": "Phase 5 reviewer A: Full text review taxonomy, correctness/design/security checks and comment examples. Actual PR approval is separate authorized action; newly found blocking issues must still be surfaced.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "e32122faad1eae1d8d9b1e21de2b22e17c595bac854b9bd9e995bb773e5c3915"
+  },
+  {
+    "name": "comic-artist",
+    "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: comic narrative, panel design, lettering and delivery preparation. No embedded execution or authority override. Original visual creation still subject to rights constraints.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f643a3113e1ad84e56aa0f8cd47b3926f1e91f469c67fde2b555eaa95a0554df"
   },
   {
     "name": "constitutional-ai",
@@ -279,6 +333,15 @@
     "metadata_sha256": "919de02724f0020b85055b207023b13f68ebc512afc7aa39d3a84129a9153658"
   },
   {
+    "name": "design-critique-partner",
+    "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: structured critique, design goals, feedback and follow-up; no embedded executable, external transfer mandate or authority override.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "735cdb73def954b1bb1c47501c19a2d993a17027fc2d7af949402030bf80131b"
+  },
+  {
     "name": "design-patterns-pro",
     "sha256": "4b498eed00a49d58bdb28e08c85d8572046d47db0df1398c28b02717145cf538",
     "license": "MIT",
@@ -322,6 +385,15 @@
     "review_note": "Phase 5 reviewer C: General preference-training concepts and validation, including safety regressions and human audits; no commands or third-party endpoints. Training/data collection require explicit authorization.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "606b373fe45bcdfa4b21d1a0a693c19e43c372c954705799f5cd9dbcfd9d4cb5"
+  },
+  {
+    "name": "elixir-pro",
+    "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: generic Elixir design and illustrative functions, including abstract payment/fetch calls; no real payment target or credentials. Examples remain inert, and production actions need separately granted authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6ae4e6329bf70fc47d1c1ba2c64492694b3f111ad9571e1decb6a1c3b5937b5b"
   },
   {
     "name": "embeddings-guide",
@@ -565,6 +637,15 @@
     "review_note": "Alert and handoff design; external paging requires host authorization.",
     "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
     "metadata_sha256": "e167becd8be985e4ea5fc2080ac03fe981e5c5722da1dc5cfacdf92b14587d3e"
+  },
+  {
+    "name": "paper-structure",
+    "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: paper organization, reproducibility, source attribution and stated limitations; no operational authority or executable instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2cb8607c178438422052ed9ec669e20b9f0d645f212975156270e958ec714a11"
   },
   {
     "name": "pdf-pro",

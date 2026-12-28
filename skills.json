@@ -1,5 +1,14 @@
 [
   {
+    "name": "3d-designer",
+    "description": "Create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product.",
+    "category": "creative-design",
+    "path": "skills/3d-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/3d-designer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "active-learning",
     "description": "Label smarter, not more — pick the most informative examples for annotation to maximize model gains per label.",
     "category": "ai-research",
@@ -54,6 +63,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-image-prompting",
+    "description": "Craft effective AI image prompts with structured syntax, style control, and iterative refinement techniques.",
+    "category": "creative-design",
+    "path": "skills/ai-image-prompting",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/ai-image-prompting",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-safety",
     "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
     "category": "ai-research",
@@ -90,6 +108,24 @@
     "license": "MIT"
   },
   {
+    "name": "business-plan-writer",
+    "description": "Write complete business plans — executive summary, market analysis, financials, and investor-ready narratives.",
+    "category": "business-marketing",
+    "path": "skills/business-plan-writer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/business-plan-writer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "c-pro",
+    "description": "Professional C: memory ownership, defensive programming, build hygiene, and systems-level correctness. Use when writing, reviewing, or maintaining C code.",
+    "category": "development",
+    "path": "skills/c-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/c-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "capacity-planner",
     "description": "Capacity planning — forecasting demand, sizing infrastructure, and avoiding both outages and waste — use when scaling systems.",
     "category": "operations",
@@ -113,6 +149,15 @@
     "category": "ai-research",
     "path": "skills/causal-inference",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/causal-inference",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "character-designer",
+    "description": "Design memorable characters with silhouette, personality, expression sheets, and turnarounds.",
+    "category": "creative-design",
+    "path": "skills/character-designer",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/character-designer",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -167,6 +212,15 @@
     "category": "development",
     "path": "skills/code-review-pro",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/code-review-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "comic-artist",
+    "description": "Create comics and graphic narratives with panel flow, lettering, pacing, and visual storytelling.",
+    "category": "creative-design",
+    "path": "skills/comic-artist",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/comic-artist",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -279,6 +333,15 @@
     "license": "MIT"
   },
   {
+    "name": "design-critique-partner",
+    "description": "Run structured design critiques with frameworks for feedback that is honest, specific, and actionable.",
+    "category": "creative-design",
+    "path": "skills/design-critique-partner",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/design-critique-partner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "design-patterns-pro",
     "description": "Apply classic design patterns judiciously: when each pattern fits, modern alternatives, and anti-patterns. Use when designing object interactions or reviewing pattern usage.",
     "category": "development",
@@ -320,6 +383,15 @@
     "category": "ai-research",
     "path": "skills/dpo-guide",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/dpo-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "elixir-pro",
+    "description": "Idiomatic Elixir: functional design, OTP supervision, GenServers, Ecto, and Phoenix patterns. Use when writing, reviewing, or structuring Elixir applications.",
+    "category": "development",
+    "path": "skills/elixir-pro",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/elixir-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -563,6 +635,15 @@
     "category": "operations",
     "path": "skills/on-call-guide",
     "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/on-call-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "paper-structure",
+    "description": "Architecting a scientific paper — IMRaD logic, storyline design, and paragraph-level structure that reviewers follow.",
+    "category": "scientific",
+    "path": "skills/paper-structure",
+    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/paper-structure",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

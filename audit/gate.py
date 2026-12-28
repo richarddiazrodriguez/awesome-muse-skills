@@ -126,20 +126,36 @@ def reconcile_phase7(root, source, admitted, decisions, previous):
     first,second=passes[1],passes[2]
     if len(first)!=index["first_pass"] or len(second)!=index["second_pass"] or not set(second)<=set(first):
         raise ValueError("phase7 coverage")
-    counts=collections.Counter();pending=[];overlaid=set()
+    publisher={}
+    for r in index["publisher_reviews"]:
+        n=r["name"];path="skills/"+n
+        if set(r)!={"name","sha256","status","review_note","scope"} or not NAME.fullmatch(n) or path in publisher or path not in first or path not in second or first[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or second[path]["status"]!="REVIEWED_STATIC_CANDIDATE" or r["sha256"]!=first[path]["sha256"] or r["status"] not in allowed or r["scope"]!="publisher_full_entrypoint_static" or not isinstance(r["review_note"],str) or not r["review_note"].strip():
+            raise ValueError("invalid publisher review")
+        publisher[path]=r
+    counts=collections.Counter();pending=[];overlaid=set();new_admitted=set()
     for path,r in first.items():
         v=second.get(path,r)
         if path in second and (r["status"]!="REVIEWED_STATIC_CANDIDATE" or v["sha256"]!=r["sha256"]):
             raise ValueError("invalid phase7 second pass")
-        if r["name"] in admitted:raise ValueError("phase7 admission prohibited")
+        label="Phase 7 RHODIZ-Fast "+("second" if path in second else "first")+" pass recommendation: "
+        if path in publisher:
+            v=dict(publisher[path],line=None)
+            label="Phase 7 publisher review: "
+            if v["status"]=="REVIEWED_STATIC_CANDIDATE":
+                actual=admitted.get(r["name"])
+                if not actual or actual["sha256"]!=r["sha256"] or actual["review_note"]!=label+v["review_note"] or path in decisions:
+                    raise ValueError("phase7 publisher admission mismatch")
+                counts[v["status"]]+=1;new_admitted.add(path);continue
+        if r["name"] in admitted:raise ValueError("phase7 unreviewed admission prohibited")
         if v["status"]=="REVIEWED_STATIC_CANDIDATE":
             if path in decisions:raise ValueError("unexpected pending decision")
             pending.append(r["path"]);continue
-        expected={"path":path,"status":v["status"],"review_note":"Phase 7 RHODIZ-Fast "+("second" if path in second else "first")+" pass recommendation: "+v["review_note"],"evidence_path":r["path"],"line":v["line"],"sha256":r["sha256"],"scope":"full_entrypoint_static"}
+        expected={"path":path,"status":v["status"],"review_note":label+v["review_note"],"evidence_path":r["path"],"line":v["line"],"sha256":r["sha256"],"scope":"full_entrypoint_static"}
         if decisions.get(path)!=expected:raise ValueError("phase7 decision mismatch")
         counts[v["status"]]+=1;overlaid.add(path)
-    if sorted(pending)!=index["pending_candidates"] or dict(counts)!=index["dispositions"] or {p for p,d in decisions.items() if d["review_note"].startswith("Phase 7 RHODIZ-Fast ")}!=overlaid:
+    if sorted(pending)!=index["pending_candidates"] or dict(counts)!=index["dispositions"] or {p for p,d in decisions.items() if d["review_note"].startswith(("Phase 7 RHODIZ-Fast ","Phase 7 publisher review: "))}!=overlaid or {"skills/"+n for n,r in admitted.items() if r["review_note"].startswith("Phase 7 publisher review: ")}!=new_admitted:
         raise ValueError("phase7 overlay mismatch")
+
 
 def reconcile_script_triage(root, baseline_index):
     index=load(root/"audit/script-triage-index.json")

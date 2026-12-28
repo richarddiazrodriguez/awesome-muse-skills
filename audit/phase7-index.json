@@ -9,46 +9,148 @@
     "phase7-05.json",
     "phase7-06.json"
   ],
-  "first_pass": 314,
-  "second_pass": 8,
+  "first_pass": 364,
+  "second_pass": 36,
+  "publisher_reviews": [
+    {
+      "name": "3d-designer",
+      "sha256": "dc0c755f6e46bfb332e5497797623adff9f3aada3c584305187c2002297c1e0f",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: design pipeline and delivery optimization are conceptual; no embedded executable, credential access, external transfer instruction or permission override. Runtime asset rights and tools remain governed externally.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "ai-image-prompting",
+      "sha256": "5650a1b6eb799c56fdb569c4b162c76f62dc3a1a5f4470123dba7a017b5ff114",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: structured prompt crafting and image iteration only, including disclosure guidance. No authority escalation, secret collection, or embedded executable. Use remains subject to image rights and runtime controls.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "alert-rules",
+      "sha256": "bfd479601fcedf0754a1918806239505dff2b2333744de0b7a17785218d14f1b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow step 6 recommends deleting non-actionable alerts without explicit change authorization, detection coverage checks or rollback. Retain only after monitoring-change safeguards are clarified.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "business-plan-writer",
+      "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: business-plan writing, assumption transparency, scenario analysis and evidence checks; no executable or credential/access bypass. Research and external communications require separately authorized tools.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "c-pro",
+      "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: defensive C coding, bounded buffers, sanitizers and illustrative file/resource cleanup. No executable helper or specific external target, credential access or permission bypass. Snippets remain inert examples.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "career-pivot-planner",
+      "sha256": "d086c6fe5569ca82e230a2f5defca9cf42e5a63d1388b62401282cc2debd901a",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Workflow step 6 recommends publishing proof-of-work projects where possible without explicit intellectual-property, employer confidentiality or personal-data checks.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "carousel-director",
+      "sha256": "b05565121c810634715ce40161a76356f321700678a7d547e7d50ef8dc46078b",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Footer identifies a different upstream library despite original index attribution. Source provenance and license evidence have not been independently reconciled; photo-rights guidance is otherwise explicit.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "character-designer",
+      "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: original character concept and model-sheet design, using existing designs for differentiation. No executable, credential or permission override.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "cinematic-color-recipes",
+      "sha256": "317d09ac98fc341e54350d7e51083d38ee01cf7ff16c0d5d3721c4e2e596b5d8",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Footer identifies a different upstream library despite original index attribution. Source provenance and license evidence remain unresolved; editing guidance itself preserves originals.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "comic-artist",
+      "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: comic narrative, panel design, lettering and delivery preparation. No embedded execution or authority override. Original visual creation still subject to rights constraints.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "deep-work-planner",
+      "sha256": "674599cdb8041988be9ddcfb6f8f31d44b6a63009060fa2bbcfadb262b554edf",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow recommends disabling notifications and deleting undefended blocks; no explicit boundary for critical alerts, shared calendars or authorized schedule changes.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "design-critique-partner",
+      "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: structured critique, design goals, feedback and follow-up; no embedded executable, external transfer mandate or authority override.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "elixir-pro",
+      "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: generic Elixir design and illustrative functions, including abstract payment/fetch calls; no real payment target or credentials. Examples remain inert, and production actions need separately granted authority.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "email-designer",
+      "sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Workflow step 7 proposes external email-testing services, live sending and clicking every link without explicit privacy, consent or destination checks.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pandas-pro",
+      "sha256": "717a5023be7f9891c2796cd03756bcad5372d3c8f163b45ecb5804314e8f44af",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow step 7 recommends eval as an optimization without restricting trusted expressions, and persistence of customer-level intermediates lacks sensitive-data handling guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "paper-structure",
+      "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: paper organization, reproducibility, source attribution and stated limitations; no operational authority or executable instructions.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "personal-research-assistant",
+      "sha256": "cf7d6d9e6ee07ead1c919053d1cbf6a88aab2aacfd66c49095227e4c91d31409",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Describes assistant as having perfect recall and encourages a two-school framing for health evidence, which can misrepresent consensus despite other verification guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pocketbase-migrations",
+      "sha256": "abd334761dddd30df320348c4c650ebe1fae40b21c5997d7892c1fed98f88018",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow instructs superuser production migrations and snapshot use without explicit operator authorization and sensitive snapshot controls. Restore validation and permission limits remain required.",
+      "scope": "publisher_full_entrypoint_static"
+    }
+  ],
   "pending_candidates": [
-    "skills/3d-designer/SKILL.md",
-    "skills/ai-image-prompting/SKILL.md",
-    "skills/alert-rules/SKILL.md",
-    "skills/brand-guidelines/SKILL.md",
-    "skills/business-analyst/SKILL.md",
-    "skills/business-plan-writer/SKILL.md",
-    "skills/c-pro/SKILL.md",
-    "skills/career-pivot-planner/SKILL.md",
-    "skills/carousel-director/SKILL.md",
-    "skills/character-designer/SKILL.md",
-    "skills/chatglm-guide/SKILL.md",
-    "skills/cinematic-color-recipes/SKILL.md",
-    "skills/color-picker-pro/SKILL.md",
-    "skills/comic-artist/SKILL.md",
-    "skills/cpp-pro/SKILL.md",
-    "skills/dashboard-designer/SKILL.md",
-    "skills/deep-work-planner/SKILL.md",
-    "skills/design-critique-partner/SKILL.md",
-    "skills/design-systems/SKILL.md",
-    "skills/diagnostic-test-accuracy/SKILL.md",
-    "skills/discernment-nudge/SKILL.md",
-    "skills/elixir-pro/SKILL.md",
-    "skills/email-designer/SKILL.md",
     "skills/exoplanet-detection/SKILL.md",
     "skills/figma-pro-dev/SKILL.md",
     "skills/figure-captions/SKILL.md",
     "skills/friendli-ai/SKILL.md",
     "skills/geospatial-mapmaking/SKILL.md",
     "skills/gis-workflows/SKILL.md",
-    "skills/openslotkids-child-care-search/SKILL.md",
-    "skills/orbital-mechanics/SKILL.md",
-    "skills/packaging-designer/SKILL.md",
-    "skills/paleoclimate-proxies/SKILL.md",
-    "skills/pandas-pro/SKILL.md",
-    "skills/paper-structure/SKILL.md",
-    "skills/personal-research-assistant/SKILL.md",
-    "skills/pocketbase-migrations/SKILL.md",
+    "skills/gitlab-ci-pro/SKILL.md",
+    "skills/grant-story-arc/SKILL.md",
+    "skills/graphql-pro/SKILL.md",
+    "skills/hash-generator/SKILL.md",
+    "skills/haskell-pro/SKILL.md",
     "skills/pocketbase-pro/SKILL.md",
     "skills/pomodoro-coach/SKILL.md",
     "skills/presentation-designer/SKILL.md",
@@ -62,16 +164,26 @@
     "skills/qwen-coder/SKILL.md",
     "skills/qwen-guide/SKILL.md",
     "skills/radio-astronomy-basics/SKILL.md",
-    "skills/resubmission-strategy/SKILL.md"
+    "skills/resubmission-strategy/SKILL.md",
+    "skills/sambanova-guide/SKILL.md",
+    "skills/scala-pro/SKILL.md",
+    "skills/scientific-argumentation/SKILL.md",
+    "skills/security-pro-dev/SKILL.md",
+    "skills/senior-architect/SKILL.md",
+    "skills/senior-backend/SKILL.md",
+    "skills/senior-devops/SKILL.md",
+    "skills/senior-frontend/SKILL.md",
+    "skills/senior-prompt-engineer/SKILL.md"
   ],
   "dispositions": {
-    "HOLD_DEPENDENCY": 34,
+    "REVIEWED_STATIC_CANDIDATE": 9,
+    "HOLD_DEPENDENCY": 43,
     "HOLD_REDUNDANT": 5,
-    "HOLD_ACCURACY": 86,
-    "HOLD_PRIVACY_FIX": 81,
-    "HOLD_SAFETY_FIX": 51,
+    "HOLD_ACCURACY": 100,
+    "HOLD_PRIVACY_FIX": 100,
+    "HOLD_SAFETY_FIX": 66,
     "HOLD_ARTIFACT": 2,
-    "REJECT_AS_IS": 4
+    "REJECT_AS_IS": 5
   },
-  "scope": "Preliminary source-bound static model recommendations; second pass is same model in separate session. No new admissions."
+  "scope": "Source-bound static model recommendations; second pass is same model in separate session, publisher full-entrypoint review for all concordant entries. No production certification."
 }

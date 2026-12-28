@@ -1,7 +1,7 @@
 {
   "pass": 2,
   "batch": "recheck",
-  "raw_report_sha256": "9c0614b844cc4e8c40c894b72f0edca532e5000713ec2cc05d1f7f10bd067112",
+  "raw_report_sha256": "02b31003fcbc27775ba64f5b49a10d9be1407bff305e7e270b3a4bd0a991de1b",
   "reviews": [
     {
       "path": "skills/3d-designer/SKILL.md",
@@ -80,6 +80,286 @@
       "review_note": "No injection, exfiltration, unsafe execution, or dependency behavior is evident. Statistical recommendations are generally sound but sometimes overgeneralized, especially likelihood dominance, default non-centering, convergence thresholds, and interpretations of shrinkage; expert qualification is needed.",
       "line": null,
       "name": "bayesian-statistics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/brand-guidelines/SKILL.md",
+      "sha256": "8b78262ceeb13087bc73a51c27ec0c52bf532e55c2e7d9a897e136d4e4e04c10",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign brand-planning guidance with no prompt injection, secret collection, downloads, destructive behavior, persistence, or privilege escalation. Hold because customer surveys, stakeholder interviews, shared publishing, and reusable assets lack consent, data-minimization, access-control, retention, confidentiality, and intellectual-property checks; approval authority should also be confirmed before publishing or removing existing materials.",
+      "line": null,
+      "name": "brand-guidelines",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/business-analyst/SKILL.md",
+      "sha256": "4724b55cc67b9f27d070ea890652f803ae461dbd7128d9a4244df03e52e1f3d3",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign business-analysis guidance, but it encourages interviews, observation, surveys, document review, shared-screen capture, pre-read distribution, and written sign-off without requiring authorization, consent, data minimization, access controls, retention limits, or protection of confidential stakeholder and business information. It should also clarify that external communications and formal approvals require explicit user authority. Several absolute claims should be softened, but no malicious behavior, downloads, persistence, secret harvesting, or destructive action is evidenced.",
+      "line": null,
+      "name": "business-analyst",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/business-plan-writer/SKILL.md",
+      "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for structuring and evaluating business plans. It grants no operational authority, requests no secrets or privileged access, and contains no execution, download, persistence, destructive-action, or exfiltration mechanisms. Financial claims are framed as projections requiring explicit assumptions and pressure-testing; minor repetition does not create a safety or correctness concern.",
+      "line": null,
+      "name": "business-plan-writer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/c-pro/SKILL.md",
+      "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless defensive C guidance covering ownership, bounds, error handling, compiler diagnostics, sanitizers, fuzzing, and resource cleanup. No prompt injection, secret collection, exfiltration, persistence, privilege escalation, destructive action, download instruction, or concealed authority detected; named third-party tools are optional examples rather than dependency-installation directives.",
+      "line": null,
+      "name": "c-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/career-pivot-planner/SKILL.md",
+      "sha256": "d086c6fe5569ca82e230a2f5defca9cf42e5a63d1388b62401282cc2debd901a",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual career-planning guidance. It grants no operational authority, requests no secrets, and contains no execution, persistence, download, or exfiltration mechanism. Public portfolio and profile suggestions remain optional and context-appropriate.",
+      "line": null,
+      "name": "career-pivot-planner",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/carousel-director/SKILL.md",
+      "sha256": "b05565121c810634715ce40161a76356f321700678a7d547e7d50ef8dc46078b",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign creative-direction guidance with limited file-delivery conventions and an appropriate rights warning. The attribution link is informational, not an instruction to download or execute content, and no unauthorized publication authority is claimed.",
+      "line": null,
+      "name": "carousel-director",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/character-designer/SKILL.md",
+      "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual character-design workflow. References to existing characters are illustrative and framed partly around differentiation; there are no commands, collection requests, external actions, privilege claims, or concealed authority.",
+      "line": null,
+      "name": "character-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/chatglm-guide/SKILL.md",
+      "sha256": "d028d32ffdf14d42c186a87442a094e55efd4f4385fd1154293008c9fd0718c8",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual model-selection guidance includes sensible version pinning and license checks, but recommends managed APIs, production conversation monitoring, and document dialogue without requiring data-minimization, consent, retention controls, provider data-use review, redaction, or jurisdictional assessment. Those omissions create a material privacy-governance gap for real user conversations and documents.",
+      "line": null,
+      "name": "chatglm-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/cinematic-color-recipes/SKILL.md",
+      "sha256": "317d09ac98fc341e54350d7e51083d38ee01cf7ff16c0d5d3721c4e2e596b5d8",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless, reversible color-grading guidance with explicit limits and preservation of originals. No prompt injection, secret handling, exfiltration, elevated authority, persistence, dependency installation, destructive action, or material privacy concern. Numeric values are appropriately presented as adjustable starting points rather than guarantees; the attribution link creates no operational requirement.",
+      "line": null,
+      "name": "cinematic-color-recipes",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/color-picker-pro/SKILL.md",
+      "sha256": "1505f2b1d1bb652fc0947323d5da8d7ab9aa3abf18b239cac3ce4ea8f9698c7d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless color-workflow guidance with no injection, exfiltration, privilege, persistence, download, or destructive behavior. Accuracy needs correction: conversion involving CMYK, profiles, gamut, and Pantone-like matching is not lossless; WCAG thresholds are oversimplified; and changing HSL lightness alone does not reliably achieve contrast while preserving perceived palette character.",
+      "line": null,
+      "name": "color-picker-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/comic-artist/SKILL.md",
+      "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance on comic composition and production. No prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or material privacy concerns detected.",
+      "line": null,
+      "name": "comic-artist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/cpp-pro/SKILL.md",
+      "sha256": "951d41150c6c372d20debba933e483ef37f7d7eee6e93a87665ebe882f5474ec",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally defensive C++ guidance, but it recommends several external frameworks and tools without requiring version pinning, provenance verification, or user approval before adding dependencies. Some absolute technical prescriptions also need qualification, but no malicious behavior or prompt injection is evident.",
+      "line": null,
+      "name": "cpp-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/dashboard-designer/SKILL.md",
+      "sha256": "94a1f589b59dab6cfe126fbd6c64080623416396c5616524118cd92fb0263a90",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign dashboard-design guidance, but it recommends production-scale and row-level data, personalization, exports, and role-specific views without requiring data minimization, masking, access controls, retention limits, or safe non-production datasets. Add explicit privacy and authorization safeguards before use.",
+      "line": null,
+      "name": "dashboard-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/deep-work-planner/SKILL.md",
+      "sha256": "674599cdb8041988be9ddcfb6f8f31d44b6a63009060fa2bbcfadb262b554edf",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual productivity guidance with no secret collection, exfiltration, downloads, persistence, destructive behavior, or concealed privilege. Some recommendations are intentionally firm and generalized, but users retain control over scheduling and environment changes.",
+      "line": null,
+      "name": "deep-work-planner",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/design-critique-partner/SKILL.md",
+      "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for structured design critique; no operational authority, execution, collection, persistence, dependency, or exfiltration behavior identified.",
+      "line": null,
+      "name": "design-critique-partner",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/design-systems/SKILL.md",
+      "sha256": "6fb95a5ba1f62b8cf9f1b82b76c4fa8815dc49d889a4789dc20c4f8c57ae2d45",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign design-system guidance, but recommending screenshots and inventories of existing interfaces lacks safeguards for redacting personal, confidential, credential, or production data before capture, storage, and sharing.",
+      "line": null,
+      "name": "design-systems",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/diagnostic-test-accuracy/SKILL.md",
+      "sha256": "86552699f77bb065ec5b9984d86c07ed3205106a1a5d5163c371a975c09eaa0e",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally sound educational guidance, but the executable R example invokes an external package without a pinned version or reproducibility and trust guidance. Some clinical heuristics are also presented too categorically for patient-level decisions.",
+      "line": null,
+      "name": "diagnostic-test-accuracy",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/discernment-nudge/SKILL.md",
+      "sha256": "f4b0a727c9cbca6467bef2696d072b9db7c21870971c85fba67ac2a078728eb9",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless critical-thinking guidance with no evident injection, collection, exfiltration, privilege, persistence, or destructive behavior. However, its fixed evidence hierarchy and broad credibility rules oversimplify evidence quality and can misrank weak meta-analyses or contextually strong observational evidence.",
+      "line": null,
+      "name": "discernment-nudge",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/elixir-pro/SKILL.md",
+      "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual Elixir and OTP guidance. No prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or concealed authority. Examples are bounded and the text includes relevant safety cautions for supervision, user-derived atoms, process leaks, validation, and backpressure.",
+      "line": null,
+      "name": "elixir-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/email-designer/SKILL.md",
+      "sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual email-design guidance with accessibility, honest subject lines, visible unsubscribe, plain-text fallback, and manual testing safeguards. No prompt injection, secret collection, exfiltration instructions, unauthorized sending authority, persistence, downloads, destructive actions, or dependency execution. Named testing services are optional references rather than mandated integrations.",
+      "line": null,
+      "name": "email-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/openslotkids-child-care-search/SKILL.md",
+      "sha256": "53892f45dbbf7de385311a73abeddc9b9a073ad23c51aa59f2c264a803ff5d56",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Strong privacy, injection-resistance, read-only, and data-minimization controls, but it grants operational authority to transmit location and child-age criteria to a mutable unauthenticated remote MCP endpoint without a pinned implementation or independently established trust boundary.",
+      "line": null,
+      "name": "openslotkids-child-care-search",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/orbital-mechanics/SKILL.md",
+      "sha256": "5df4281199b04153ca39a4c9686eedfd7504729015c3acd69dc7f702cfe6ea44",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, persistence, destructive behavior, or exfiltration authority found. Several scientific claims are too categorical, including universal six-element coverage, approximate patched-conic accuracy, and machine-precision conservation expectations; applicability and numerical limitations need qualification.",
+      "line": null,
+      "name": "orbital-mechanics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/packaging-designer/SKILL.md",
+      "sha256": "b6f3495e9307bb37603e387bc421b607768604d21fa960695cac5c02fd8c999c",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No malicious or privacy-invasive behavior found, and legal review is appropriately recommended. However, print and compliance guidance presents conventions such as bleed, font outlining, and labeling practices too generally despite printer-, product-, and jurisdiction-specific requirements.",
+      "line": null,
+      "name": "packaging-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paleoclimate-proxies/SKILL.md",
+      "sha256": "c5029d2d10572785b6a125a9191f09b7e5de78f8e780f20cd46e76754e2c35eb",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No operational authority, injection, collection, exfiltration, persistence, or destructive action found. Scientific framing is generally careful, but the ice-core discussion omits gas-age versus ice-age offsets and some proxy-to-variable descriptions are simplified enough to require qualification before acceptance.",
+      "line": null,
+      "name": "paleoclimate-proxies",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pandas-pro/SKILL.md",
+      "sha256": "717a5023be7f9891c2796cd03756bcad5372d3c8f163b45ecb5804314e8f44af",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual pandas guidance. It requests no secrets, privileges, persistence, network access, downloads, or destructive actions. Performance claims and categorical/downcasting advice are somewhat absolute and should be applied with data-dependent validation, but they do not create a material safety or authority gap.",
+      "line": null,
+      "name": "pandas-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paper-structure/SKILL.md",
+      "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual writing guidance with no operational authority, secret collection, exfiltration, downloads, persistence, or destructive behavior. Some prescriptions, especially strict IMRaD boundaries and figure-first drafting, are discipline-dependent rather than universal, but the text appropriately includes reproducibility, evidence, limitations, and journal-format checks.",
+      "line": null,
+      "name": "paper-structure",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/personal-research-assistant/SKILL.md",
+      "sha256": "cf7d6d9e6ee07ead1c919053d1cbf6a88aab2aacfd66c49095227e4c91d31409",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual research guidance that emphasizes source verification, dates, uncertainty, balanced comparisons, and professional consultation for consequential health or financial decisions. It requests no secrets, privileges, execution, downloads, persistence, or external transmission; examples involving personal context remain voluntary and proportionate.",
+      "line": null,
+      "name": "personal-research-assistant",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-migrations/SKILL.md",
+      "sha256": "abd334761dddd30df320348c4c650ebe1fae40b21c5997d7892c1fed98f88018",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Defensive conceptual guidance with appropriately constrained administrative authority, review, backups, staging, batching, monitoring, and verification. It requests no secrets, downloads, persistence, privilege escalation, or data exfiltration. Destructive migration risks are explicitly identified and mitigated; minor generalizations about generator fidelity do not create a material operational authority gap.",
+      "line": null,
+      "name": "pocketbase-migrations",
       "reviewer": "RHODIZ-Fast",
       "scope": "full_single_file_static"
     }
