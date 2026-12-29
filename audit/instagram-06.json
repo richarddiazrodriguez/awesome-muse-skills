@@ -1,0 +1,69 @@
+{
+  "commit": "368da72afaf21b1b34bb2b603318d2a4eac06626",
+  "counts": {
+    "text_read": 5,
+    "uninspected_binary": 1
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 1064,
+      "git_oid": "0da24656ff9428ece5ca2bb02086ef50395fd5da",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "23200f658f313001435b31c368c9e2bd0355ff915269a34143338d349d091eb8"
+    },
+    {
+      "binary": false,
+      "bytes": 1732,
+      "git_oid": "8c4c1b6c6c35500d753da026bbda2a9dbca2929c",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "1d285e895f95468395d6f66717804923f167ff5736e405c38537415defd1d80f"
+    },
+    {
+      "binary": true,
+      "bytes": 634573,
+      "git_oid": "c693bd5b24c83f323fb8d11b2b459f53c3274ef0",
+      "mode": "100644",
+      "path": "assets/muse-ai-qq-group.jpg",
+      "review": "uninspected_binary",
+      "sha256": "70ebd21e18a6041c7ceebc4fb79d5daadcc3042761022e79f97183b98b53d48b"
+    },
+    {
+      "binary": false,
+      "bytes": 3089,
+      "git_oid": "a2d4f65a220a0148e35bcd8690f3cbb3fb0d382d",
+      "mode": "100644",
+      "path": "skills/muse-active-learning/SKILL.md",
+      "review": "text_read",
+      "sha256": "7a17148350cb5a2145955aaa790a149499b808f85991dd9a931a016d1e3db447"
+    },
+    {
+      "binary": false,
+      "bytes": 579,
+      "git_oid": "63fd0667d6799e8047b8ac5bbb6317bec0e7101c",
+      "mode": "100644",
+      "path": "skills/muse-active-learning/templates/AGENTS-snippet.md",
+      "review": "text_read",
+      "sha256": "0c47060682fc3a30a64976d2cac72912ad8b7ecdcc52b406ec29424276c4c496"
+    },
+    {
+      "binary": false,
+      "bytes": 858,
+      "git_oid": "c225db8f920bae0e0582fcdde8f24d157fab29b5",
+      "mode": "100644",
+      "path": "skills/muse-active-learning/templates/方法.md",
+      "review": "text_read",
+      "sha256": "4059e5d34630adf8dd112e42ff17237c8e02a6b8ff7009ee314ba76a9f16e4db"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "shuo4476-ship-it/muse-active-learning",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "36e24b4ddbbd205294379d33c7e8632572b97a29"
+}

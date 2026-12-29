@@ -1,0 +1,102 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "baseline_tree": "9028a1016be1a2b61853f9b30f68b960f877bb85",
+  "candidate_count": 8,
+  "candidates": [
+    {
+      "commit": "9120a16265fd01f2ac7b5678e5f76dc9847eccd3",
+      "disposition": "HOLD",
+      "file_count": 8,
+      "repository": "HUANG-J-J/muse-skill-scout",
+      "sha256": "151d2ed8d92dd6af8d150d2014ee59bb8e67f6b8f368dcc3f5f6ea92e89bd916",
+      "shard": "instagram-00.json",
+      "tree": "8fb84f688986858de9dd41134dd85ca6f347fa30"
+    },
+    {
+      "commit": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+      "disposition": "HOLD",
+      "file_count": 24,
+      "repository": "Jonnyhlkw/muse-xkit",
+      "sha256": "bd60721a368c53b6eb94d38a22b14337f29e2c8566513849f815f2a8fbc437a3",
+      "shard": "instagram-01.json",
+      "tree": "9b9ee58d072a7de141c6e2bf8e1920d74cadc10e"
+    },
+    {
+      "commit": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+      "disposition": "HOLD",
+      "file_count": 136,
+      "repository": "Panniantong/Agent-Reach",
+      "sha256": "42bbf3cde03c4797b58e352de56d9df635cdf15247d1c2a07c502b86a3cd2daa",
+      "shard": "instagram-02.json",
+      "tree": "2992f3cac1331e6dee02687ae044d7ba19f6e0a0"
+    },
+    {
+      "commit": "fa972597fb282f396078c84d54709ec4e88291e5",
+      "disposition": "HOLD",
+      "file_count": 18,
+      "repository": "masonmosen/muse-video-prompt-skill",
+      "sha256": "69b933acb6453fa46973ca96a8212f0caf1271967fa7903600063ca6f1f9a43c",
+      "shard": "instagram-03.json",
+      "tree": "8b7a798c3a46fcfc0e2f92397afe8c4df9d9f72b"
+    },
+    {
+      "commit": "cbd4c448810a842ac4a53b82ef4d82ea5e1816de",
+      "disposition": "HOLD",
+      "file_count": 165,
+      "repository": "museaigen/awesome-muse-prompts",
+      "sha256": "b7d609f46c7959e8d5eb568b2c8161af9d36813b526574ef1df4a455d08a1346",
+      "shard": "instagram-04.json",
+      "tree": "59ed5dc55f36400fac9644d59ad05629a765e9a1"
+    },
+    {
+      "commit": "50083fb7c249db103ae8b46bacb4226e57390eb4",
+      "disposition": "HOLD",
+      "file_count": 11,
+      "repository": "rinke-zk/muse-doctor",
+      "sha256": "a0b172c6cf4bae88f5caea66ef0984d692957938e5604f88821b7ebfad5f7144",
+      "shard": "instagram-05.json",
+      "tree": "d0746ec2a9723e3388c122b52d0cea0fe728783f"
+    },
+    {
+      "commit": "368da72afaf21b1b34bb2b603318d2a4eac06626",
+      "disposition": "HOLD",
+      "file_count": 6,
+      "repository": "shuo4476-ship-it/muse-active-learning",
+      "sha256": "71d43d59a1e1d30fe3e499257d070a7958408b2f8cd4b7497241ec1626da8373",
+      "shard": "instagram-06.json",
+      "tree": "36e24b4ddbbd205294379d33c7e8632572b97a29"
+    },
+    {
+      "commit": "b77c30f6a88bf6382039d47be3e20cb746cfe526",
+      "disposition": "HOLD",
+      "file_count": 13,
+      "repository": "zhenbai123/muse-skill-manager",
+      "sha256": "dc2b9ab3d49ee565bf39c11368c8b310913c939abca9483c905272b7787aa695",
+      "shard": "instagram-07.json",
+      "tree": "af858b49758fd7688d4e2d18d3626cf23b0e9a83"
+    }
+  ],
+  "counts": {
+    "partial_text": 3,
+    "text_read": 215,
+    "uninspected_binary": 158,
+    "uninspected_text": 5
+  },
+  "file_count": 381,
+  "prompts_chunks_reviewed": 40,
+  "prompts_chunks_total": 255,
+  "scope": "separate metadata-only static-review checkpoint; no admission, no binary inspection, no exact Instagram provenance confirmation",
+  "shards": [
+    "instagram-00.json",
+    "instagram-01.json",
+    "instagram-02.json",
+    "instagram-03.json",
+    "instagram-04.json",
+    "instagram-05.json",
+    "instagram-06.json",
+    "instagram-07.json"
+  ],
+  "source_chunk_manifest_sha256": "bdf02206320bfe1a2def82b545f54e197ca94912816867b6668b59f738067a44",
+  "source_index_sha256": "01e212925636d22f8cb1a35903a261472930ee150d8e56fa524638c6de009c73",
+  "source_review_sha256": "0cf03305cdb8ef6bfe6136cee4628eb27cadbab2ef83b32f6f5cef3e28981a7f"
+}

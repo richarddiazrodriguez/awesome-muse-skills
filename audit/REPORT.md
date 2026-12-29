@@ -207,3 +207,7 @@ Historical targeted-only findings had counted as individual negative decisions, 
 ## Phase 10 - canonical recheck supplements
 
 Two category-only corrected checkpoints, exact source file sets, modes, bytes, Git blob OIDs and SHA-256 independently verified against baseline; prior decisions retained. 26 of 31 targeted-only paths now have full textual rechecks, five remain. 2017 dispositions, 2012 full textual evidence or historical single-file full-entrypoint claims. No admission changes or binary certification.
+
+## Separate Instagram candidate checkpoint
+
+Eight pinned candidate repositories; 381 file identities revalidated against exact Git objects and baseline blob inventory, zero exact blob overlaps. 215 full textual review attestations, 3 partial texts, 5 unread texts, 158 uninspected binary files. 40 of 255 prompt chunks were recorded as read. All candidates remain HOLD, excluded from the 3485 baseline. Exact Instagram provenance is uncorroborated. This is metadata-only evidence; no source code execution or certification.

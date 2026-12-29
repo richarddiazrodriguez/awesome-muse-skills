@@ -51,6 +51,14 @@ class GateTests(unittest.TestCase):
     def test_manifest_symlink(self):
         p=self.root/"audit/admitted.json"; p.rename(self.root/"other.json"); p.symlink_to(self.root/"other.json")
         self.rejects()
+    def test_instagram_count_relocked(self):
+        p="audit/instagram-index.json"
+        self.mutate_json(p,lambda a:a["counts"].update(text_read=381));self.relock(p);self.rejects()
+    def test_instagram_candidate_admission_relocked(self):
+        p="audit/instagram-index.json"
+        self.mutate_json(p,lambda a:a["candidates"][0].update(disposition="ADMITTED"));self.relock(p);self.rejects()
+    def test_instagram_shard_tamper(self):
+        self.mutate_json("audit/instagram-00.json",lambda a:a.update(disposition="ADMITTED"));self.rejects()
     def test_inventory_tampering(self):
         p=self.root/"audit/baseline/skills-01.json"
         with p.open("a") as f: f.write(" ")

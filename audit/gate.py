@@ -360,6 +360,44 @@ def reconcile_script_triage(root, baseline_index):
     if required-seen or len(seen)!=index["count"] or dict(count)!=index["counts"] or dict(kinds)!=index["kinds"] or dict(signals)!=index["signals"]:
         raise ValueError("script triage coverage/count mismatch")
 
+def reconcile_instagram(root):
+    index=load(root/"audit/instagram-index.json")
+    pins={'HUANG-J-J/muse-skill-scout': ('9120a16265fd01f2ac7b5678e5f76dc9847eccd3', '8fb84f688986858de9dd41134dd85ca6f347fa30'), 'Jonnyhlkw/muse-xkit': ('72602c6dbecf3ae7927119e6e5e00788a8701705', '9b9ee58d072a7de141c6e2bf8e1920d74cadc10e'), 'Panniantong/Agent-Reach': ('6b0b283ef90c6078ba1e49d84bfd8b1b24b05722', '2992f3cac1331e6dee02687ae044d7ba19f6e0a0'), 'masonmosen/muse-video-prompt-skill': ('fa972597fb282f396078c84d54709ec4e88291e5', '8b7a798c3a46fcfc0e2f92397afe8c4df9d9f72b'), 'museaigen/awesome-muse-prompts': ('cbd4c448810a842ac4a53b82ef4d82ea5e1816de', '59ed5dc55f36400fac9644d59ad05629a765e9a1'), 'rinke-zk/muse-doctor': ('50083fb7c249db103ae8b46bacb4226e57390eb4', 'd0746ec2a9723e3388c122b52d0cea0fe728783f'), 'shuo4476-ship-it/muse-active-learning': ('368da72afaf21b1b34bb2b603318d2a4eac06626', '36e24b4ddbbd205294379d33c7e8632572b97a29'), 'zhenbai123/muse-skill-manager': ('b77c30f6a88bf6382039d47be3e20cb746cfe526', 'af858b49758fd7688d4e2d18d3626cf23b0e9a83')}
+    if index["baseline"]!=BASE or index["baseline_tree"]!="9028a1016be1a2b61853f9b30f68b960f877bb85" or index["candidate_count"]!=8:
+        raise ValueError("invalid separate candidate scope")
+    seen=set(); counts={}; allchunks=0; readchunks=0
+    if len(index["candidates"])!=8 or len(index["shards"])!=8 or {x["shard"] for x in index["candidates"]}!=set(index["shards"]):
+        raise ValueError("candidate inventory mismatch")
+    for item in index["candidates"]:
+        name=item["repository"]; shard=item["shard"]
+        if name in seen or name not in pins or (item["commit"],item["tree"])!=pins[name] or item["disposition"]!="HOLD":
+            raise ValueError("candidate identity or disposition mismatch")
+        seen.add(name); p=root/"audit"/shard
+        if digest(p.read_bytes())!=item["sha256"]: raise ValueError("candidate evidence mismatch")
+        a=load(p)
+        if any(a[k]!=item[k] for k in ("repository","commit","tree","disposition")) or a["provenance"]!="EXACT_INSTAGRAM_LINK_UNCORROBORATED" or a["same_blob_any_path"]!=0 or a["same_path_same_blob"]!=0:
+            raise ValueError("candidate metadata mismatch")
+        paths=set(); local={}
+        for f in a["files"]:
+            path=f["path"]; status=f["review"]; binary=f["binary"]
+            if not isinstance(path,str) or not path or path.startswith("/") or any(x in ("",".","..") for x in path.split("/")) or path in paths or f["mode"] not in ("100644","100755") or not re.fullmatch(r"[0-9a-f]{40}",f["git_oid"]) or not HEX.fullmatch(f["sha256"]) or type(f["bytes"]) is not int or f["bytes"]<0 or type(binary) is not bool or status not in ("text_read","partial_text","uninspected_text","uninspected_binary") or binary!=(status=="uninspected_binary"):
+                raise ValueError("invalid candidate file review")
+            paths.add(path); local[status]=local.get(status,0)+1; counts[status]=counts.get(status,0)+1
+            if name=="museaigen/awesome-muse-prompts":
+                end=0; done=0; chunks=f["chunks"]
+                for q in chunks:
+                    if q["start"]!=end or type(q["end"]) is not int or q["end"]<=end or q["end"]>f["bytes"] or not HEX.fullmatch(q["sha256"]) or type(q["reviewed"]) is not bool:
+                        raise ValueError("candidate chunk mismatch")
+                    end=q["end"]; done+=int(q["reviewed"])
+                if binary and chunks or not binary and end!=f["bytes"] or status=="text_read" and done!=len(chunks) or status=="partial_text" and not 0<done<len(chunks) or status.startswith("uninspected") and done:
+                    raise ValueError("incomplete candidate file counted")
+                allchunks+=len(chunks); readchunks+=done
+            elif "chunks" in f or status not in ("text_read","uninspected_binary"):
+                raise ValueError("candidate scope mismatch")
+        if len(paths)!=item["file_count"] or local!=a["counts"]:raise ValueError("candidate file count mismatch")
+    if seen!=set(pins) or counts!=index["counts"] or sum(counts.values())!=index["file_count"] or index["file_count"]!=381 or allchunks!=index["prompts_chunks_total"] or readchunks!=index["prompts_chunks_reviewed"]:
+        raise ValueError("candidate aggregate mismatch")
+
 def validate(root):
     if not stat.S_ISDIR(root.lstat().st_mode):raise ValueError("unsafe root")
     # Verify notice, inventory shards and all baseline evidence against a separate lock.
@@ -371,7 +409,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","phase10","script-triage","text-risk"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","phase10","script-triage","text-risk","instagram"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -438,6 +476,7 @@ def validate(root):
     reconcile_phase8(root,index,source,expected,decided)
     reconcile_phase9(root,index,source,expected,decided)
     reconcile_phase10(root,index,source,expected,decided)
+    reconcile_instagram(root)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}

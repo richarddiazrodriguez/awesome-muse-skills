@@ -1,0 +1,113 @@
+{
+  "commit": "50083fb7c249db103ae8b46bacb4226e57390eb4",
+  "counts": {
+    "text_read": 11
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 474,
+      "git_oid": "61faad599d050fc445dde0e5be3f9c2cb81984be",
+      "mode": "100644",
+      "path": ".github/workflows/ci.yml",
+      "review": "text_read",
+      "sha256": "a8208754c7abbd29690255f2b845a87931d709251893e5a9ec2c23a6e41383e9"
+    },
+    {
+      "binary": false,
+      "bytes": 19,
+      "git_oid": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+      "mode": "100644",
+      "path": ".gitignore",
+      "review": "text_read",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    {
+      "binary": false,
+      "bytes": 59,
+      "git_oid": "55e4ca60bf64dfdbdeccddcd67c12bf13bc5a6b1",
+      "mode": "100644",
+      "path": ".muse-doctor-ignore",
+      "review": "text_read",
+      "sha256": "37140eddd7b21a080ad3bd8115c2c7af6d473923684b31cbae97921ed9d1da7b"
+    },
+    {
+      "binary": false,
+      "bytes": 362,
+      "git_oid": "a96f2aa1d1affbdc7e340c0cb2325a350784c6af",
+      "mode": "100644",
+      "path": "CONTRIBUTING.md",
+      "review": "text_read",
+      "sha256": "a0c9160a1e1315885ea046abeee0ff075c9c5c2eeda784d806867fbb00151084"
+    },
+    {
+      "binary": false,
+      "bytes": 1065,
+      "git_oid": "b71b8c7d22e20904b1e0036f74284bcb2bd9724b",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "74659e58e4f4b0b5782428fe872f0703b8c3121ef0e9c3e35c4d869224ca3ef0"
+    },
+    {
+      "binary": false,
+      "bytes": 5902,
+      "git_oid": "ece930bec5fc1609d5c322aed075705ac47fdf7f",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "f365ae08c6831098cb91d945eaa66ec7436f5852613c002650ccc00733e06fe1"
+    },
+    {
+      "binary": false,
+      "bytes": 33254,
+      "git_oid": "c72341fb1b0e0f1e572af31df6439778b5f3baf9",
+      "mode": "100644",
+      "path": "muse_doctor.py",
+      "review": "text_read",
+      "sha256": "99f09d7e701c8b17fdf655f51ad9508f544ac74713618019564da60e09008125"
+    },
+    {
+      "binary": false,
+      "bytes": 2941,
+      "git_oid": "946a751114b33c832f78482d56ccbd1718e010f4",
+      "mode": "100644",
+      "path": "skills/muse-doctor/SKILL.md",
+      "review": "text_read",
+      "sha256": "75a27fac0502ac222b3c7d7bc78c589696763a87c45b196fc2f3379fbaaad8c5"
+    },
+    {
+      "binary": false,
+      "bytes": 383,
+      "git_oid": "b375cee5c0ba11ed06ec803235ee2bd2fac3c881",
+      "mode": "100644",
+      "path": "templates/AGENTS.example.md",
+      "review": "text_read",
+      "sha256": "22b4c6035fa18ebbc064acb94cdf5876b4e11955885c2121c31c792259e1a51b"
+    },
+    {
+      "binary": false,
+      "bytes": 227,
+      "git_oid": "bd42df47924f1e92ed747193f6a21283079314ca",
+      "mode": "100644",
+      "path": "templates/SOUL.example.md",
+      "review": "text_read",
+      "sha256": "efc27606764464e76933d1463af2eed03284d3f3df36e7b882e8736e5734c71a"
+    },
+    {
+      "binary": false,
+      "bytes": 11843,
+      "git_oid": "df7e53b9bdf84e324af84202f2005dbc5f79e6b8",
+      "mode": "100644",
+      "path": "tests/test_muse_doctor.py",
+      "review": "text_read",
+      "sha256": "14e76e48508d550c900d927b4fc4110adac0f22b3724967230453fcac9269b46"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "rinke-zk/muse-doctor",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "d0746ec2a9723e3388c122b52d0cea0fe728783f"
+}

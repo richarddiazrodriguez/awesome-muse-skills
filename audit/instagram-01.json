@@ -1,0 +1,230 @@
+{
+  "commit": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+  "counts": {
+    "text_read": 24
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 1338,
+      "git_oid": "fc1b408a0741ca8ea7f5e609b5c8509614e0f23c",
+      "mode": "100644",
+      "path": ".github/release-notes-v3.0.1.md",
+      "review": "text_read",
+      "sha256": "5da6bd7c3d1c100bcec9790e00568e637c954864d9edb04b4338bc9ae2a23f5c"
+    },
+    {
+      "binary": false,
+      "bytes": 875,
+      "git_oid": "f5575337ac8e9b3d92a68315ffc8cc4f5df4a6a4",
+      "mode": "100644",
+      "path": ".github/workflows/release.yml",
+      "review": "text_read",
+      "sha256": "5d7255fe7a2015896d40f468da94228d10d0589204a9a79dc2b046e35f34a0eb"
+    },
+    {
+      "binary": false,
+      "bytes": 187,
+      "git_oid": "121100a866410c6bc433f36e0fe8c703434e4ddb",
+      "mode": "100644",
+      "path": ".gitignore",
+      "review": "text_read",
+      "sha256": "101fd088d7a95ba55f02d4432a892c6d1a252a76ac1f56e70b5124da7abd14bc"
+    },
+    {
+      "binary": false,
+      "bytes": 1066,
+      "git_oid": "8c305c70bc3b41fbdae8b58353d0376f61fcf523",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "6f060082b775eb3164a4ee891f0eebf3f26c7063f61fa8a1fedb21c97214fbb3"
+    },
+    {
+      "binary": false,
+      "bytes": 29513,
+      "git_oid": "1324dc90795b55883255b6009ef19aec76c6c53e",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "c844ed8d7bbaa21125effeeadba606c64ad5f31cb9b4b60a1e6c90a1a93b0632"
+    },
+    {
+      "binary": false,
+      "bytes": 14138,
+      "git_oid": "111addfbf213c6b5a44b34a2718fdb98133ef3d7",
+      "mode": "100644",
+      "path": "SKILL.md",
+      "review": "text_read",
+      "sha256": "cdea9eccfab1041d2437ef798706d7aa84e48e30f9de419a7bb7fadfce5370fb"
+    },
+    {
+      "binary": false,
+      "bytes": 13928,
+      "git_oid": "8ed9abfa22501f7382c2c30c763d749c7dab9b2f",
+      "mode": "100644",
+      "path": "mcp/server.py",
+      "review": "text_read",
+      "sha256": "318fde81b936397860adf809502e2a4cd90e66611e034451f632fbb5d23589ac"
+    },
+    {
+      "binary": false,
+      "bytes": 1111,
+      "git_oid": "0151a6b9b256cc95a6ed6cb9415ae408d9ec0440",
+      "mode": "100644",
+      "path": "pyproject.toml",
+      "review": "text_read",
+      "sha256": "55314a4e1d44a304beb218a5335e05fa09b2d47f5d35e7fe62a71bf04762830a"
+    },
+    {
+      "binary": false,
+      "bytes": 206907,
+      "git_oid": "a64b7177d9e2fdd319dfc7b5d119af711e2b0cb7",
+      "mode": "100644",
+      "path": "scripts/xkit.py",
+      "review": "text_read",
+      "sha256": "74dd2ae4ef35d02a000ee94e45e23506b60cae1f6eb1265f8dbe23947bd55279"
+    },
+    {
+      "binary": false,
+      "bytes": 8950,
+      "git_oid": "239c57aa505449bc70d6c5a7f76c3f53ad89b64e",
+      "mode": "100644",
+      "path": "tests/test_aimlapi_leg.py",
+      "review": "text_read",
+      "sha256": "9573cc1c0c6979df9b5bbfeeab41696df01b087995a61ef036eae754343d4d2f"
+    },
+    {
+      "binary": false,
+      "bytes": 5741,
+      "git_oid": "5a61834416f6e7d813e9b0d8640c67a0616dc2f8",
+      "mode": "100644",
+      "path": "tests/test_commands.py",
+      "review": "text_read",
+      "sha256": "2f84901007ef0df652a567d0e9c9d6b885e53e261c7d1301c73b3da3d7de74b4"
+    },
+    {
+      "binary": false,
+      "bytes": 12820,
+      "git_oid": "a21e4e676b412856a33b83e308cd629eadac0fd8",
+      "mode": "100644",
+      "path": "tests/test_guards.py",
+      "review": "text_read",
+      "sha256": "d9de4b402d52b0c93f8ef53ed3496453dca6f159283f734262760866b8a007ec"
+    },
+    {
+      "binary": false,
+      "bytes": 6934,
+      "git_oid": "514035235502c1fdc5aa4b89b0c9a41654fb6531",
+      "mode": "100644",
+      "path": "tests/test_keenable_leg.py",
+      "review": "text_read",
+      "sha256": "f994a88348646674758484e00e3ade122de599e8056c5c9b20f90e9ff971cfd3"
+    },
+    {
+      "binary": false,
+      "bytes": 10378,
+      "git_oid": "a503fd195a77fe2465780fb0d988eff61a4b16a6",
+      "mode": "100644",
+      "path": "tests/test_mcp.py",
+      "review": "text_read",
+      "sha256": "412eb98f9c98e4959ea434d19a19943719b07209df18f619c0080738cce6f942"
+    },
+    {
+      "binary": false,
+      "bytes": 3508,
+      "git_oid": "07356db4c9a0fc7352856ec79368da59aaa84e92",
+      "mode": "100644",
+      "path": "tests/test_quirks.py",
+      "review": "text_read",
+      "sha256": "bbcf5688b6ba794aaaefc4bd7dd7a879ebd61907fd57db58e99edc019bf87041"
+    },
+    {
+      "binary": false,
+      "bytes": 3472,
+      "git_oid": "b3844e5c931ef72ae2051915263ba05f69f64c5c",
+      "mode": "100644",
+      "path": "tests/test_read_output.py",
+      "review": "text_read",
+      "sha256": "a33298e5775c6963d39f8beca32afa3d14b4b629466004219d806fca769d0810"
+    },
+    {
+      "binary": false,
+      "bytes": 7866,
+      "git_oid": "48d5a63e2d1526c9145e99efa0a1be19cf1dbac7",
+      "mode": "100644",
+      "path": "tests/test_scrape_gap.py",
+      "review": "text_read",
+      "sha256": "451c92fee6a17dd3ac35fac72e931cefd9c9c32dbccb6d27d96666c6fc9fd46f"
+    },
+    {
+      "binary": false,
+      "bytes": 3268,
+      "git_oid": "18ead3e7225d626a6ec742cf3172544d080e69ca",
+      "mode": "100644",
+      "path": "tests/test_search_json.py",
+      "review": "text_read",
+      "sha256": "e05d6c97abf167de0c8ead151a90e3b6c51e38b599c56f76ea6587eced4bda8e"
+    },
+    {
+      "binary": false,
+      "bytes": 6581,
+      "git_oid": "17c5545e572e8763494f3686a5b1d64c2f096550",
+      "mode": "100644",
+      "path": "tests/test_search_notor.py",
+      "review": "text_read",
+      "sha256": "c9603fc28d763b89f8e22e4c8d90d654b8254cbe48cbdf988a2b2879666f1f4e"
+    },
+    {
+      "binary": false,
+      "bytes": 2032,
+      "git_oid": "74895436de4af248834aae33314e5983331fb6d7",
+      "mode": "100644",
+      "path": "tests/test_trends_tweets24.py",
+      "review": "text_read",
+      "sha256": "6da4f1839c072da8a68b8eb28052e39e4716e208665103106c4740f4c000ee40"
+    },
+    {
+      "binary": false,
+      "bytes": 6612,
+      "git_oid": "6ef2966aeecf1b770fa107f3734a4a31b1a0406b",
+      "mode": "100644",
+      "path": "tests/test_v28.py",
+      "review": "text_read",
+      "sha256": "7f644408cb57c2d4afd62220e3c905dab994034db15e6c13027fbfd1e613aa4f"
+    },
+    {
+      "binary": false,
+      "bytes": 5174,
+      "git_oid": "65f83acb181a46cb0b17fa277db8f7b020ad35c1",
+      "mode": "100644",
+      "path": "tests/test_v28_speed.py",
+      "review": "text_read",
+      "sha256": "a9d22b3eec50025f324e14a07e61cb5c43695a402fe532b3ff21045a2c39090d"
+    },
+    {
+      "binary": false,
+      "bytes": 14005,
+      "git_oid": "f47c67af0579a8e021d3558e1ca11da71f1c1f0b",
+      "mode": "100644",
+      "path": "tests/test_v29.py",
+      "review": "text_read",
+      "sha256": "fa16e198fb5b658ed4887268fa814490bb71f19c9eb8284d6c916282ef253a96"
+    },
+    {
+      "binary": false,
+      "bytes": 4835,
+      "git_oid": "52c81b665b2d4bfa02bb183b90648c815dee919f",
+      "mode": "100644",
+      "path": "tests/test_v30_json.py",
+      "review": "text_read",
+      "sha256": "8ed8a6ea927d6e969e896f5f7c19ca6c886814680da242da3172400954d44b6d"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "Jonnyhlkw/muse-xkit",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "9b9ee58d072a7de141c6e2bf8e1920d74cadc10e"
+}
