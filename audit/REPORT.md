@@ -211,3 +211,7 @@ Two category-only corrected checkpoints, exact source file sets, modes, bytes, G
 ## Separate Instagram candidate checkpoint
 
 Eight pinned candidate repositories; 381 file identities revalidated against exact Git objects and baseline blob inventory, zero exact blob overlaps. 215 full textual review attestations, 3 partial texts, 5 unread texts, 158 uninspected binary files. 40 of 255 prompt chunks were recorded as read. All candidates remain HOLD, excluded from the 3485 baseline. Exact Instagram provenance is uncorroborated. This is metadata-only evidence; no source code execution or certification.
+
+## Phase 11 — direct pinned GitHub low-cost reviewers
+
+Owner-authorized read-only GitHub source. Three GPT-6-Luna reviewers supplied 19 complete single-file textual reviews; publisher independently verified exact byte lengths, Git blob IDs, UTF-8/no-NUL status and SHA-256 against the pinned inventory. Original raw reviewer checkpoints retained and locked. All new recommendations are conservative holds, not authorization. Total dispositions 2036 / 3485; full textual evidence or historical full-entrypoint claims 2031 / 3485; 1449 unknown and five historical targeted-only remaining. No imports admitted, no skill source executed, no binary certification.

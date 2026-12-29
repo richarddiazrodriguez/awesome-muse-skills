@@ -59,6 +59,15 @@ class GateTests(unittest.TestCase):
         self.mutate_json(p,lambda a:a["candidates"][0].update(disposition="ADMITTED"));self.relock(p);self.rejects()
     def test_instagram_shard_tamper(self):
         self.mutate_json("audit/instagram-00.json",lambda a:a.update(disposition="ADMITTED"));self.rejects()
+    def test_phase11_count_relocked(self):
+        p="audit/phase11-index.json"
+        self.mutate_json(p,lambda a:a.update(skills=0));self.relock(p);self.rejects()
+    def test_phase11_file_hash_relocked(self):
+        p="audit/phase11-00.json"
+        self.mutate_json(p,lambda a:a["reviews"][0]["file"].update(sha256="0"*64));self.relock(p);self.rejects()
+    def test_phase11_checkpoint_relocked(self):
+        p="audit/phase11-00.json"
+        self.mutate_json(p,lambda a:a["checkpoints"][0].update(raw="{}"));self.relock(p);self.rejects()
     def test_inventory_tampering(self):
         p=self.root/"audit/baseline/skills-01.json"
         with p.open("a") as f: f.write(" ")

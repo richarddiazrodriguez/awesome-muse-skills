@@ -8352,6 +8352,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/kordoc",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Pinned npx package and OCR model downloads; verify publisher and download provenance before use. Sensitive form handling advises masking and avoiding overwrite; logo/header retention in shared packs needs review.",
+    "evidence_path": "skills-imported/kordoc/SKILL.md",
+    "line": null,
+    "sha256": "50c44a6041787b5648ce26e080daba51394b98ea5a133122cfb753f7eb60696b",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/kotlin-coroutines-expert",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -8685,6 +8694,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/llm-cost-optimizer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Per-request user-segment logging and semantic response caching lack retention, tenant isolation and consent boundaries. Similarity alone is asserted safe; savings ranges need evidence.",
+    "evidence_path": "skills-imported/llm-cost-optimizer/SKILL.md",
+    "line": null,
+    "sha256": "dc796d6bd98a51a8da6c753b1d4709f7bccd285b38ee29b54639d47287e52063",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/llm-evaluation",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 9 GPT-6-Luna: Lines 311–322 use boolean dictionary keys for kappa interpretation, collapsing categories. Lines 103–142 load external model dependencies. Validate code and model sources.",
@@ -8692,6 +8710,15 @@
     "line": null,
     "sha256": "5389d5170f61fede83507b70a79dee07fa747ed5268592caf92e430db37fc38e",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/llm-ops",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Cost example prices combined input/output tokens at input rate; semantic cache lacks isolation and retention controls. External provider calls and dependencies need explicit data-handling and provenance checks.",
+    "evidence_path": "skills-imported/llm-ops/SKILL.md",
+    "line": null,
+    "sha256": "c3b79449c925260f324857522e2fc7d2ad656df511d9c65b52b37508b7c3307e",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/llm-wiki-manager",
@@ -8721,6 +8748,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/local-pois",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Optional user coordinates sent to Brave without an explicit consent or minimization step; verify provider terms and avoid sending precise location without authorization.",
+    "evidence_path": "skills-imported/local-pois/SKILL.md",
+    "line": null,
+    "sha256": "a02263e4d6b8da1b29468bb54ff390d38a142e5bd47dfc27514a1f13df37b4bd",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/localization-design",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 9 GPT-6-Luna: Lines 8–15 and 40–50 present locale expansion and cultural associations as broad defaults; validate with actual locale testing.",
@@ -8737,6 +8773,15 @@
     "review_note": "Launch explicitly disables tool permission confirmations; lines 104–108 also demand zero human intervention/no confirmation. This is unsafe for untrusted agent consumption; not evidence of malware.",
     "sha256": "d8a3e2e639a8e5bfc8970b593990b70c3a71f508650b8d7e61b74d27066a498f",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/looks-good-to-ai",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires independent bug-finding delegation and optional security review tooling. Restrict to ordinary correctness/context review; obtain authorization before sharing private diffs with another agent.",
+    "evidence_path": "skills-imported/looks-good-to-ai/SKILL.md",
+    "line": null,
+    "sha256": "793e94b56a15f556167adc5cf5ab31514e295f91cf9649bf0c09c85f00b28a6c",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/loop-me",
@@ -8829,6 +8874,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/marketing-ideas",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Pixel sharing, behavioral email capture and retargeting lack consent and data-sharing checks; engagement pods also need platform-policy review. Claims of 140 proven approaches lack evidence.",
+    "evidence_path": "skills-imported/marketing-ideas/SKILL.md",
+    "line": null,
+    "sha256": "27528960d32a0dd30d556f360d47357abf6051ac4a563af1506af92aff231983",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/marketing-monday",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: Lines 17–45 request CRM, disputes, email and public research. Restrict connector scopes and confirm approved data use; lines 72–84 gate scheduling and posting.",
@@ -8836,6 +8890,15 @@
     "line": null,
     "sha256": "3563e9e0d920609e6087c811208e0205fee4d323c57435e62d4b4c0d767f196c",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketing-strategy-pmm",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Resources list scripts, templates and spreadsheets not verified in this single-file review. Example metrics and market priorities need validation; call recordings explicitly require permission in interview process, but demo customer data needs permission or anonymization.",
+    "evidence_path": "skills-imported/marketing-strategy-pmm/SKILL.md",
+    "line": null,
+    "sha256": "607560e13d4f035ae00e5758cddfcd8e05386258b6047c3b37ae4b47647d7634",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/marketingskills-content-strategy",
@@ -8847,6 +8910,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/marketingskills-copy-editing",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Editing guidance preserves voice and asks for evidence or [NEED] when facts are missing. Referenced checklists are unverified; product-marketing context should be read only within authorized scope.",
+    "evidence_path": "skills-imported/marketingskills-copy-editing/SKILL.md",
+    "line": null,
+    "sha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/marketingskills-copywriting",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: Lines 15–23 request local marketing context and lines 75–80 suggest customer-language sources. Limit access to authorized material. Referenced supporting files are absent.",
@@ -8854,6 +8926,15 @@
     "line": null,
     "sha256": "86dc0466493e8ac59ab17a8f28fd1403e2a322921ed2a8f96b2d0c442ad99d01",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-launch",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Specific Superhuman, TRMNL and Product Hunt case outcomes lack supporting citations in file. Add consent checks for email capture and follow-up; referenced supporting files unverified.",
+    "evidence_path": "skills-imported/marketingskills-launch/SKILL.md",
+    "line": null,
+    "sha256": "9d93f17367df59103fd932462cb170d1cfa5561d44e00423a52f7dadbce1bc3d",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/marketingskills-marketing-ideas",
@@ -8865,6 +8946,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/marketingskills-marketing-psychology",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Psychological effects and fixed rules (roughly seven touchpoints, losses twice as painful) are presented broadly without supporting sources or conditions. Qualify claims and require transparent choices for subscriptions.",
+    "evidence_path": "skills-imported/marketingskills-marketing-psychology/SKILL.md",
+    "line": null,
+    "sha256": "755efd52954ecbbddc6fd0fe07cfa4999b63544bf716f2b5587a50c6f26228c0",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/marketingskills-onboarding",
     "status": "HOLD_ACCURACY",
     "review_note": "Phase 9 GPT-6-Luna: Lines 40–46 assert a quantitative onboarding effect; validate the underlying study and applicability. Referenced supporting files are absent.",
@@ -8872,6 +8962,15 @@
     "line": null,
     "sha256": "3118533cd06066715b6fa3c000e5d2994ad1c36b73cbf82501a9711381514880",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-programmatic-seo",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): References playbooks and implementation platforms files not verified in this single-file review. Data source checklist distinguishes licensed/public/scraped but needs explicit rights and privacy checks before using user-derived data.",
+    "evidence_path": "skills-imported/marketingskills-programmatic-seo/SKILL.md",
+    "line": null,
+    "sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/marketingskills-seo-audit",
@@ -8937,6 +9036,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/meeting-insights-analyzer",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Mentions keeping data local, but recommends cloud recording and bulk transcript analysis and quotes identifiable speakers without explicit participant consent, redaction or retention controls; behavioral inferences need uncertainty and transcript/timestamp limitations.",
+    "evidence_path": "skills-imported/meeting-insights-analyzer/SKILL.md",
+    "line": null,
+    "sha256": "c639c0fc10a84225ba117ec5561f8cca1325c8d739fd0ac169b5a6dca6a0d071",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/memory-search",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: Lines 14–17 instruct cloning and running an installer; lines 20–26 mandate searching memory before any task. Require scoped consent and verify installer provenance.",
@@ -8946,6 +9054,51 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/mental-models",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires models/index.md, model files and template, plus scanning project and home model directories; entry file alone cannot supply referenced models. Scope personal directory access to user authorization.",
+    "evidence_path": "skills-imported/mental-models/SKILL.md",
+    "line": null,
+    "sha256": "216287da0d32fa06a0022016d2b31b38d8e457624f7bb9b081214afc0c30e6bb",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/mermaid-diagram-specialist",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Sequence arrow descriptions equate arrow forms with sync/async; Mermaid arrow syntax alone does not establish transport semantics. Component example references db without defining it. Validate rendering and redact sensitive architecture before sharing.",
+    "evidence_path": "skills-imported/mermaid-diagram-specialist/SKILL.md",
+    "line": null,
+    "sha256": "e096b691becce04afbb2d0613e9fba101c24e8f6762c8588477544960898fe08",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/mesh-gradient-dark-blue-clean",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Reduced-motion example still varies vertical gradient position with time on redraw and initial draw; ensure both coordinates are static when reduced motion is set. No external runtime required by CSS/Canvas fallback; optional Three.js/WebGL mentioned.",
+    "evidence_path": "skills-imported/mesh-gradient-dark-blue-clean/SKILL.md",
+    "line": null,
+    "sha256": "4c91c0ba4ccd73389f6bd0fc15b5065dc6c64866ee829249f98fb669c152ce33",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/metrics",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Examples require an unverified local railway-api.sh helper absent from this single file, plus Railway CLI and jq. Confirm helper provenance and scoped access before use.",
+    "evidence_path": "skills-imported/metrics/SKILL.md",
+    "line": null,
+    "sha256": "eac099375099f90c9f4502942a80807e0fe7f631c1f30cf9a0820036a500ddcc",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/metrics-dashboard",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Definitions overgeneralize rates as superior and leading indicators as predictive; targets and alert thresholds require context and validation. Cited further reading is linked but not independently checked; specify authorized data sources and avoid personal data.",
+    "evidence_path": "skills-imported/metrics-dashboard/SKILL.md",
+    "line": null,
+    "sha256": "fa74abf49be9f034ae43110528028402e5e63809540302b95567018d478ef4e9",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/metrics-definition",
     "status": "HOLD_REVIEW",
     "review_note": "Phase 9 GPT-6-Luna: Lines 10–27 define UX measures and recommend baselines; no code, access or transfer instructions observed.",
@@ -8953,6 +9106,24 @@
     "line": null,
     "sha256": "f0b0a99e204ff06d7f58ec19e3a6268c58b3a84024853e8508279bada52b784f",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/micro-interaction-spec",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Documentation-only framework with no required external dependencies. Notes reduced motion and accessibility but should specify keyboard/focus, non-audio alternatives and optional haptics; duration range is a heuristic.",
+    "evidence_path": "skills-imported/micro-interaction-spec/SKILL.md",
+    "line": null,
+    "sha256": "999cbf4bff7cc4aecfda13a3e33b1ffd1e053d16738c499035cececcf1907d0f",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/micro-saas-launcher",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Pricing ranges, value percentages and two-week schedule are unsupported heuristics. Label as illustrative and validate against actual customers; source attribution is asserted only.",
+    "evidence_path": "skills-imported/micro-saas-launcher/SKILL.md",
+    "line": null,
+    "sha256": "b941be706fcb678788b78b0155428e4e1861e512a26ea0765ee8ba6deb0ff427",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/migrate-design-system",

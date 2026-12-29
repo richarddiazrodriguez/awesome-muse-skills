@@ -1,0 +1,16 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase11-00.json"
+  ],
+  "skills": 19,
+  "counts": {
+    "HOLD_DEPENDENCY": 5,
+    "HOLD_PRIVACY_FIX": 4,
+    "HOLD_ACCURACY": 7,
+    "HOLD_SAFETY_FIX": 1,
+    "HOLD_REVIEW": 2
+  },
+  "scope": "full_single_file_text_direct_github_hold",
+  "policy": "Direct GitHub pinned baseline; all reviews are conservative holds, not authorization."
+}

@@ -398,6 +398,46 @@ def reconcile_instagram(root):
     if seen!=set(pins) or counts!=index["counts"] or sum(counts.values())!=index["file_count"] or index["file_count"]!=381 or allchunks!=index["prompts_chunks_total"] or readchunks!=index["prompts_chunks_reviewed"]:
         raise ValueError("candidate aggregate mismatch")
 
+def reconcile_phase11(root, baseline, source, admitted, decisions):
+    """Direct pinned-GitHub single-file text evidence, no admission."""
+    index=load(root/"audit/phase11-index.json")
+    scope="full_single_file_text_direct_github_hold"
+    if set(index)!={"baseline","shards","skills","counts","scope","policy"} or index["scope"]!=scope or index["policy"]!="Direct GitHub pinned baseline; all reviews are conservative holds, not authorization.":
+        raise ValueError("phase11 index schema")
+    files={r["path"]:r for shard in baseline["files"] for r in load(root/"audit/baseline"/shard)}
+    p8=load(root/"audit/phase8-index.json");p9=load(root/"audit/phase9-index.json");p10=load(root/"audit/phase10-index.json")
+    prior={r["skill"]["path"] for s in p8["shards"] for r in load(root/"audit"/s)}|{r["path"] for i in (p9,p10) for s in i["shards"] for r in load(root/"audit"/s)}
+    allowed={"HOLD_REVIEW","HOLD_ACCURACY","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_SAFETY_FIX"}
+    agents={"luna_docs_one","luna_docs_two","luna_docs_three"}
+    seen=set(); counts=collections.Counter(); seen_checkpoints=set()
+    for s in index["shards"]:
+        shard=load(root/"audit"/s)
+        if set(shard)!={"reviews","checkpoints"}:raise ValueError("phase11 shard schema")
+        checked={}
+        for c in shard["checkpoints"]:
+            if set(c)!={"agent","model","sha256","raw","count"} or c["agent"] not in agents or c["model"]!="gpt-6-luna" or not HEX.fullmatch(c["sha256"]) or c["sha256"] in seen_checkpoints or digest(c["raw"].encode("utf-8"))!=c["sha256"]:raise ValueError("phase11 checkpoint binding")
+            data=json.loads(c["raw"])
+            if data["repository"]!="richarddiazrodriguez/awesome-muse-skills" or data["ref"]!=BASE:raise ValueError("phase11 checkpoint source")
+            entries=data.get("entries",data.get("findings"))
+            if not isinstance(entries,list) or len(entries)!=c["count"]:raise ValueError("phase11 checkpoint count")
+            rows={e["path"]:e for e in entries}
+            if len(rows)!=len(entries):raise ValueError("phase11 duplicate checkpoint")
+            checked[c["sha256"]]=(c["agent"],rows);seen_checkpoints.add(c["sha256"])
+        for r in shard["reviews"]:
+            if set(r)!={"path","reviewer_agent","reviewer_model","source_channel","source_commit","checkpoint_sha256","file","status","note","scope"}:raise ValueError("phase11 record schema")
+            path=r["path"];f=r["file"];entry=path+"/SKILL.md";orig=source[path]
+            if path in seen or path in prior or not path.startswith("skills-imported/") or r["source_commit"]!=BASE or r["source_channel"]!="github_pinned_commit" or r["reviewer_model"]!="gpt-6-luna" or r["reviewer_agent"] not in agents or r["scope"]!=scope or r["status"] not in allowed or not isinstance(r["note"],str) or not 0<len(r["note"].strip())<=1200:raise ValueError("phase11 identity")
+            if set(f)!={"path","sha256","bytes","mode","git_blob"} or f["path"]!=entry or orig["files"]!=1 or orig["file_hashes"]!={entry:f["sha256"]} or not re.fullmatch(r"[0-9a-f]{40}",f["git_blob"]) or any(files[entry][k]!=f[k] for k in ("sha256","bytes","mode")) or any(x["rule"]=="binary_or_non_utf8" for x in files[entry].get("flags",[])):raise ValueError("phase11 full file evidence")
+            agent,rows=checked[r["checkpoint_sha256"]]
+            if agent!=r["reviewer_agent"] or entry not in rows:raise ValueError("phase11 attribution")
+            raw=rows.pop(entry)
+            if any(raw[k]!=f[l] for k,l in (("sha256","sha256"),("bytes","bytes"),("blob","git_blob"))) or raw["category"]!=r["status"] or raw["reason"]!=r["note"]:raise ValueError("phase11 checkpoint mismatch")
+            expected={"path":path,"status":r["status"],"review_note":"Phase 11 GPT-6-Luna (pinned GitHub): "+r["note"],"evidence_path":entry,"line":None,"sha256":f["sha256"],"scope":scope}
+            if decisions.get(path)!=expected:raise ValueError("phase11 decision mismatch")
+            seen.add(path);counts[r["status"]]+=1
+        if any(rows for _,rows in checked.values()):raise ValueError("phase11 incomplete checkpoint")
+    if len(seen)!=index["skills"] or dict(counts)!=index["counts"] or seen!={p for p,r in decisions.items() if r["scope"]==scope}:raise ValueError("phase11 count mismatch")
+
 def validate(root):
     if not stat.S_ISDIR(root.lstat().st_mode):raise ValueError("unsafe root")
     # Verify notice, inventory shards and all baseline evidence against a separate lock.
@@ -409,7 +449,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","phase10","script-triage","text-risk","instagram"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","phase10","phase11","script-triage","text-risk","instagram"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -477,6 +517,7 @@ def validate(root):
     reconcile_phase9(root,index,source,expected,decided)
     reconcile_phase10(root,index,source,expected,decided)
     reconcile_instagram(root)
+    reconcile_phase11(root,index,source,expected,decided)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}
