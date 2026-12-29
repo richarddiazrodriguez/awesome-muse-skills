@@ -5,15 +5,16 @@
     "phase9-01.json",
     "phase9-02.json",
     "phase9-03.json",
-    "phase9-04.json"
+    "phase9-04.json",
+    "phase9-05.json"
   ],
-  "skills": 136,
+  "skills": 142,
   "counts": {
-    "HOLD_PRIVACY_FIX": 50,
+    "HOLD_PRIVACY_FIX": 55,
     "HOLD_SAFETY_FIX": 7,
     "HOLD_DEPENDENCY": 23,
     "HOLD_REVIEW": 28,
-    "HOLD_ACCURACY": 17,
+    "HOLD_ACCURACY": 18,
     "HOLD_ARTIFACT": 11
   },
   "checkpoints": {
@@ -91,6 +92,11 @@
       "agent": "queue_b",
       "model": "gpt-6-luna",
       "count": 2
+    },
+    "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 6
     }
   },
   "scope": "full_tracked_text_static_or_artifact_hold"

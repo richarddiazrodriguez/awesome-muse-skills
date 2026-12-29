@@ -1,12 +1,13 @@
 {
   "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
   "shards": [
-    "phase10-00.json"
+    "phase10-00.json",
+    "phase10-01.json"
   ],
-  "skills": 19,
-  "remaining_targeted": 12,
+  "skills": 24,
+  "remaining_targeted": 7,
   "counts": {
-    "HOLD_SAFETY_FIX": 12,
+    "HOLD_SAFETY_FIX": 17,
     "HOLD_REVIEW": 4,
     "REJECT_AS_IS": 2,
     "HOLD_ARTIFACT": 1
@@ -63,6 +64,31 @@
       "count": 1
     },
     "9fd4f2438209335ec12363601a4fe81f4ea4cf6736f25eca32e7c40ea0d885ec": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "07ec402db37de05500e2ea9004f859078d8cc8f92a46ba2a4113d071722eab39": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "bab412d34e6c10d5448a323e4def92710cd310a79c7a5d9220ef354de30c97af": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "fd00c5c93ce2f04a775624633fa48ed51a219e602da72c3e36da9912b1139999": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "a001b62ece9e4e7637181cfb343976bca366d619578b34541b6bba1594f97326": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "926274f2c1c4bce9f87a55dfb88443f56190ff27c3d7baab4d1a68f1bb266cc5": {
       "agent": "queue_b",
       "model": "gpt-6-luna",
       "count": 1

@@ -4023,6 +4023,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/contact-research",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 27–47 and 56–62 requests contact activity, website visits and inferred personas; reference lines 35–41 describes persona labels. Restrict collection and distinguish inference from evidence.",
+    "evidence_path": "skills-imported/contact-research/SKILL.md",
+    "line": null,
+    "sha256": "6d312e721c18ded989b1aa515a56f6e4621703660390b44ae59e033c5b08d4e4",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/container-lines",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -4410,6 +4419,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/crm-hygiene-check",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 45–58 reads opportunity records and contacts; lines 77–95 proposes changes. Confirm scope and user acceptance before write handoff.",
+    "evidence_path": "skills-imported/crm-hygiene-check/SKILL.md",
+    "line": null,
+    "sha256": "56becbfcf9e206d857da37baad2a5f5a0fb5ae11705a9e720d74f261a53d6bec",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/cro",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -4527,6 +4545,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/customer-health",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 54–63 gathers account, email and calendar signals; lines 79–86 proposes CRM updates. Limit access and verify evidence and permissions.",
+    "evidence_path": "skills-imported/customer-health/SKILL.md",
+    "line": null,
+    "sha256": "16d500ab2116e5221b6b68be2e355673f94b0eae7683c5fe84ba8fdf441e9151",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/customer-journey-map",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -4543,6 +4570,15 @@
     "line": null,
     "sha256": "8a7c584791e7886c760618373976f3611f729cd599743e4d71fc54b6f8fb40b7",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/customer-voice",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 52–69 searches transcripts and email; lines 74–86 includes named verbatim quotes. Verify scope, consent and disclosure.",
+    "evidence_path": "skills-imported/customer-voice/SKILL.md",
+    "line": null,
+    "sha256": "11e41ea93c364fdb6ca4e28313c54d588dd6acbde45591c664ecd8cd8e77cc85",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/cypress-author",
@@ -4759,6 +4795,24 @@
     "line": null,
     "sha256": "a5a2fe0b2aadcfeb9d792a723b5617719ed428299ea9a7a301ca05b89ec168f2",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/deal-review",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 60–80 assigns probability adjustments with fixed weights; verify calibration against historical outcomes. Lines 94–99 require evidence before updates.",
+    "evidence_path": "skills-imported/deal-review/SKILL.md",
+    "line": null,
+    "sha256": "94e6a41b259b1b309243fcedda3822e2d433b892e36ead1e52ac69cba98b2f2e",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/deal-slip-scenario",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 50–70 reads pipeline records and models scenarios; lines 102–105 hands off any changes. Verify scope and distinguish assumptions from actual results.",
+    "evidence_path": "skills-imported/deal-slip-scenario/SKILL.md",
+    "line": null,
+    "sha256": "43e0970c67e36d2f56d06ba8cc8bb178e3a566a67c37011638197b00acaecfae",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/debug-zoom",

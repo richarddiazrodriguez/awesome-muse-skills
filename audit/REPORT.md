@@ -183,3 +183,13 @@ Instagram candidates: eight source repositories pinned separately, zero byte-ide
 ## Phase 10 — targeted-finding rechecks
 
 Historical targeted-only findings had counted as individual negative decisions, not complete text reviews. 19 of the 31 remaining targeted-only paths now have separate full tracked-text rechecks using owner-authorized GPT-6-Luna, source-bound and reconciled against existing negative decisions. Prior disposition and evidence are preserved; supplemental recommendation counts {'HOLD_SAFETY_FIX': 12, 'HOLD_REVIEW': 4, 'REJECT_AS_IS': 2, 'HOLD_ARTIFACT': 1}. Still 12 targeted-only paths without complete review. Disposition count remains 1987 / 3485; full-text coverage counting earlier historical complete-entrypoint claims is 1975 / 3485 (binary hold is not binary inspection). No admission changes.
+
+
+## Phase 9 — additional source-bound reviews
+
+6 new static reviews; Phase 9 total 142. New dispositions {'HOLD_PRIVACY_FIX': 5, 'HOLD_ACCURACY': 1}. Risk decisions {'HOLD_SAFETY_FIX': 415, 'REJECT_AS_IS': 83, 'HOLD_DEPENDENCY': 556, 'HOLD_PRIVACY_FIX': 419, 'HOLD_ARTIFACT': 76, 'HOLD_ACCURACY': 207, 'HOLD_REVIEW': 92, 'HOLD_REDUNDANT': 10}. No new admission, execution, certification or deployment. Binary artifacts remain uninspected and on hold. Semantic review is an agent attestation.
+
+
+## Phase 10 — continued targeted rechecks
+
+5 more source-bound full tracked-text rechecks; 24 of 31 previously targeted-only paths now complete at textual scope, 7 remain. No replacement of prior negative decision, no default admission. Current dispositions 1993 / 3485; full text coverage including historical single-file full-entrypoint claims 1986 / 3485. Instagram checkpoint H SHA256 4f62e0438e9727126dc3cfe3680754bcceb54bbd4ed0951acfcdd21ddd574763: all eight pinned source tree file identities independently reverified, seven textual trees fully read, remaining prompt catalog partial; binary assets uninspected. No merge, deploy or certification.
