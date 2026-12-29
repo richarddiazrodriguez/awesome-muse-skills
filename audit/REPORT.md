@@ -193,3 +193,8 @@ Historical targeted-only findings had counted as individual negative decisions, 
 ## Phase 10 — continued targeted rechecks
 
 5 more source-bound full tracked-text rechecks; 24 of 31 previously targeted-only paths now complete at textual scope, 7 remain. No replacement of prior negative decision, no default admission. Current dispositions 1993 / 3485; full text coverage including historical single-file full-entrypoint claims 1986 / 3485. Instagram checkpoint H SHA256 4f62e0438e9727126dc3cfe3680754bcceb54bbd4ed0951acfcdd21ddd574763: all eight pinned source tree file identities independently reverified, seven textual trees fully read, remaining prompt catalog partial; binary assets uninspected. No merge, deploy or certification.
+
+
+## Phase 9 — additional source-bound reviews
+
+13 new static reviews; Phase 9 total 155. New dispositions {'HOLD_DEPENDENCY': 1, 'HOLD_SAFETY_FIX': 3, 'HOLD_PRIVACY_FIX': 4, 'HOLD_ACCURACY': 5}. Risk decisions {'HOLD_SAFETY_FIX': 418, 'REJECT_AS_IS': 83, 'HOLD_DEPENDENCY': 557, 'HOLD_PRIVACY_FIX': 423, 'HOLD_ARTIFACT': 76, 'HOLD_ACCURACY': 212, 'HOLD_REVIEW': 92, 'HOLD_REDUNDANT': 10}. No new admission, execution, certification or deployment. Binary artifacts remain uninspected and on hold. Semantic review is an agent attestation.

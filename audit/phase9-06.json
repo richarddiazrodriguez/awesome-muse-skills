@@ -1,0 +1,455 @@
+[
+  {
+    "path": "skills/promptforge",
+    "source_index": "skills.json",
+    "queue_index": 2,
+    "reported_index": 2,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "74a13fc5f13adc939507f3b01da6eddd9d1c4fdb5abfc68312c1f3f87632958c",
+    "files": [
+      {
+        "path": "skills/promptforge/SKILL.md",
+        "sha256": "720bda84ed9c40d9c2e47226d49e69e89a17868b69788afdcb8e96b40a5190b4",
+        "bytes": 9120,
+        "mode": "100644",
+        "git_blob": "16226cf1646f2f3e1f031284a2ebbd2ebb36b0d5"
+      },
+      {
+        "path": "skills/promptforge/references/cases/INDEX.md",
+        "sha256": "e4fc198f9c1053b40941382bcf6022c2c8ee76caa778823e4a8c51f6a80385f8",
+        "bytes": 1040,
+        "mode": "100644",
+        "git_blob": "a77fabc421ac17eb3b6be6cfb6d305044aacf615"
+      },
+      {
+        "path": "skills/promptforge/references/cases/TEMPLATE.md",
+        "sha256": "4fea91f4b448ba0ff49d4791ed4f5570a32d8a90a47a872dbb080ed27d92343a",
+        "bytes": 684,
+        "mode": "100644",
+        "git_blob": "53651ffbf7cd3cda765411b762d65b41b4813b19"
+      },
+      {
+        "path": "skills/promptforge/references/continuity-and-qc.md",
+        "sha256": "6562f35138884cc3de8eace9d033fc0026ca9c7e9a5b1c643320e3619a13f5d7",
+        "bytes": 3501,
+        "mode": "100644",
+        "git_blob": "7a658506007b45c17b95f82da7e1e49b59141848"
+      },
+      {
+        "path": "skills/promptforge/references/subtitles.md",
+        "sha256": "24bcf62d71c03719a8e7da23aa897ab9fe2fe4407eca0a55f602b633ede38c29",
+        "bytes": 2386,
+        "mode": "100644",
+        "git_blob": "12537a3091e2ce6587d985044c2cf87b80cadcf4"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "SKILL.md:24–30 and 74–80 recommend an external package and optional provider credentials. Pin and verify the distribution and restrict provider data egress before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-decision-receipts",
+    "source_index": "skills-imported.json",
+    "queue_index": 44,
+    "reported_index": 44,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "74a13fc5f13adc939507f3b01da6eddd9d1c4fdb5abfc68312c1f3f87632958c",
+    "files": [
+      {
+        "path": "skills-imported/agent-decision-receipts/SKILL.md",
+        "sha256": "b161485c12f8f71fb45906a3bbfeaffcf387d7c9b2be9a44d2a094576d60abe7",
+        "bytes": 7949,
+        "mode": "100644",
+        "git_blob": "c02311a29288887c61c76c13e8c99e91a62e629d"
+      },
+      {
+        "path": "skills-imported/agent-decision-receipts/references/receipt-fields.md",
+        "sha256": "bf9ff7b5f66d86a9aeecc7d8d92f5abb94cb56eb61ed0bb6a9af63cef7b2d82c",
+        "bytes": 4623,
+        "mode": "100644",
+        "git_blob": "4197d28a8b05be9f3d73d50d967627656beed5ac"
+      },
+      {
+        "path": "skills-imported/agent-decision-receipts/scripts/build_action_manifest.py",
+        "sha256": "b17f71a54eb3f62248fe4acfa1a2b72529ef40f8859e929a8cd89b61bfed7d99",
+        "bytes": 4172,
+        "mode": "100644",
+        "git_blob": "a9238186631b795d7333c03d33084fc79a16c35a"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "status": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:85–93 treats self-signed verification as authenticity. references/receipt-fields.md:39–44 and 76–86 allow unsigned success through ok; require a trusted key binding and explicitly reject unsigned receipts for authentication.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/contact-center-ios",
+    "source_index": "skills-imported.json",
+    "queue_index": 562,
+    "reported_index": 562,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "74a13fc5f13adc939507f3b01da6eddd9d1c4fdb5abfc68312c1f3f87632958c",
+    "files": [
+      {
+        "path": "skills-imported/contact-center-ios/CONNECTORS.md",
+        "sha256": "c858207274c0d66085222ac10ab2472a4b09d209870a8ccfc8caf132255de700",
+        "bytes": 2407,
+        "mode": "100644",
+        "git_blob": "dc1558f0011bd62df622509e604709a6bdd26b6e"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/RUNBOOK.md",
+        "sha256": "65a6afdf7fba1df91ec99acdb272318a2ae3230610f104433170f5188a046041",
+        "bytes": 2300,
+        "mode": "100644",
+        "git_blob": "20fadf2e14bf82512e6d3c0bbce651d73f2273bc"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/SKILL.md",
+        "sha256": "3db3b2354fa0b6c9e8ba7708fd9027f8d98ab3e4e975da6946b7314beec91d79",
+        "bytes": 2039,
+        "mode": "100644",
+        "git_blob": "6ba1f04ae61b0aa06f83b6bbadd164acb9dad7d4"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/concepts/sdk-lifecycle.md",
+        "sha256": "97263fec97d6e52c87460d18b1476ae9bd9d265c506b91e8608570676b36746e",
+        "bytes": 1240,
+        "mode": "100644",
+        "git_blob": "ca867fa00583314ed5ed060128efae07228511cb"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/examples/service-patterns.md",
+        "sha256": "e63244b463be065af359f01def34e8f8d70d0f4cf51d25ee58f903f5b8242fae",
+        "bytes": 1680,
+        "mode": "100644",
+        "git_blob": "af2cb95024ca5c60e6c2da5ed0495089ae65598a"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/references/ios-reference-map.md",
+        "sha256": "b5c4e8631d18575e5d81fbadb4465fb9a0f0b2a447ac77220388dd63603f7a3d",
+        "bytes": 884,
+        "mode": "100644",
+        "git_blob": "211abd99bb06a04d34a75039329498304ea0d79a"
+      },
+      {
+        "path": "skills-imported/contact-center-ios/troubleshooting/common-issues.md",
+        "sha256": "7b3f44765ef0bfc88f4fbc24bfbb8a5f526f39f45f26418e3f4a48ef312f7975",
+        "bytes": 980,
+        "mode": "100644",
+        "git_blob": "d43d9721f56e624cc7d1e86058f8682f3b22ebb2"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS.md:12–30 describes live recording access and bearer tokens; examples/service-patterns.md:6–10 places user context in SDK cache. Require scoped authorization, explicit recording access, and cache retention controls.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-md-refactor",
+    "source_index": "skills-imported.json",
+    "queue_index": 50,
+    "reported_index": 50,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "79e4ce51f7340f4d05598669f60902368ffd99a347db7f5da95320d9464384af",
+    "files": [
+      {
+        "path": "skills-imported/agent-md-refactor/README.md",
+        "sha256": "7d869ba570d3649430ab8dbce3e24de9415679aa99028ab0afd05e12898e8477",
+        "bytes": 7326,
+        "mode": "100644",
+        "git_blob": "9de3b3d99089389678165a8f04d55a4d47f0c0b7"
+      },
+      {
+        "path": "skills-imported/agent-md-refactor/SKILL.md",
+        "sha256": "f20e68b59875ba43cd2680519cf5e77f6c55b51330b927394291f8f11478c21e",
+        "bytes": 7473,
+        "mode": "100644",
+        "git_blob": "d4ee2b5babb59b328972e2bae3d205d79b602333"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "status": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:178–200 recommends deleting instructions on broad criteria. Require user approval for deletions and preserve critical constraints and policy precedence.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ask-matt",
+    "source_index": "skills-imported.json",
+    "queue_index": 152,
+    "reported_index": 152,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "79e4ce51f7340f4d05598669f60902368ffd99a347db7f5da95320d9464384af",
+    "files": [
+      {
+        "path": "skills-imported/ask-matt/SKILL.md",
+        "sha256": "d52a0208b5303fb8108a0fb82813e9f33b15995fce275d5840c66ad5e5e5a88e",
+        "bytes": 10637,
+        "mode": "100644",
+        "git_blob": "a576d4e882618d2d1ffbea8c381cb57cbec55e7a"
+      },
+      {
+        "path": "skills-imported/ask-matt/references/PHASE-BOUNDARIES.md",
+        "sha256": "a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed",
+        "bytes": 4249,
+        "mode": "100644",
+        "git_blob": "fb58ef9febcfd558cdb4517e370f19034869ba26"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:78–82 describes finishing merges and writing credentials into environment files and GitHub secrets. Require explicit authorization, scoped secret handling and review before changes.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/backend-to-frontend-handoff-docs",
+    "source_index": "skills-imported.json",
+    "queue_index": 276,
+    "reported_index": 276,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "79e4ce51f7340f4d05598669f60902368ffd99a347db7f5da95320d9464384af",
+    "files": [
+      {
+        "path": "skills-imported/backend-to-frontend-handoff-docs/README.md",
+        "sha256": "a8e716c049227b2dd92390b9c422dce2591bf7df2d753f53cbcdd72664d80e55",
+        "bytes": 8861,
+        "mode": "100644",
+        "git_blob": "5147aa2e60c014796011e036fb1c752bf07a33e0"
+      },
+      {
+        "path": "skills-imported/backend-to-frontend-handoff-docs/SKILL.md",
+        "sha256": "b77b4b7d6c65d00f2fb38adf37eb7115c37c90802226faa2b2a77a8a6ece9e44",
+        "bytes": 5252,
+        "mode": "100644",
+        "git_blob": "faac6deae23181932ac60da2d94e30a1e7f735fa"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:48–58 and 111–116 request real payload examples. Redact credentials and personal data before writing handoff documents; preserve user communication requirements.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/banner-design",
+    "source_index": "skills-imported.json",
+    "queue_index": 280,
+    "reported_index": 280,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "79e4ce51f7340f4d05598669f60902368ffd99a347db7f5da95320d9464384af",
+    "files": [
+      {
+        "path": "skills-imported/banner-design/SKILL.md",
+        "sha256": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+        "bytes": 7071,
+        "mode": "100644",
+        "git_blob": "79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b"
+      },
+      {
+        "path": "skills-imported/banner-design/references/banner-sizes-and-styles.md",
+        "sha256": "c8906fb1073a576ee8c680d9bc8586249cbc4ed36690da960d65a1c9c37143b7",
+        "bytes": 4993,
+        "mode": "100644",
+        "git_blob": "f72727be2e44ea042195730a7ae04f1371418817"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:97–111 and references/banner-sizes-and-styles.md:7–31 state platform sizes and ad rules. Verify current official specifications before use; avoid unsupported platform penalty claims.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/blueprint",
+    "source_index": "skills-imported.json",
+    "queue_index": 346,
+    "reported_index": 346,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "843c353011afde0da567b9275dfc52818dba05a8d6b5945c67a25dd96da2da5e",
+    "files": [
+      {
+        "path": "skills-imported/blueprint/LICENSE",
+        "sha256": "e32a315ba45df64329783a922f7bf457064b7a8fa1f46c1bda55a95850d5377c",
+        "bytes": 750,
+        "mode": "100644",
+        "git_blob": "d3fc07ba4bd24a1f5c2d9f3a39f9e0ed4442dba3"
+      },
+      {
+        "path": "skills-imported/blueprint/SKILL.md",
+        "sha256": "e5770f02397f18005fb176def00c7dbc76dc3e8ce84407e7025734336d973747",
+        "bytes": 16201,
+        "mode": "100644",
+        "git_blob": "fb5bb9698916dc272a729b1b23658a8d592aa4ba"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "status": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:127–170 and 172–188 describe remote plugins, file writes, SQL and PHP execution. Require trusted resources, isolated environments and explicit approval for destructive changes.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-guidelines",
+    "source_index": "skills-imported.json",
+    "queue_index": 360,
+    "reported_index": 360,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "843c353011afde0da567b9275dfc52818dba05a8d6b5945c67a25dd96da2da5e",
+    "files": [
+      {
+        "path": "skills-imported/brand-guidelines/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "bytes": 11345,
+        "mode": "100644",
+        "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills-imported/brand-guidelines/SKILL.md",
+        "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
+        "bytes": 2235,
+        "mode": "100644",
+        "git_blob": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:11–36 claims official brand colors and typography. Verify these against current authorized brand materials and confirm font licensing before use. LICENSE.txt contains license terms.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-guidelines-community",
+    "source_index": "skills-imported.json",
+    "queue_index": 362,
+    "reported_index": 362,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "a16635160bc2d2c2fe9805864b101502edfe128d12b6fe44f1648ffd7d695759",
+    "files": [
+      {
+        "path": "skills-imported/brand-guidelines-community/LICENSE.txt",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "bytes": 11357,
+        "mode": "100644",
+        "git_blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "skills-imported/brand-guidelines-community/SKILL.md",
+        "sha256": "73477364babe3cd16ec1395a0c1cae263dc76e933006dcc923539f753e9d6664",
+        "bytes": 2245,
+        "mode": "100644",
+        "git_blob": "1d416182b67eca6b22a0ad67fdda4e90cc68e544"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:11–36 asserts official brand specifications. Verify current authorized brand materials and font licensing. LICENSE.txt is an Apache license text.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/campaign-plan",
+    "source_index": "skills-imported.json",
+    "queue_index": 408,
+    "reported_index": 408,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "a16635160bc2d2c2fe9805864b101502edfe128d12b6fe44f1648ffd7d695759",
+    "files": [
+      {
+        "path": "skills-imported/campaign-plan/CONNECTORS.md",
+        "sha256": "ceade833c82292d6ab7f70ff42b8d0f8679020cc0f8d595c14d5b515a64b9c47",
+        "bytes": 1263,
+        "mode": "100644",
+        "git_blob": "00eb08b5027188e505cd3882b6dbfe79130b8d82"
+      },
+      {
+        "path": "skills-imported/campaign-plan/SKILL.md",
+        "sha256": "968975f30211ddb6533aa16d76b893279afcffdc50209ec0f6cea8198ea0cf46",
+        "bytes": 14544,
+        "mode": "100644",
+        "git_blob": "4b26f3a3f7deb876e7f6077e911da3e59868c094"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:217–237 and 239–255 gives posting and budget benchmarks without sources. Treat these as illustrative and validate against actual budget and performance. Limit connected analytics to authorized data.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/compliance-check",
+    "source_index": "skills-imported.json",
+    "queue_index": 550,
+    "reported_index": 550,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "970bada7f82cd718bd4a4f7420c7bfc5d0b3f41584c757bcf6ed12310b7f9aa7",
+    "files": [
+      {
+        "path": "skills-imported/compliance-check/CONNECTORS.md",
+        "sha256": "f76b848cac328d4bb955b7a3b5bdfaf7680325d98c5f48e92cb247832cccd2c7",
+        "bytes": 1207,
+        "mode": "100644",
+        "git_blob": "ac2588f61931d66525aee476c89a5d714f74a54c"
+      },
+      {
+        "path": "skills-imported/compliance-check/SKILL.md",
+        "sha256": "b5e1bdb4ca7f5403792067e748f29c3d591aba5d908761376064b4fb1acd6e58",
+        "bytes": 15084,
+        "mode": "100644",
+        "git_blob": "e5a13dca1f6beff69cc8960c182da23cad6f6924"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:74–83 and 212–219 gives jurisdiction-specific legal timelines and obligations. Verify current authoritative law and applicability with qualified counsel before relying on them.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/core-web-vitals",
+    "source_index": "skills-imported.json",
+    "queue_index": 596,
+    "reported_index": 596,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "970bada7f82cd718bd4a4f7420c7bfc5d0b3f41584c757bcf6ed12310b7f9aa7",
+    "files": [
+      {
+        "path": "skills-imported/core-web-vitals/SKILL.md",
+        "sha256": "b03396c9bd7a41950bbaf5964bc8f1cf60a3c81830a6171614d6413c8bff308c",
+        "bytes": 11669,
+        "mode": "100644",
+        "git_blob": "0979f0c692402ed020a186b4371c27b8d2db5b44"
+      },
+      {
+        "path": "skills-imported/core-web-vitals/references/LCP.md",
+        "sha256": "4c5043ef7e1ae4058191a51fbfe5121668bd3677842a2ef563a45a9ca6685d92",
+        "bytes": 4431,
+        "mode": "100644",
+        "git_blob": "994620562c0d6a729899b4789516fd82b5db89ac"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:375–393 forwards performance metrics to analytics and 167–177 loads third-party scripts. Require authorized destinations, consent where applicable and dependency review; references/LCP.md includes caching examples.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  }
+]
