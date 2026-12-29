@@ -203,3 +203,7 @@ Historical targeted-only findings had counted as individual negative decisions, 
 ## Phase 9 — additional source-bound reviews
 
 11 new static reviews; Phase 9 total 166. New dispositions {'HOLD_PRIVACY_FIX': 7, 'HOLD_REVIEW': 2, 'HOLD_SAFETY_FIX': 2}. Risk decisions {'HOLD_SAFETY_FIX': 420, 'REJECT_AS_IS': 83, 'HOLD_DEPENDENCY': 557, 'HOLD_PRIVACY_FIX': 430, 'HOLD_ARTIFACT': 76, 'HOLD_ACCURACY': 212, 'HOLD_REVIEW': 94, 'HOLD_REDUNDANT': 10}. No new admission, execution, certification or deployment. Binary artifacts remain uninspected and on hold. Semantic review is an agent attestation.
+
+## Phase 10 - canonical recheck supplements
+
+Two category-only corrected checkpoints, exact source file sets, modes, bytes, Git blob OIDs and SHA-256 independently verified against baseline; prior decisions retained. 26 of 31 targeted-only paths now have full textual rechecks, five remain. 2017 dispositions, 2012 full textual evidence or historical single-file full-entrypoint claims. No admission changes or binary certification.

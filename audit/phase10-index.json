@@ -2,13 +2,14 @@
   "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
   "shards": [
     "phase10-00.json",
-    "phase10-01.json"
+    "phase10-01.json",
+    "phase10-02.json"
   ],
-  "skills": 24,
-  "remaining_targeted": 7,
+  "skills": 26,
+  "remaining_targeted": 5,
   "counts": {
-    "HOLD_SAFETY_FIX": 17,
-    "HOLD_REVIEW": 4,
+    "HOLD_SAFETY_FIX": 18,
+    "HOLD_REVIEW": 5,
     "REJECT_AS_IS": 2,
     "HOLD_ARTIFACT": 1
   },
@@ -89,6 +90,16 @@
       "count": 1
     },
     "926274f2c1c4bce9f87a55dfb88443f56190ff27c3d7baab4d1a68f1bb266cc5": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "715157cbfe9d9f4f5d9cd2c8a660bd6ab1be18703bf3cb9532c86e07dda94c17": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "c4e37683bc11299ff3f1f0d215069a89349ff7d29f70161dfa980e506b966ffa": {
       "agent": "queue_b",
       "model": "gpt-6-luna",
       "count": 1

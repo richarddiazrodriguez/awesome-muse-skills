@@ -60,7 +60,8 @@
   "audit/independent/semantic-originals.txt": "b11245655e62598eed5db82d0e09b14ada49834a6f9f2eb290f5f41c31274db6",
   "audit/phase10-00.json": "a52ed9821a399d095d38f88b931d357267d8eea16381a5b4fdbdfbd5992d4c82",
   "audit/phase10-01.json": "8cc94f447e9b2b7ed63e89ce522aba890382bb0eb23c10f0c8da9b318b58edc8",
-  "audit/phase10-index.json": "ff5313e3d4998c4079a9327de348b3d27d897f8b6b654ac458d9ae343b96cd0b",
+  "audit/phase10-02.json": "70781508de177b4281499296dcd4b008dfe3c186014d63673670ac9138867b2e",
+  "audit/phase10-index.json": "ae561b18c59a4edb11bb38209ce14f4cf764afdd5568abb04e7938c820e7a0fb",
   "audit/phase5-00.json": "29513e0a5639fe33726ac4c358e893a02ac805b6d777f087526fdb43eb30fe1d",
   "audit/phase5-01.json": "15991f10de59900390546f788a0b1134ad0b329491d287c63a07825582bd6016",
   "audit/phase5-02.json": "63969e8416eddc82a49f31c83eb93f2b78c12681315addbaad469aaa6c29edcb",
@@ -134,6 +135,8 @@
   "audit/phase9-03.json": "e6d80ccda50aa343b1a6978701b3c290f64b6464695ccb4b783ad16ea16c58a1",
   "audit/phase9-04.json": "378060896333c2c0dc91226b27bac47eccbf950aee839b8a35f9320d79d15fc3",
   "audit/phase9-05.json": "6b06fd10b49580a2bf9621789984cb05dbd0849f0021be7529e8e116d07558fd",
+  "audit/phase9-06.json": "5ea997bdb6c04aa06303073363484306372f569aa574acbf2416d1542143291d",
+  "audit/phase9-07.json": "76e5d361101f008304ea66f872515688dcca6ec0dc45b3ec0c4d7c15880605d8",
   "audit/phase9-index.json": "337c4b36673f2937b25b39f73549879c43dc6d8455ad1a714f4f6cc1ad9491e2",
   "audit/policy-triage-01.json": "a7a6983c275d5b87e5622326e764e6cbc10867b63b6ebb6eba41bb620155de18",
   "audit/policy-triage-02.json": "e325a81451b697f8850551218578839aa8febcb1b64e33ad8546a3f48fc8dacb",
@@ -152,7 +155,5 @@
   "audit/text-risk-03.json": "fbafcda478330885dfe95612037abd780f7432bfd50c187cee03e2d4b2d31663",
   "audit/text-risk-04.json": "627078821da497cf4cf4bb015eb5bea20c5a9aa909a4be3549db272e73838a55",
   "audit/text-risk-05.json": "4b2004acab0783c3583129512c4ba6a6fe5577cc6fdfb07367f640b631fcd649",
-  "audit/text-risk-index.json": "d4056229b02c2de4961de7c27cb1abd88f7c2b7a2dbace5e20032f05e0f3c8ed",
-  "audit/phase9-06.json": "5ea997bdb6c04aa06303073363484306372f569aa574acbf2416d1542143291d",
-  "audit/phase9-07.json": "76e5d361101f008304ea66f872515688dcca6ec0dc45b3ec0c4d7c15880605d8"
+  "audit/text-risk-index.json": "d4056229b02c2de4961de7c27cb1abd88f7c2b7a2dbace5e20032f05e0f3c8ed"
 }
