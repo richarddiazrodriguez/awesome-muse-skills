@@ -215,3 +215,7 @@ Eight pinned candidate repositories; 381 file identities revalidated against exa
 ## Phase 11 — direct pinned GitHub low-cost reviewers
 
 Owner-authorized read-only GitHub source. Three GPT-6-Luna reviewers supplied 19 complete single-file textual reviews; publisher independently verified exact byte lengths, Git blob IDs, UTF-8/no-NUL status and SHA-256 against the pinned inventory. Original raw reviewer checkpoints retained and locked. All new recommendations are conservative holds, not authorization. Total dispositions 2036 / 3485; full textual evidence or historical full-entrypoint claims 2031 / 3485; 1449 unknown and five historical targeted-only remaining. No imports admitted, no skill source executed, no binary certification.
+
+## Phase 11 — second direct GitHub batch
+
+30 more full single-file reviews from three GPT-6-Luna reviewers, independently verified against pinned GitHub baseline and inventory. Raw checkpoint bindings retained. 49 Phase 11 records; 2066 / 3485 dispositions, 2061 full textual evidence or historical full-entrypoint claims, 1419 unknown, five targeted-only. All 30 held. No authorization or skill execution.

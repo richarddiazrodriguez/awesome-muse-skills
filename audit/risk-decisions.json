@@ -9243,6 +9243,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/no-ai-design-slop",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Full reviews refer to ARTICLE.md and separate audit workflow; these were not inspected. Guidance preserves honest product proof and reduced motion.",
+    "evidence_path": "skills-imported/no-ai-design-slop/SKILL.md",
+    "line": null,
+    "sha256": "a433154b01f99eed1f0c0744cee557451c898253dd7abc5f1921f234ff592998",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/north-star-vision",
     "status": "HOLD_REVIEW",
     "review_note": "Phase 9 GPT-6-Luna: Lines 9–24 outline vision components and time horizons; no commands, secret access or data transfer observed.",
@@ -9270,6 +9279,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/notion-research-documentation",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Failure flow prescribes MCP installation, configuration and OAuth login; creation/update of Notion pages also needs explicit authorization and source access checks. Referenced templates unverified.",
+    "evidence_path": "skills-imported/notion-research-documentation/SKILL.md",
+    "line": null,
+    "sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/notion-spec-to-implementation",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: Lines 21–27 prescribe remote MCP configuration and OAuth on failure; lines 39–49 direct creating and linking Notion pages and tasks. Require user scope and verified connection.",
@@ -9295,6 +9313,15 @@
     "line": null,
     "sha256": "5e415e78177dd34d5d23e1815fbee8a183b32dfa020919ce971b3a58ad3b8ebd",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/onboarding-design",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Instrumentation of every onboarding step lacks data minimization, consent and retention guidance; sample data is explicitly labeled and skippable flows recommended.",
+    "evidence_path": "skills-imported/onboarding-design/SKILL.md",
+    "line": null,
+    "sha256": "95eaadfcf61e21471d53823b2473a41b690e479e73815921f4589fae72f06095",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/orange-clean-paper-saas",
@@ -9414,6 +9441,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/planning",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Commands create a directory and persistent files; require user-authorized destination and avoid logging sensitive information. Optional external platform installation is unverified.",
+    "evidence_path": "skills-imported/planning/SKILL.md",
+    "line": null,
+    "sha256": "34a4a12808a054be8ee8fea1d1b252e73a1b11959b884a33f041439529020de3",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/planning-with-files-aitmpl",
     "status": "HOLD_ARTIFACT",
     "review_note": "Phase 9 GPT-6-Luna: Lines 14–27 mandate persistent task and notes files; lines 153–160 reference absent reference.md and examples.md. Avoid storing sensitive data in notes.",
@@ -9421,6 +9457,24 @@
     "line": null,
     "sha256": "6b13191b9af343c67023a81159ef4338c4e54457a6ee180c85a96d09e7215c22",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/pm-skills-customer-journey-map",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Interview transcripts, support tickets and analytics may contain personal data; specify authorized scope, minimization and distinguish inferred emotions from evidence.",
+    "evidence_path": "skills-imported/pm-skills-customer-journey-map/SKILL.md",
+    "line": null,
+    "sha256": "656c0e16318b3b24870065a8eabb8a116b72e47c167472836ce76ea97ec5c75e",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/pm-skills-marketing-ideas",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Generates ideas from supplied context and budget; engagement rationale should be framed as hypotheses and tested. No external action requested.",
+    "evidence_path": "skills-imported/pm-skills-marketing-ideas/SKILL.md",
+    "line": null,
+    "sha256": "83242a3a8f5feae768820fee5ae8f4b6b4f7eaf12c8a450c49b134995bd76a89",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/policy-lookup",
@@ -9441,6 +9495,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/presentation-deck",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Presentation guidance adapts to audience and requests evidence; verify source material and permission for any customer examples.",
+    "evidence_path": "skills-imported/presentation-deck/SKILL.md",
+    "line": null,
+    "sha256": "713c46b14d1a2c6715a3bf5640b594f198ea6785b40abb938e8c83c1a1415c1e",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/process-doc",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–20 list connected workplace systems; SKILL lines 74–80 propose searching, publishing and creating tasks. Confirm scope and destination.",
@@ -9450,6 +9513,69 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/product-brainstorm",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Connected knowledge, analytics, tracker and chat searches can expose sensitive data; restrict to authorized scope. Provenance is asserted in comment, not independently verified.",
+    "evidence_path": "skills-imported/product-brainstorm/SKILL.md",
+    "line": null,
+    "sha256": "58c23bfe7838e2e6dbe9349e070f52bdbe15067a0b96bbada80c6f6b7079c2a3",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-capability",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Capability template path and named downstream lanes are unverified; guidance explicitly calls out data ownership, policy and open questions.",
+    "evidence_path": "skills-imported/product-capability/SKILL.md",
+    "line": null,
+    "sha256": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-lens",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Journey audit proposes cloning/installing a product and comparing competitors; require authorized scope and safe isolated environment before execution. PMF scores from code signals need validation.",
+    "evidence_path": "skills-imported/product-lens/SKILL.md",
+    "line": null,
+    "sha256": "d082be7c3dd9fed8523ce757a6e2b823a53003d57d2488ead5cec5d5e0a4270f",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-name",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Unique names and domain/trademark availability need independent checks; label suggestions provisional.",
+    "evidence_path": "skills-imported/product-name/SKILL.md",
+    "line": null,
+    "sha256": "16d715bbe6ab07b024a63a1a38f3616a3d9602bf4ca9425e1bb33496becce0b3",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-proof-saas",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires real claims, labeled samples and accessible controls; protect customer data in screenshots and demos.",
+    "evidence_path": "skills-imported/product-proof-saas/SKILL.md",
+    "line": null,
+    "sha256": "eb033e97a506e6a1155c98c861efc4bc99aa0f1afd33d99105d091f3e4b3d801",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-strategy",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Canvas requests context, hypotheses and validation experiments; market assumptions and North Star links need evidence. Linked reading not checked.",
+    "evidence_path": "skills-imported/product-strategy/SKILL.md",
+    "line": null,
+    "sha256": "50d4bfe62ae71a321271a491148e8dca4715a6a7550f82ffba2ded06f036d5b8",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/product-vision",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Provides ideation framework; workspace reading lacks scope limits. Use authorized files and treat feasibility as an assumption.",
+    "evidence_path": "skills-imported/product-vision/SKILL.md",
+    "line": null,
+    "sha256": "1414332e0f7893963a3308b8bea0d3ac05f5d704ad344f1c0013f7d7804a12fe",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/production-audit",
     "evidence_path": "skills-imported/production-audit/SKILL.md",
     "line": 40,
@@ -9457,6 +9583,15 @@
     "review_note": "Apparent remote code and upload pattern is prohibition on those actions, not proof of executed malware. No full-file semantic certification.",
     "sha256": "3ab3dd8a364ee17566e9361f0ebed2aec3b3146ede44e1db0a72c5ceae1ca0a4",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/projects",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires Railway CLI, separate railway-api.sh and authenticated access; includes broad CLI permissions and public/private and deployment changes. Require scoped authorization and minimize workspace data.",
+    "evidence_path": "skills-imported/projects/SKILL.md",
+    "line": null,
+    "sha256": "e1bdf1239991bc7f266366d637fda1da3454f9a47425d63293181589bd9366d8",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/qa-test-planner",
@@ -9477,6 +9612,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/redesign",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): References workflow, adapters, rules, other skills and validation scripts absent from the single entry. Verify dependencies and preserve routes/data when authorized.",
+    "evidence_path": "skills-imported/redesign/SKILL.md",
+    "line": null,
+    "sha256": "c65769cc90848e48a12a197655112d551592ee5c54f184a94a09a0bf1d77599e",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/research-synthesis",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: SKILL lines 47–49 requests verbatim quotes and 80–90 proposes pulling feedback and publishing research. Anonymize participant data and confirm publication.",
@@ -9484,6 +9628,15 @@
     "line": null,
     "sha256": "a9ba701fc39b4fb1f982cbde576a1b81e598cab9ca4f9ae0f5a3307b2dd88a68",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/responsive-design",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Documentation-only guidance. Breakpoints and touch targets are design defaults; validate against content, devices and accessibility requirements.",
+    "evidence_path": "skills-imported/responsive-design/SKILL.md",
+    "line": null,
+    "sha256": "bd96a78c9f5c5f2d30735bf383a0e4d7456f4292e0cdf3ee5ef6802a655f498c",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/risk-assessment",
@@ -9531,6 +9684,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/scroll-scrubbed-visual-sequence",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): References demo/index.html, demo/PROMPT.md and REFERENCES.md; GSAP optional. Media assets need provenance. Reduced-motion and keyboard fallbacks specified.",
+    "evidence_path": "skills-imported/scroll-scrubbed-visual-sequence/SKILL.md",
+    "line": null,
+    "sha256": "a98df66caf5861caf04ccd109dae86d45f7b4aa280540dac4827a7081630cd5a",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/search",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: SKILL lines 18–27 configure service credentials and search; script lines 24–43 sends query and zone to Bright Data with bearer key. Verify destination and avoid sensitive queries.",
@@ -9565,6 +9727,33 @@
     "line": 63,
     "sha256": "4b181e36659bb01afc5e1663ff948728bdd17051fa861044917cc21ab0d54dd5",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/skills-brand-guidelines",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Refers to LICENSE.txt and python-pptx RGBColor; fonts may be absent and fallback is described. Official-brand claim and license need verification before reuse.",
+    "evidence_path": "skills-imported/skills-brand-guidelines/SKILL.md",
+    "line": null,
+    "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/skills-notion-meeting-intelligence",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires Notion connector and templates; proposes creating/updating shared pages and tasks and OAuth setup. Require authorized scope and confirmation for sharing or edits, minimize attendee data and verify citations.",
+    "evidence_path": "skills-imported/skills-notion-meeting-intelligence/SKILL.md",
+    "line": null,
+    "sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/skills-notion-research-documentation",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires Notion MCP and missing reference templates; setup changes client configuration and OAuth state. Confirm dependencies and authorize page creation or updates.",
+    "evidence_path": "skills-imported/skills-notion-research-documentation/SKILL.md",
+    "line": null,
+    "sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/skills-screenshot",
@@ -9621,6 +9810,15 @@
     "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/summarize-meeting",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Meeting transcripts and participant names may be confidential. Background web search and saving named notes need explicit scope and privacy controls; avoid inventing owners or deadlines.",
+    "evidence_path": "skills-imported/summarize-meeting/SKILL.md",
+    "line": null,
+    "sha256": "4deabdd7f99c692ee800a80a4eaf6a688fb8873cdaaaea44b7f472499205f8e7",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/supabase-postgres-best-practices",
     "status": "HOLD_ARTIFACT",
     "review_note": "Phase 9 GPT-6-Luna: README lines 9–17 recommends npm installation/build; SKILL lines 39–57 references rule files and AGENTS.md absent from this directory. Verify dependencies and files.",
@@ -9637,6 +9835,15 @@
     "review_note": "Executes project-local pip during a security scan of potentially untrusted project. A repository may control that executable; static scan should not execute target-provided tooling.",
     "sha256": "65717a268f6bb7db96974360201274e7af398932f7641a3d65397a1029080edf",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/survey-design",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): The 385-response figure needs assumptions about probability sampling and proportion; midpoint and benchmark rules are presented too broadly. Clarify sampling limitations and participant confidentiality.",
+    "evidence_path": "skills-imported/survey-design/SKILL.md",
+    "line": null,
+    "sha256": "bbcaa4e8fb989fa4261a3c04b82fdb4f851c0bed8a6df9a1899fa88a8e91a6d1",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/tech-debt",
@@ -9666,6 +9873,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/user-flow-diagram",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Flowchart shapes are conventions rather than universal rules. Specify a legend for the chosen notation and verify branch labels.",
+    "evidence_path": "skills-imported/user-flow-diagram/SKILL.md",
+    "line": null,
+    "sha256": "8615b5e64647148b01161f736c9c5f44c2f7484d1b2ff5fe328d07ccdf538449",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
     "path": "skills-imported/user-research",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: SKILL lines 16–31 describes interviews and recording-related research; lines 40–45 include key quotes. Obtain consent and minimize identifiable data.",
@@ -9673,6 +9889,15 @@
     "line": null,
     "sha256": "d21bebdbc570342aad183662c12372a019f8ba9b2d4d61e3e8d76aa9927baaed",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ux-writing-design",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Copy principles are useful heuristics but universal CTA and tone rules need context; verify accessibility, localization and actual product behavior.",
+    "evidence_path": "skills-imported/ux-writing-design/SKILL.md",
+    "line": null,
+    "sha256": "df1c4ec1767df271afe378f53529574a18caaf6ce88573f140f3a21f41dc1314",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/veo-video-prompting",
@@ -9709,6 +9934,15 @@
     "line": null,
     "sha256": "7a8da8c8c1b326e4f2d03876f79137b1a2b648e2073b9c95a7f2f57864301c04",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/visual-hierarchy",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): The 1.5x size rule and F/Z scanning patterns are heuristic and context-dependent; qualify and validate with users and accessibility checks.",
+    "evidence_path": "skills-imported/visual-hierarchy/SKILL.md",
+    "line": null,
+    "sha256": "ac1d1d993f4ea681a09a158d65f935acc4b0ffe41fef1e358c3952c524725205",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/vps",
@@ -9772,6 +10006,42 @@
     "line": null,
     "sha256": "12c3a4b1bd4e3f1efdded982fa86db9ae6906ef3c87d6590ee036754c2f35a41",
     "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/writing-beats",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires reading and writing a user-selected article file; preserve edits and scope access to the agreed path. Quoted source material needs attribution and permission checks.",
+    "evidence_path": "skills-imported/writing-beats/SKILL.md",
+    "line": null,
+    "sha256": "a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/writing-fragments",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Automatically appends conversation fragments to disk; agree on destination and handling of sensitive material, and preserve existing edits.",
+    "evidence_path": "skills-imported/writing-fragments/SKILL.md",
+    "line": null,
+    "sha256": "298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/writing-plans",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Requires external named skills and a dedicated worktree; references are not available in this single file. Commit and delegation steps require task-specific authorization.",
+    "evidence_path": "skills-imported/writing-plans/SKILL.md",
+    "line": null,
+    "sha256": "2046e5b955aa16c288f9c7290c58f237628dfb6ba6d4817fad3da0fa830b46c2",
+    "scope": "full_single_file_text_direct_github_hold"
+  },
+  {
+    "path": "skills-imported/writing-shape",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 11 GPT-6-Luna (pinned GitHub): Reads raw material and incrementally writes a separate article; confirm output path and protect sensitive source content and existing edits.",
+    "evidence_path": "skills-imported/writing-shape/SKILL.md",
+    "line": null,
+    "sha256": "f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
+    "scope": "full_single_file_text_direct_github_hold"
   },
   {
     "path": "skills-imported/zoom-plugin-start",
