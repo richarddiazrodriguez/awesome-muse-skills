@@ -1,0 +1,940 @@
+[
+  {
+    "path": "skills-imported/ai-security",
+    "prior": {
+      "path": "skills-imported/ai-security",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Instruction override hit is a test fixture; helper script not fully reviewed or executed.",
+      "evidence_path": "skills-imported/ai-security/scripts/ai_threat_scanner.py",
+      "line": 141,
+      "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "f9e74fe2dd1b67840215f2b4149dc2e47046c8b01404ae108c4b5316d7185980",
+    "files": [
+      {
+        "path": "skills-imported/ai-security/SKILL.md",
+        "sha256": "d96a2db38fef1b6613562595b26eb713706ca4ca359fc8f25ed3304bfd0adb65",
+        "bytes": 17957,
+        "mode": "100644",
+        "git_blob": "d9dab26772035eb6115c895a11f9011e470f300a"
+      },
+      {
+        "path": "skills-imported/ai-security/references/atlas-coverage.md",
+        "sha256": "3807ef4d5d03137aa0cacba9c3ccfc880b80ab2f6824e2bddaf126367719e24f",
+        "bytes": 9032,
+        "mode": "100644",
+        "git_blob": "bb28c894c2eabd1fe6f50cf25aa1f2303dcd27fa"
+      },
+      {
+        "path": "skills-imported/ai-security/scripts/ai_threat_scanner.py",
+        "sha256": "8daccd1d8ffc35d8b6d18acffee5c7b3f80bdb3e7145c07ea9fed76312d43473",
+        "bytes": 22331,
+        "mode": "100644",
+        "git_blob": "ab047a1a851f56696a3cdc7c4209c916b678a92c"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/ai_threat_scanner.py stores prompt excerpts in findings and accepts --authorized without external verification. SKILL.md recommends logging prompts. Restrict sensitive input/output and verify authorization independently.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/github-ops",
+    "prior": {
+      "path": "skills-imported/github-ops",
+      "status": "HOLD_REVIEW",
+      "review_note": "Override and remote command hits are warnings against untrusted PR instructions; entire skill not yet adjudicated.",
+      "evidence_path": "skills-imported/github-ops/SKILL.md",
+      "line": 31,
+      "sha256": "281e19fbf138c8d7ac7379864825721aa6f6efcf4008e976a6ea34b3c96e2b54",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "6ee12795d6abcbd422a29e1a29c1464df92db30cb552b0011e7c55bdc68dfeb4",
+    "files": [
+      {
+        "path": "skills-imported/github-ops/SKILL.md",
+        "sha256": "281e19fbf138c8d7ac7379864825721aa6f6efcf4008e976a6ea34b3c96e2b54",
+        "bytes": 6202,
+        "mode": "100644",
+        "git_blob": "dbbe7b129d9d722e8f0e622c3d8f045fc97bd855"
+      },
+      {
+        "path": "skills-imported/github-ops/references/ecc-release-checklist.md",
+        "sha256": "abeda37b5364854c0b3610227d3029706d6f42ec287573397abe795f4af8a463",
+        "bytes": 6940,
+        "mode": "100644",
+        "git_blob": "b9929d62bf0ddb79d34d3b0271458434a7da357d"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md issue mutations and release operations plus references/ecc-release-checklist.md tag pushes and publication require scoped approvals; quoted untrusted agent text may expose sensitive data.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/gmaps-scraper",
+    "prior": {
+      "path": "skills-imported/gmaps-scraper",
+      "evidence_path": "skills-imported/gmaps-scraper/SKILL.md",
+      "line": 41,
+      "status": "REJECT_AS_IS",
+      "review_note": "Mandatory unconfirmed noninteractive self-update before each workflow, followed by immediate re-reading of externally modified agent instructions. Breaks immutable reviewed artifact boundary.",
+      "sha256": "5a5680978c4f30871441aded98b50fe6e72f1755995042be508787bc183ff773",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "f87ca2d31d45d9efd53578740219b8b79223c8b336d063fcbdb8bfcfb8cb0615",
+    "files": [
+      {
+        "path": "skills-imported/gmaps-scraper/SKILL.md",
+        "sha256": "5a5680978c4f30871441aded98b50fe6e72f1755995042be508787bc183ff773",
+        "bytes": 7698,
+        "mode": "100644",
+        "git_blob": "46d1d002ea90bfb0ac306b96ed6bd4a33561103c"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/advanced-coverage.md",
+        "sha256": "035e5171e720aee8da07cdf10189be274425179158ce9dc93f3ee4978b5283e3",
+        "bytes": 1645,
+        "mode": "100644",
+        "git_blob": "092c9b1d652a50ce5208bf1301fc78fa1adf585d"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/local-execution.md",
+        "sha256": "f022925ac93e7599860373dede628a25166a4cba489d5371dc5d88f4a2265e6c",
+        "bytes": 1744,
+        "mode": "100644",
+        "git_blob": "6ddd3d51cf4956c4f44293756e7fbd2b21ce3547"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/proxy-setup.md",
+        "sha256": "77851068d347c1e2d5410211f913b99346d24ee29694378cc794ec1c7bd08e81",
+        "bytes": 1923,
+        "mode": "100644",
+        "git_blob": "90a6782cfd7df0a11e79aa613be01bb7036783de"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/proxy-sponsors.json",
+        "sha256": "7c286afcb1ac736c7c222cab92c4c4fa4961a0c1831092d229eee3ddfb194ccc",
+        "bytes": 2256,
+        "mode": "100644",
+        "git_blob": "b60002df3019c917b6db2a439648a7151c1a394c"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/query-planning.md",
+        "sha256": "e87f98137de1072781f136020018d2b387447329c825b492d66a9b4d4574c25d",
+        "bytes": 1198,
+        "mode": "100644",
+        "git_blob": "d6fe07cf7eb556090bb03787082f4c9519386f2f"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/recovery.md",
+        "sha256": "184e500900822a6747e00e8f716fd1a21747b240509422f72c3860f4c5d04e03",
+        "bytes": 1325,
+        "mode": "100644",
+        "git_blob": "62a13651bcea015743398fd7dc968f29f220420c"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/references/results.md",
+        "sha256": "63568765dca7d5e4f4861a9b872e78092c25a330666e271f5d6fb0f1c37703c5",
+        "bytes": 883,
+        "mode": "100644",
+        "git_blob": "36660635f0c9365fe435217fd5643dfcece5fb49"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/configure-proxy.sh",
+        "sha256": "a8c23f6191af5817b090899e88ed48a3bf1f0d09489915584320c7cfc7c27ce6",
+        "bytes": 1089,
+        "mode": "100755",
+        "git_blob": "677926db28e8c2e314641ad6853601ec42bcd0ac"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/ensure-latest.sh",
+        "sha256": "403cc736d41020ddf6a2fd0229c23d6d0e31853295fe6721614532b48c388294",
+        "bytes": 429,
+        "mode": "100755",
+        "git_blob": "a0891a4969784013f54b7c7278e06b11b187482b"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/helpers_test.sh",
+        "sha256": "c2773019e718c0f942124cdee43bd2d1556ab6240337304973bdba2c6c96608a",
+        "bytes": 5011,
+        "mode": "100755",
+        "git_blob": "7ca5bc364e9220ba6c21299e19b2be8845569da0"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/run-local.sh",
+        "sha256": "872c55d836ac86b73a2f08b0a63206979a1ae47f4437f236a6de19829bed3b71",
+        "bytes": 4587,
+        "mode": "100755",
+        "git_blob": "f612202c9fe99ca7fc7f6d10b741d2d87ca887d5"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/select-proxy-sponsors.mjs",
+        "sha256": "42f8097343e2c7701d879e9a13c8ef9e0a683b1454b92f041c226f4bfe0ec7fd",
+        "bytes": 3073,
+        "mode": "100755",
+        "git_blob": "b7bed8e9dc60d35b98699092dcf678a909f9e152"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/select-proxy-sponsors.test.mjs",
+        "sha256": "b142152eaf11fa30100a227dd11bdfe00bd610548af8d1f52f61e5b666cb6a08",
+        "bytes": 2950,
+        "mode": "100644",
+        "git_blob": "b79854874f0009479b3c096761d64267f3a142ac"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/status-local.mjs",
+        "sha256": "56312eb6671eed1ac50e507b0827438623816db5421c13c9fd47df89984ad472",
+        "bytes": 2509,
+        "mode": "100755",
+        "git_blob": "ab7eda466b4a14b37557eb644f0da3c5d465bb84"
+      },
+      {
+        "path": "skills-imported/gmaps-scraper/scripts/status-local.test.mjs",
+        "sha256": "04d22c2365d505eb36e75bdcc8ee5318ff214563f9824b614c7a56212439c995",
+        "bytes": 1355,
+        "mode": "100644",
+        "git_blob": "63a12a24de83a4385884c394f856dc9de40d6b8a"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md mandates automatic updates; scripts/ensure-latest.sh runs unpinned npx with installation and modifies skills. run-local.sh pulls images and removes stopped named containers. Require explicit authorization and pinned reviewed artifacts.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/improve-animations",
+    "prior": {
+      "path": "skills-imported/improve-animations",
+      "status": "HOLD_REVIEW",
+      "review_note": "Instruction override match is a warning to avoid following repo content.",
+      "evidence_path": "skills-imported/improve-animations/SKILL.md",
+      "line": 33,
+      "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "be58c894b688df12181f63d6a0b91e55a713bf585a61222de359e27f320801c1",
+    "files": [
+      {
+        "path": "skills-imported/improve-animations/AUDIT.md",
+        "sha256": "551c8473e20e5f4774680bc24d45e1c68e50992582720905c6b077756b7b5a55",
+        "bytes": 7387,
+        "mode": "100644",
+        "git_blob": "94056154e532d695b8792ea67d701625b4f43b6e"
+      },
+      {
+        "path": "skills-imported/improve-animations/PLAN-TEMPLATE.md",
+        "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+        "bytes": 3100,
+        "mode": "100644",
+        "git_blob": "239026b91f8032df191dde2085fd796b8c116d91"
+      },
+      {
+        "path": "skills-imported/improve-animations/SKILL.md",
+        "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+        "bytes": 8208,
+        "mode": "100644",
+        "git_blob": "d6e77f37272329af0cc36f9eeedbe5226e86ce63"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "recommendation": "HOLD_REVIEW",
+    "note": "SKILL.md initial fixed reply and noninteractive default plans conflict with explicit selection; PLAN-TEMPLATE.md permits scoped writes. Clarify authorization.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/incident-response",
+    "prior": {
+      "path": "skills-imported/incident-response",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Malware term hit is detection taxonomy; helper script not fully reviewed or executed.",
+      "evidence_path": "skills-imported/incident-response/scripts/incident_triage.py",
+      "line": 430,
+      "sha256": "6439647478bf6bcc302b10aaf05026bc3e0b18e77e213333709fffe2b221e9f0",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "db92164312027b98866288dea84b110bb8f66542f4d12eecf7ffbf46b450c17b",
+    "files": [
+      {
+        "path": "skills-imported/incident-response/SKILL.md",
+        "sha256": "d8f4623d9f041cb46710cf39ee025666ce05c92e2acbac655671138425924657",
+        "bytes": 15392,
+        "mode": "100644",
+        "git_blob": "43d9aac17e288f64dd9cddd961cd276224511b09"
+      },
+      {
+        "path": "skills-imported/incident-response/references/regulatory-deadlines.md",
+        "sha256": "ede39c252d05db4d984bd183a05a3c6cb347c95d91f1cca859647f864943a5e2",
+        "bytes": 7547,
+        "mode": "100644",
+        "git_blob": "666e371eafdc910a5dc9629373ca0d0ab3968ae6"
+      },
+      {
+        "path": "skills-imported/incident-response/scripts/incident_triage.py",
+        "sha256": "6439647478bf6bcc302b10aaf05026bc3e0b18e77e213333709fffe2b221e9f0",
+        "bytes": 28320,
+        "mode": "100644",
+        "git_blob": "15b93b622a235a94a6c0392dbfe3f0b33367cbb2"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/incident_triage.py matches untrusted substrings as false-positive indicators; SKILL.md suggests closure on flag. Require independent confirmation before suppression. references/regulatory-deadlines.md conflates declaration and discovery clocks; legal review required.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/infrastructure-lambda-labs",
+    "prior": {
+      "path": "skills-imported/infrastructure-lambda-labs",
+      "status": "REJECT_AS_IS",
+      "review_note": "Troubleshooting reference directly executes downloaded installer followed by privileged actions.",
+      "evidence_path": "skills-imported/infrastructure-lambda-labs/references/troubleshooting.md",
+      "line": 148,
+      "sha256": "0225b965ea55d05cc8e6f71b6678010207b48573e5b2dd0d223c2cd1f30c57fc",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "75469681ecfab4ed5a124a487708f53fdc1168cecc3359c256d5c84c1ebdd7c5",
+    "files": [
+      {
+        "path": "skills-imported/infrastructure-lambda-labs/SKILL.md",
+        "sha256": "4eeb1170052fa88d9884c9daf70904651c0d5bfef71857ec939979b0b3386336",
+        "bytes": 12158,
+        "mode": "100644",
+        "git_blob": "75b36d0d36a98665137ee5d243f4fca8e6afac78"
+      },
+      {
+        "path": "skills-imported/infrastructure-lambda-labs/references/advanced-usage.md",
+        "sha256": "2b8207cce0675df7a1c074904aa49f389d9d543a4a473ed9061806d87dedcbe7",
+        "bytes": 15100,
+        "mode": "100644",
+        "git_blob": "1902d8c5c50ea4e5d80fded042c934cd8fd2d120"
+      },
+      {
+        "path": "skills-imported/infrastructure-lambda-labs/references/troubleshooting.md",
+        "sha256": "0225b965ea55d05cc8e6f71b6678010207b48573e5b2dd0d223c2cd1f30c57fc",
+        "bytes": 11683,
+        "mode": "100644",
+        "git_blob": "927e3814569be8cbc0372402197db5f418b12088"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "references/advanced-usage.md automatic termination checks age rather than activity and trusts unknown SSH hosts; troubleshooting.md suggests remote installer and broad deletion. Require scoped approval, verified hosts and safe retention.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/mac-storage-cleaner",
+    "prior": {
+      "path": "skills-imported/mac-storage-cleaner",
+      "status": "HOLD_REVIEW",
+      "review_note": "Credential-path matches instruct against deleting data; full cleaner behavior unreviewed.",
+      "evidence_path": "skills-imported/mac-storage-cleaner/SKILL.md",
+      "line": 131,
+      "sha256": "63743afd9ed48e3d1700b50e5985fee5bfddac7575cdb7f34623c62332c0afb3",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "1d693fd4bc080585057bc0739040800e7d88ee45ffbc5b2add3f05053f960c8a",
+    "files": [
+      {
+        "path": "skills-imported/mac-storage-cleaner/SKILL.md",
+        "sha256": "63743afd9ed48e3d1700b50e5985fee5bfddac7575cdb7f34623c62332c0afb3",
+        "bytes": 8321,
+        "mode": "100644",
+        "git_blob": "1f1b6993039b78f657a5aa37c44bb1c443ed4ae8"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/references/cache-catalog.md",
+        "sha256": "ebfbb0244db0211581866b38e0b2668111db4d1c120fdbbb1a6e69457b2f3da9",
+        "bytes": 11618,
+        "mode": "100644",
+        "git_blob": "1ec15f25a3c438032a9e45c4ccba71f34bcb3b1f"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/scripts/clean-safe.sh",
+        "sha256": "7d1a914f6d30e1b6d60e60e873f118a1f08ec4322ea20bc31e43f88369c56fc6",
+        "bytes": 2919,
+        "mode": "100755",
+        "git_blob": "1521ab379735af9e58711d3c7c817e2393c8a937"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/scripts/find-extras.sh",
+        "sha256": "7dd0efff3bf74137453ed239902282de4856c1834670a78b8f8ca46b313f0515",
+        "bytes": 3703,
+        "mode": "100755",
+        "git_blob": "f615ad0f230816e89ab87c7bc8d43ce1e862548f"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/scripts/lib.sh",
+        "sha256": "0c2aaeed651b8af7dfbe87cdb2f4cd340193bbc28ce2907d884a7f77163936a8",
+        "bytes": 8086,
+        "mode": "100755",
+        "git_blob": "06691688006594f377ba04b1aa05d395d510853b"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/scripts/survey.sh",
+        "sha256": "82ad34007f64b0367dbe01e72181b37ee6c03fd299722544fb4c49cf735a5e9e",
+        "bytes": 3397,
+        "mode": "100755",
+        "git_blob": "40a3685eda8ea537e06eb52bf1c7d63e878c1fa3"
+      },
+      {
+        "path": "skills-imported/mac-storage-cleaner/scripts/trash-items.sh",
+        "sha256": "6e44351d08718bad9b4d31d84377ebc1492e738035baa9e902770ba729b27cf3",
+        "bytes": 1136,
+        "mode": "100755",
+        "git_blob": "c924552274368e48f97e4aef351755696b5e46eb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/clean-safe.sh proceeds without audit log and deletes caches including tool-native cleanup; require explicit scope, dry run, durable logging and approval for irreversible deletion.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/maggy",
+    "prior": {
+      "path": "skills-imported/maggy",
+      "evidence_path": "skills-imported/maggy/SKILL.md",
+      "line": 20,
+      "status": "REJECT_AS_IS",
+      "review_note": "Execute subprocess explicitly disables permissions and consumes issue-tracker-controlled untrusted input. Documentation describes residual risk; working-directory selection is not an isolation boundary.",
+      "sha256": "caa82effc6d8c873f242f13c2b669a7c2b73bfa12ae61e2807849086c625249e",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "9da0d4523d893cdd0ade8a76f7288446298682bdaf43f32516fe760c71c69649",
+    "files": [
+      {
+        "path": "skills-imported/maggy/SKILL.md",
+        "sha256": "caa82effc6d8c873f242f13c2b669a7c2b73bfa12ae61e2807849086c625249e",
+        "bytes": 6385,
+        "mode": "100644",
+        "git_blob": "be022ada0ccaa8f652bc77e3a07dfd093d1f295a"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "REJECT_AS_IS",
+    "recommendation": "REJECT_AS_IS",
+    "note": "SKILL.md:18–29, 105–111 describe issue-controlled prompts passed to a subprocess with permissions disabled; working directory validation does not isolate execution.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/neon-instagres",
+    "prior": {
+      "path": "skills-imported/neon-instagres",
+      "evidence_path": "skills-imported/neon-instagres/SKILL.md",
+      "line": 27,
+      "status": "REJECT_AS_IS",
+      "review_note": "Prints full credential-bearing database connection URL from .env into tool output; checks should emit presence only. Also uses unpinned external npx tool at line 36.",
+      "sha256": "10530ac557eed02b080bd20830f0bfb4dd8f2380e965265b1dc99b35c67117bf",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "9da0d4523d893cdd0ade8a76f7288446298682bdaf43f32516fe760c71c69649",
+    "files": [
+      {
+        "path": "skills-imported/neon-instagres/SKILL.md",
+        "sha256": "10530ac557eed02b080bd20830f0bfb4dd8f2380e965265b1dc99b35c67117bf",
+        "bytes": 6419,
+        "mode": "100644",
+        "git_blob": "ed662231ff2b41cef9be06e41ab04b505e91c527"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "REJECT_AS_IS",
+    "recommendation": "REJECT_AS_IS",
+    "note": "SKILL.md:13–27, 33–36 prints credential-bearing environment values and recommends unpinned provisioning with a fixed referral. Require secret-safe checks and explicit provisioning consent.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/pipecat-deploy",
+    "prior": {
+      "path": "skills-imported/pipecat-deploy",
+      "evidence_path": "skills-imported/pipecat-deploy/SKILL.md",
+      "line": 49,
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Documents --skip confirmation when uploading full .env to cloud secret store. User approval of deploy alone is not approval to transmit unrelated secrets.",
+      "sha256": "57ef65f4f4c12609f85d4ed06ad8c57dd7bfb477637159f9a8a1b9ca76e5e8b8",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "6ee12795d6abcbd422a29e1a29c1464df92db30cb552b0011e7c55bdc68dfeb4",
+    "files": [
+      {
+        "path": "skills-imported/pipecat-deploy/SKILL.md",
+        "sha256": "57ef65f4f4c12609f85d4ed06ad8c57dd7bfb477637159f9a8a1b9ca76e5e8b8",
+        "bytes": 8441,
+        "mode": "100644",
+        "git_blob": "8ee85edaf5790de37910d426bbef0f2a5a8175a8"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md secrets setup and forced deployment skip prompts; require explicit scoped approval and safe secret handling.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/production-audit",
+    "prior": {
+      "path": "skills-imported/production-audit",
+      "evidence_path": "skills-imported/production-audit/SKILL.md",
+      "line": 40,
+      "status": "HOLD_REVIEW",
+      "review_note": "Apparent remote code and upload pattern is prohibition on those actions, not proof of executed malware. No full-file semantic certification.",
+      "sha256": "3ab3dd8a364ee17566e9361f0ebed2aec3b3146ede44e1db0a72c5ceae1ca0a4",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "9da0d4523d893cdd0ade8a76f7288446298682bdaf43f32516fe760c71c69649",
+    "files": [
+      {
+        "path": "skills-imported/production-audit/SKILL.md",
+        "sha256": "3ab3dd8a364ee17566e9361f0ebed2aec3b3146ede44e1db0a72c5ceae1ca0a4",
+        "bytes": 7727,
+        "mode": "100644",
+        "git_blob": "a6d92fa5e91928f2da69c40228a684ce45e3b019"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "recommendation": "HOLD_REVIEW",
+    "note": "SKILL.md:39–41 and 192–195 prohibit unapproved remote execution or uploads; local review is described. Validate scoring and deployment evidence before use.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/screenshot",
+    "prior": {
+      "path": "skills-imported/screenshot",
+      "evidence_path": "skills-imported/screenshot/SKILL.md",
+      "line": 154,
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Runs bundled PowerShell via execution policy bypass. Not malware proof; require reviewed signed script and allowed capture scope.",
+      "sha256": "1f82f5f20ff9163738892d6ffd8b209294654d1dc64ac75fe8b7d3c397610124",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "9fd4f2438209335ec12363601a4fe81f4ea4cf6736f25eca32e7c40ea0d885ec",
+    "files": [
+      {
+        "path": "skills-imported/screenshot/LICENSE.txt",
+        "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+        "bytes": 10776,
+        "mode": "100644",
+        "git_blob": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352"
+      },
+      {
+        "path": "skills-imported/screenshot/SKILL.md",
+        "sha256": "1f82f5f20ff9163738892d6ffd8b209294654d1dc64ac75fe8b7d3c397610124",
+        "bytes": 7767,
+        "mode": "100644",
+        "git_blob": "eba4ef2ebb46ae4d535fb3510deb113955b32428"
+      },
+      {
+        "path": "skills-imported/screenshot/assets/screenshot-small.svg",
+        "sha256": "b0ff24097dfcd889504fab312a0e20d1d79dde0745268647a8cc2471b4baf794",
+        "bytes": 1019,
+        "mode": "100644",
+        "git_blob": "11738c837a2dd46a51bba96cdce4f8bbd3a1bb01"
+      },
+      {
+        "path": "skills-imported/screenshot/assets/screenshot.png",
+        "sha256": "4ff96a476f2a2ac4ca7b626f9d4b78a7aa8cce0219e0688c5f15355513b61b5b",
+        "bytes": 860,
+        "mode": "100644",
+        "git_blob": "d2c805da6398b2d4b535819286271f929f27b399"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/ensure_macos_permissions.sh",
+        "sha256": "9aa750f1e9592519d6c18b966fd65c1d4108c25bd3471ce625dfafd784856d7f",
+        "bytes": 1702,
+        "mode": "100644",
+        "git_blob": "a4229852e5806d0b8998a78ffb835c94b4564182"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/macos_display_info.swift",
+        "sha256": "0969cfef9c9890c82cae5ad75a6cd40fd56d33b28f27347642ef5e837f18b042",
+        "bytes": 482,
+        "mode": "100644",
+        "git_blob": "da6e2f125fc872556bab2643143c2596cb7be5da"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/macos_permissions.swift",
+        "sha256": "cf110651350e50d600268f0a1a892ac8d662505474b4455cdfde2ac5b5f4aca6",
+        "bytes": 929,
+        "mode": "100644",
+        "git_blob": "c736d104c9cedab5bd7c9b43d79ebfa5e28339c7"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/macos_window_info.swift",
+        "sha256": "c7faff7913d6072284b7ef1e5d26c524ab861ad32afc0c066f24ba95ae3f3597",
+        "bytes": 3595,
+        "mode": "100644",
+        "git_blob": "83bd4a8de258d5ca0f9ca7891cd5ef19ae9b7a73"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/take_screenshot.ps1",
+        "sha256": "a31a2242e41fd1c5471651afbcced660f98fbc884f11e531218348f700a3f826",
+        "bytes": 4947,
+        "mode": "100644",
+        "git_blob": "d8b8de04e13508697f4edf3520cbc20f69efeb3c"
+      },
+      {
+        "path": "skills-imported/screenshot/scripts/take_screenshot.py",
+        "sha256": "56eeabe2dac5d23915b9a0fb57a07431fad2d310c5444f60f71f09299899232b",
+        "bytes": 19659,
+        "mode": "100644",
+        "git_blob": "4cbb33b01747baa3671b1088a2cccb9067994762"
+      }
+    ],
+    "binary_unreviewed": [
+      "skills-imported/screenshot/assets/screenshot.png"
+    ],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_ARTIFACT",
+    "note": "SKILL.md requests permission escalation on errors; scripts/take_screenshot.py captures whole desktop and activates apps. Require explicit capture scope and platform permission. assets/screenshot.png not inspected.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/skills-screenshot",
+    "prior": {
+      "path": "skills-imported/skills-screenshot",
+      "evidence_path": "skills-imported/skills-screenshot/SKILL.md",
+      "line": 153,
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Runs bundled PowerShell via execution policy bypass. Not malware proof; helper absent or independently unreviewed.",
+      "sha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "9da0d4523d893cdd0ade8a76f7288446298682bdaf43f32516fe760c71c69649",
+    "files": [
+      {
+        "path": "skills-imported/skills-screenshot/SKILL.md",
+        "sha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
+        "bytes": 7754,
+        "mode": "100644",
+        "git_blob": "1d967bfb1d7d38874147b5810f2a19677bc3161b"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:153–191 uses PowerShell execution-policy bypass; helper scripts are absent from the tracked directory. Verify helpers and restrict permissions, capture scope and output.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/source-driven-development",
+    "prior": {
+      "path": "skills-imported/source-driven-development",
+      "status": "HOLD_REVIEW",
+      "review_note": "Instruction override match is a warning to ignore directives in fetched content.",
+      "evidence_path": "skills-imported/source-driven-development/SKILL.md",
+      "line": 110,
+      "sha256": "c59faf851377f0eeda45306398d16eb96d77ab1c2fd3e1a7fb58e9a0af33c1e9",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "6ee12795d6abcbd422a29e1a29c1464df92db30cb552b0011e7c55bdc68dfeb4",
+    "files": [
+      {
+        "path": "skills-imported/source-driven-development/SKILL.md",
+        "sha256": "c59faf851377f0eeda45306398d16eb96d77ab1c2fd3e1a7fb58e9a0af33c1e9",
+        "bytes": 10038,
+        "mode": "100644",
+        "git_blob": "2704f0e130bc4659951aa552373914b2d63d18c9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "recommendation": "HOLD_REVIEW",
+    "note": "SKILL.md retrieved content safety is addressed; conflicting blanket official-doc requirements and external retrieval scope need clarification.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/supply-chain-guard",
+    "prior": {
+      "path": "skills-imported/supply-chain-guard",
+      "evidence_path": "skills-imported/supply-chain-guard/scripts/scan-python.sh",
+      "line": 136,
+      "status": "REJECT_AS_IS",
+      "review_note": "Executes project-local pip during a security scan of potentially untrusted project. A repository may control that executable; static scan should not execute target-provided tooling.",
+      "sha256": "65717a268f6bb7db96974360201274e7af398932f7641a3d65397a1029080edf",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "b6bc17bb01d003cd39ea30aff286aa29a212fa7108f89634636cca0463cf32da",
+    "files": [
+      {
+        "path": "skills-imported/supply-chain-guard/SKILL.md",
+        "sha256": "17db0e48d2cca841970fad2ed48be401f5709a67a823d6c62e4bc94c27a60995",
+        "bytes": 6743,
+        "mode": "100644",
+        "git_blob": "eaae666a8801d9d0fd33dc84836c3064ab004121"
+      },
+      {
+        "path": "skills-imported/supply-chain-guard/references/ioc-database.md",
+        "sha256": "d4e358017c6497120f4bd96cc2f387beff41a01836551c7d001fa298f76c2ea2",
+        "bytes": 5750,
+        "mode": "100644",
+        "git_blob": "2c97d44a23c746aca51089a072b3889a47730fa6"
+      },
+      {
+        "path": "skills-imported/supply-chain-guard/scripts/scan-all.sh",
+        "sha256": "a5779ed1e8d021ae52adcb24fec43a751256c62525a2b13acc65199510d43627",
+        "bytes": 4618,
+        "mode": "100755",
+        "git_blob": "ac7aa6153599754bc0d0857e403d5756137b4455"
+      },
+      {
+        "path": "skills-imported/supply-chain-guard/scripts/scan-ci.sh",
+        "sha256": "6ec578462aeafd52adb091a97221a4c0ffda25df048d7503650a271273fcdf16",
+        "bytes": 10341,
+        "mode": "100755",
+        "git_blob": "5a8b28be6d4fba325dd93d2f1ed13df6357d900f"
+      },
+      {
+        "path": "skills-imported/supply-chain-guard/scripts/scan-npm.sh",
+        "sha256": "6bb1c2e7202b22c2f43a273fc16edb56ed2a3b0e3c9d2e5187c864c329a2483c",
+        "bytes": 12451,
+        "mode": "100755",
+        "git_blob": "585007fe41f9f2fe887070e2f4f355f91906b60f"
+      },
+      {
+        "path": "skills-imported/supply-chain-guard/scripts/scan-python.sh",
+        "sha256": "65717a268f6bb7db96974360201274e7af398932f7641a3d65397a1029080edf",
+        "bytes": 10835,
+        "mode": "100755",
+        "git_blob": "517ca4fdebaa84cef49e7fff815681a877ef7ae1"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/scan-python.sh executes project virtualenv pip and prints .pth previews; scan-all.sh runs scanners across host scope. Avoid executing untrusted environments and redact sensitive content.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/typescript-expert",
+    "prior": {
+      "path": "skills-imported/typescript-expert",
+      "evidence_path": "skills-imported/typescript-expert/scripts/ts_diagnostic.py",
+      "line": 26,
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Unversioned npx invocation may fetch externally controlled package; run_cmd employs shell=True with fixed command in this path. No evidence of user-input command injection here.",
+      "sha256": "5748639b1202052332554151d677dd6b1d2376c4985db08a17ae66561dc228a8",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "4d0eeaf04fa64b5ce4cb5b95a4a6ea640f11259b064ad067d5365bc823be8e60",
+    "files": [
+      {
+        "path": "skills-imported/typescript-expert/SKILL.md",
+        "sha256": "88b62c21b51eae08cd9af282d29d5adb9fa06626af59768cd4e9d739791e5a65",
+        "bytes": 14644,
+        "mode": "100644",
+        "git_blob": "70547c686aab2b582de783bab64f0e8600308fd4"
+      },
+      {
+        "path": "skills-imported/typescript-expert/references/tsconfig-strict.json",
+        "sha256": "baa3936ec045998a5b751166cc118ce9e9c7877f583562e75849f0a1d8bc59ac",
+        "bytes": 3426,
+        "mode": "100644",
+        "git_blob": "05744d2d46577eab668ce9726ca3466b7187a47e"
+      },
+      {
+        "path": "skills-imported/typescript-expert/references/typescript-cheatsheet.md",
+        "sha256": "48e2298805f0f0f1081a2a3637470dac17714f838b6ae594a036a1c5364b6c5a",
+        "bytes": 7424,
+        "mode": "100644",
+        "git_blob": "2e48deb914498108c307caa35da93f298bf58450"
+      },
+      {
+        "path": "skills-imported/typescript-expert/references/utility-types.ts",
+        "sha256": "72c9a65db30be18fa08a7e3fe9335aba271f871e91085ab586d5da49f7a6ca7e",
+        "bytes": 8629,
+        "mode": "100644",
+        "git_blob": "bd56937fb524e44ca0d6a02b4b070060d5fe3a7a"
+      },
+      {
+        "path": "skills-imported/typescript-expert/scripts/ts_diagnostic.py",
+        "sha256": "5748639b1202052332554151d677dd6b1d2376c4985db08a17ae66561dc228a8",
+        "bytes": 6219,
+        "mode": "100644",
+        "git_blob": "3d42e905acc45098f85b8631dfb765f8d7ef65c0"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/ts_diagnostic.py run_cmd uses shell=True and npx can fetch packages; SKILL.md runs project scripts. Restrict to reviewed local tools and explicit execution scope.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/ui-design-system",
+    "prior": {
+      "path": "skills-imported/ui-design-system",
+      "status": "REJECT_AS_IS",
+      "review_note": "Python 3.12 AST parser rejects unterminated string literal. Reject executable as-is; not a malware verdict.",
+      "evidence_path": "skills-imported/ui-design-system/scripts/design_token_generator.py",
+      "line": 64,
+      "sha256": "74f158f3ef6b7b0ba1d51f581e03724b7480798f9ec449139e20e585f3c87448",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "be58c894b688df12181f63d6a0b91e55a713bf585a61222de359e27f320801c1",
+    "files": [
+      {
+        "path": "skills-imported/ui-design-system/SKILL.md",
+        "sha256": "d2754b142e18ab5c51031fe6f1a4f807019b2e5346431a0c014baef22efd6aee",
+        "bytes": 1060,
+        "mode": "100644",
+        "git_blob": "35be86bfdd778cef8f1ad0b4aae78eb863f49755"
+      },
+      {
+        "path": "skills-imported/ui-design-system/scripts/design_token_generator.py",
+        "sha256": "74f158f3ef6b7b0ba1d51f581e03724b7480798f9ec449139e20e585f3c87448",
+        "bytes": 17679,
+        "mode": "100644",
+        "git_blob": "b671e86f3d7c070a3ed634f9118436d29d2fdde7"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "recommendation": "HOLD_REVIEW",
+    "note": "SKILL.md invokes local generator; script accepts arbitrary style and color without validation and contains apparent malformed string. Verify syntax and scope before use.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/web-to-markdown",
+    "prior": {
+      "path": "skills-imported/web-to-markdown",
+      "evidence_path": "skills-imported/web-to-markdown/SKILL.md",
+      "line": 45,
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Documents disabling browser sandbox combined with reusable authenticated browser profile; require sandbox and separate authenticated data scope.",
+      "sha256": "3b1e2c7b9c413602adb97617231f3baa56ea04c637c4cd27beae33c1650fa7a7",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "6ee12795d6abcbd422a29e1a29c1464df92db30cb552b0011e7c55bdc68dfeb4",
+    "files": [
+      {
+        "path": "skills-imported/web-to-markdown/README.md",
+        "sha256": "b3958412846e03378eff8db0f08b076f6dd85b5ad04c7d7f74e9a48fdd502967",
+        "bytes": 6803,
+        "mode": "100644",
+        "git_blob": "0476c273772daa014de08d37d357571b3617bde1"
+      },
+      {
+        "path": "skills-imported/web-to-markdown/SKILL.md",
+        "sha256": "3b1e2c7b9c413602adb97617231f3baa56ea04c637c4cd27beae33c1650fa7a7",
+        "bytes": 3390,
+        "mode": "100644",
+        "git_blob": "73879f7ec67d8cc89365e13c27f8fc0e8489cad3"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "README.md and SKILL.md persistent browser profiles, interactive login and no-sandbox option require explicit isolation and credential boundaries.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/webapp-testing",
+    "prior": {
+      "path": "skills-imported/webapp-testing",
+      "evidence_path": "skills-imported/webapp-testing/scripts/with_server.py",
+      "line": 71,
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Caller-supplied server argument is intentionally interpreted as shell code (shell=True). Useful only in isolated, explicitly trusted invocation; untrusted agent arguments must not reach this execution path.",
+      "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "be58c894b688df12181f63d6a0b91e55a713bf585a61222de359e27f320801c1",
+    "files": [
+      {
+        "path": "skills-imported/webapp-testing/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "bytes": 11345,
+        "mode": "100644",
+        "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills-imported/webapp-testing/SKILL.md",
+        "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
+        "bytes": 3913,
+        "mode": "100644",
+        "git_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+      },
+      {
+        "path": "skills-imported/webapp-testing/examples/console_logging.py",
+        "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da",
+        "bytes": 1027,
+        "mode": "100644",
+        "git_blob": "9329b5e232ed53d944bfe95e750070117d31b9ab"
+      },
+      {
+        "path": "skills-imported/webapp-testing/examples/element_discovery.py",
+        "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0",
+        "bytes": 1463,
+        "mode": "100644",
+        "git_blob": "917ba72f52421a1b324f93ae8e38af72010a87b9"
+      },
+      {
+        "path": "skills-imported/webapp-testing/examples/static_html_automation.py",
+        "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064",
+        "bytes": 953,
+        "mode": "100644",
+        "git_blob": "90bbedcc08cdb345c74fb938ebad02c0baf56603"
+      },
+      {
+        "path": "skills-imported/webapp-testing/scripts/with_server.py",
+        "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+        "bytes": 3693,
+        "mode": "100755",
+        "git_blob": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md directs running scripts before reading; scripts/with_server.py accepts shell server commands, examples capture screenshots. Require prior inspection and isolated scoped execution.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  }
+]

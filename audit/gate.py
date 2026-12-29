@@ -263,6 +263,45 @@ def reconcile_phase9(root, baseline, source, admitted, decisions):
     if len(seen)!=index["skills"] or dict(counts)!=index["counts"] or dict(checkpoint_counts)!={c:r["count"] for c,r in index["checkpoints"].items()} or {p for p,r in decisions.items() if r["review_note"].startswith("Phase 9 GPT-6-Luna: ")}!=seen:
         raise ValueError("phase9 total coverage")
 
+def reconcile_phase10(root, baseline, source, admitted, decisions):
+    """Strictly supplemental complete-file rechecks of prior targeted-only negative findings."""
+    index=load(root/"audit/phase10-index.json")
+    scope="full_tracked_text_recheck_prior_targeted"
+    if set(index)!={"baseline","shards","skills","remaining_targeted","counts","checkpoints","scope","policy"} or index["scope"]!=scope or index["policy"]!="Existing negative decisions retained; new recommendation is supplemental, not admission.":
+        raise ValueError("phase10 index schema")
+    p8=load(root/"audit/phase8-index.json");p9=load(root/"audit/phase9-index.json")
+    covered={r["skill"]["path"] for s in p8["shards"] for r in load(root/"audit"/s)}|{r["path"] for s in p9["shards"] for r in load(root/"audit"/s)}
+    eligible={p for p,r in decisions.items() if r["scope"]=="targeted_finding_only"}-covered
+    files={r["path"]:r for s in baseline["files"] for r in load(root/"audit/baseline"/s)}
+    allowed={"HOLD_DEPENDENCY","HOLD_PRIVACY_FIX","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW","REJECT_AS_IS"}
+    seen=set();counts=collections.Counter();cc=collections.Counter()
+    for shard in index["shards"]:
+        for r in load(root/"audit"/shard):
+            if set(r)!={"path","prior","reviewer_model","reviewer_agent","checkpoint_sha256","files","binary_unreviewed","reviewer_status","recommendation","note","scope"}:
+                raise ValueError("phase10 record schema")
+            p=r["path"];origin=source[p];c=r["checkpoint_sha256"]
+            if p in seen or p not in eligible or (p.startswith("skills/") and origin["name"] in admitted) or r["prior"]!=decisions[p] or r["reviewer_model"]!="gpt-6-luna" or r["reviewer_agent"] not in {"queue_a","queue_b"} or not HEX.fullmatch(c) or r["scope"]!=scope:
+                raise ValueError("phase10 identity/prior")
+            fm={f["path"]:f for f in r["files"]}
+            if len(fm)!=len(r["files"]) or len(fm)!=origin["files"] or {p:f["sha256"] for p,f in fm.items()}!=origin["file_hashes"]:
+                raise ValueError("phase10 full file coverage")
+            binary=[]
+            for pth,f in fm.items():
+                if set(f)!={"path","sha256","bytes","mode","git_blob"} or not re.fullmatch(r"[0-9a-f]{40}",f["git_blob"]) or any(files[pth][k]!=f[k] for k in ("sha256","bytes","mode")):
+                    raise ValueError("phase10 source hash")
+                if any(x["rule"]=="binary_or_non_utf8" for x in files[pth].get("flags",[])):binary.append(pth)
+            if sorted(binary)!=sorted(r["binary_unreviewed"]):raise ValueError("phase10 binary mismatch")
+            raw=r["reviewer_status"];new=r["recommendation"];note=r["note"]
+            expected="HOLD_ARTIFACT" if binary else "HOLD_REVIEW" if raw=="STATIC_NO_FINDING" else raw
+            if (raw not in allowed and raw!="STATIC_NO_FINDING") or new not in allowed or new!=expected or not isinstance(note,str) or not 0<len(note.strip())<=1200:
+                raise ValueError("phase10 recommendation")
+            chk=index["checkpoints"][c]
+            if set(chk)!={"agent","model","count"} or chk["agent"]!=r["reviewer_agent"] or chk["model"]!="gpt-6-luna":
+                raise ValueError("phase10 checkpoint")
+            seen.add(p);counts[new]+=1;cc[c]+=1
+    if len(seen)!=index["skills"] or len(eligible-seen)!=index["remaining_targeted"] or dict(counts)!=index["counts"] or dict(cc)!={c:r["count"] for c,r in index["checkpoints"].items()}:
+        raise ValueError("phase10 total coverage")
+
 def reconcile_text_risk(root, baseline):
     from scan_text_risks import RULES, EXTRA_RULES, inventory_digest
     index=load(root/"audit/text-risk-index.json")
@@ -332,7 +371,7 @@ def validate(root):
     names=index["skills"]+index["files"]
     if len(names)!=len(set(names)) or not all(re.fullmatch(r"(skills|files)-[0-9]{2}\.json",n) for n in names): raise ValueError("invalid inventory shards")
     locked={"audit/baseline/index.json","LICENSE"}|{"audit/baseline/"+n for n in names}
-    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","script-triage","text-risk"):
+    for stem in ("policy-triage","python-ast","phase5","phase6","phase7","phase8","phase9","phase10","script-triage","text-risk"):
         path="audit/"+stem+"-index.json"; extra=load(root/path)
         shards=extra["shards"]
         if extra["baseline"]!=BASE or len(shards)!=len(set(shards)) or not all(re.fullmatch(re.escape(stem)+r"-[0-9]{2}\.json",n) for n in shards): raise ValueError("invalid supplementary evidence")
@@ -398,6 +437,7 @@ def validate(root):
     reconcile_phase7(root,source,expected,decided,reviewed)
     reconcile_phase8(root,index,source,expected,decided)
     reconcile_phase9(root,index,source,expected,decided)
+    reconcile_phase10(root,index,source,expected,decided)
     check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}

@@ -178,3 +178,8 @@ Instagram candidates: eight source repositories pinned separately, zero byte-ide
 ## Phase 9 — continuation
 
 53 additional source-bound fallback reviews; 136 total Phase 9 records. New dispositions {'HOLD_PRIVACY_FIX': 22, 'HOLD_SAFETY_FIX': 3, 'HOLD_DEPENDENCY': 9, 'HOLD_ACCURACY': 8, 'HOLD_REVIEW': 6, 'HOLD_ARTIFACT': 5}. A previously ambiguous checkpoint was verified present, then verified by file hashes; no rerun or duplicate proof. 1 newly adjudicated skill(s) include explicitly unreviewed binary/non-UTF8 artifacts and remain HOLD_ARTIFACT. Current disposition totals: 135 static candidates, 83 rejected as-is, 1769 held, 1498 unresolved. Of the 1987 uniquely adjudicated, 31 historical targeted-finding-only holds still need a complete text/source recheck (not counted as full review). All publication admission contents unchanged. No certify, merge, or deploy.
+
+
+## Phase 10 — targeted-finding rechecks
+
+Historical targeted-only findings had counted as individual negative decisions, not complete text reviews. 19 of the 31 remaining targeted-only paths now have separate full tracked-text rechecks using owner-authorized GPT-6-Luna, source-bound and reconciled against existing negative decisions. Prior disposition and evidence are preserved; supplemental recommendation counts {'HOLD_SAFETY_FIX': 12, 'HOLD_REVIEW': 4, 'REJECT_AS_IS': 2, 'HOLD_ARTIFACT': 1}. Still 12 targeted-only paths without complete review. Disposition count remains 1987 / 3485; full-text coverage counting earlier historical complete-entrypoint claims is 1975 / 3485 (binary hold is not binary inspection). No admission changes.

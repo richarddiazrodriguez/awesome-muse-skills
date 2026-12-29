@@ -153,6 +153,21 @@ class GateTests(unittest.TestCase):
     def test_phase8_file_hash_relocked(self):
         p="audit/phase8-00.json"
         self.mutate_json(p,lambda a:a[0]["skill"]["files"][0].update(sha256="0"*64));self.relock(p);self.rejects()
+    def test_phase10_missing_file_relocked(self):
+        p="audit/phase10-00.json"
+        self.mutate_json(p,lambda a:a[0]["files"].pop());self.relock(p);self.rejects()
+    def test_phase10_prior_changed_relocked(self):
+        p="audit/phase10-00.json"
+        self.mutate_json(p,lambda a:a[0]["prior"].update(review_note="changed prior"));self.relock(p);self.rejects()
+    def test_phase10_duplicate_relocked(self):
+        p="audit/phase10-00.json"
+        self.mutate_json(p,lambda a:a.append(a[0]));self.relock(p);self.rejects()
+    def test_phase10_count_relocked(self):
+        p="audit/phase10-index.json"
+        self.mutate_json(p,lambda a:a.update(remaining_targeted=999));self.relock(p);self.rejects()
+    def test_phase10_admission_relocked(self):
+        p="audit/phase10-00.json"
+        self.mutate_json(p,lambda a:a[0].update(recommendation="REVIEWED_STATIC_CANDIDATE"));self.relock(p);self.rejects()
     def test_phase9_missing_file_relocked(self):
         p="audit/phase9-00.json"
         self.mutate_json(p,lambda a:a[0]["files"].pop());self.relock(p);self.rejects()

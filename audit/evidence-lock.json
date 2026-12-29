@@ -58,6 +58,8 @@
   "audit/independent/scanner-imports.txt": "f3e0c46224a6ada418f16894edc3491783ddf0998d2aa91d57b939700ad462e8",
   "audit/independent/scanner-originals.txt": "7abdb1943796d5fa84cdf88021cd5c6eccf1cbfcf0b9cb6473e543f75cca77b9",
   "audit/independent/semantic-originals.txt": "b11245655e62598eed5db82d0e09b14ada49834a6f9f2eb290f5f41c31274db6",
+  "audit/phase10-00.json": "a52ed9821a399d095d38f88b931d357267d8eea16381a5b4fdbdfbd5992d4c82",
+  "audit/phase10-index.json": "2772c04c1067ce333bf93d7cd94ac911c6abce12f68e6d2ce1490c8cdc1ba89c",
   "audit/phase5-00.json": "29513e0a5639fe33726ac4c358e893a02ac805b6d777f087526fdb43eb30fe1d",
   "audit/phase5-01.json": "15991f10de59900390546f788a0b1134ad0b329491d287c63a07825582bd6016",
   "audit/phase5-02.json": "63969e8416eddc82a49f31c83eb93f2b78c12681315addbaad469aaa6c29edcb",
