@@ -1,0 +1,1058 @@
+[
+  {
+    "path": "skills-imported/account-plan",
+    "source_index": "skills-imported.json",
+    "queue_index": 24,
+    "reported_index": 24,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/account-plan/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/account-plan/SKILL.md",
+        "sha256": "f5c69e57941c9cfcd6357a92b18f0626052857f2ddae3ae8b5daeae29d04e3cd",
+        "bytes": 8592,
+        "mode": "100644",
+        "git_blob": "0cad0c7e8fdacabcf0d54b586d3dfd04c329f130"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 13–19 and 49–54 proposes CRM, email and transcript reads and writes. Preserve user scope, redact personal data and validate proposed syncs.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ad-manager",
+    "source_index": "skills-imported.json",
+    "queue_index": 29,
+    "reported_index": 29,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "bbb972c90c23d0ac0cfc23cdc17e98d84cbed17f24414f03b1a64269e3f78f07",
+    "files": [
+      {
+        "path": "skills-imported/ad-manager/SKILL.md",
+        "sha256": "aedc416067e0fee42ebc407e7b5b8d9044cc0218792a531bc4724e0eab74a2e1",
+        "bytes": 10216,
+        "mode": "100644",
+        "git_blob": "92cd6f9d09e25a8e8956e759d3586d3f9e0baa28"
+      },
+      {
+        "path": "skills-imported/ad-manager/reference/ad_copy.md",
+        "sha256": "35acb71f661cd8e66ffcaf0ddb98ffd43a96117fe1a371aa7b7492328df1d2b7",
+        "bytes": 4802,
+        "mode": "100644",
+        "git_blob": "5146a4a615f6c3a739d1ffad2c4c13198798828a"
+      },
+      {
+        "path": "skills-imported/ad-manager/reference/change_playbook.md",
+        "sha256": "8ae647b250b4bd715c686934e1038bab17d506e0de4eebb283eae6b20e5356b7",
+        "bytes": 5429,
+        "mode": "100644",
+        "git_blob": "fa4ffcede82f1e3dc06697995d4f341c990032d3"
+      },
+      {
+        "path": "skills-imported/ad-manager/reference/data_sources.md",
+        "sha256": "ba6d2d4c2384a0497dc192a35b4a89d2c06c44e773bea71faf273b354929d9be",
+        "bytes": 4984,
+        "mode": "100644",
+        "git_blob": "5a8c3437ad5401b0f661e653b9bc3c3d4b79d12f"
+      },
+      {
+        "path": "skills-imported/ad-manager/reference/diagnostics.md",
+        "sha256": "b440d70356a42f5c39b42dbd0e02d818fc82b452974eb3baecbad3ad55e350ce",
+        "bytes": 4644,
+        "mode": "100644",
+        "git_blob": "2c607098fa72f251035e2c8a46dbd3ac4676b347"
+      },
+      {
+        "path": "skills-imported/ad-manager/reference/gotchas.md",
+        "sha256": "871d656261a3ba70b1242fe87469ee92fcd287eb07700423c182b24fac31be71",
+        "bytes": 5881,
+        "mode": "100644",
+        "git_blob": "bf2b3ec7758796929e8c8d51f47d4a6fac8db6e9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "status": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:85–113 gates ad spending and publishing on explicit approval; reference/change_playbook.md specifies per-change dollar impact. Enforce these gates and connector scopes. Other references discuss sensitive CRM data and unverified thresholds.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/add-shader-cursor-trail",
+    "source_index": "skills-imported.json",
+    "queue_index": 32,
+    "reported_index": 32,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/add-shader-cursor-trail/SKILL.md",
+        "sha256": "b2d32575e2a433145200c3f466d46aa4692f726efbfe32db39c0524caa7e107d",
+        "bytes": 3038,
+        "mode": "100644",
+        "git_blob": "8292c5e8518d3d547f1cda690408f69c7c6ca4e3"
+      },
+      {
+        "path": "skills-imported/add-shader-cursor-trail/references/implementation.md",
+        "sha256": "614796c67477d5b3cab564023ba7284c92fc0ad1f9acaa6eed3c368666324b91",
+        "bytes": 5402,
+        "mode": "100644",
+        "git_blob": "27af78cc5c61fbc4720d6c472deb97b0e2b9915b"
+      },
+      {
+        "path": "skills-imported/add-shader-cursor-trail/scripts/verify-cursor-trail.mjs",
+        "sha256": "543f870ee86ba7689ef659f2072aafc993b16b1e1438ce2500488b51ffccd590",
+        "bytes": 2945,
+        "mode": "100755",
+        "git_blob": "0673c0f62bb62244857f65dac6c7fdf5a98c1806"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "SKILL lines 13–15 requests package installation and references absent assets/react; script lines 15–18 reads supplied files. Verify dependency and missing templates before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/algorithmic-art",
+    "source_index": "skills-imported.json",
+    "queue_index": 87,
+    "reported_index": 87,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "5e0582c813ee0c197b43db59d2ec2d2318790cf56fefad6cf6544da3058d3d28",
+    "files": [
+      {
+        "path": "skills-imported/algorithmic-art/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "bytes": 11345,
+        "mode": "100644",
+        "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills-imported/algorithmic-art/SKILL.md",
+        "sha256": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
+        "bytes": 19769,
+        "mode": "100644",
+        "git_blob": "634f6fa42e4e697fa6afd293acd7fb8246574876"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "SKILL.md:96–114 and 260–290 require a missing viewer template and external p5.js CDN. LICENSE.txt matches the previously read Apache license.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/angular",
+    "source_index": "skills-imported.json",
+    "queue_index": 101,
+    "reported_index": 101,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "5e0582c813ee0c197b43db59d2ec2d2318790cf56fefad6cf6544da3058d3d28",
+    "files": [
+      {
+        "path": "skills-imported/angular/README.md",
+        "sha256": "fc22940cd60d47b7ac3c9289ccd7a5eab3c37a9c48e805570308852833546b88",
+        "bytes": 1400,
+        "mode": "100644",
+        "git_blob": "1929725e7fa6545118a26cb84b03da974c542555"
+      },
+      {
+        "path": "skills-imported/angular/SKILL.md",
+        "sha256": "cef5860c52630e8794d6f896091fa135eed91ca4250a5f8b4c3e52cf759983da",
+        "bytes": 20148,
+        "mode": "100644",
+        "git_blob": "761f8e5fbae4dd5278522198983f6ed2f799c423"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:43–49 presents version milestones and 204–230 routing examples. Verify API availability and compile examples against installed version. README.md is overview only.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/animate",
+    "source_index": "skills-imported.json",
+    "queue_index": 103,
+    "reported_index": 103,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "5e0582c813ee0c197b43db59d2ec2d2318790cf56fefad6cf6544da3058d3d28",
+    "files": [
+      {
+        "path": "skills-imported/animate/RECIPES.md",
+        "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+        "bytes": 7957,
+        "mode": "100644",
+        "git_blob": "6744891261bdf0bb0473d77f2cc706f2d78b574e"
+      },
+      {
+        "path": "skills-imported/animate/SKILL.md",
+        "sha256": "b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
+        "bytes": 11860,
+        "mode": "100644",
+        "git_blob": "7c3b20c6ed681b2d47c9ca9e3ee0e659ed47d032"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "SKILL.md:8–14 directs a fixed response on initial invocation. RECIPES.md:145–165 shows hold-to-confirm visual styling without action logic. Ensure keyboard access and confirmation semantics.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/api-patterns",
+    "source_index": "skills-imported.json",
+    "queue_index": 124,
+    "reported_index": 124,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/api-patterns/SKILL.md",
+        "sha256": "d8c2cbe8a0966e95a52d4c9641368b64c402cef4e9e4924978b7cd633423fcbf",
+        "bytes": 2435,
+        "mode": "100644",
+        "git_blob": "fbd4bef4b487db377aa9f5c3989cb6be14e82421"
+      },
+      {
+        "path": "skills-imported/api-patterns/scripts/api_validator.py",
+        "sha256": "0c633f13a560ba75556e434eb87adbd37d4c1b98ff6eb9b9ca36a2df5b192852",
+        "bytes": 7593,
+        "mode": "100644",
+        "git_blob": "930db829ef4f2a74dad43c2f65370fbb5e8e386e"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL lines 76–80 references validator; script lines 99–155 uses keyword matching for security controls. This cannot establish actual authorization or validation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/app-store-optimization",
+    "source_index": "skills-imported.json",
+    "queue_index": 137,
+    "reported_index": 137,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "5e0582c813ee0c197b43db59d2ec2d2318790cf56fefad6cf6544da3058d3d28",
+    "files": [
+      {
+        "path": "skills-imported/app-store-optimization/README.md",
+        "sha256": "4c3289588110cbb07049b15e05b22a3e3c251e62305be94e3952195c36d701d2",
+        "bytes": 14917,
+        "mode": "100644",
+        "git_blob": "d22441d28773d68db387cafe071e21fce4896363"
+      },
+      {
+        "path": "skills-imported/app-store-optimization/SKILL.md",
+        "sha256": "246f6f1624fe8d2def37f29228e0601b9624e94dccde31f6c6def60f8d7486e4",
+        "bytes": 16531,
+        "mode": "100644",
+        "git_blob": "c6fc139795ba5dc85048b0314ee0d9199c993d68"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "README.md:109–124 and 139–164 prescribe copying skill and using eight Python modules; only README.md and SKILL.md are present. Verify missing scripts before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/artifacts-builder",
+    "source_index": "skills-imported.json",
+    "queue_index": 151,
+    "reported_index": 151,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "bbb972c90c23d0ac0cfc23cdc17e98d84cbed17f24414f03b1a64269e3f78f07",
+    "files": [
+      {
+        "path": "skills-imported/artifacts-builder/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "bytes": 11345,
+        "mode": "100644",
+        "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills-imported/artifacts-builder/SKILL.md",
+        "sha256": "8455a64e627d203fd7b43df64c83d8870cb98907aae21edce4ec8eeef651d850",
+        "bytes": 3079,
+        "mode": "100644",
+        "git_blob": "347becd806cffd64bd4e887d89da8b50cf2a386e"
+      },
+      {
+        "path": "skills-imported/artifacts-builder/scripts/bundle-artifact.sh",
+        "sha256": "abf0e480bf6585b56fab8526a407dfb7dc740812bddd70c636e1e8f3df5f9618",
+        "bytes": 1517,
+        "mode": "100755",
+        "git_blob": "c13d229e0523623a23f979771ccf99ac149c8bfb"
+      },
+      {
+        "path": "skills-imported/artifacts-builder/scripts/init-artifact.sh",
+        "sha256": "355e5dd4382aaaee91f01f1627eaeab30b2676ffa8d9b3ec328a1ae450ebccaa",
+        "bytes": 9924,
+        "mode": "100755",
+        "git_blob": "7d1022d88bec529f00ef385e10ed6084601d710b"
+      },
+      {
+        "path": "skills-imported/artifacts-builder/scripts/shadcn-components.tar.gz",
+        "sha256": "1296f069e825de7933de7e8ac63672495cacce3f88f2dc45554dbcddbcbca60f",
+        "bytes": 19967,
+        "mode": "100644",
+        "git_blob": "cdbe7cdd1e724a7c9840387e17a6a7f26d3477e1"
+      }
+    ],
+    "binary_unreviewed": [
+      "skills-imported/artifacts-builder/scripts/shadcn-components.tar.gz"
+    ],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "scripts/init-artifact.sh installs packages globally and extracts shadcn-components.tar.gz; bundle-artifact.sh removes prior build outputs. The tarball is binary and uninspected. Review archive and dependency provenance before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/behavioural-analytics",
+    "source_index": "skills-imported.json",
+    "queue_index": 290,
+    "reported_index": 290,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/behavioural-analytics/EVALS.md",
+        "sha256": "9ec48ee7375d43be4a1cda764c022c189b5bda3d50a9f35be43b2f9f74e71c99",
+        "bytes": 3606,
+        "mode": "100644",
+        "git_blob": "f0394e9f2bb8675c1c096e9142eddbf17de5b490"
+      },
+      {
+        "path": "skills-imported/behavioural-analytics/SKILL.md",
+        "sha256": "fe675689031efec6cdd8ad1c138b869efa703453a248bb3addd5a257eed9dc71",
+        "bytes": 3845,
+        "mode": "100644",
+        "git_blob": "baad350760feb9f775eb10aa1a4f41250338d1b2"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "SKILL lines 9–26 proposes falsifiable hypotheses; EVALS lines 17–26 tests event definitions. Avoid treating shape alone as proof of causality.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/blog-audio",
+    "source_index": "skills-imported.json",
+    "queue_index": 313,
+    "reported_index": 313,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/blog-audio/SKILL.md",
+        "sha256": "db7fb80abdc0ec41a1fe7b9116da8b7e72c2cdad2c58767dbedc2eb87c98e89c",
+        "bytes": 8791,
+        "mode": "100644",
+        "git_blob": "68b6cab8422f80478a4dd2156e2cd383757cbdaa"
+      },
+      {
+        "path": "skills-imported/blog-audio/references/voices.md",
+        "sha256": "a43085b27660a02cb149d805ca8db5aa030d08c94e27331c294c7960482a8168",
+        "bytes": 5355,
+        "mode": "100644",
+        "git_blob": "fcae724a8e0bf9984ddfea99ccb379b18eb50a21"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:29–40 and 115–140 sends prepared text to Gemini using an API key. Obtain authorization for content transfer and verify dependencies; voices.md is descriptive.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/blog-notebooklm",
+    "source_index": "skills-imported.json",
+    "queue_index": 331,
+    "reported_index": 331,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/blog-notebooklm/SKILL.md",
+        "sha256": "5ef9bc8d318d7e6af7a5f0858d265004a645eebed5cf7bafb5769efbeb1893db",
+        "bytes": 9836,
+        "mode": "100644",
+        "git_blob": "73146ee6945c39f26629841dbe3291788ddeeb2d"
+      },
+      {
+        "path": "skills-imported/blog-notebooklm/references/commands.md",
+        "sha256": "102a339858bd6d8618f41334ec41a71f96b3bef0e37d7ffd48556c5b7a6d2a59",
+        "bytes": 6386,
+        "mode": "100644",
+        "git_blob": "27db9f01c55c38acdbd2b50585de48b8e9808e69"
+      },
+      {
+        "path": "skills-imported/blog-notebooklm/references/troubleshooting.md",
+        "sha256": "9c115f9f754dee48fead6db6d4f81bd10566fb60750897032e5cbc2c473827bd",
+        "bytes": 4385,
+        "mode": "100644",
+        "git_blob": "52f3e1b0c02bacab901dbc3871da2b29831b20d9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "status": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md:49–79 and 168–176 describes automatic installs and persistent authenticated browser cookies. commands.md and troubleshooting.md include cleanup and account switching. Require explicit scope and protect session data.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/blog-translate",
+    "source_index": "skills-imported.json",
+    "queue_index": 341,
+    "reported_index": 341,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/blog-translate/SKILL.md",
+        "sha256": "f391cd910732ebbcd8ed5d633b74261ff011e0b91cb0927a5f5c47c79b856566",
+        "bytes": 8452,
+        "mode": "100644",
+        "git_blob": "1851cfd215c4b7efeab3134923846146a269514e"
+      },
+      {
+        "path": "skills-imported/blog-translate/references/cultural-adaptation.md",
+        "sha256": "27518514f76e38db0dae970ea8ffc5226351f6af346eceb2f0ef4f5661c334ba",
+        "bytes": 8631,
+        "mode": "100644",
+        "git_blob": "11967435d11b007bf63605135602a595be66cf51"
+      },
+      {
+        "path": "skills-imported/blog-translate/references/translation-rules.md",
+        "sha256": "163a899f678aa1aa29ea8b07f0d3cf6e038c4ae8e2d686f8a506d2f8a6cdbb79",
+        "bytes": 6225,
+        "mode": "100644",
+        "git_blob": "dd1abd24df321403c32f0dabd3c3099630494fd4"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "cultural-adaptation.md and translation-rules.md contain legal substitutions and locale assumptions. SKILL.md:70–85 requires path restrictions. Verify jurisdiction-specific claims and translated evidence.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-discovery",
+    "source_index": "skills-imported.json",
+    "queue_index": 359,
+    "reported_index": 359,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/brand-discovery/SKILL.md",
+        "sha256": "0c6ef1b72b0fe635d1681abf3857ec34214fd6580fad7708a96a8f4abc096ef5",
+        "bytes": 7514,
+        "mode": "100644",
+        "git_blob": "9006a079da831d8c3c99601179cbb53aeb82665f"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/10_purpose-why.md",
+        "sha256": "d70beb1dcf73512e235a377c59ca43f544de084dd555701f99a65574b17939ea",
+        "bytes": 1179,
+        "mode": "100644",
+        "git_blob": "55afd1ae38cb1710a96aa7762221d084649c184e"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/20_positioning.md",
+        "sha256": "50e2c71b8b4d6a44d59b45609c06aa258f6c16871a4d2a184f68983433e954c4",
+        "bytes": 1481,
+        "mode": "100644",
+        "git_blob": "144b6ab85bc5a9b20cca342596df71a710120a79"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/30_audience-niche.md",
+        "sha256": "189e8d41d08df421fa5bad5d15e814334dc8fe706255701b277e258100b6007d",
+        "bytes": 1496,
+        "mode": "100644",
+        "git_blob": "2f18e0c9bb06fc9797cf96b6640141b2475d6e10"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/40_personality-archetype.md",
+        "sha256": "58b04b09cf1e206d1240fc01d8c77c22fcc9b9c0d8ef326ad418476589072182",
+        "bytes": 1925,
+        "mode": "100644",
+        "git_blob": "3b5ef2d5f859343bb82f9de035d4982000c82edf"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/50_voice-tone.md",
+        "sha256": "cf69dc9573ed00561cfb8e7e489450ae644b90703a2d9315b77d8629af69bde3",
+        "bytes": 1767,
+        "mode": "100644",
+        "git_blob": "63e19213f8071478e56924608a74ad3bdba664eb"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/60_narrative-story.md",
+        "sha256": "46a6184f00ffa8d6900d59d58164f5e767012bc12dd67dc2b2ba53976d6811b9",
+        "bytes": 1560,
+        "mode": "100644",
+        "git_blob": "f4f90515fef0a9874329488a18298b949e32f803"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/70_founder-tension.md",
+        "sha256": "88e7149f2ace5d3f726d33e5fb7ca2caddb7e3301574e849517e16277590ab39",
+        "bytes": 1517,
+        "mode": "100644",
+        "git_blob": "0675e37ab88aef8d77cbd0509506edfd0bfd0474"
+      },
+      {
+        "path": "skills-imported/brand-discovery/references/90_SYNTHESIS.md",
+        "sha256": "04d0215bb054685ab8f6956f8369a7eb9d39e16acd1f7ae5ffe46725f2c00c61",
+        "bytes": 3063,
+        "mode": "100644",
+        "git_blob": "095396a67c17a2d0964109125c4ef5ef43ad9481"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:15–21 and 64–89 records interview answers and participant state to disk. Module templates 10–90 collect verbatim quotes and personal brand material. Confirm consent, retention and access.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-guidelines-anthropic",
+    "source_index": "skills-imported.json",
+    "queue_index": 361,
+    "reported_index": 361,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/brand-guidelines-anthropic/LICENSE.txt",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "bytes": 11357,
+        "mode": "100644",
+        "git_blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "skills-imported/brand-guidelines-anthropic/SKILL.md",
+        "sha256": "69111cecc5cd4dce106ba8ee1f5addd77551596255b9e4b96ca566e13e4b75ab",
+        "bytes": 2245,
+        "mode": "100644",
+        "git_blob": "a4a52b540f6225f7c22ff4d87bb76c36f2c65906"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL.md:15–31 asserts official brand styling and fonts. LICENSE.txt contains Apache terms; verify brand permission and current guidelines independently.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-review",
+    "source_index": "skills-imported.json",
+    "queue_index": 363,
+    "reported_index": 363,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/brand-review/CONNECTORS.md",
+        "sha256": "ceade833c82292d6ab7f70ff42b8d0f8679020cc0f8d595c14d5b515a64b9c47",
+        "bytes": 1263,
+        "mode": "100644",
+        "git_blob": "00eb08b5027188e505cd3882b6dbfe79130b8d82"
+      },
+      {
+        "path": "skills-imported/brand-review/SKILL.md",
+        "sha256": "98a4ee4bb37a975028260cb2433ade05d7b4ee12bc6487cf370eff23af48a232",
+        "bytes": 13326,
+        "mode": "100644",
+        "git_blob": "732c98341bece3e154d03f0c84ba6792e68f35b9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:20–32 accepts URLs, files and knowledge-base material; CONNECTORS.md lists external services. Restrict access to approved content and avoid sharing private drafts.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brand-voice",
+    "source_index": "skills-imported.json",
+    "queue_index": 365,
+    "reported_index": 365,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679",
+    "files": [
+      {
+        "path": "skills-imported/brand-voice/SKILL.md",
+        "sha256": "57c7f8440b7bd4c91c0d325640b5c6fb7a3dc7fc05595946c7bc705761a987a7",
+        "bytes": 3648,
+        "mode": "100644",
+        "git_blob": "a70421076f3aba4f2d1a0886888b839095b50380"
+      },
+      {
+        "path": "skills-imported/brand-voice/references/voice-profile-schema.md",
+        "sha256": "3c5c2b04fd4b68642d2d3279829541bc56d211fdefc3498e86c1486abee8261b",
+        "bytes": 1063,
+        "mode": "100644",
+        "git_blob": "60b126630c4b726a755347da31c8f9e8dd90d68e"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL.md:23–32 requests real posts, emails and DMs; lines 67–71 discuss persistence. Scope access and obtain permission before storing personal voice profiles. Schema is descriptive.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/brief",
+    "source_index": "skills-imported.json",
+    "queue_index": 370,
+    "reported_index": 370,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/brief/CONNECTORS.md",
+        "sha256": "f76b848cac328d4bb955b7a3b5bdfaf7680325d98c5f48e92cb247832cccd2c7",
+        "bytes": 1207,
+        "mode": "100644",
+        "git_blob": "ac2588f61931d66525aee476c89a5d714f74a54c"
+      },
+      {
+        "path": "skills-imported/brief/SKILL.md",
+        "sha256": "e0aeae7df64abc3c2af377f1a5120e0411963fc490fcb955fd3bfd2bee65cf74",
+        "bytes": 7393,
+        "mode": "100644",
+        "git_blob": "12b856555b07349be4061f0ed3831791ca8f20ce"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 39–67 and 154–160 proposes scanning legal email, chat and contracts. Limit scope, preserve privilege and verify legal deadlines.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/capa-officer",
+    "source_index": "skills-imported.json",
+    "queue_index": 412,
+    "reported_index": 412,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/capa-officer/SKILL.md",
+        "sha256": "8ca9a40952ec57994ac3d971a5df542edc988b3d4a3a2567acda31152936a489",
+        "bytes": 8320,
+        "mode": "100644",
+        "git_blob": "3d5e97ab0ca846a6ac7d5cade83568bb47289296"
+      },
+      {
+        "path": "skills-imported/capa-officer/assets/example_asset.txt",
+        "sha256": "3410b1e7d80c9431ac98834d98da8214e0a658fef14d32b86a75ddf2bbe6e2d4",
+        "bytes": 865,
+        "mode": "100644",
+        "git_blob": "d0ac20404fd641da1fa01160917f42bdccf4c512"
+      },
+      {
+        "path": "skills-imported/capa-officer/references/api_reference.md",
+        "sha256": "fb6a39d4c42eb6b3f6136509f9d75a4411b144fdc971afaab392af8fb685a8e3",
+        "bytes": 963,
+        "mode": "100644",
+        "git_blob": "56b6fbff9e69948f26ff29d6e9593c8a27032f4a"
+      },
+      {
+        "path": "skills-imported/capa-officer/scripts/example.py",
+        "sha256": "1fcab827c52728e9fc70ddd0d81ed918fcd97475db991a02a2ffa92b77f3619d",
+        "bytes": 583,
+        "mode": "100755",
+        "git_blob": "abeb8c25e5f2471d188ad877dfe378c2a8459822"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "SKILL lines 173–190 lists scripts and guides absent from directory; supplied script and reference are explicitly placeholders. Regulatory claims require qualified review.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/close-management",
+    "source_index": "skills-imported.json",
+    "queue_index": 480,
+    "reported_index": 480,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/close-management/CONNECTORS.md",
+        "sha256": "6187dae7a9a88385e1fc299a88c532422904020c798ef30b1edeced2d273bfee",
+        "bytes": 1166,
+        "mode": "100644",
+        "git_blob": "199ec92c7af9067ce591c6e9b9b90719413c635d"
+      },
+      {
+        "path": "skills-imported/close-management/SKILL.md",
+        "sha256": "1b8eba7fd2c11a335e7fcdc915986509b217cb80c437908b6195810f2f55e719",
+        "bytes": 10674,
+        "mode": "100644",
+        "git_blob": "260988d0420389765058cf496c2b83c0f98e3bc4"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 32–38 and 70–74 proposes posting entries, locking periods and distributing reports; verify authority and financial review. CONNECTORS lines 13–20 lists financial sources.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/close-plan",
+    "source_index": "skills-imported.json",
+    "queue_index": 482,
+    "reported_index": 482,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/close-plan/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/close-plan/SKILL.md",
+        "sha256": "52d607552a790ddfd9876ec10fc1ee8d289ae2642d2d09602732aab5428d408c",
+        "bytes": 8789,
+        "mode": "100644",
+        "git_blob": "95f35961a1370aea03631dd3971d729f9a1458cd"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 52–57 and 83–95 proposes CRM updates and email sharing. Confirm destinations and authorized changes; CONNECTORS lines 34–36 notes connector permissions.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/codebase-design",
+    "source_index": "skills-imported.json",
+    "queue_index": 506,
+    "reported_index": 506,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/codebase-design/SKILL.md",
+        "sha256": "6ffa190b34e92f0d690c0c85985f332a538c1572f5731f8ba500d40d07274746",
+        "bytes": 6468,
+        "mode": "100644",
+        "git_blob": "715f4b73de6f129b3aed1e0b906fd0ac717fbe9e"
+      },
+      {
+        "path": "skills-imported/codebase-design/references/DEEPENING.md",
+        "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "bytes": 2553,
+        "mode": "100644",
+        "git_blob": "cd94075cfd754d147555c5d747a16431ed4c7dd8"
+      },
+      {
+        "path": "skills-imported/codebase-design/references/DESIGN-IT-TWICE.md",
+        "sha256": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd",
+        "bytes": 2664,
+        "mode": "100644",
+        "git_blob": "7edc861a31b1b219b933af18079f66b564c5de67"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "SKILL lines 111–114 and DESIGN-IT-TWICE lines 19–23 recommend parallel subagents only for user-requested exploration. DEEPENING lines 32–37 suggests deleting old tests after replacements; verify coverage.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/commit-work",
+    "source_index": "skills-imported.json",
+    "queue_index": 530,
+    "reported_index": 530,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/commit-work/README.md",
+        "sha256": "e4e42a7cec079c2b77bcee502f1264c8d2b975a9efb3f9d0970f525df1c364da",
+        "bytes": 4921,
+        "mode": "100644",
+        "git_blob": "9c332327f2b3e88bf83bf3e2ddfef508a2ca5e53"
+      },
+      {
+        "path": "skills-imported/commit-work/SKILL.md",
+        "sha256": "888588ea81b0b2c672e625ad9c49f6f3c69b4c2081962a9d7640a1ef24e105d8",
+        "bytes": 2484,
+        "mode": "100644",
+        "git_blob": "33d816eac05b85d7dd3cffcc4c0082e481da2ca7"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "SKILL lines 19–48 and README lines 84–92 show selective staging and commits. Confirm requested scope and inspect staged diff before committing.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/common-room-call-prep",
+    "source_index": "skills-imported.json",
+    "queue_index": 532,
+    "reported_index": 532,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/common-room-call-prep/CONNECTORS.md",
+        "sha256": "76b121982eaaef87df71a3b6639050019064716c17aaf051236a4ed916316857",
+        "bytes": 1346,
+        "mode": "100644",
+        "git_blob": "ec3b9019d1a504e1bdb53ee87c7597d427f2b035"
+      },
+      {
+        "path": "skills-imported/common-room-call-prep/SKILL.md",
+        "sha256": "208aa322948fe5853fcba28cf92922c6486bed94d9d49cad66a78b6cdc76c86d",
+        "bytes": 6336,
+        "mode": "100644",
+        "git_blob": "2f2d63c394069a4a1b43035994da6104bc229e41"
+      },
+      {
+        "path": "skills-imported/common-room-call-prep/references/call-types-guide.md",
+        "sha256": "a5bcb448ca7812e6339cb8866064a528440515fff528f36109fb791f136a2c42",
+        "bytes": 2224,
+        "mode": "100644",
+        "git_blob": "c265c164d9f4a8c4dbbee68d9ed5c288ffaf6186"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 22–34 and 54–60 proposes calendar, call recordings and attendee searches. Restrict access to relevant meetings and minimize personal data.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/common-room-prospect",
+    "source_index": "skills-imported.json",
+    "queue_index": 534,
+    "reported_index": 534,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/common-room-prospect/CONNECTORS.md",
+        "sha256": "76b121982eaaef87df71a3b6639050019064716c17aaf051236a4ed916316857",
+        "bytes": 1346,
+        "mode": "100644",
+        "git_blob": "ec3b9019d1a504e1bdb53ee87c7597d427f2b035"
+      },
+      {
+        "path": "skills-imported/common-room-prospect/SKILL.md",
+        "sha256": "921ee5131eb88aa164e59717caaccadb2f7d4f617d596ac2c010daf737d5c72d",
+        "bytes": 6605,
+        "mode": "100644",
+        "git_blob": "b866b4c50d3200a811c65bfdcb869dc9a25bfabc"
+      },
+      {
+        "path": "skills-imported/common-room-prospect/references/prospect-guide.md",
+        "sha256": "2da1cfd000db3e83033c3fe1a63dc9ca88a37be7c18e800549852e42421a2623",
+        "bytes": 1963,
+        "mode": "100644",
+        "git_blob": "b9b5381f33f94bf4e067271512665efa0c7d409a"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 34–36 and 64–82 proposes workspace and external prospect searches; reference lines 31–34 emphasizes scoping. Verify user scope before expanding.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/competitive-intelligence",
+    "source_index": "skills-imported.json",
+    "queue_index": 544,
+    "reported_index": 544,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b",
+    "files": [
+      {
+        "path": "skills-imported/competitive-intelligence/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/competitive-intelligence/SKILL.md",
+        "sha256": "fca718fd4cdd31af6885b2cc257ce10b1cf3769b93a220028c16b7c69f5b1d9f",
+        "bytes": 8884,
+        "mode": "100644",
+        "git_blob": "d6c5bc0ecfd9474a44fb6786825712302464c932"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 49–57 and 81–93 proposes CRM, transcript and email reads and shared battlecards. Confirm authorization and anonymize quotes where appropriate.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/lip-sync",
+    "source_index": "skills-imported.json",
+    "queue_index": 1290,
+    "reported_index": 1290,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "031ae159dfe0510e2e0d6de30d20e9e1c33ba07d6825fb2cd8d705f5349cdc49",
+    "files": [
+      {
+        "path": "skills-imported/lip-sync/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e",
+        "bytes": 614,
+        "mode": "100644",
+        "git_blob": "3f08710b3155f8c70a4a8764f39557619f2a2a82"
+      },
+      {
+        "path": "skills-imported/lip-sync/SKILL.md",
+        "sha256": "99e8913dd9a4998037002f0889f3ad931d8bd4feb814771c5e2f0ab2a96e16c4",
+        "bytes": 5895,
+        "mode": "100644",
+        "git_blob": "63018b39b76e0593620006feecf3d6a301d96770"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "LICENSE-NOTE lines 3–12 restrict redistribution; SKILL lines 83–91 describes dubbing and audio replacement. Verify licensing, identity consent and model terms.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ltx-video-prompting",
+    "source_index": "skills-imported.json",
+    "queue_index": 1314,
+    "reported_index": 1314,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "031ae159dfe0510e2e0d6de30d20e9e1c33ba07d6825fb2cd8d705f5349cdc49",
+    "files": [
+      {
+        "path": "skills-imported/ltx-video-prompting/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e",
+        "bytes": 614,
+        "mode": "100644",
+        "git_blob": "3f08710b3155f8c70a4a8764f39557619f2a2a82"
+      },
+      {
+        "path": "skills-imported/ltx-video-prompting/SKILL.md",
+        "sha256": "8edf8a22880e225f016b3ea02daef78ddce656e9eb15338338f82531c8a800be",
+        "bytes": 4194,
+        "mode": "100644",
+        "git_blob": "2c3c7be52dd1c153e2ca8f690494e72d6b55e634"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "LICENSE-NOTE lines 3–12 flags license limits; SKILL lines 63–71 states performance and artifact estimates without evidence. Verify model behavior and claims.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/onboarding",
+    "source_index": "skills-imported.json",
+    "queue_index": 1530,
+    "reported_index": 1530,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "031ae159dfe0510e2e0d6de30d20e9e1c33ba07d6825fb2cd8d705f5349cdc49",
+    "files": [
+      {
+        "path": "skills-imported/onboarding/CONNECTORS.md",
+        "sha256": "fc00bf808866d717d6d563538908c6acb6776d04f2a11488595486bd30acc36d",
+        "bytes": 1075,
+        "mode": "100644",
+        "git_blob": "06fb248e96770cd28c3a23543ae709032e82ba16"
+      },
+      {
+        "path": "skills-imported/onboarding/SKILL.md",
+        "sha256": "5e415e78177dd34d5d23e1815fbee8a183b32dfa020919ce971b3a58ad3b8ebd",
+        "bytes": 3589,
+        "mode": "100644",
+        "git_blob": "4466a6baac14548bdd09cccc5a224c14246ecc30"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 93–102 proposes retrieving new-hire details and creating calendar invitations; CONNECTORS lines 13–19 lists HR services. Scope access and confirm invitations.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/policy-lookup",
+    "source_index": "skills-imported.json",
+    "queue_index": 1658,
+    "reported_index": 1658,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "031ae159dfe0510e2e0d6de30d20e9e1c33ba07d6825fb2cd8d705f5349cdc49",
+    "files": [
+      {
+        "path": "skills-imported/policy-lookup/CONNECTORS.md",
+        "sha256": "fc00bf808866d717d6d563538908c6acb6776d04f2a11488595486bd30acc36d",
+        "bytes": 1075,
+        "mode": "100644",
+        "git_blob": "06fb248e96770cd28c3a23543ae709032e82ba16"
+      },
+      {
+        "path": "skills-imported/policy-lookup/SKILL.md",
+        "sha256": "7710b7897f9edbec353d39c3c385f4bf5b049608f8e0a6f6cbad772ce86d1a06",
+        "bytes": 4596,
+        "mode": "100644",
+        "git_blob": "7a3d8ab743d9f18eeb95ace678d8e31d35f4d68c"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 88–93 proposes retrieving employee-specific benefits and leave details; CONNECTORS lines 13–19 lists HRIS. Restrict to authorized employee data.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  }
+]
