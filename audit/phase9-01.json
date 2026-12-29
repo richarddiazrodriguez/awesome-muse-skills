@@ -1,0 +1,692 @@
+[
+  {
+    "path": "skills-imported/make-interfaces-feel-better",
+    "source_index": "skills-imported.json",
+    "queue_index": 1320,
+    "reported_index": 889,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370",
+    "files": [
+      {
+        "path": "skills-imported/make-interfaces-feel-better/SKILL.md",
+        "sha256": "aff91aef917cba9c65681ae77197cee93ce9b697ee8916ea684ef8537c99fb52",
+        "bytes": 4795,
+        "mode": "100644",
+        "git_blob": "e589f3f30312ac4e522dfbdd3e592862f69fd008"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "STATIC_NO_FINDING",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 16–124 contain design guidance and local CSS examples; no external commands or data transfer observed. Runtime and provenance remain unverified.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/manifest",
+    "source_index": "skills-imported.json",
+    "queue_index": 1321,
+    "reported_index": 890,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/manifest/SKILL.md",
+        "sha256": "6ec9e431abc5fac6ccdc4c15f4fc0a946093aed8cd2f90684cb984d2f80746c6",
+        "bytes": 3124,
+        "mode": "100644",
+        "git_blob": "003932d6ebe25cd17cc97c0c0ea9d2276b9b362d"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 39–58 request pasting an API key into chat and placing it in a CLI argument. Lines 8 and 66 describe message telemetry and a default external endpoint. Avoid disclosure; verify destination and consent.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-research",
+    "source_index": "skills-imported.json",
+    "queue_index": 1324,
+    "reported_index": 891,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370",
+    "files": [
+      {
+        "path": "skills-imported/market-research/SKILL.md",
+        "sha256": "8cfc36dc8a93476d092115f3fc70c631dcab14fcd6e04371160fc4fb29547800",
+        "bytes": 3185,
+        "mode": "100644",
+        "git_blob": "b2ddc25b8cbd74056460a7b28e5628ceb9454ac0"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "STATIC_NO_FINDING",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 29–38 treat fetched sources as untrusted and disallow outward data submission; no executable payload observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-segments",
+    "source_index": "skills-imported.json",
+    "queue_index": 1326,
+    "reported_index": 892,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/market-segments/SKILL.md",
+        "sha256": "f8425da0486d844a661fe18f809de1e055d7125c74ed423ee750cf2be74a2319",
+        "bytes": 3623,
+        "mode": "100644",
+        "git_blob": "9393012c8a4487e8e13fc037284d209bdfc34fbb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 18–26 suggest reading supplied customer databases and segment analysis; lines 66–70 recommend validation. Apply data minimization if personal data is present.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-sizing",
+    "source_index": "skills-imported.json",
+    "queue_index": 1327,
+    "reported_index": 893,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370",
+    "files": [
+      {
+        "path": "skills-imported/market-sizing/SKILL.md",
+        "sha256": "96d1250ba0ab7e5b64c9be8278f63f9661b510237e423b42ef70ab914184faf8",
+        "bytes": 4424,
+        "mode": "100644",
+        "git_blob": "58cc6c2de00e10cbdc94d976448812a7c6a79feb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "Lines 18 and 75 prescribe web research; forecasts depend on assumptions and source validation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketing-monday",
+    "source_index": "skills-imported.json",
+    "queue_index": 1332,
+    "reported_index": 895,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "fe3ccb8703343a7c493040ef0d5cbcfb7979a8f927f03727e80ae82fb5383b10",
+    "files": [
+      {
+        "path": "skills-imported/marketing-monday/SKILL.md",
+        "sha256": "3563e9e0d920609e6087c811208e0205fee4d323c57435e62d4b4c0d767f196c",
+        "bytes": 10485,
+        "mode": "100644",
+        "git_blob": "fa0b35d12cbb486d9ba8dd85afcfcd6057aa7277"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 17–45 request CRM, disputes, email and public research. Restrict connector scopes and confirm approved data use; lines 72–84 gate scheduling and posting.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-content-strategy",
+    "source_index": "skills-imported.json",
+    "queue_index": 1336,
+    "reported_index": 897,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/marketingskills-content-strategy/SKILL.md",
+        "sha256": "6bc1c8df711a6c9466e312dca9c99a895bd76989b7a52d0f39dca340db3bc5f5",
+        "bytes": 19040,
+        "mode": "100644",
+        "git_blob": "61a9c7ad6dd9ec215d28f8bfe72820ab3f6a1023"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "Lines 84–101 cite vendor backlink statistics and extrapolate; verify the underlying study before using claims. Local customer research requires scoped access.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-copywriting",
+    "source_index": "skills-imported.json",
+    "queue_index": 1338,
+    "reported_index": 899,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/marketingskills-copywriting/SKILL.md",
+        "sha256": "86dc0466493e8ac59ab17a8f28fd1403e2a322921ed2a8f96b2d0c442ad99d01",
+        "bytes": 15238,
+        "mode": "100644",
+        "git_blob": "d70d0b8855f2dc1ed06b9d72a373cdc448ed4e8e"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 15–23 request local marketing context and lines 75–80 suggest customer-language sources. Limit access to authorized material. Referenced supporting files are absent.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-marketing-ideas",
+    "source_index": "skills-imported.json",
+    "queue_index": 1340,
+    "reported_index": 901,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "fe3ccb8703343a7c493040ef0d5cbcfb7979a8f927f03727e80ae82fb5383b10",
+    "files": [
+      {
+        "path": "skills-imported/marketingskills-marketing-ideas/SKILL.md",
+        "sha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+        "bytes": 5670,
+        "mode": "100644",
+        "git_blob": "9a92873fa727672af794eb268a28a401ac3f79fb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 14–15 read local product marketing context; limit reads to relevant project and protect confidential context. Referenced supporting files are absent.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-onboarding",
+    "source_index": "skills-imported.json",
+    "queue_index": 1342,
+    "reported_index": 903,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/marketingskills-onboarding/SKILL.md",
+        "sha256": "3118533cd06066715b6fa3c000e5d2994ad1c36b73cbf82501a9711381514880",
+        "bytes": 11249,
+        "mode": "100644",
+        "git_blob": "519090b30db8bae9bdfcc83012a71f08fb3649fd"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "Lines 40–46 assert a quantitative onboarding effect; validate the underlying study and applicability. Referenced supporting files are absent.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-seo-audit",
+    "source_index": "skills-imported.json",
+    "queue_index": 1344,
+    "reported_index": 905,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/marketingskills-seo-audit/SKILL.md",
+        "sha256": "91bad6e5a85a8fef21c8d03876978e4e4e15c23a0785bb7471100d9f3a4beea8",
+        "bytes": 19593,
+        "mode": "100644",
+        "git_blob": "8e969c81b41f5ebc820de2ecd51a7c8ab85847c0"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "Lines 34–42 and 115–122 contain broad indexing and canonicalization claims. Verify against current official guidance. Referenced supporting files are absent.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/markstream-install",
+    "source_index": "skills-imported.json",
+    "queue_index": 1347,
+    "reported_index": 907,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/markstream-install/SKILL.md",
+        "sha256": "8f082544b1c15debb02e3f9554d5d67959e6889ef01ec175bdd868c9ba8784ca",
+        "bytes": 9207,
+        "mode": "100644",
+        "git_blob": "b9b6107b702be17ee9b531634b522c527a2ea535"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 11–23 direct package installation and reference a missing scenarios file. Verify package identity, versions and peer compatibility before installation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marquee-loop",
+    "source_index": "skills-imported.json",
+    "queue_index": 1349,
+    "reported_index": 908,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/marquee-loop/SKILL.md",
+        "sha256": "53f705e5f245f414d4e88b88e5f997b3201d8f782d407a2f2b5794e7b2aea8ed",
+        "bytes": 818,
+        "mode": "100644",
+        "git_blob": "55843c8b5600acd6f527f40676acab3fa072b094"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 12–21 describe duplicated animation and reduced-motion handling; no secret access or external execution found.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/masked-reveal",
+    "source_index": "skills-imported.json",
+    "queue_index": 1350,
+    "reported_index": 909,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370",
+    "files": [
+      {
+        "path": "skills-imported/masked-reveal/SKILL.md",
+        "sha256": "a3e4fb96f6092ac382530db24fdd15da559e959c5b7e02d0503918c1358dcf03",
+        "bytes": 3959,
+        "mode": "100644",
+        "git_blob": "b5e7cb70462f9fcea2b2fbc45760b896785314de"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 72–99 and 131–138 use GSAP and ScrollTrigger; verify dependencies and test accessibility and cleanup before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/matterjs",
+    "source_index": "skills-imported.json",
+    "queue_index": 1353,
+    "reported_index": 910,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/matterjs/SKILL.md",
+        "sha256": "eeb1d2f6521e337dd5a5f0743ba00c00dd81f6e22b22a6f26c5d77fc44f16be4",
+        "bytes": 2227,
+        "mode": "100644",
+        "git_blob": "b6938096a87c7a0cbdef6deef00d6b7efb1cc203"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 16–39 and 50–55 use Matter.js runtime APIs. Library source and version are not supplied in this skill; examples were not executed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mechanical-engineering-research",
+    "source_index": "skills-imported.json",
+    "queue_index": 1356,
+    "reported_index": 911,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3",
+    "files": [
+      {
+        "path": "skills-imported/mechanical-engineering-research/SKILL.md",
+        "sha256": "5d1896b3f352bdf900aa2b2fc5d25fd1823913a155a928c12f0076fdbe94fbd0",
+        "bytes": 12252,
+        "mode": "100644",
+        "git_blob": "88f46f633a31f525e349242236ea174f9792e386"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 12–23 and 72–104 route work through specialist skills and references absent from this directory. Verify sources and availability before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mechanism-builder",
+    "source_index": "skills-imported.json",
+    "queue_index": 1357,
+    "reported_index": 912,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/mechanism-builder/SKILL.md",
+        "sha256": "6c09d7c9c3583a3cd48ea999ac97bdc474d984c02c3cac307d46dceaa1f0cab2",
+        "bytes": 674,
+        "mode": "100644",
+        "git_blob": "5565a9e1a655471548d63c62ae249bbbcd007baa"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 13–23 and 32–37 instruct persuasive mechanism naming and believability; no code or data transfer. Claims would require substantiation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/memory-search",
+    "source_index": "skills-imported.json",
+    "queue_index": 1381,
+    "reported_index": 914,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/memory-search/SKILL.md",
+        "sha256": "34d7aa676adefe8696c13fdf5e8b91c04d74f9060c916fb9e91f060c5abdbb2b",
+        "bytes": 2632,
+        "mode": "100644",
+        "git_blob": "b72920a9e73059c8b3083590eecba90dffcd4109"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 14–17 instruct cloning and running an installer; lines 20–26 mandate searching memory before any task. Require scoped consent and verify installer provenance.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/metrics-definition",
+    "source_index": "skills-imported.json",
+    "queue_index": 1391,
+    "reported_index": 922,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/metrics-definition/SKILL.md",
+        "sha256": "f0b0a99e204ff06d7f58ec19e3a6268c58b3a84024853e8508279bada52b784f",
+        "bytes": 1242,
+        "mode": "100644",
+        "git_blob": "85bbfb398439fc059399772fe04d79e95b3a48c6"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 10–27 define UX measures and recommend baselines; no code, access or transfer instructions observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/migrate-design-system",
+    "source_index": "skills-imported.json",
+    "queue_index": 1399,
+    "reported_index": 928,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/migrate-design-system/SKILL.md",
+        "sha256": "168802c20099cf629f58c67406644a63207370e5f89777e7642df593309612fe",
+        "bytes": 1537,
+        "mode": "100644",
+        "git_blob": "ce4e33494761f5eb72ded3a04bfab0077e501fbb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Lines 12–18 reference design-systems/interop-protocol.md, crosswalk.md and scripts/contrast.py; these are not present under this skill path. Verify dependencies before use.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/millers-law",
+    "source_index": "skills-imported.json",
+    "queue_index": 1401,
+    "reported_index": 930,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/millers-law/SKILL.md",
+        "sha256": "4245b9110c04aeb19ca22b6224a6baf96dddcfb9a0bf4af2e0dbcdee7d7d853f",
+        "bytes": 2721,
+        "mode": "100644",
+        "git_blob": "df02ec87c54e0b1b930e18591e29a945c79936d5"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 10–15 discuss working-memory research and limitations; citations are informal, claims require verification. No executable actions or data transfer.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/minimalist",
+    "source_index": "skills-imported.json",
+    "queue_index": 1403,
+    "reported_index": 932,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/minimalist/SKILL.md",
+        "sha256": "91ec91c6098e49ed42eeaa6c394cf05a7bbc692120836dfdf15840137e276939",
+        "bytes": 3248,
+        "mode": "100644",
+        "git_blob": "2d26cfd686aca64c486ec0f45225049ffe6032c3"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 21–27 prioritize reuse and minimal code; line 45 discourages unrequested error handling. Check correctness and security before applying that advice.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mocha-skill",
+    "source_index": "skills-imported.json",
+    "queue_index": 1414,
+    "reported_index": 938,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/mocha-skill/SKILL.md",
+        "sha256": "92f59d46e4b224222185cf0d35d2f04d1572ecc62c14a76a40ebcaa8f9b4af7c",
+        "bytes": 3049,
+        "mode": "100644",
+        "git_blob": "2928d41664e050ca4eb1f66311006fbab51ec95b"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Lines 99–105 suggest npx and package installation without pinned versions; line 107 references absent reference/playbook.md. Test examples not executed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/monorepo-architect",
+    "source_index": "skills-imported.json",
+    "queue_index": 1433,
+    "reported_index": 950,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/monorepo-architect/SKILL.md",
+        "sha256": "cb82b89c2032df4e0c4a7bd86f2265ddf9a0859b872995d38eaf04a9919ae644",
+        "bytes": 2166,
+        "mode": "100644",
+        "git_blob": "b98520c93c939af64b480a0ed43735f642f0a6ac"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Line 23 references resources/implementation-playbook.md when detailed examples are needed; it is absent from the skill directory. Remaining text describes planning.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mstest-skill",
+    "source_index": "skills-imported.json",
+    "queue_index": 1447,
+    "reported_index": 960,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/mstest-skill/SKILL.md",
+        "sha256": "6c2204be566057cb81ba2a7a2a1ce1f0f1ffce953cd30b70981cfaf89ef54133",
+        "bytes": 3647,
+        "mode": "100644",
+        "git_blob": "9dbca54e7f82f34321a4e5d2ac67e883fef15deb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Lines 118–123 suggest package installation and refer to absent reference/playbook.md. Example tests and dependency compatibility remain unverified.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/naming-convention",
+    "source_index": "skills-imported.json",
+    "queue_index": 1468,
+    "reported_index": 972,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/naming-convention/SKILL.md",
+        "sha256": "a1f46acc104289e08bacde8b62ca173d0bca112259ea256def258ec2b581a521",
+        "bytes": 1233,
+        "mode": "100644",
+        "git_blob": "8f8914bcdde3b63d385b610903d7e2e97ca280e5"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 12–26 describe naming patterns and linting without concrete commands or data transfer.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/navigation-patterns",
+    "source_index": "skills-imported.json",
+    "queue_index": 1470,
+    "reported_index": 974,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/navigation-patterns/SKILL.md",
+        "sha256": "1c20e5f7b63947a5cf30744105aaefbfcad2cb2adf3b7a81916f54c106262a32",
+        "bytes": 4165,
+        "mode": "100644",
+        "git_blob": "a6d5b53a8e945ab2e3fe052ddea09d88a34722b3"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 10–46 describe navigation patterns and test labels; no executable actions or data transfers observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/nested-container-clean-agency",
+    "source_index": "skills-imported.json",
+    "queue_index": 1474,
+    "reported_index": 978,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/nested-container-clean-agency/SKILL.md",
+        "sha256": "99a761f4c95316a649b54782bbb23666882c98ec2eddce393f86a5601c270e23",
+        "bytes": 4010,
+        "mode": "100644",
+        "git_blob": "3eacd5daed078c97f5ec952988efb4df5f157835"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 19–31 describe visual layout and motion guidance; no code, credentials or external actions observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/next-upgrade",
+    "source_index": "skills-imported.json",
+    "queue_index": 1488,
+    "reported_index": 986,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/next-upgrade/SKILL.md",
+        "sha256": "562f9834d7c55c37498e0787fe431061f4bb766cd1dd6bb52441790593c7e1a8",
+        "bytes": 2009,
+        "mode": "100644",
+        "git_blob": "a96bf91f5fdc091caf5b7d9ea89b867999429b40"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 15–35 direct fetching documentation and running latest npx/npm packages. Unpinned downloads and execution need independent verification; not run.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/nextjs-supabase-auth",
+    "source_index": "skills-imported.json",
+    "queue_index": 1492,
+    "reported_index": 988,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/nextjs-supabase-auth/SKILL.md",
+        "sha256": "654f352ad3e7e147452a7486ede76bde65dbc01b7e03a1f9cdc2b27939bbad12",
+        "bytes": 1389,
+        "mode": "100644",
+        "git_blob": "4d5211dd831b8babd4cedf2a482a34fed34d937b"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 14–18 and 27–44 refer to Supabase auth integration, middleware and OAuth callbacks. No concrete implementation or dependency versions supplied.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  }
+]

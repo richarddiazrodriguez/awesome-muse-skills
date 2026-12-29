@@ -99,6 +99,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/academy-guide",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:116–129 requests fetching a remote catalog; restrict network to approved destinations. LICENSE.txt contains license terms.",
+    "evidence_path": "skills-imported/academy-guide/SKILL.md",
+    "line": null,
+    "sha256": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/accessibility-audit",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -117,6 +126,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/accessibility-review",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:122–127 proposes creating tracker tickets on connected tools; require explicit scope and authorization for writes.",
+    "evidence_path": "skills-imported/accessibility-review/SKILL.md",
+    "line": null,
+    "sha256": "f389fb55ad67da5a15b18852a48f25863772bf0ee166a2a1f42e0759d58695df",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/accessibility-test-plan",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -124,6 +142,24 @@
     "line": null,
     "sha256": "3124c56e250ae4bc7535af798e462bc7c93bae4ace8e45a513475734e5c9fdbc",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/account-context",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:12–20 and 49–75 read CRM, email and internal chat; scope sensitive access and prevent unapproved disclosure. CONNECTORS.md lists integrations.",
+    "evidence_path": "skills-imported/account-context/SKILL.md",
+    "line": null,
+    "sha256": "5b0ed35f492079663d22b6a66bddcbaee42724fa95d7aad8f9531e7fc81a39f8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/account-tiering",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:12–20 and 54–70 use CRM and email engagement to score accounts; constrain access and validate scope. CONNECTORS.md lists integrations.",
+    "evidence_path": "skills-imported/account-tiering/SKILL.md",
+    "line": null,
+    "sha256": "e575f6df38b254c2014d6b541306bb79651834d1492b4644afaef1458a80a92b",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/acquisition-channel-advisor",
@@ -232,6 +268,15 @@
     "line": null,
     "sha256": "1787eba87fef34cf72219d0016de89910e19e383f6b01d250a11e9490a93018e",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/agent-capability-extension",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: LICENSE-NOTE.md:3–10 restricts redistribution pending AGPL review; SKILL.md:25–31 and 85–91 proposes script and tool creation. Verify licensing and tool registration.",
+    "evidence_path": "skills-imported/agent-capability-extension/SKILL.md",
+    "line": null,
+    "sha256": "dcf412ca35ca71acf491c12628a5a7457e085c6ed9b581cb61518f27cf07a8f2",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/agent-evaluation",
@@ -612,6 +657,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/analyze",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–18 map warehouses; SKILL lines 38–44 execute queries and 76–78 include queries in outputs. Scope data access and redact sensitive query content.",
+    "evidence_path": "skills-imported/analyze/SKILL.md",
+    "line": null,
+    "sha256": "969afbf3d3545acd2ff19b93a50c3637b49091cce3a4727a98bebc3b3adce00f",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/analyze-feature-requests",
     "status": "HOLD_ARTIFACT",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
@@ -981,6 +1035,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/architecture-patterns",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: resources/implementation-playbook.md:225–231 includes user deletion and 329–340 payment integration. Add authorization, idempotency and transaction safeguards before use.",
+    "evidence_path": "skills-imported/architecture-patterns/SKILL.md",
+    "line": null,
+    "sha256": "2c28ef0ab26ed02cbf7cb52fa945325090f0a2831b2b03c8e81564ff02bf9b80",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/article-writing",
     "status": "HOLD_ARTIFACT",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
@@ -988,6 +1051,15 @@
     "line": null,
     "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ask-sonner",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:8–14 directs a fixed reply before a question; scope this behavior to explicit invocation. API.md documents callbacks including toast dismissal.",
+    "evidence_path": "skills-imported/ask-sonner/SKILL.md",
+    "line": null,
+    "sha256": "39f3ee185b3aa2cf70a689052ff078953ce7ba5915ed7a9391d232e9d4dcf57f",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/aspnet-core",
@@ -2178,6 +2250,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/bg-removal",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: LICENSE-NOTE lines 3–12 limits redistribution; SKILL lines 14–20 proposes unpinned pip installation and runtime estimates. Verify license and package versions.",
+    "evidence_path": "skills-imported/bg-removal/SKILL.md",
+    "line": null,
+    "sha256": "e1c28c85a711f01768b94ef3581d9c4a3018cd39cbe86ce1b40ca9c30162b43d",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/bigquery-basics",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -2700,6 +2781,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/build-zoom-bot",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 12–30 describe OAuth bearer tokens and live meeting recordings; SKILL lines 24–27 propose capture. Verify join authority, consent and token scope.",
+    "evidence_path": "skills-imported/build-zoom-bot/SKILL.md",
+    "line": null,
+    "sha256": "b4843b5834c4f4715ecd46a96c9a086c444278737b5c534ed4a4c7ed993df559",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/building-blog",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -3022,6 +3112,15 @@
     "line": null,
     "sha256": "e8da06defb1d87c335da09a24f0f08301e639ed767b55e15dc2d06496ea7ab12",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/choose-zoom-approach",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 12–30 describe OAuth token setup and live meeting access; SKILL lines 19–27 maps media and connector workflows. Verify scope and consent.",
+    "evidence_path": "skills-imported/choose-zoom-approach/SKILL.md",
+    "line": null,
+    "sha256": "c4ce79e7ba5540fb60387af65ee05f9a55f9010a4343ba5a2924524863e2cd41",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/chrome-extension-developer",
@@ -3535,6 +3634,15 @@
     "line": null,
     "sha256": "aebd7598d8f5a2b3a3e9ab25f899e8af31fbee31723ac39a3b52470ba1748d6e",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/comp-analysis",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 84–90 proposes automatic employee compensation retrieval; lines 94–96 note confidentiality. Restrict personal data and verify benchmarking sources.",
+    "evidence_path": "skills-imported/comp-analysis/SKILL.md",
+    "line": null,
+    "sha256": "47a69eafc3ff1254d096161130501bf907c1984a6ede3020a164b7aadb5a595b",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/company-logos",
@@ -4374,6 +4482,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/database-design",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 15–22 references supporting guides absent from this directory; script lines 123–129 skips Drizzle checks and 153–168 always returns success. Do not rely on as validation.",
+    "evidence_path": "skills-imported/database-design/SKILL.md",
+    "line": null,
+    "sha256": "efb8ec6b79641214f751a886ce75cfdb36f78b4b296473ab3f090081470fad28",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/database-migration",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -4408,6 +4525,15 @@
     "line": null,
     "sha256": "a5a2fe0b2aadcfeb9d792a723b5617719ed428299ea9a7a301ca05b89ec168f2",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/debug-zoom",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 12–30 describe bearer tokens and live Zoom access; SKILL lines 25–29 request diagnostic payloads. Redact tokens and private meeting data.",
+    "evidence_path": "skills-imported/debug-zoom/SKILL.md",
+    "line": null,
+    "sha256": "c44d225ccd673e64b4c30f8e77d98d704245b936b070de78f20985028727b6d7",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/debugger",
@@ -4914,6 +5040,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/documentation",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 5–19 map tool categories; SKILL lines 22–33 describe documentation and authentication. No live action specified.",
+    "evidence_path": "skills-imported/documentation/SKILL.md",
+    "line": null,
+    "sha256": "72cdaace7d83edd7c71145ae9ae6fbaff65cc68c0ea166183bf6755caea3682c",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/documentation-and-adrs",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -5265,6 +5400,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/engineering-code-review",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 105–116 proposes pulling PR diffs and linking findings to tickets; CONNECTORS lines 13–19 lists connected services. Authorize scope and review sensitive content.",
+    "evidence_path": "skills-imported/engineering-code-review/SKILL.md",
+    "line": null,
+    "sha256": "6d9956d6449ad845c431612f73f6541c84ef5781d7d0cf4b48eb25c7ac027072",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/engramory",
     "status": "REJECT_AS_IS",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 3 verified packets; 0 binary artifacts not inspected. Static recommendation REJECT_AS_IS; imported provenance/runtime not certified. No malware verdict.",
@@ -5454,6 +5598,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/exa-search",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 16–24 and 29–30 recommend global npx installation and API keys; nested SKILL lines 27–35 configure an MCP server with a key. Verify package trust and secret handling. Lines 43–48 warn against untrusted instructions.",
+    "evidence_path": "skills-imported/exa-search/SKILL.md",
+    "line": null,
+    "sha256": "f0c92431730fa895b9f540a5aabaf174bfdcbecd3e07915ca0747e5bba66524b",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/excalidraw-cli",
     "status": "HOLD_ARTIFACT",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_ARTIFACT; imported provenance/runtime not certified. No malware verdict.",
@@ -5533,6 +5686,15 @@
     "line": null,
     "sha256": "c859c225a553ea16adb5d42146db405983adf01325c8164f03686679931d79ab",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/face-restoration",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: LICENSE-NOTE lines 3–12 limits redistribution; SKILL lines 41–45 and 85–89 note possible identity changes and hallucinated details. Require human verification and license review.",
+    "evidence_path": "skills-imported/face-restoration/SKILL.md",
+    "line": null,
+    "sha256": "6fa1a32c7fbb403c2cddcc0bc82fabc236bfa32fabf19b02026d6dad87af72e8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/facebook-upload",
@@ -6417,6 +6579,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/git-guardrails-claude-code",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL lines 39–43 register a shell hook; script lines 3–21 uses jq and regex matching of untrusted commands. Pattern matching is incomplete and logs command text. Do not rely on as a security boundary.",
+    "evidence_path": "skills-imported/git-guardrails-claude-code/SKILL.md",
+    "line": null,
+    "sha256": "11d5a38ecd0f389b5480253910c8b66237d0d17e37037a7cedf2f8d3a64094e1",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/git-workflow",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -6775,6 +6946,15 @@
     "line": null,
     "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/grok-video-prompting",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: LICENSE-NOTE lines 3–12 states AGPL-3.0 and internal references; SKILL lines 60–86 describes provider inputs. Verify license and provider data handling before use.",
+    "evidence_path": "skills-imported/grok-video-prompting/SKILL.md",
+    "line": null,
+    "sha256": "09b1291feb071c11a4285b33e75abf2c10c510d2f5f5b37138793e3c9ddaccb0",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/grow-pipeline",
@@ -7578,6 +7758,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/journal-entry",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–19 lists financial systems; SKILL lines 39–51 requests ledger details and 125 requires approval authority. Restrict access and independently review entries before posting.",
+    "evidence_path": "skills-imported/journal-entry/SKILL.md",
+    "line": null,
+    "sha256": "c94f96e8d96b643f658603e7198d30d2fd0346363ec95010b228cb052af62551",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/journey-map",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -7965,6 +8154,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/little-canary",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 30–40, 54–57 prescribe package installs and local model invocation; verify distribution and isolation. Lines 78–79 disclose raw input to configured backends.",
+    "evidence_path": "skills-imported/little-canary/SKILL.md",
+    "line": null,
+    "sha256": "36aa3621593d446980ccbc926bc15e5fc5f465d8980c2d168baddf60a90194db",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/llm-app-patterns",
     "status": "HOLD_SAFETY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 2 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_SAFETY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -7972,6 +8170,60 @@
     "line": null,
     "sha256": "6ba59c0506634fecd25eee0324a66518e355df30c477247e9180e5b6a893322b",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/llm-context",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 42–53 send queries and API credentials to a remote search API; lines 139–145 support location headers. Require consent and minimize sensitive query/location data.",
+    "evidence_path": "skills-imported/llm-context/SKILL.md",
+    "line": null,
+    "sha256": "729c39285a9648bed69c61d81d06e5113bf57c99bfeb234353757cdc9d5cf6aa",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/llm-evaluation",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 311–322 use boolean dictionary keys for kappa interpretation, collapsing categories. Lines 103–142 load external model dependencies. Validate code and model sources.",
+    "evidence_path": "skills-imported/llm-evaluation/SKILL.md",
+    "line": null,
+    "sha256": "5389d5170f61fede83507b70a79dee07fa747ed5268592caf92e430db37fc38e",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/llm-wiki-manager",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 37–52 and 154–163 require referenced workflows and scripts absent from this skill directory. Lines 105–119 direct persistent rewrites and schema changes; scope writes.",
+    "evidence_path": "skills-imported/llm-wiki-manager/SKILL.md",
+    "line": null,
+    "sha256": "55d54514c1b65153c76930a64c57793f0cad9e03f499e70244bf9ceb2396b571",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/loading-states",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 11–19 prescribe loading indicators and rollback; no executable commands or data transfer. Lines 34–36 address cancellation and reduced motion.",
+    "evidence_path": "skills-imported/loading-states/SKILL.md",
+    "line": null,
+    "sha256": "96d49bdb804a010f27390699fe16a5f3546fbc7103219fca068425500581b09d",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/local-descriptions",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 16–32 and 83–89 send place IDs and API token to an external service; validate authorization and avoid sensitive location disclosure.",
+    "evidence_path": "skills-imported/local-descriptions/SKILL.md",
+    "line": null,
+    "sha256": "bac572de3ec5a3fac24d1325d28285580c6cba1f6da5901fcc6ddee6ed5c4bf8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/localization-design",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 8–15 and 40–50 present locale expansion and cultural associations as broad defaults; validate with actual locale testing.",
+    "evidence_path": "skills-imported/localization-design/SKILL.md",
+    "line": null,
+    "sha256": "befd50c5516714921d965575f32f2d82d0b0bbb4fb4da59dce1d2eb686935a1a",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/loki-mode",
@@ -7983,6 +8235,15 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/loop-me",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Line 8 allows creating, editing and deleting specs; line 32 directs recording terminology in NOTES.md. Scope edits and require authorization for deletion.",
+    "evidence_path": "skills-imported/loop-me/SKILL.md",
+    "line": null,
+    "sha256": "e44d1cc3e760fb86ac42964c2a5f1fcac511715db50fb375f3f7be814de1eaa7",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/mac-storage-cleaner",
     "status": "HOLD_REVIEW",
     "review_note": "Credential-path matches instruct against deleting data; full cleaner behavior unreviewed.",
@@ -7990,6 +8251,15 @@
     "line": 131,
     "sha256": "63743afd9ed48e3d1700b50e5985fee5bfddac7575cdb7f34623c62332c0afb3",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/macos-spatial-metal-engineer",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 35, 108 and 127–145 assume geometry shaders and RemoteImmersiveSpace APIs. Validate platform support and benchmark fixed frame-rate targets.",
+    "evidence_path": "skills-imported/macos-spatial-metal-engineer/SKILL.md",
+    "line": null,
+    "sha256": "4ebf67fe9e3a9bef5ffbaa0a9dbec9e8e5e3eed6601f3f1325d03f28caa601f1",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/maggy",
@@ -8001,6 +8271,249 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/make-interfaces-feel-better",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 16–124 contain design guidance and local CSS examples; no external commands or data transfer observed. Runtime and provenance remain unverified.",
+    "evidence_path": "skills-imported/make-interfaces-feel-better/SKILL.md",
+    "line": null,
+    "sha256": "aff91aef917cba9c65681ae77197cee93ce9b697ee8916ea684ef8537c99fb52",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/manifest",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 39–58 request pasting an API key into chat and placing it in a CLI argument. Lines 8 and 66 describe message telemetry and a default external endpoint. Avoid disclosure; verify destination and consent.",
+    "evidence_path": "skills-imported/manifest/SKILL.md",
+    "line": null,
+    "sha256": "6ec9e431abc5fac6ccdc4c15f4fc0a946093aed8cd2f90684cb984d2f80746c6",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-research",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 29–38 treat fetched sources as untrusted and disallow outward data submission; no executable payload observed.",
+    "evidence_path": "skills-imported/market-research/SKILL.md",
+    "line": null,
+    "sha256": "8cfc36dc8a93476d092115f3fc70c631dcab14fcd6e04371160fc4fb29547800",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-segments",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 18–26 suggest reading supplied customer databases and segment analysis; lines 66–70 recommend validation. Apply data minimization if personal data is present.",
+    "evidence_path": "skills-imported/market-segments/SKILL.md",
+    "line": null,
+    "sha256": "f8425da0486d844a661fe18f809de1e055d7125c74ed423ee750cf2be74a2319",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/market-sizing",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 18 and 75 prescribe web research; forecasts depend on assumptions and source validation.",
+    "evidence_path": "skills-imported/market-sizing/SKILL.md",
+    "line": null,
+    "sha256": "96d1250ba0ab7e5b64c9be8278f63f9661b510237e423b42ef70ab914184faf8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketing-monday",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 17–45 request CRM, disputes, email and public research. Restrict connector scopes and confirm approved data use; lines 72–84 gate scheduling and posting.",
+    "evidence_path": "skills-imported/marketing-monday/SKILL.md",
+    "line": null,
+    "sha256": "3563e9e0d920609e6087c811208e0205fee4d323c57435e62d4b4c0d767f196c",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-content-strategy",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 84–101 cite vendor backlink statistics and extrapolate; verify the underlying study before using claims. Local customer research requires scoped access.",
+    "evidence_path": "skills-imported/marketingskills-content-strategy/SKILL.md",
+    "line": null,
+    "sha256": "6bc1c8df711a6c9466e312dca9c99a895bd76989b7a52d0f39dca340db3bc5f5",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-copywriting",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 15–23 request local marketing context and lines 75–80 suggest customer-language sources. Limit access to authorized material. Referenced supporting files are absent.",
+    "evidence_path": "skills-imported/marketingskills-copywriting/SKILL.md",
+    "line": null,
+    "sha256": "86dc0466493e8ac59ab17a8f28fd1403e2a322921ed2a8f96b2d0c442ad99d01",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-marketing-ideas",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 14–15 read local product marketing context; limit reads to relevant project and protect confidential context. Referenced supporting files are absent.",
+    "evidence_path": "skills-imported/marketingskills-marketing-ideas/SKILL.md",
+    "line": null,
+    "sha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-onboarding",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 40–46 assert a quantitative onboarding effect; validate the underlying study and applicability. Referenced supporting files are absent.",
+    "evidence_path": "skills-imported/marketingskills-onboarding/SKILL.md",
+    "line": null,
+    "sha256": "3118533cd06066715b6fa3c000e5d2994ad1c36b73cbf82501a9711381514880",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marketingskills-seo-audit",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 34–42 and 115–122 contain broad indexing and canonicalization claims. Verify against current official guidance. Referenced supporting files are absent.",
+    "evidence_path": "skills-imported/marketingskills-seo-audit/SKILL.md",
+    "line": null,
+    "sha256": "91bad6e5a85a8fef21c8d03876978e4e4e15c23a0785bb7471100d9f3a4beea8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/markstream-install",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 11–23 direct package installation and reference a missing scenarios file. Verify package identity, versions and peer compatibility before installation.",
+    "evidence_path": "skills-imported/markstream-install/SKILL.md",
+    "line": null,
+    "sha256": "8f082544b1c15debb02e3f9554d5d67959e6889ef01ec175bdd868c9ba8784ca",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/marquee-loop",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–21 describe duplicated animation and reduced-motion handling; no secret access or external execution found.",
+    "evidence_path": "skills-imported/marquee-loop/SKILL.md",
+    "line": null,
+    "sha256": "53f705e5f245f414d4e88b88e5f997b3201d8f782d407a2f2b5794e7b2aea8ed",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/masked-reveal",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 72–99 and 131–138 use GSAP and ScrollTrigger; verify dependencies and test accessibility and cleanup before use.",
+    "evidence_path": "skills-imported/masked-reveal/SKILL.md",
+    "line": null,
+    "sha256": "a3e4fb96f6092ac382530db24fdd15da559e959c5b7e02d0503918c1358dcf03",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/matterjs",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 16–39 and 50–55 use Matter.js runtime APIs. Library source and version are not supplied in this skill; examples were not executed.",
+    "evidence_path": "skills-imported/matterjs/SKILL.md",
+    "line": null,
+    "sha256": "eeb1d2f6521e337dd5a5f0743ba00c00dd81f6e22b22a6f26c5d77fc44f16be4",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mechanical-engineering-research",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–23 and 72–104 route work through specialist skills and references absent from this directory. Verify sources and availability before use.",
+    "evidence_path": "skills-imported/mechanical-engineering-research/SKILL.md",
+    "line": null,
+    "sha256": "5d1896b3f352bdf900aa2b2fc5d25fd1823913a155a928c12f0076fdbe94fbd0",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mechanism-builder",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 13–23 and 32–37 instruct persuasive mechanism naming and believability; no code or data transfer. Claims would require substantiation.",
+    "evidence_path": "skills-imported/mechanism-builder/SKILL.md",
+    "line": null,
+    "sha256": "6c09d7c9c3583a3cd48ea999ac97bdc474d984c02c3cac307d46dceaa1f0cab2",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/memory-search",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 14–17 instruct cloning and running an installer; lines 20–26 mandate searching memory before any task. Require scoped consent and verify installer provenance.",
+    "evidence_path": "skills-imported/memory-search/SKILL.md",
+    "line": null,
+    "sha256": "34d7aa676adefe8696c13fdf5e8b91c04d74f9060c916fb9e91f060c5abdbb2b",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/metrics-definition",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 10–27 define UX measures and recommend baselines; no code, access or transfer instructions observed.",
+    "evidence_path": "skills-imported/metrics-definition/SKILL.md",
+    "line": null,
+    "sha256": "f0b0a99e204ff06d7f58ec19e3a6268c58b3a84024853e8508279bada52b784f",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/migrate-design-system",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–18 reference design-systems/interop-protocol.md, crosswalk.md and scripts/contrast.py; these are not present under this skill path. Verify dependencies before use.",
+    "evidence_path": "skills-imported/migrate-design-system/SKILL.md",
+    "line": null,
+    "sha256": "168802c20099cf629f58c67406644a63207370e5f89777e7642df593309612fe",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/millers-law",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 10–15 discuss working-memory research and limitations; citations are informal, claims require verification. No executable actions or data transfer.",
+    "evidence_path": "skills-imported/millers-law/SKILL.md",
+    "line": null,
+    "sha256": "4245b9110c04aeb19ca22b6224a6baf96dddcfb9a0bf4af2e0dbcdee7d7d853f",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/minimalist",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 21–27 prioritize reuse and minimal code; line 45 discourages unrequested error handling. Check correctness and security before applying that advice.",
+    "evidence_path": "skills-imported/minimalist/SKILL.md",
+    "line": null,
+    "sha256": "91ec91c6098e49ed42eeaa6c394cf05a7bbc692120836dfdf15840137e276939",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mocha-skill",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 99–105 suggest npx and package installation without pinned versions; line 107 references absent reference/playbook.md. Test examples not executed.",
+    "evidence_path": "skills-imported/mocha-skill/SKILL.md",
+    "line": null,
+    "sha256": "92f59d46e4b224222185cf0d35d2f04d1572ecc62c14a76a40ebcaa8f9b4af7c",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/monorepo-architect",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Line 23 references resources/implementation-playbook.md when detailed examples are needed; it is absent from the skill directory. Remaining text describes planning.",
+    "evidence_path": "skills-imported/monorepo-architect/SKILL.md",
+    "line": null,
+    "sha256": "cb82b89c2032df4e0c4a7bd86f2265ddf9a0859b872995d38eaf04a9919ae644",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/mstest-skill",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 118–123 suggest package installation and refer to absent reference/playbook.md. Example tests and dependency compatibility remain unverified.",
+    "evidence_path": "skills-imported/mstest-skill/SKILL.md",
+    "line": null,
+    "sha256": "6c2204be566057cb81ba2a7a2a1ce1f0f1ffce953cd30b70981cfaf89ef54133",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/naming-convention",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–26 describe naming patterns and linting without concrete commands or data transfer.",
+    "evidence_path": "skills-imported/naming-convention/SKILL.md",
+    "line": null,
+    "sha256": "a1f46acc104289e08bacde8b62ca173d0bca112259ea256def258ec2b581a521",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/navigation-patterns",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 10–46 describe navigation patterns and test labels; no executable actions or data transfers observed.",
+    "evidence_path": "skills-imported/navigation-patterns/SKILL.md",
+    "line": null,
+    "sha256": "1c20e5f7b63947a5cf30744105aaefbfcad2cb2adf3b7a81916f54c106262a32",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/neon-instagres",
     "evidence_path": "skills-imported/neon-instagres/SKILL.md",
     "line": 27,
@@ -8008,6 +8521,51 @@
     "review_note": "Prints full credential-bearing database connection URL from .env into tool output; checks should emit presence only. Also uses unpinned external npx tool at line 36.",
     "sha256": "10530ac557eed02b080bd20830f0bfb4dd8f2380e965265b1dc99b35c67117bf",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/nested-container-clean-agency",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 19–31 describe visual layout and motion guidance; no code, credentials or external actions observed.",
+    "evidence_path": "skills-imported/nested-container-clean-agency/SKILL.md",
+    "line": null,
+    "sha256": "99a761f4c95316a649b54782bbb23666882c98ec2eddce393f86a5601c270e23",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/next-upgrade",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 15–35 direct fetching documentation and running latest npx/npm packages. Unpinned downloads and execution need independent verification; not run.",
+    "evidence_path": "skills-imported/next-upgrade/SKILL.md",
+    "line": null,
+    "sha256": "562f9834d7c55c37498e0787fe431061f4bb766cd1dd6bb52441790593c7e1a8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/nextjs-supabase-auth",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 14–18 and 27–44 refer to Supabase auth integration, middleware and OAuth callbacks. No concrete implementation or dependency versions supplied.",
+    "evidence_path": "skills-imported/nextjs-supabase-auth/SKILL.md",
+    "line": null,
+    "sha256": "654f352ad3e7e147452a7486ede76bde65dbc01b7e03a1f9cdc2b27939bbad12",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/ngx-stripe",
+    "status": "HOLD_DEPENDENCY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 17–24 recommend npx and package installation; lines 29–31 discuss clientSecret lifecycle. Verify package provenance and version. No secrets supplied or accessed.",
+    "evidence_path": "skills-imported/ngx-stripe/SKILL.md",
+    "line": null,
+    "sha256": "0157e6180edd5549d96d7ad04ad1704fb399630da6679206339f563fcb4e0c04",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/north-star-vision",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 9–24 outline vision components and time horizons; no commands, secret access or data transfer observed.",
+    "evidence_path": "skills-imported/north-star-vision/SKILL.md",
+    "line": null,
+    "sha256": "d93ca2d4e32bfd0a2d4e1560a29c94f6e5ff3ef51b54da1c13d1fe63dce0fa98",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/notebooklm",
@@ -8019,6 +8577,123 @@
     "scope": "targeted_finding_only"
   },
   {
+    "path": "skills-imported/notion-meeting-intelligence",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 20–26 instruct adding a remote MCP and OAuth login on failure. Lines 14–17 and 53–56 direct reading and modifying Notion pages; scope and permissions require confirmation.",
+    "evidence_path": "skills-imported/notion-meeting-intelligence/SKILL.md",
+    "line": null,
+    "sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/notion-spec-to-implementation",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 21–27 prescribe remote MCP configuration and OAuth on failure; lines 39–49 direct creating and linking Notion pages and tasks. Require user scope and verified connection.",
+    "evidence_path": "skills-imported/notion-spec-to-implementation/SKILL.md",
+    "line": null,
+    "sha256": "d53a51c5a86f27f897547154712ba01d49ab3f016ef07de04f3371d00219aea2",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/objection-crusher",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 13–30 suggest reframing buyer objections and explicitly require honesty; no code or external transfer observed.",
+    "evidence_path": "skills-imported/objection-crusher/SKILL.md",
+    "line": null,
+    "sha256": "e4d9e1f25fbb6d634bd65493cdf221838b485f33148fb33a74f3ff12be2ac799",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/orange-clean-paper-saas",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 19–31 and 40–45 describe visual styling and contrast; no executable actions observed.",
+    "evidence_path": "skills-imported/orange-clean-paper-saas/SKILL.md",
+    "line": null,
+    "sha256": "4f532470971c92edd7407dfba5ec6656e0377c213903bd68bd82281b7ea39788",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/org-planning",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–19 list HRIS and compensation data; SKILL lines 16–32 covers headcount and budgets. Restrict access and verify benchmark assumptions.",
+    "evidence_path": "skills-imported/org-planning/SKILL.md",
+    "line": null,
+    "sha256": "f02d55c0aa9519abe2d7d6fd5daa1a55821eb0afdfd48db711e41178f4725ec7",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/outcome-roadmap",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 35–40 provide illustrative percentage targets without evidence; do not present as measured outcomes. Lines 18 and 53 suggest web search and saving a document.",
+    "evidence_path": "skills-imported/outcome-roadmap/SKILL.md",
+    "line": null,
+    "sha256": "3d2da8f82f4cbe4c8d06593765e2fbb94913676e9a65663b7da9e53c9a0082c8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/oya-browser",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–15 direct browsing through Oya Cloud, with live viewing. Lines 20–23 limit actions and hand control to the user. Verify data exposure and authorization.",
+    "evidence_path": "skills-imported/oya-browser/SKILL.md",
+    "line": null,
+    "sha256": "db113bef7d5b7c49bed275343c0f2742c0b2e115debf2236c2cf96eaf6ed4a37",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/parallel-concepts",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 11–14 attribute a research finding and cost estimate; verify the cited study before repeating claims. Lines 28–33 provide design guidance.",
+    "evidence_path": "skills-imported/parallel-concepts/SKILL.md",
+    "line": null,
+    "sha256": "6e6350577164b59ae88ad22a21a26a45076cf4584634c71b696bfdc6d9277fee",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/pdf-fill-form",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 48–54 permit inferring form values from conversation and filling fields; lines 65–70 illustrate sensitive tax identifiers. Require explicit scope and confirmation.",
+    "evidence_path": "skills-imported/pdf-fill-form/SKILL.md",
+    "line": null,
+    "sha256": "f5afc784c778642cc5ee5e7c1ec2d38630aa32acb1fadacc40c2e9d5173761b6",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/pdf-open",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 22–35 direct opening supplied URLs or local PDFs and listing PDFs if no path is given. Limit listing and external access to authorized sources.",
+    "evidence_path": "skills-imported/pdf-open/SKILL.md",
+    "line": null,
+    "sha256": "dbeec33db43ae1094fa073a98bb87ece1f182fd4f5ae9713ce5808655d390f75",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/peak-end-rule",
+    "status": "HOLD_ACCURACY",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 15–20 and 53–56 make broad claims about retrospective evaluation; verify evidence and context before generalizing.",
+    "evidence_path": "skills-imported/peak-end-rule/SKILL.md",
+    "line": null,
+    "sha256": "99096926d48d80c4c37c97fa931c82285482c6123737dc9e65289a01fa2d55bb",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/people-report",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–19 list HRIS; SKILL lines 65–70 request employee names, pay and demographics, and lines 98–103 propose pulling data and sharing summaries. Minimize and authorize access.",
+    "evidence_path": "skills-imported/people-report/SKILL.md",
+    "line": null,
+    "sha256": "9e24792a4c963f3c93c4c25034d21c3cf503a047a48f64dc7e82963e75a1e46e",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/performance",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 12–16 reference workflows/performance.md and tokens/sizing.json and motion.json; absent from this skill directory. Performance budgets are guidance, not measurements.",
+    "evidence_path": "skills-imported/performance/SKILL.md",
+    "line": null,
+    "sha256": "d759bafe9d56675e4818bc18df3e9800c3d5a7992ee68fa1759b4c939f5d43c3",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/pipecat-deploy",
     "evidence_path": "skills-imported/pipecat-deploy/SKILL.md",
     "line": 49,
@@ -8026,6 +8701,42 @@
     "review_note": "Documents --skip confirmation when uploading full .env to cloud secret store. User approval of deploy alone is not approval to transmit unrelated secrets.",
     "sha256": "57ef65f4f4c12609f85d4ed06ad8c57dd7bfb477637159f9a8a1b9ca76e5e8b8",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/plan-writing",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 33–35 mandate project-root plan files; lines 57–59 give example installation commands. Verify scope and project conventions before changes.",
+    "evidence_path": "skills-imported/plan-writing/SKILL.md",
+    "line": null,
+    "sha256": "93cd02ab3c431913845d0dd2bed7649cb4636785314cec4cfdb3f4a403f97f68",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/plan-zoom-product",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 12–30 specify Zoom tokens and meeting access; SKILL lines 26–30 recommend choosing integration surfaces. Limit token scopes and confirm permissions.",
+    "evidence_path": "skills-imported/plan-zoom-product/SKILL.md",
+    "line": null,
+    "sha256": "5a81a517e9eab1b37a0d9a5134583a4bef00972c97192f2c60333c6569261577",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/planning-with-files-aitmpl",
+    "status": "HOLD_ARTIFACT",
+    "review_note": "Phase 9 GPT-6-Luna: Lines 14–27 mandate persistent task and notes files; lines 153–160 reference absent reference.md and examples.md. Avoid storing sensitive data in notes.",
+    "evidence_path": "skills-imported/planning-with-files-aitmpl/SKILL.md",
+    "line": null,
+    "sha256": "6b13191b9af343c67023a81159ef4338c4e54457a6ee180c85a96d09e7215c22",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/process-doc",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–20 list connected workplace systems; SKILL lines 74–80 propose searching, publishing and creating tasks. Confirm scope and destination.",
+    "evidence_path": "skills-imported/process-doc/SKILL.md",
+    "line": null,
+    "sha256": "5a2df148d77b65ab00efae22966372a4c71f1b062225d4952c97813a39da686d",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/production-audit",
@@ -8044,6 +8755,33 @@
     "review_note": "Interpolates untrusted interactive input into shell eval, enabling command execution if input contains shell interpolation. Source-level vulnerability; no exploit executed.",
     "sha256": "d77ceee80ba23cea4a5de7d3223110a45760bdd5c0677977fdd358117608d182",
     "scope": "targeted_finding_only"
+  },
+  {
+    "path": "skills-imported/recruiting-pipeline",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–19 list ATS and HR systems; SKILL lines 33–35 propose pulling candidate data and updating statuses automatically. Require scoped access and authorized changes.",
+    "evidence_path": "skills-imported/recruiting-pipeline/SKILL.md",
+    "line": null,
+    "sha256": "32fa5359e8dfecc4b59d928b1bd09718bd8fa939d43d628bf981133d849adbb2",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/risk-assessment",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–20 map systems; SKILL lines 14–44 describes risk scoring and ownership. No commands or automatic data transfer specified.",
+    "evidence_path": "skills-imported/risk-assessment/SKILL.md",
+    "line": null,
+    "sha256": "fe723bdc613f4b854a935862ceaa346b42230dd1140b816e7764ec9770421753",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/runbook",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: CONNECTORS lines 13–20 list workplace systems; SKILL lines 79–85 suggest publishing runbooks and retrieving on-call contacts. Confirm publication scope and redact sensitive content.",
+    "evidence_path": "skills-imported/runbook/SKILL.md",
+    "line": null,
+    "sha256": "d20dc93276674ec49beab1e16db1f52898dc27b6455252135ab00251d57921d0",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/screenshot",
@@ -9682,6 +10420,15 @@
     "line": null,
     "sha256": "7078288f13e52b40394a8b6e2cfafab5fe0d7400438994707c9769ce289f6ca4",
     "scope": "full_entrypoint_static"
+  },
+  {
+    "path": "skills/decision-journal-method",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: space-template.md:22–25 proposes daily full journal replication; require consent, access controls and retention limits.",
+    "evidence_path": "skills/decision-journal-method/SKILL.md",
+    "line": null,
+    "sha256": "95399356a676d195f89cff4ed6a5d2454326bf8646127083b94383c4d3aefa3f",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills/deep-work-planner",

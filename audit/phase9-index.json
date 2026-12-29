@@ -1,0 +1,65 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase9-00.json",
+    "phase9-01.json",
+    "phase9-02.json"
+  ],
+  "skills": 83,
+  "counts": {
+    "HOLD_PRIVACY_FIX": 28,
+    "HOLD_SAFETY_FIX": 4,
+    "HOLD_DEPENDENCY": 14,
+    "HOLD_REVIEW": 22,
+    "HOLD_ACCURACY": 9,
+    "HOLD_ARTIFACT": 6
+  },
+  "checkpoints": {
+    "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 10
+    },
+    "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "bf69d49d6cfcf358a971bf2f8cde138bd3678e9eeb12e8f5748560c037664a81": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 9
+    },
+    "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 9
+    },
+    "fe3ccb8703343a7c493040ef0d5cbcfb7979a8f927f03727e80ae82fb5383b10": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 5
+    },
+    "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 6
+    },
+    "c4836ad721813b962c0082e0f28ea91b6992e866be54d11064357309ef97d42a": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 8
+    }
+  },
+  "scope": "full_tracked_text_static_or_artifact_hold"
+}
