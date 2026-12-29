@@ -4797,6 +4797,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/data-data-visualization",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:224–243 exports interactive charts with hover data. Filter sensitive fields and review data disclosure before sharing HTML; CONNECTORS.md lists optional warehouse access.",
+    "evidence_path": "skills-imported/data-data-visualization/SKILL.md",
+    "line": null,
+    "sha256": "7106d63bae6e90d22f2b01ace2d21572eecd5c6109145ba2030172eeddb1cf58",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/data-engineer",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -4813,6 +4822,15 @@
     "line": null,
     "sha256": "8dcc659db76ec99d605242530736a435606a5eeb43faf78e56cecdb3feb36bba",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/data-processing-nemo-curator",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:140–153 and 264–302 apply limited PII redaction to datasets. Verify data rights and residual identifiers before storage or training; benchmark and model claims need validation.",
+    "evidence_path": "skills-imported/data-processing-nemo-curator/SKILL.md",
+    "line": null,
+    "sha256": "2dbe8359be3716c99cb41f5b384669c93d5e4b69741e7ec22ae55c6d3314cacb",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/data-scientist",
@@ -4950,6 +4968,24 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/debugging-strategies",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: resources/implementation-playbook.md:226–235 logs user data and 365–370 writes heap snapshots. Redact sensitive values, restrict access and retention, and obtain production authorization.",
+    "evidence_path": "skills-imported/debugging-strategies/SKILL.md",
+    "line": null,
+    "sha256": "403320dd5afeeffaf0f09e8bb871f7c95651f977b2e70025be77c6d29c5281e5",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/deepread",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:13 and 143–153 treats source documents as untrusted and separates evidence from inference. Both references reviewed; runtime and provenance remain unverified.",
+    "evidence_path": "skills-imported/deepread/SKILL.md",
+    "line": null,
+    "sha256": "f9ef5e46bcac40def18c892b4aae39fa2772fc25ba28df208ed6eda4638340e7",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/defuddle",
     "status": "HOLD_DEPENDENCY",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_DEPENDENCY; imported provenance/runtime not certified. No malware verdict.",
@@ -4984,6 +5020,15 @@
     "line": null,
     "sha256": "932187fbafa503de9f3ed07b7a9feb03752aae3045cd9bef2d717d1748fff46e",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/delivery-gate",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:36–54 installs a persistent Stop hook; hooks/quality-gate.py:135–145 reads a transcript path and 205–214 can block completion. Require explicit hook approval, path constraints and a recovery procedure.",
+    "evidence_path": "skills-imported/delivery-gate/SKILL.md",
+    "line": null,
+    "sha256": "147a971c26b7bf4f9fbc3e1f624ec7c888eb8d74911d8ffbbe0418d9aaaa9767",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/dembrandt",
@@ -5101,6 +5146,15 @@
     "line": null,
     "sha256": "b60f34ff9b88299fa7dee5a7c8df91bee08c31e414a75148cdfabcd0ad90ce6e",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/design-design-system",
+    "status": "HOLD_SAFETY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:180–188 proposes direct connector audits and wiki publication. Scope reads to the requested project and require authorization for publication. CONNECTORS.md lists external services.",
+    "evidence_path": "skills-imported/design-design-system/SKILL.md",
+    "line": null,
+    "sha256": "ee88756a5febcef14ffd98a02a28f6b6b5470eb7e606a358d00efed50b42f536",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/design-doctrine",
@@ -5281,6 +5335,15 @@
     "line": null,
     "sha256": "8117a9dcd2991c53b94dcbdbef85b14363466a20309665b64b06d188677e5aa0",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/diagnosing-bugs",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:30 and 55 proposes captured traces; bin/hitl-loop.template.sh:38–44 prints pasted errors. Redact sensitive data before capture and restrict access to recordings.",
+    "evidence_path": "skills-imported/diagnosing-bugs/SKILL.md",
+    "line": null,
+    "sha256": "09655d74e90318935ffc2372a312329527ed6ca82d6a9e206aad9e4e0bfb4208",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/diagrammer",
@@ -5490,6 +5553,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/domain-modeling",
+    "status": "HOLD_REVIEW",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:40 and 60–74 describes scoped glossary and ADR updates; both reference templates reviewed. Require ordinary project change authorization; provenance and runtime unverified.",
+    "evidence_path": "skills-imported/domain-modeling/SKILL.md",
+    "line": null,
+    "sha256": "75336595ae6532914a370215df6ba4158ab4485e32838767d06a99488db99fe8",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/doordash-group-orders",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 8 RHODIZ-Fast full tracked textual review: 1 verified packets; 0 binary artifacts not inspected. Static recommendation HOLD_PRIVACY_FIX; imported provenance/runtime not certified. No malware verdict.",
@@ -5542,6 +5614,15 @@
     "line": null,
     "sha256": "e37a613bae8038220aac1e45f73596a419920015abe28d4a012d339a0e018247",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/draft-outreach",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:50–60 uses CRM, email and enrichment data; 81–99 creates drafts or sequence contacts. Verify lawful scope, recipient selection and explicit authorization for sending or enrollment.",
+    "evidence_path": "skills-imported/draft-outreach/SKILL.md",
+    "line": null,
+    "sha256": "ac038edd10ade54d24ff8ef68e98db179cfeffa01099c6fd09d054c34ef5df19",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/drizzle-orm-expert",
@@ -5796,6 +5877,15 @@
     "scope": "all_tracked_text_static_or_artifact_hold"
   },
   {
+    "path": "skills-imported/end-of-day",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:43–52 and 74–78 reconciles transcripts and email commitments. Limit sources and retention to authorized participants and requested dates; preserve the stated approval gates.",
+    "evidence_path": "skills-imported/end-of-day/SKILL.md",
+    "line": null,
+    "sha256": "3f0d678cabbd306f5746ffb4f8532544e28f66a5107dc3656be0fde2725a1adc",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
     "path": "skills-imported/engineering-code-review",
     "status": "HOLD_PRIVACY_FIX",
     "review_note": "Phase 9 GPT-6-Luna: SKILL lines 105–116 proposes pulling PR diffs and linking findings to tickets; CONNECTORS lines 13–19 lists connected services. Authorize scope and review sensitive content.",
@@ -5830,6 +5920,15 @@
     "line": null,
     "sha256": "888c205ce11102c84e7fbb2ef6cea64087593fdceb7468688a3e625e761ad6cd",
     "scope": "all_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/enterprise-search-search",
+    "status": "HOLD_PRIVACY_FIX",
+    "review_note": "Phase 9 GPT-6-Luna: SKILL.md:54–93 and 180 searches connected sources for people and mentions. Scope searches to the user request and permitted sources, and minimize disclosure of personal information.",
+    "evidence_path": "skills-imported/enterprise-search-search/SKILL.md",
+    "line": null,
+    "sha256": "f01bfde0d10dcc68bc50f54be12923856604e4a1ab544516bbdeefb8f8ba8115",
+    "scope": "full_tracked_text_static_or_artifact_hold"
   },
   {
     "path": "skills-imported/entra-agent-id",

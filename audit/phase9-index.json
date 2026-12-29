@@ -7,14 +7,15 @@
     "phase9-03.json",
     "phase9-04.json",
     "phase9-05.json",
-    "phase9-06.json"
+    "phase9-06.json",
+    "phase9-07.json"
   ],
-  "skills": 155,
+  "skills": 166,
   "counts": {
-    "HOLD_PRIVACY_FIX": 59,
-    "HOLD_SAFETY_FIX": 10,
+    "HOLD_PRIVACY_FIX": 66,
+    "HOLD_SAFETY_FIX": 12,
     "HOLD_DEPENDENCY": 24,
-    "HOLD_REVIEW": 28,
+    "HOLD_REVIEW": 30,
     "HOLD_ACCURACY": 23,
     "HOLD_ARTIFACT": 11
   },
@@ -120,6 +121,26 @@
       "count": 2
     },
     "970bada7f82cd718bd4a4f7420c7bfc5d0b3f41584c757bcf6ed12310b7f9aa7": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "8b160cf9672fa690bbeea876916d2c4a9ae07898b52b141d19d4f7bbfaea9b99": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "55307c5cbcfa857c583d0aa9ed6370ba2288680d928d8f58ec4cfe06b2a21e87": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "4ca5a149262fde3fa08b0686c51979fa6d92111f798657ad2ed8729f01b4f0ab": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 6
+    },
+    "63710f8083383548e4975b5a3b97338400080ece1ed383ac3d8e136c573a10c5": {
       "agent": "queue_a",
       "model": "gpt-6-luna",
       "count": 2

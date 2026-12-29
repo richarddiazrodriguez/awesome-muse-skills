@@ -198,3 +198,8 @@ Historical targeted-only findings had counted as individual negative decisions, 
 ## Phase 9 — additional source-bound reviews
 
 13 new static reviews; Phase 9 total 155. New dispositions {'HOLD_DEPENDENCY': 1, 'HOLD_SAFETY_FIX': 3, 'HOLD_PRIVACY_FIX': 4, 'HOLD_ACCURACY': 5}. Risk decisions {'HOLD_SAFETY_FIX': 418, 'REJECT_AS_IS': 83, 'HOLD_DEPENDENCY': 557, 'HOLD_PRIVACY_FIX': 423, 'HOLD_ARTIFACT': 76, 'HOLD_ACCURACY': 212, 'HOLD_REVIEW': 92, 'HOLD_REDUNDANT': 10}. No new admission, execution, certification or deployment. Binary artifacts remain uninspected and on hold. Semantic review is an agent attestation.
+
+
+## Phase 9 — additional source-bound reviews
+
+11 new static reviews; Phase 9 total 166. New dispositions {'HOLD_PRIVACY_FIX': 7, 'HOLD_REVIEW': 2, 'HOLD_SAFETY_FIX': 2}. Risk decisions {'HOLD_SAFETY_FIX': 420, 'REJECT_AS_IS': 83, 'HOLD_DEPENDENCY': 557, 'HOLD_PRIVACY_FIX': 430, 'HOLD_ARTIFACT': 76, 'HOLD_ACCURACY': 212, 'HOLD_REVIEW': 94, 'HOLD_REDUNDANT': 10}. No new admission, execution, certification or deployment. Binary artifacts remain uninspected and on hold. Semantic review is an agent attestation.
