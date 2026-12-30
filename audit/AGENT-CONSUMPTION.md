@@ -37,3 +37,23 @@ python3 -B audit/export_bundle.py build-review-candidate /tmp/review-only.zip
 python3 -B audit/export_bundle.py verify-review-candidate /tmp/review-only.zip --expected-sha256 <independently-pinned-sha256>
 python3 -B audit/export_bundle.py authorize-production  # deliberately fails
 ```
+
+## Detached signature check for review only
+
+On Linux with OpenSSL 3 at /usr/bin/openssl, use a trusted copy of the verifier.
+Obtain both SHA-256 pins through an independently authenticated channel.
+The public key is Ed25519 in SPKI DER format. The detached signature is 64 raw
+bytes over the exact ZIP bytes. Keep private keys outside this repository and CI.
+Use regular non-executable files without symlinks or hard links.
+
+```sh
+python3 -B audit/export_bundle.py verify-signed-review review.zip \
+  --expected-sha256 "$TRUSTED_ZIP_SHA256" --public-key authority.der \
+  --key-sha256 "$TRUSTED_KEY_SHA256" --signature review.sig
+```
+
+A zero exit verifies the supplied pins, signature and review snapshot only.
+The caller is responsible for authenticating the authority and checking key
+validity and revocation. Never accept pins supplied solely alongside the ZIP.
+CI generates a disposable fixture key to exercise the interface. No CI key
+is a release authority. Production authorization remains disabled.

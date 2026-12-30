@@ -40,6 +40,46 @@ class BundleTests(unittest.TestCase):
             self.assertIn("FAIL:", invoke(*args, expected=1))
             self.assertIn("BLOCKED:", invoke("authorize-production", expected=1))
 
+    def test_signed_review_cli(self):
+        import subprocess, sys, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            def openssl(*args):
+                subprocess.run(["/usr/bin/openssl", *args], cwd=root, check=True,
+                               capture_output=True, timeout=15)
+            (root / "review.zip").write_bytes(self.raw)
+            openssl("genpkey", "-algorithm", "ED25519", "-out", "test.key")
+            openssl("pkey", "-in", "test.key", "-pubout", "-outform", "DER", "-out", "key.der")
+            openssl("pkeyutl", "-sign", "-rawin", "-inkey", "test.key", "-in", "review.zip",
+                    "-out", "sig")
+            (root / "test.key").unlink()
+            pin = sha((root / "key.der").read_bytes())
+            def check(code, key=pin, digest=sha(self.raw)):
+                r = subprocess.run([sys.executable, "-B", str(ROOT / "audit/export_bundle.py"),
+                    "verify-signed-review", "review.zip", "--expected-sha256", digest,
+                    "--public-key", "key.der", "--key-sha256", key, "--signature", "sig"],
+                    cwd=root, capture_output=True, text=True, timeout=30)
+                self.assertEqual(r.returncode, code, r.stderr)
+                if code:
+                    self.assertFalse(r.stdout)
+                    return r.stderr
+                return json.loads(r.stdout)
+            self.assertEqual(check(0), {"signature_verified":True, "runtime_authorized":False,
+                                        "skills":85, "status":STATUS})
+            self.assertIn("pin mismatch", check(1, key="0"*64))
+            self.assertIn("digest mismatch", check(1, digest="0"*64))
+            changed = self.raw + b"!"
+            (root / "review.zip").write_bytes(changed)
+            self.assertIn("signature verification failed", check(1, digest=sha(changed)))
+            (root / "review.zip").write_bytes(self.raw)
+            (root / "sig").write_bytes(bytes(64))
+            self.assertIn("signature verification failed", check(1))
+            (root / "sig").write_bytes(bytes(63))
+            self.assertIn("64-byte", check(1))
+            (root / "sig").unlink()
+            (root / "sig").symlink_to("key.der")
+            self.assertIn("FAIL:", check(1))
+
     def test_valid(self):
         m=verify(self.raw,sha(self.raw));self.assertEqual(m["status"],STATUS);self.assertFalse(m["runtime_authorized"])
     def test_reproducible(self):self.assertEqual(build(ROOT)[0],self.raw)

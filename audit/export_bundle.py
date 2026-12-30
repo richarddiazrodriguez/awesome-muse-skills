@@ -113,14 +113,14 @@ def safe_text(b):
             raise ValueError(f"disallowed invisible/control character U+{o:04X}")
     return s
 
-def read_regular(p):
+def read_regular(p, limit=MAX_ENTRY):
     fd=os.open(p,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK)
     with os.fdopen(fd,"rb") as f:
         original=os.fstat(f.fileno()); mode=original.st_mode
         if not stat.S_ISREG(mode) or mode&0o111 or original.st_nlink!=1: raise ValueError("not exclusive regular non-executable: "+str(p))
-        b=f.read(MAX_ENTRY+1)
+        b=f.read(limit+1)
         final=os.fstat(f.fileno())
-        if len(b)>MAX_ENTRY or len(b)!=original.st_size or original.st_size!=final.st_size or original.st_mtime_ns!=final.st_mtime_ns or original.st_ctime_ns!=final.st_ctime_ns: raise ValueError("oversized or changed file: "+str(p))
+        if len(b)>limit or len(b)!=original.st_size or original.st_size!=final.st_size or original.st_mtime_ns!=final.st_mtime_ns or original.st_ctime_ns!=final.st_ctime_ns: raise ValueError("oversized or changed file: "+str(p))
     return b
 
 def canonical(obj):return (json.dumps(obj,sort_keys=True,ensure_ascii=False,separators=(",",":"))+"\n").encode("utf-8")
@@ -235,6 +235,31 @@ def verify(raw,expected):
             raise ValueError("review snapshot mismatch")
         return m
 
+def verify_review_signature(raw, expected, public_key, key_pin, signature):
+    """Verify exact ZIP bytes with an externally pinned Ed25519 SPKI DER key."""
+    import subprocess, tempfile
+    if sha(raw) != expected:
+        raise ValueError("archive digest mismatch")
+    if len(public_key) != 44 or not public_key.startswith(bytes.fromhex("302a300506032b6570032100")):
+        raise ValueError("expected Ed25519 public key in SPKI DER format")
+    if sha(public_key) != key_pin:
+        raise ValueError("public key pin mismatch")
+    if len(signature) != 64:
+        raise ValueError("expected a 64-byte detached signature")
+    with tempfile.TemporaryDirectory() as tmp:
+        root = pathlib.Path(tmp)
+        for name, data in (("public.der", public_key), ("signature", signature), ("archive", raw)):
+            (root / name).write_bytes(data)
+        try:
+            subprocess.run(
+                ["/usr/bin/openssl", "pkeyutl", "-verify", "-rawin", "-pubin",
+                 "-keyform", "DER", "-inkey", "public.der", "-sigfile", "signature",
+                 "-in", "archive"], cwd=root, capture_output=True, check=True,
+                timeout=15, env={"OPENSSL_CONF": "/dev/null"})
+        except subprocess.SubprocessError as exc:
+            raise ValueError("signature verification failed") from exc
+    return verify(raw, expected)
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     sub=ap.add_subparsers(dest="action",required=True)
@@ -242,6 +267,12 @@ def main():
     build_cmd.add_argument("output",type=pathlib.Path)
     check=sub.add_parser("verify-review-candidate")
     check.add_argument("archive",type=pathlib.Path);check.add_argument("--expected-sha256",required=True)
+    signed=sub.add_parser("verify-signed-review")
+    signed.add_argument("archive",type=pathlib.Path)
+    signed.add_argument("--expected-sha256",required=True)
+    signed.add_argument("--public-key",required=True,type=pathlib.Path)
+    signed.add_argument("--key-sha256",required=True)
+    signed.add_argument("--signature",required=True,type=pathlib.Path)
     sub.add_parser("authorize-production")
     args=ap.parse_args()
     try:
@@ -254,9 +285,14 @@ def main():
             with output.open("xb") as f:f.write(raw)
             print(json.dumps({"sha256":sha(raw),"skills":len(m["entries"])-1,"excluded":m["excluded"],"status":STATUS}))
         else:
-            # Avoid a large untrusted file allocation before size check.
-            if args.archive.stat().st_size>MAX_TOTAL+1024*1024:raise ValueError("archive too large")
-            m=verify(args.archive.read_bytes(),args.expected_sha256)
+            raw=read_regular(args.archive, MAX_TOTAL+1024*1024)
+            if args.action=="verify-signed-review":
+                m=verify_review_signature(raw,args.expected_sha256,read_regular(args.public_key,44),
+                                          args.key_sha256,read_regular(args.signature,64))
+                print(json.dumps({"signature_verified":True,"runtime_authorized":False,
+                                  "skills":len(m["entries"])-1,"status":STATUS}))
+                return 0
+            m=verify(raw,args.expected_sha256)
             print(json.dumps({"verified":True,"skills":len(m["entries"])-1,"status":STATUS}))
     except (ValueError,TypeError,KeyError,OSError,zipfile.BadZipFile,UnicodeError) as e:
         print("FAIL:",e,file=sys.stderr);return 1
