@@ -24,7 +24,7 @@ class GateTests(unittest.TestCase):
 
     def test_baseline(self): self.assertGreater(validate(self.root),0)
     def test_quarantine_separation(self):
-        self.assertEqual(validate(self.root),86)
+        self.assertEqual(validate(self.root),85)
         held=self.root/"audit/quarantine/agent-evaluation.txt"
         self.assertTrue(held.is_file())
         dest=self.root/"skills/agent-evaluation"

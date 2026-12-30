@@ -33,6 +33,7 @@ def load(path):
 
 # Historical static admissions remain hash-checked, including quarantined originals.
 QUARANTINED = frozenset([
+    "feynman-teachback",
     "agent-evaluation",
     "agent-management",
     "agent-memory-architectures",

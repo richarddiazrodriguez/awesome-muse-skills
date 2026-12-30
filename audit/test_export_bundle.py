@@ -15,7 +15,7 @@ class BundleTests(unittest.TestCase):
     def test_review_delivery_cli(self):
         import subprocess, sys, tempfile
         # A regression fixture only. Release trust must come from outside this repo.
-        pin = "3f2d2b2dd30b33f2d77d3aa1eb5704dd982d66d704831839bc7e20cda42944c5"
+        pin = "7ab874b16eda9899700170452fde8988c530d6583801f13084ca007de9626490"
 
         def invoke(*args, expected=0):
             result = subprocess.run(
@@ -30,10 +30,10 @@ class BundleTests(unittest.TestCase):
             built = invoke("build-review-candidate", target)
             self.assertEqual(built["sha256"], pin)
             self.assertEqual(sha(target.read_bytes()), pin)
-            self.assertEqual(built["skills"], 86)
+            self.assertEqual(built["skills"], 85)
             args = ("verify-review-candidate", target, "--expected-sha256", pin)
             verified = invoke(*args)
-            self.assertEqual(verified, {"verified": True, "skills": 86, "status": STATUS})
+            self.assertEqual(verified, {"verified": True, "skills": 85, "status": STATUS})
             invoke("build-review-candidate", target, expected=1)
             self.assertEqual(sha(target.read_bytes()), pin)
             target.write_bytes(target.read_bytes() + b"!")
@@ -95,13 +95,13 @@ class BundleTests(unittest.TestCase):
         with self.assertRaises(ValueError):verify(raw,sha(raw))
     def test_review_shortlist(self):
         from export_bundle import REVIEW_PINS
-        self.assertEqual(len(REVIEW_PINS),86)
+        self.assertEqual(len(REVIEW_PINS),85)
         rows={r["path"]:r["sha256"] for r in self.manifest["entries"] if r["path"]!="LICENSE"}
         excluded={r["path"] for r in self.manifest["excluded"]}
         admitted=json.loads((ROOT/"audit/admitted.json").read_text(encoding="utf-8"))
         self.assertEqual(set(rows)|excluded,{"skills/"+r["name"]+"/SKILL.md" for r in admitted})
         self.assertEqual(rows,{"skills/"+n+"/SKILL.md":h for n,h in REVIEW_PINS.items()})
-        for name in ("css-pro","career-coach","zettelkasten","planning","runbook-writer"):
+        for name in ("feynman-teachback","css-pro","career-coach","zettelkasten","planning","runbook-writer"):
             self.assertNotIn(name,REVIEW_PINS)
             self.assertIn("skills/"+name+"/SKILL.md",excluded)
 

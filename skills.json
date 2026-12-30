@@ -315,15 +315,6 @@
     "license": "MIT"
   },
   {
-    "name": "feynman-teachback",
-    "description": "Learn a topic by teaching it: explain in your own words first, expose gaps with Socratic questions, rebuild simply, then transfer to a new context — not a summary generator. Use when the user wants to truly learn or check understanding of a topic by explaining it.",
-    "category": "education",
-    "path": "skills/feynman-teachback",
-    "github_url": "https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/feynman-teachback",
-    "author": "awesome-muse-skills",
-    "license": "MIT"
-  },
-  {
     "name": "figure-captions",
     "description": "Writing figure captions that make figures self-contained — what to include, ordering, and statistical reporting.",
     "category": "scientific",

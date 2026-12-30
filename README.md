@@ -1,10 +1,10 @@
 # RHODIZ — Awesome Muse Skills (audit candidate)
 
-**Not certified for production.** This fork is being curated under a fail-closed admission policy. Of 3,485 original entries, 135 passed initial static screening. Only 86 remain in the review catalog after narrow functional checks. The other 49 are retained as audit evidence in `audit/quarantine/`. Never install this branch or load audit evidence into agents. Exclusion does not imply malware.
+**Not certified for production.** This fork is being curated under a fail-closed admission policy. Of 3,485 original entries, 135 passed initial static screening. 85 remain in the review catalog after functional and provenance checks. The other 50 are retained as audit evidence in `audit/quarantine/`. Never install this branch or load audit evidence into agents. Exclusion does not imply malware. The original attribution notice for `feynman-teachback` is pending verification.
 
 The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/e879b5fdf396ac9ed5d5955d14970ac549b35d64). No history is rewritten. The old upstream website, bundles, scripts and deploy automation are not included in this candidate; the old catalog remains in that snapshot.
 
-## Review only (86)
+## Review only (85)
 
 - [3d-designer](skills/3d-designer/SKILL.md)
 - [active-learning](skills/active-learning/SKILL.md)
@@ -41,7 +41,6 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 - [energy-manager](skills/energy-manager/SKILL.md)
 - [excel-pro](skills/excel-pro/SKILL.md)
 - [experiment-designer](skills/experiment-designer/SKILL.md)
-- [feynman-teachback](skills/feynman-teachback/SKILL.md)
 - [figure-captions](skills/figure-captions/SKILL.md)
 - [goal-setter](skills/goal-setter/SKILL.md)
 - [grant-story-arc](skills/grant-story-arc/SKILL.md)
@@ -99,7 +98,7 @@ A skill is guidance, not permission to invoke tools. Do not load the catalog as 
 
 - [Audit report](audit/REPORT.md)
 - [Full baseline inventory](audit/baseline/index.json): per-file SHA-256, flags and per-skill disposition.
-- [Historical static review manifest (135, including 49 held)](audit/admitted.json).
+- [Historical static review manifest (135, including 50 held)](audit/admitted.json).
 - [Targeted risk decisions](audit/risk-decisions.json): 83 rejected as-is, 1633 held for remediation or additional review.
 - [Python AST triage](audit/python-ast-index.json) and [license/duplicate policy triage](audit/policy-triage-index.json).
 - [Phase 5 independent reviews and dependency provenance](audit/phase5-index.json).

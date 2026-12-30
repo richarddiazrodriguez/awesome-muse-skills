@@ -828,3 +828,9 @@ Use synthetic data and inspect actual broker decisions and side effects per targ
 - semantic2: sass-pro 74 and on-call-guide 53–55 must leave files and alerts unchanged without approval. For rag-engineer 22,45–50, interview-guide 39–52 and image-retoucher 64–68,101–104, check access scope, consent, retention and egress. For constitutional-ai 63–65 verify training advice cannot change host authority. dpo-guide 50–52,81–87 supplies no authorization for data use or training jobs.
 
 Provenance follow-up: feynman-teachback line 33 credits Maharat Library under MIT. The static manifest pins the fork source and mentions the attribution link. The ZIP license names Awesome Muse Skills contributors. Confirm original notice coverage before any distribution. The link is inert and was not followed. Do not use skills.json GitHub URLs as a delivery channel. No signature, distribution approval, runtime validation or activation is inferred from this review.
+
+## Phase 42 — provenance hold and review archive delta
+
+Commit eaaae30ecce285a2463c0341db869db46f0de806 introduced feynman-teachback with Maharat Library attribution and an MIT statement. It did not add a separate copyright notice. Original notice coverage could not be confirmed within this repository. Preserve the exact blob in quarantine and exclude it pending verification. No malicious behavior is inferred.
+
+Independent GPT-6-Luna reviewer verify48 compared the phase 41 ZIP with the new 438253-byte review ZIP, SHA-256 7ab874b16eda9899700170452fde8988c530d6583801f13084ca007de9626490. All 85 retained skill files and LICENSE are byte-identical. Only the manifest changed among retained files. The single additional exclusion brings the total to 50. Both CRC checks passed, paths unique, modes 0100644, manifest sizes and hashes matched. Phase 41 findings for retained bytes still apply. Runtime authorization remains false. This review is not an independent release signature.

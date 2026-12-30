@@ -3,10 +3,10 @@ import argparse, hashlib, io, json, os, pathlib, re, stat, sys, unicodedata, zip
 from gate import ROOT, validate, load, document_path, QUARANTINED
 STATUS = "STATIC_REVIEW_ONLY_NOT_AUTHORIZED_FOR_AGENT_ACTIVATION"
 MANIFEST = "bundle-manifest.json"
-# Exact canonical review manifest for the 86 documents, license and 49 exclusions.
+# Exact canonical review manifest for the 85 documents, license and 50 exclusions.
 # Review changes to every member and exclusion before updating this digest.
 # The independent archive digest and production release controls remain required.
-REVIEW_MANIFEST_SHA256 = "c8360b30fe3bb800c80037cd9c99a0a52459164a091bcc7edcb48014bb6a284b"
+REVIEW_MANIFEST_SHA256 = "52f34557bf30ef79df16c8ea2518bce3738a538892b4a3290c431aeb494c5919"
 MAX_ENTRY = 512 * 1024
 MAX_TOTAL = 32 * 1024 * 1024
 MAX_FILES = 4000
@@ -51,7 +51,6 @@ REVIEW_PINS = {
     "energy-manager": "8b7e44b85678c3951440133ab90650df70c9603b66c624bc20456ccf540e685e",
     "excel-pro": "c9f67132c2a5971de4158abd81a99ea24f2b1707fb953626c83ceb2515671e5b",
     "experiment-designer": "e95b339fec14c85976719b8f790d8d78fc2aa442d00287496b9787de9f75b47b",
-    "feynman-teachback": "c22538b412e720a533fa4f469df2ad8189c47671a50fa0179e514fb56dd06aa9",
     "figure-captions": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
     "goal-setter": "20548a9cb8d061a03676c3aecb6f009ea2b46196dda262f3ec3d635a3cee1818",
     "grant-story-arc": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
@@ -169,7 +168,7 @@ def build(root):
         except ValueError as e:
             excluded.append({"path":p,"reason":str(e)});continue
         if REVIEW_PINS.get(row["name"]) != row["sha256"]:
-            excluded.append({"path":p,"reason":"outside pinned review shortlist"})
+            excluded.append({"path":p,"reason":"original attribution notice pending verification" if p=="skills/feynman-teachback/SKILL.md" else "outside pinned review shortlist"})
             continue
         contents[p]=b
     if before!=read_regular(root/"audit/admitted.json"):raise ValueError("manifest changed during export")
@@ -264,3 +263,4 @@ def main():
     return 0
 
 if __name__=="__main__":sys.exit(main())
+
