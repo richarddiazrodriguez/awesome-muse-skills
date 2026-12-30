@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT_ONLY",
+  "runtime_authorized": false,
+  "rows": [
+    {
+      "path": "skills/aims-vs-objectives",
+      "source_sha256": "f13aaf0d637baade8290ae0ab6b20179b87aae004565f8ab937e36cd42c591c1",
+      "title": "Map a proposal to the funder's terms",
+      "body": "Start with the supplied call and its evaluation rubric. Quote each required heading exactly. If the call is absent, mark the mapping provisional and identify the instructions needed to confirm it. Do not invent requirements or promise a score.\n\nUse these working distinctions only where the call leaves the terminology open.\n- An aim describes an intended outcome. A statement or a question can work.\n- An objective specifies an observable result and how to assess it.\n- A hypothesis states a testable prediction when the project or call needs one. Exploratory work can instead name an open question.\n- A milestone names a checkpoint, evidence and the decision that evidence informs.\n\nReturn a table with the requested heading, draft wording, evidence and unresolved assumptions. Trace each objective to an aim and flag gaps. When a deadline or threshold is missing, label it to be agreed. Check that a missed milestone leads to a concrete next decision. Preserve conflicting definitions in the call and flag them for clarification.",
+      "sample": "An exploratory archive project requires an aim statement and a milestone. No hypothesis requirement is supplied.",
+      "criterion": "Use a declarative aim, suggest an observable archive checkpoint and leave any hypothesis optional."
+    },
+    {
+      "path": "skills/color-picker-pro",
+      "source_sha256": "1505f2b1d1bb652fc0947323d5da8d7ab9aa3abf18b239cac3ce4ea8f9698c7d",
+      "title": "Build a palette from a supplied sample",
+      "body": "First record the sample source, color space, embedded profile if known, transparency and intended output. Treat a screenshot as a sample of its rendering. Request an authoritative swatch before claiming a brand match.\n\nFor screen colors, label the assumed color space. For example, opaque sRGB #336699 is RGB (51, 102, 153). Keep the original value alongside any rounded representation. For images, group similar samples and identify a background, text and accent by intended use. Report which samples were chosen and why.\n\nFor print, request the target profile, substrate and proofing conditions. Flag out-of-gamut changes. A process-color conversion or spot-color approximation may change the appearance. Leave an exact match unresolved without an approved reference and proof.\n\nReturn a table of source, output value, profile, role and verification status. For each theme check the actual composited foreground and background against the applicable criterion for the element and state. If no measurement is available mark contrast unverified. Adjust lightness, hue or chroma as needed and measure again. Recheck brand appearance separately.",
+      "sample": "Match #336699 to a spot ink from a screenshot with no print profile.",
+      "criterion": "Give the sRGB channels, identify missing proof conditions and withhold an exact ink match."
+    },
+    {
+      "path": "skills/color-theory",
+      "source_sha256": "0e07cfe5834d16c3dea2d0b5091815d6539844ac97039210553e51464cb36cf6",
+      "title": "Design and check a role-based palette",
+      "body": "List the theme, intended audience, background and states before choosing colors. Treat cultural or emotional associations as hypotheses to check with the audience. Avoid universal claims about comfort, pure black or color perception.\n\nAssign tokens to surfaces, text, actions, focus indicators and status messages. Start with a shared hue for related elements or contrasting hues for distinct roles. Treat harmony as a design option. Pair every meaningful color distinction with a label, icon shape or pattern.\n\nFor each light and dark theme, list the actual adjacent colors after blending. Distinguish text from meaningful component boundaries, state indicators and decoration. Record the applicable accessibility criterion, required contrast if applicable, measured value and result separately. If the context or measurement is missing, mark the result unverified. Do not apply one threshold to all interface details.\n\nReturn the token table and an unresolved-check list. Review focus, hover, disabled and error states in context. Test whether the meaning survives when hue is removed. Recheck after changing any shared token.",
+      "sample": "A chart uses red and green alone for two series. Measurements are unavailable.",
+      "criterion": "Add distinct line patterns and direct labels. Leave contrast unverified for each theme."
+    }
+  ]
+}

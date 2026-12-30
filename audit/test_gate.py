@@ -13,6 +13,34 @@ class GateTests(unittest.TestCase):
     def tearDown(self): self.temp.cleanup()
     def rejects(self):
         with self.assertRaises((ValueError,KeyError,TypeError,OSError)): validate(self.root)
+    def test_remediation_scope(self):
+        from collections import Counter
+        from gate import load
+        audit = ROOT / "audit"
+        decisions = {r["path"]: r["status"] for r in load(audit / "risk-decisions.json")}
+        pool = {}
+        for shard in load(audit / "baseline/index.json")["skills"]:
+            for r in load(audit / "baseline" / shard):
+                path = r["path"]
+                if (path.startswith("skills/") and r["files"] == 1 and r["license"] == "MIT"
+                        and not r["flags"] and not r["duplicate_name"]
+                        and not r["duplicate_entrypoint_sha256"]
+                        and decisions.get(path) in {"HOLD_ACCURACY", "HOLD_PRIVACY_FIX"}):
+                    pool[path] = decisions[path]
+        self.assertEqual(Counter(pool.values()), {"HOLD_ACCURACY": 179, "HOLD_PRIVACY_FIX": 211})
+        drafts = load(audit / "remediation.json")["rows"]
+        self.assertEqual(len(drafts), 3)
+        for item in drafts:
+            self.assertIn(item["path"], pool)
+            self.assertFalse((ROOT / item["path"]).exists())
+            for field in ("title", "body", "sample", "criterion"):
+                self.assertTrue(item[field].strip())
+
+    def test_reject_draft_change(self):
+        p = self.root / "audit/remediation.json"
+        p.write_text(p.read_text().replace("false", "true"))
+        self.rejects()
+
     def test_inventory_reconciliation(self):
         from gate import load, QUARANTINED
         audit = ROOT / "audit"

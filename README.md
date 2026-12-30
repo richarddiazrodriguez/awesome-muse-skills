@@ -14,6 +14,16 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 
 Each baseline path appears once. The first two columns partition the historical admission manifest. The next two reflect the risk register. The last group includes entries with separate supplemental evidence. Absence from both registers grants no approval and does not establish malware. The only original in that group is `skills/ai-video-prompts` (548 files). See the [supplemental review history](audit/REPORT.md).
 
+## Remediation drafts
+
+The [first three text adaptations](audit/remediation.json) remain outside the review ZIP and catalog. The original holds remain in force. The reproducible pool in test_remediation_scope contains 179 accuracy holds and 211 privacy holds among single-file MIT-declared originals without baseline flags or recorded duplicates. These filters prioritize work only.
+
+Independent GPT-6-Luna review of draft SHA-256 `194107fa3846797d341aa6f2d2ab0a4d52be0688f58497d43d0d6e972d5030ee` confirmed three source hashes and assessed these examples without execution.
+
+- aims-vs-objectives — a declarative archive aim and verifiable checkpoint fit the sample. Include the evidence and decision at the checkpoint. No hypothesis is imposed.
+- color-picker-pro — assuming sRGB, #336699 maps to (51, 102, 153). The exact ink match remains unresolved without an approved proof.
+- color-theory — use distinct line patterns and direct labels. Contrast remains unverified in each theme until measured against the applicable criterion.
+
 ## Review only (85)
 
 - [3d-designer](skills/3d-designer/SKILL.md)
