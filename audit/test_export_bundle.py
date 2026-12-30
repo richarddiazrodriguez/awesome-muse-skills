@@ -65,4 +65,36 @@ class BundleTests(unittest.TestCase):
     def test_invisible_content(self):
         raw=bundle([("LICENSE",b"x",0o100644),(MANIFEST,canonical({"schema":1,"status":STATUS,"runtime_authorized":False,"entries":[{"path":"LICENSE","sha256":sha(b"x"),"bytes":1},{"path":"skills/test/SKILL.md","sha256":sha("\u200b".encode()),"bytes":3}],"excluded":[]}),0o100644),("skills/test/SKILL.md","\u200b".encode(),0o100644)])
         with self.assertRaises(ValueError):verify(raw,sha(raw))
+    def test_review_shortlist(self):
+        from export_bundle import REVIEW_PINS
+        self.assertEqual(len(REVIEW_PINS),86)
+        rows={r["path"]:r["sha256"] for r in self.manifest["entries"] if r["path"]!="LICENSE"}
+        excluded={r["path"] for r in self.manifest["excluded"]}
+        admitted=json.loads((ROOT/"audit/admitted.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(rows)|excluded,{"skills/"+r["name"]+"/SKILL.md" for r in admitted})
+        self.assertEqual(rows,{"skills/"+n+"/SKILL.md":h for n,h in REVIEW_PINS.items()})
+        for name in ("css-pro","career-coach","zettelkasten","planning","runbook-writer"):
+            self.assertNotIn(name,REVIEW_PINS)
+            self.assertIn("skills/"+name+"/SKILL.md",excluded)
+
+    def test_unlisted_document_cannot_enter_review(self):
+        def add(m,c):
+            path="skills/example-unlisted/SKILL.md"
+            data=b"---\nname: example-unlisted\ndescription: Sample\ncategory: design\n---\nExample text.\n"
+            c[path]=data
+            m["entries"].append({"path":path,"sha256":sha(data),"bytes":len(data)})
+        raw=self.self_pinned(add)
+        with self.assertRaisesRegex(ValueError,"outside pinned review shortlist"):
+            verify(raw,sha(raw))
+
+    def test_revised_document_requires_new_review(self):
+        def revise(m,c):
+            row=next(r for r in m["entries"] if r["path"].startswith("skills/"))
+            data=c[row["path"]]+b"\nChanged wording.\n"
+            c[row["path"]]=data
+            row.update(sha256=sha(data),bytes=len(data))
+        raw=self.self_pinned(revise)
+        with self.assertRaisesRegex(ValueError,"outside pinned review shortlist"):
+            verify(raw,sha(raw))
+
 if __name__=="__main__":unittest.main()
