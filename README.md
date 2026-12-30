@@ -4,6 +4,16 @@
 
 The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/e879b5fdf396ac9ed5d5955d14970ac549b35d64). No history is rewritten. The old upstream website, bundles, scripts and deploy automation are not included in this candidate; the old catalog remains in that snapshot.
 
+## Inventory reconciliation
+
+| Source | Review only | Quarantined originals | Held in risk register | Rejected as submitted | Outside both registers | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 85 | 50 | 803 | 11 | 1 | 950 |
+| Imported | 0 | 0 | 1045 | 72 | 1418 | 2535 |
+| Total | 85 | 50 | 1848 | 83 | 1419 | 3485 |
+
+Each baseline path appears once. The first two columns partition the historical admission manifest. The next two reflect the risk register. The last group includes entries with separate supplemental evidence. Absence from both registers grants no approval and does not establish malware. The only original in that group is `skills/ai-video-prompts` (548 files). See the [supplemental review history](audit/REPORT.md).
+
 ## Review only (85)
 
 - [3d-designer](skills/3d-designer/SKILL.md)
@@ -99,7 +109,7 @@ A skill is guidance, not permission to invoke tools. Do not load the catalog as 
 - [Audit report](audit/REPORT.md)
 - [Full baseline inventory](audit/baseline/index.json): per-file SHA-256, flags and per-skill disposition.
 - [Historical static review manifest (135, including 50 held)](audit/admitted.json).
-- [Targeted risk decisions](audit/risk-decisions.json): 83 rejected as-is, 1633 held for remediation or additional review.
+- [Targeted risk decisions](audit/risk-decisions.json): 83 rejected as-is, 1848 held for remediation or additional review.
 - [Python AST triage](audit/python-ast-index.json) and [license/duplicate policy triage](audit/policy-triage-index.json).
 - [Phase 5 independent reviews and dependency provenance](audit/phase5-index.json).
 - [Phase 6 independent reviews](audit/phase6-index.json) and [Shell/JS static triage](audit/script-triage-index.json).

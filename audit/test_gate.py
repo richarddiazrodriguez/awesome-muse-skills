@@ -13,6 +13,32 @@ class GateTests(unittest.TestCase):
     def tearDown(self): self.temp.cleanup()
     def rejects(self):
         with self.assertRaises((ValueError,KeyError,TypeError,OSError)): validate(self.root)
+    def test_inventory_reconciliation(self):
+        from gate import load, QUARANTINED
+        audit = ROOT / "audit"
+        index = load(audit / "baseline/index.json")
+        paths = [row["path"] for shard in index["skills"]
+                 for row in load(audit / "baseline" / shard)]
+        self.assertEqual(len(paths), len(set(paths)))
+        catalog = {"skills/" + row["name"] for row in load(ROOT / "skills.json")}
+        held = {"skills/" + name for name in QUARANTINED}
+        historical = {"skills/" + row["name"] for row in load(audit / "admitted.json")}
+        self.assertEqual(catalog | held, historical)
+        decisions = load(audit / "risk-decisions.json")
+        rejected = {r["path"] for r in decisions if r["status"] == "REJECT_AS_IS"}
+        pending = {r["path"] for r in decisions if r["status"].startswith("HOLD_")}
+        self.assertEqual(len(decisions), len(rejected | pending))
+        residual = set(paths) - historical - pending - rejected
+        groups = [catalog, held, pending, rejected, residual]
+        self.assertEqual(set.union(*groups), set(paths))
+        self.assertEqual(sum(map(len, groups)), 3485)
+        self.assertEqual({p for p in residual if p.startswith("skills/")}, {"skills/ai-video-prompts"})
+        readme = (ROOT / "README.md").read_text(encoding="utf-8").splitlines()
+        for label, prefix in [("Original", "skills/"), ("Imported", "skills-imported/"), ("Total", "")]:
+            counts = [sum(p.startswith(prefix) for p in group) for group in groups]
+            line = "| " + label + " | " + " | ".join(map(str, counts + [sum(counts)])) + " |"
+            self.assertIn(line, readme)
+
     def test_review_links_match_catalog(self):
         import re
         names = sorted(row["name"] for row in json.loads((self.root / "skills.json").read_text()))
