@@ -14,15 +14,28 @@ class GateTests(unittest.TestCase):
     def rejects(self):
         with self.assertRaises((ValueError,KeyError,TypeError,OSError)): validate(self.root)
     def test_baseline(self): self.assertGreater(validate(self.root),0)
-    def test_unknown_skill(self): (self.root/"skills/new").mkdir(); self.rejects()
-    def test_removed_skill(self): shutil.rmtree(self.root/"skills/agent-evaluation"); self.rejects()
-    def test_changed_skill(self):
-        with (self.root/"skills/agent-evaluation/SKILL.md").open("a") as f: f.write("unreviewed")
+    def test_quarantine_separation(self):
+        self.assertEqual(validate(self.root),86)
+        held=self.root/"audit/quarantine/agent-evaluation.txt"
+        self.assertTrue(held.is_file())
+        dest=self.root/"skills/agent-evaluation"
+        dest.mkdir()
+        shutil.copyfile(held,dest/"SKILL.md")
         self.rejects()
-    def test_extra_script(self): (self.root/"skills/agent-evaluation/run.py").touch(); self.rejects()
-    def test_executable(self): (self.root/"skills/agent-evaluation/SKILL.md").chmod(0o755); self.rejects()
+
+    def test_quarantine_integrity(self):
+        (self.root/"audit/quarantine/agent-evaluation.txt").write_text("changed")
+        self.rejects()
+
+    def test_unknown_skill(self): (self.root/"skills/new").mkdir(); self.rejects()
+    def test_removed_skill(self): shutil.rmtree(self.root/"skills/brainstorming"); self.rejects()
+    def test_changed_skill(self):
+        with (self.root/"skills/brainstorming/SKILL.md").open("a") as f: f.write("unreviewed")
+        self.rejects()
+    def test_extra_script(self): (self.root/"skills/brainstorming/run.py").touch(); self.rejects()
+    def test_executable(self): (self.root/"skills/brainstorming/SKILL.md").chmod(0o755); self.rejects()
     def test_symlink(self):
-        p=self.root/"skills/agent-evaluation/SKILL.md"; p.unlink(); p.symlink_to(self.root/"skills.json"); self.rejects()
+        p=self.root/"skills/brainstorming/SKILL.md"; p.unlink(); p.symlink_to(self.root/"skills.json"); self.rejects()
     def test_imports(self): (self.root/"skills-imported").mkdir(); self.rejects()
     def test_index_drift(self): (self.root/"skills.json").write_text("[]"); self.rejects()
     def test_duplicate_manifest(self):
@@ -78,7 +91,7 @@ class GateTests(unittest.TestCase):
         self.mutate_json("audit/risk-decisions.json",lambda a:a[0].update(sha256="0"*64))
         self.rejects()
     def test_hardlinked_skill(self):
-        f=self.root/"skills/agent-evaluation/SKILL.md"; other=pathlib.Path(self.temp.name).parent/(self.root.name+"-hardlink")
+        f=self.root/"skills/brainstorming/SKILL.md"; other=pathlib.Path(self.temp.name).parent/(self.root.name+"-hardlink")
         try:
             os.link(f,other); self.rejects()
         finally: other.unlink(missing_ok=True)
@@ -224,4 +237,73 @@ class GateTests(unittest.TestCase):
     def test_script_triage_count_relocked(self):
         p="audit/script-triage-index.json"
         self.mutate_json(p,lambda a:a.update(count=1));self.relock(p);self.rejects()
+
+class DraftEvidenceTests(unittest.TestCase):
+    """Keep the independent review tied to the precise prose and toy cases."""
+    expected = {
+        "graphic-designer": "9ec2c5f95bb1ddf80da52fb87d2a6e5a31f8fb1c6f87e5e00d097181bb33e1ae",
+        "motion-designer": "cd5804c2ee6e1fd97235b650c0ee261c4293f292c4c305be83756f1467d2a7fe",
+        "print-designer": "d9838f122dc4d0581b6848c317d7bee56bcbaa41998cb0c048ea5bae3635a508",
+        "typography-expert": "3e6ebba0fb98c593ae7f0d9c980a3be8a59b36b9cb3b6e5ca94918d816075173",
+        "dashboard-designer": "fd723757839d9c3a6b1260db72e4ed97e0e7a4d202ddc01c92cde99538d6eb91",
+        "design-handoff-specialist": "d008f3b598a6783412824f23ab2901490c2938963bc82863e747fef42bba7d72",
+        "design-systems": "ad8b563d8fbebbb3f763de2ce06d2a3c5fae18811b1404d805e162046825de7f",
+        "presentation-designer": "86b411582d78ae2c50238d64c90d33db0a912e8fa9adae32e62022e70eb45c33",
+        "layout-designer": "8ebacf2ecda1eb179d5e215525d1be7fe87928f1dbb109bb66a76af9317fd2d4",
+        "packaging-designer": "a486d41c69c5df1e738ef30f2e0315af46d38c1045f56d7ece4ade594aa905ad",
+        "social-media-designer": "db73957ae43230e62705a294e4b462083f49db80b4d611fe91a3da408b8fb33d",
+        "learning-sprint-planner": "5998a52e8c455367f04f51cc58f8a9b1df85f599f745627bccc3b7c3c5f99556",
+        "accessibility-design-checker": "53cce151729ca8b64cbff5a7c7d78ac0c9244ad79b849fae7290db64b6200ff4",
+        "content-strategist": "9a0602059af738c2c3b39970e4ebab48ff3e7f5e889122bff6edc3646e43dd24",
+        "copywriter": "7467e9d20d4e073964d68d1a6eb983209c21c856cfe229496ea621e5891cd1a7",
+        "icon-designer": "8a0e8dbda5b3b4f28df6a8ed253e9fd44e0e225a7c97fa082aaaaa6d47d82de9",
+        "email-designer": "47d06e456ca83a501f2dd30fb8ef90ddb95be63823711157c4fd2c2cd108f7a0",
+        "landing-page-designer": "a1fede80188231178b322e7d8518ba39fcbd6a3ed2fc0779119bf306993c627e",
+        "mobile-app-designer": "6e701310208bc34648a6cff46f3c1c0c60dc5205aaba28529529fd89e47fb055",
+        "photo-editor": "6859ccb73621f45c6137e397bde55073fc12e8e070240d0ee41cfc46da6fe18e",
+        "rebuttal-writing": "5dcb1100399f143287685bcb8a6d9c000fa81fe04651b5de5b4266784788af3f",
+        "translation-pro": "9d45198dd01d1c7786d6fd7f09a89f0dba3686803c66a9078db8d456e260e365"
+    }
+    pattern = (
+        r"^### Proposed reference: ([\w-]+)\n\n"
+        r"Source blob: `([a-f0-9]{40})`\. Existing hold unchanged\.\n\n"
+        r"([^\n]+)\n\n\*\*Toy acceptance case:\*\* ([^\n]+)$"
+    )
+
+    def check_snapshot(self, report):
+        import hashlib, re
+        rows = re.findall(self.pattern, report, re.MULTILINE)
+        self.assertEqual(len(rows), len(self.expected))
+        self.assertEqual(report.count("### Proposed reference: "), len(rows))
+        observed = {
+            name: hashlib.sha256("\n".join((blob, draft, case)).encode()).hexdigest()
+            for name, blob, draft, case in rows
+        }
+        self.assertEqual(observed, self.expected)
+
+    def test_draft_evidence(self):
+        report = (ROOT / "audit/REPORT.md").read_text(encoding="utf-8")
+        self.check_snapshot(report)
+        holds = {r["path"]:r["status"] for r in json.loads(
+            (ROOT / "audit/risk-decisions.json").read_text(encoding="utf-8"))}
+        admitted = {r["name"] for r in json.loads(
+            (ROOT / "audit/admitted.json").read_text(encoding="utf-8"))}
+        self.assertTrue(admitted.isdisjoint(self.expected))
+        for name in self.expected:
+            self.assertTrue(holds["skills/" + name].startswith("HOLD_"))
+
+    def test_draft_changes_require_review(self):
+        import re
+        report = (ROOT / "audit/REPORT.md").read_text(encoding="utf-8")
+        match = re.search(self.pattern, report, re.MULTILINE)
+        self.assertIsNotNone(match)
+        for field in (1, 2, 3, 4):
+            with self.subTest(field=field), self.assertRaises(AssertionError):
+                start, end = match.span(field)
+                changed = ("0" if report[start] != "0" else "1") + report[start+1:end]
+                self.check_snapshot(report[:start] + changed + report[end:])
+        for replacement in ("", match.group(0) + "\n" + match.group(0)):
+            with self.assertRaises(AssertionError):
+                self.check_snapshot(report[:match.start()] + replacement + report[match.end():])
+
 if __name__=="__main__": unittest.main()

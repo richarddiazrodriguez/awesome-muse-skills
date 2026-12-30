@@ -1,6 +1,6 @@
 """Deterministic, data-only review bundle; deliberately not a production release."""
 import argparse, hashlib, io, json, os, pathlib, re, stat, sys, unicodedata, zipfile
-from gate import ROOT, validate, load
+from gate import ROOT, validate, load, document_path, QUARANTINED
 STATUS = "STATIC_REVIEW_ONLY_NOT_AUTHORIZED_FOR_AGENT_ACTIVATION"
 MANIFEST = "bundle-manifest.json"
 # Exact canonical review manifest for the 86 documents, license and 49 exclusions.
@@ -158,10 +158,12 @@ def build(root):
     if before!=read_regular(root/"audit/admitted.json"):raise ValueError("manifest changed during gate")
     contents={"LICENSE":read_regular(root/"LICENSE")}
     if sha(contents["LICENSE"])!=load(root/"audit/evidence-lock.json")["LICENSE"]:raise ValueError("license changed after gate")
+    if {r["name"] for r in unique_json(before)} - QUARANTINED != set(REVIEW_PINS):
+        raise ValueError("catalog differs from review shortlist")
     excluded=[]
     for row in unique_json(before):
         p="skills/"+row["name"]+"/SKILL.md"
-        b=read_regular(root/p)
+        b=read_regular(root/document_path(row["name"]))
         if sha(b)!=row["sha256"]: raise ValueError("file changed after gate: "+p)
         try: safe_text(b)
         except ValueError as e:

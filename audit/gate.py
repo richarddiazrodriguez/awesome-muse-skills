@@ -31,6 +31,64 @@ def load(path):
         return o
     return json.loads(path.read_text(encoding="utf-8"),object_pairs_hook=unique)
 
+# Historical static admissions remain hash-checked, including quarantined originals.
+QUARANTINED = frozenset([
+    "agent-evaluation",
+    "agent-management",
+    "agent-memory-architectures",
+    "agent-messaging",
+    "agent-orchestration",
+    "autonomous-agent-patterns",
+    "autonomous-agents",
+    "career-coach",
+    "container-security",
+    "conversation-memory",
+    "css-pro",
+    "dependency-scanner",
+    "devsecops-pro",
+    "firewall-pro",
+    "google-workspace-studio-flows",
+    "incident-responder",
+    "internlm-guide",
+    "jailbreak-analysis",
+    "kms-pro",
+    "mfa-rollout",
+    "model-context-protocol",
+    "multi-agent-architect",
+    "oauth-oidc-pro",
+    "octoai-guide",
+    "penetration-tester",
+    "planning",
+    "planning-with-files",
+    "prompt-engineering",
+    "prompt-engineering-guidance",
+    "prompt-injection-defense",
+    "purple-team",
+    "rbac-designer",
+    "red-teamer",
+    "red-teaming-llms",
+    "regulatory-threat-model",
+    "runbook-writer",
+    "salary-negotiator",
+    "salon-no-show-deposit",
+    "scheduled-approval-gate",
+    "security-auditor",
+    "soar-pro",
+    "soc-analyst",
+    "speed-reader",
+    "sre-pro",
+    "threat-modeler",
+    "vpn-architect",
+    "vulnerability-management",
+    "zero-trust-architect",
+    "zettelkasten"
+])
+
+def document_path(name):
+    if name in QUARANTINED:
+        return "audit/quarantine/"+name+".txt"
+    return "skills/"+name+"/SKILL.md"
+
 def check_layout(root, expected):
     expected_dirs={str(x) for p in expected for x in pathlib.PurePosixPath(p).parents if str(x)!="."}
     found=set()
@@ -518,11 +576,12 @@ def validate(root):
     reconcile_phase10(root,index,source,expected,decided)
     reconcile_instagram(root)
     reconcile_phase11(root,index,source,expected,decided)
-    check_layout(root,STATIC_FILES|locked|{"skills/"+n+"/SKILL.md" for n in expected})
+    if not QUARANTINED.issubset(expected): raise ValueError("missing quarantine record")
+    check_layout(root,STATIC_FILES|locked|{document_path(n) for n in expected})
     if load(root/"skills-imported.json")!=[]: raise ValueError("import index must be empty")
     frontmatter={}
     for n,row in expected.items():
-        f=root/"skills"/n/"SKILL.md"; blob=f.read_bytes()
+        f=root/document_path(n); blob=f.read_bytes()
         if digest(blob)!=row["sha256"]: raise ValueError("unreviewed modification "+n)
         s=blob.decode("utf-8")
         if "\0" in s or not s.startswith("---\n") or "\n---\n" not in s[4:]: raise ValueError("invalid entrypoint "+n)
@@ -539,8 +598,8 @@ def validate(root):
         n=row["name"]
         if set(row)!=META_KEYS or n not in expected or n in seen or row["path"]!="skills/"+n or row["license"]!="MIT" or row["github_url"]!="https://github.com/richarddiazrodriguez/awesome-muse-skills/tree/main/skills/"+n or row["author"]!="awesome-muse-skills" or (row["description"],row["category"])!=frontmatter[n] or metadata_digest(row)!=expected[n]["metadata_sha256"]: raise ValueError("index drift "+n)
         seen.add(n)
-    if seen!=set(expected): raise ValueError("index missing skill")
-    return len(expected)
+    if seen!=set(expected)-QUARANTINED: raise ValueError("index missing skill")
+    return len(seen)
 
 if __name__=="__main__":
     try: print("PASS: admitted static candidates:",validate(ROOT))
