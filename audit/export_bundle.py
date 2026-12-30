@@ -3,6 +3,10 @@ import argparse, hashlib, io, json, os, pathlib, re, stat, sys, unicodedata, zip
 from gate import ROOT, validate, load
 STATUS = "STATIC_REVIEW_ONLY_NOT_AUTHORIZED_FOR_AGENT_ACTIVATION"
 MANIFEST = "bundle-manifest.json"
+# Exact canonical review manifest for the 86 documents, license and 49 exclusions.
+# Review changes to every member and exclusion before updating this digest.
+# The independent archive digest and production release controls remain required.
+REVIEW_MANIFEST_SHA256 = "c8360b30fe3bb800c80037cd9c99a0a52459164a091bcc7edcb48014bb6a284b"
 MAX_ENTRY = 512 * 1024
 MAX_TOTAL = 32 * 1024 * 1024
 MAX_FILES = 4000
@@ -226,6 +230,8 @@ def verify(raw,expected):
             excluded_names.add(row["path"])
         if not any(SKILL.fullmatch(p) for p in expected_names):raise ValueError("empty skill bundle")
         if archive(contents)!=raw:raise ValueError("noncanonical ZIP byte layout")
+        if sha(manifest_bytes)!=REVIEW_MANIFEST_SHA256:
+            raise ValueError("review snapshot mismatch")
         return m
 
 def main():
