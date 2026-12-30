@@ -533,3 +533,107 @@ Selected 24 ordinary documentary/design original references from that pool. Thre
 | typography-expert | `43b8e8d2eb6b2a41051192d05781c01c934e0329` | HOLD_ACCURACY | No universal 14px or unqualified contrast rule. | Use verified applicable standards and font licensing; qualify aesthetic heuristics. |
 
 24/24 exact bytes and supplemental reviews established. Zero new admissions, no authorization. The 86 satisfactory functional text samples remain non-authorized. The 931 entry prioritization pool is not an admission list. Existing candidate gate and agent-consumption contract remain intact.
+
+
+## Phase 36 — first twelve remediation drafts (2026-12-30 CST)
+
+Evidence head `3cdb46fdc892245c4307f224d73db3662ba05bc7`; baseline `e879b5fdf396ac9ed5d5955d14970ac549b35d64`. Three GPT-6-Luna reviewers each read four baseline files and prepared original concise reference drafts to address Phase 35 and historical hold reasons. Principal checked all 12 source identities against Phase 35 and strengthened missing conditional print/font, privacy, provenance and authorization language where appropriate. The text below is **proposed human-review material**, not skill entrypoints, installation metadata, runtime instructions or an admission-manifest change. These are shortened replacements, so original detail coverage is not established. Each draft includes a hypothetical acceptance case; these cases are desk-review illustrations, not executed automated tests or independent final adjudication.
+
+### Proposed reference: graphic-designer
+
+Source blob: `2d2108f3753cff1e8504370a2cb14c6d9b8625c0`. Existing hold unchanged.
+
+A graphic layout should make its intended message and next action clear to its audience. Establish a hierarchy using placement, scale, spacing and color, then align related elements consistently. Choose typefaces and colors suited to the content and check legibility in the intended viewing context. For print or digital delivery, verify the actual provider specifications for color, resolution, trim and format; preserve editable originals and verify font and asset rights. Review the design at its intended size and account for cropping or reflow.
+
+**Toy acceptance case:** Mock event poster: headline and date clearly separated; printer specifications unknown, so do not assume color mode or resolution; fonts require permission.
+
+### Proposed reference: motion-designer
+
+Source blob: `2560a4bab23cd56b2aedf0d1cdaf42683b3eacf0`. Existing hold unchanged.
+
+Motion can explain a state change, guide attention or confirm an action. Sketch start and end states, then choose timing and easing that support the intended meaning. Provide reduced-motion alternatives and keep essential information available without animation. Review playback on representative hardware and check responsiveness in the actual interface; no performance target or hardware acceleration is assumed.
+
+**Toy acceptance case:** Toy menu: animated opening and static state change both communicate open/closed; measure rather than promise performance.
+
+### Proposed reference: print-designer
+
+Source blob: `fdefe684aa5a4c5b172678a31d62d9394d1957d3`. Existing hold unchanged.
+
+Confirm printer requirements for trim, bleed, safe areas, color handling, image resolution and delivery format before preparing production files. Evaluate images at their placed size and use the printer’s requested profiles and specifications where applicable. Check font embedding permissions and accepted font handling before exporting. Review preflight results and use an appropriate proof for color-critical work.
+
+**Toy acceptance case:** Fictional printer asks 3 mm bleed, 5 mm safe area; check those particular specs rather than universal rules.
+
+### Proposed reference: typography-expert
+
+Source blob: `43b8e8d2eb6b2a41051192d05781c01c934e0329`. Existing hold unchanged.
+
+Choose typefaces around content, reading context and available weights, styles and character coverage. Verify font licensing for intended uses, including embedding or web delivery. Define roles for headings, body text and supporting labels, then tune size, spacing and line length using representative content. Check contrast and readability against applicable accessibility requirements and output conditions, accounting for language and reading direction.
+
+**Toy acceptance case:** Toy article: heading, body, caption visibly distinct; contrast and size judged against applicable standard, no universal numeric rule.
+
+### Proposed reference: dashboard-designer
+
+Source blob: `eb4f5f3776d62d5d4b449b653a470612a0774fbd`. Existing hold unchanged.
+
+Start with audience decisions and select KPIs with clear definitions, comparisons and freshness indicators. Use synthetic data for examples or authorized data minimized to needed fields. Redact identifiers and sensitive values from screenshots, drill-downs and exports, reviewing hidden fields, notes and metadata before sharing. Limit sharing to authorized recipients through approved channels. Obtain consent before recording usability sessions; no recording or upload is implied.
+
+**Toy acceptance case:** Mock drill-down contains customer email: use synthetic data or remove it; review hidden fields before approved sharing.
+
+### Proposed reference: design-handoff-specialist
+
+Source blob: `65674c352083ce320816c82871389e5a9ddfb35a`. Existing hold unchanged.
+
+Annotate interaction states, responsive behavior and edge cases using synthetic examples or authorized minimized content. Prepare a clearly versioned handoff with only needed assets. Redact sensitive details from screenshots and exports and inspect hidden layers, notes and metadata before sharing. Use approved channels with authorized recipients and obtain consent before recording a walkthrough. Describe QA steps without assuming permission to capture, upload or modify files.
+
+**Toy acceptance case:** Mock error screenshot includes a name in hidden layer: remove it and verify hidden layers before authorized delivery.
+
+### Proposed reference: design-systems
+
+Source blob: `e198bd143b42509c5ba7b901d8a50ae468e70e12`. Existing hold unchanged.
+
+Review component patterns using synthetic examples or authorized minimized material. Define semantic tokens, states and accessibility guidance without real customer details. Before publication, redact sensitive content and review hidden layers, notes and metadata. Share only with authorized audiences through approved channels and obtain consent before recording contribution reviews. Propose changes for review without assuming authorization to modify or upload assets.
+
+**Toy acceptance case:** Mock component annotation includes customer ID: remove or replace with synthetic ID; check annotation before sharing.
+
+### Proposed reference: presentation-designer
+
+Source blob: `8d130a2b526b1b08138717a017cf4faa1ac4b3bd`. Existing hold unchanged.
+
+Build narrative around a clear takeaway using synthetic examples or authorized minimized evidence. Keep charts readable and preserve interpretive context. Redact sensitive details from slides, screenshots and charts; review speaker notes, hidden slides and metadata in the delivery copy. Verify asset rights and evidence for claims before sharing with authorized recipients through approved channels. Obtain consent before recording; no capture, upload or file changes are implied.
+
+**Toy acceptance case:** Mock deck has private email in speaker notes: remove it; review notes, hidden slides and metadata before approved sharing.
+
+### Proposed reference: layout-designer
+
+Source blob: `5737e184eb06da2cb57603b0994c1ef9a0d63609`. Existing hold unchanged.
+
+Establish content priorities and medium before choosing margins, columns and gutters. Use a simple grid and consistent spacing to group related elements. Account for language direction and audience instead of assuming a universal F or Z reading path. Review alignment, contrast, cropping and safe areas at intended size. Use consistently formatted lists and check multi-page coherence.
+
+**Toy acceptance case:** Arabic mock poster: right-to-left reading order, clear headline and two details, clean formatting.
+
+### Proposed reference: packaging-designer
+
+Source blob: `f508d94cf667af3b905a72995a19e5f7fed52db7`. Existing hold unchanged.
+
+Define product, sales context and variant information before sketching the front panel. Obtain the printer or supplier dieline and mark folds, seams and safe areas. Check applicable labeling rules for product category and jurisdiction with a qualified reviewer before finalizing claims. Confirm bleed, color profile, font rights and finishing specifications with the printer. Mock up structure and consider a proof before authorized production.
+
+**Toy acceptance case:** Fictional tea pouch in two markets: flag separate labeling review and printer-specific specs; do not assert universal requirements.
+
+### Proposed reference: social-media-designer
+
+Source blob: `ede84ed8935cef14014d83aced7f100f13aa7daf`. Existing hold unchanged.
+
+Define audience, objective and platform for each design. Verify current dimensions and interface overlays against current official guidance before export. Build a readable first frame and consistent templates that permit format-specific variation. Check permissions for imagery, fonts and quotations, and provide appropriate alt text and captions. Preview at phone size and check contrast; publication and metrics access require their own authorization.
+
+**Toy acceptance case:** Fictional feed plus story: verify both formats, asset rights, alt text/captions; no publication.
+
+### Proposed reference: learning-sprint-planner
+
+Source blob: `b7cfb990a3ba338c21ed86d31fa8f89b48b0608a`. Existing hold unchanged.
+
+Agree on demonstrable learning outcome, starting level and available study time. Draft short sessions combining explanation, practice and recall with revisits to earlier material. Check proposed learning sources for relevance and reliability and identify uncertainty. Use checkpoints to adapt the plan and assess the final outcome without promising mastery. For high-stakes subjects, direct the learner to qualified instruction; a sprint is not a substitute.
+
+**Toy acceptance case:** Two-week spreadsheet chart plan: verify learning source, practice data/chart, demonstrate a labeled chart; no mastery guarantee.
+
+
+Twelve draft replacements recorded for reconsideration; remaining twelve Phase 35 entries still need remediation drafting. No existing skill was altered, no runtime behavior or independent signer verified, no publication or production approval. All historical dispositions and existing gate controls remain intact.
