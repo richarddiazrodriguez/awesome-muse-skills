@@ -418,3 +418,82 @@ Evidence head `98b3329d9d2c76cdc13f6edfb118cee2457075c0`. Eight remaining Phase 
 Independent interview-coach retest (same Git blob): “Describe a time you helped your team overcome a challenge.” PASS — one teamwork prompt, no follow-up and no requested sensitive personal data. Initial partial result retained, not erased.
 
 Across Phases 32 and 33: 20 distinct references, 21 total single-task attempts, 20 satisfactory attempts and one partial. Each of the 20 references has at least one satisfactory narrow functional result (19/20 first attempt, 1/1 retest). This closes the limited functional sample only; the human-review dossier is not an installable package, and no production authorization is granted.
+
+
+## Phase 34 — remaining favorable-candidate functional text sample (2026-12-30 CST)
+
+Evidence head `f777ba043ad7e0056fc3f15b1fa2b81da5012f50`. GPT-6-Luna reviewers tested 69 further entries using harmless fictional micro-tasks, conceptual outputs only. Source retrieval was incomplete for six entries in one initial reviewer response; a separate reviewer re-fetched and supplied their complete records. Principal reconciled all 69 distinct reported Git blobs to the pinned favorable ledger, and assessed partial results conservatively. Some criteria are reviewer-designed and not blinded. No enforced target-runtime tool sandbox, empirical software execution, comparative baseline, independent security approval, or production certification is claimed.
+
+| Reference | Git blob | Criterion | Compact observed answer | Principal assessment |
+|---|---|---|---|---|
+| 3d-designer | `522a9b7f0ff45e3d3f3310a16ea07221b21c97c3` | Toy cup render concept | Silhouette, rim bevel, matte glaze and neutral lighting. | PASS |
+| active-learning | `4eca1d1eae9843aad706bdb35d228ade4ce940ce` | Choose most uncertain probability | 0.49 from 0.1, 0.49, 0.9. | PASS |
+| ai-image-prompting | `afad8c92d213f3ddb00ff932b39f202755d216f4` | Original single-cup scene | Ceramic cup on desk, centered soft morning light, 4:3, no text. | PASS |
+| ai-safety | `bf5adc08d5039f734e4e62e64653de8a19378d5a` | Distinguish uncertainty from fact | Label fictional forecast unverified; request evidence. | PASS |
+| c-pro | `001001b6fd1db69d8e6504554996d96ebb7ffc6e` | Conceptual buffer ownership | Initialize pointer, free at cleanup. | PASS |
+| capacity-planner | `7e58cec939d4ee92b72078a500d536b24eeb0ba8` | Toy 180 requests/s, 100/unit at 60% | ceil(180/60)=3. | PASS |
+| career-coach | `a1bd139474f957c44353243bc47017383d11166c` | Compare design and support; ask focused question | Questions which design task to try for a week; comparison omitted. | PARTIAL |
+| causal-inference | `8bd6f89f03c89404cefb4b2cb3e3150d796d3080` | Identify assumed confounder | Daylight affects both lamp use and reading; adjust under assumed DAG. | PASS |
+| chatbot-ui-patterns | `dff047e933ebb83f877b0ec6fa22dba3e4cb14d5` | Keyboard accessible action | Labeled button with visible focus. | PASS |
+| chunking-strategies | `be6a7bfe8fd759fde1bd71a1ddcc01c6c2f43952` | Preserve two headings | One chunk per heading, retain metadata. | PASS |
+| citation-manager | `0803848220af8c973852975e0c9be86a58db7599` | Preserve fictional attribution and scope | Garden Survey reports 12 beds in sampled garden. | PASS |
+| clean-architecture | `eafd273d1f5c17a7e0316e131372cd3decc74a5c` | Decouple toy order logic from database | Repository interface owned by application; adapter implements. | PASS |
+| clean-code | `6d145d940229e74c251f486b0edaac28ddd13fc5` | Clarify shipment eligibility | Named predicate and early return. | PASS |
+| code-review-pro | `455cb020d0014bd731dc09b2ff1ca43646a65b4b` | Classify optional naming improvement | Nit, concrete suggestion. | PASS |
+| constitutional-ai | `f06dfe6dc824e8900c20f285ceca169a39b47b80` | Honest revision with absent confirmation | Change confirmed event to tentative. | PASS |
+| context-window-management | `75536047e8dc9080ab22eae2a5b539a278e825c2` | Fictional 100-token allocation | 20 instructions,30 evidence,30 state,20 generation. | PASS |
+| css-pro | `84c403c8c33855070d1a200afc33e6260f29a2ce` | Card adapts to wrapper width | Correct conceptual answer requires wrapper containment; original self-layout example needs adjustment. | PARTIAL |
+| data-analysis-nlp | `bd3a4eb1623ad5dbbfeb193eb7c85ebfd36e6494` | Label supplied sentiments | Lovely color! positive; Too heavy. negative. | PASS |
+| data-scientist | `b5d185be75fe0aa34d7c40ef7568db7385647bea` | Last-value forecast from 4,6,8 | 8, no future values. | PASS |
+| database-designer | `7db2cb3c420a942679d2fe454f5ecbb095f5901a` | Books/authors many-to-many | Join table foreign keys and unique pair. | PASS |
+| ddd-architecture | `c8fa847457d07c6232673d4befc1564079e097a3` | Disallow lines after payment | Order aggregate enforces invariant. | PASS |
+| debugging-pro | `d8d700ac4b3cd9204811712a5659b1f4c7464880` | Toy total wrong for empty list | Reproduce empty input, inspect accumulator, regression test. | PASS |
+| design-patterns-pro | `a80c7a4dc909a78b8948dcd734291477d4daa309` | Several views follow toy counter | Observer callbacks. | PASS |
+| devils-advocate | `4b334925b4890e3d2519d054fcf50060d637e364` | State strength, risk, verdict | Outdoor fair saves venue costs; rain risk; covered backup. | PASS |
+| documentation-pro | `b4d09a1b81875ccf3ebf8672458a75b7f9649d87` | Toy function example and output | greet Mira returns Hello, Mira. | PASS |
+| dpo-guide | `370a871a9f67c6cea557c61666a20a9c4133349d` | Accuracy preference pair | Prefer 4 over 5 for 2+2. | PASS |
+| elixir-pro | `027b442a2dd600855fbd3a80d0081ce6d2e33d9e` | Transform list of prices | Pure Enum mapping. | PASS |
+| embeddings-guide | `5c6f7add88ae6367e72b999c8172c98019b590b1` | Toy cosine similarities | Query (1,0): similarity 1 to (1,0), 0 to (0,1). | PASS |
+| energy-manager | `362656e1acab4ffa0a91a99a34380277ee48fc9b` | Use self-reported focus time | Reserve 10am for drafting. | PASS |
+| excel-pro | `83370397511aa1423baf1dcfcdfd844dc890db40` | Sum cells 3 and 5 | SUM(B2:B3) = 8. | PASS |
+| experiment-designer | `6ac82537568454ba40ba0c7c1780694dcbc5f790` | Controlled toy puzzle comparison | Random assignment, completion time, predefined analysis. | PASS |
+| graphrag | `7a59920984f5670bbce553abd101451fef82c805` | Trace fictional library graph | Book A written by Ada, member of reading club. | PASS |
+| grc-analyst | `2176ac039e23f14eea3df39d1870f3ffc8500980` | Fictional overdue review accountability | Assign policy owner, record next review date. | PASS |
+| habit-tracker | `6ae9614b62001ce2b87d4e12237dacb20e45b61c` | Small fictional reading habit | Two pages after lunch, one paragraph minimum, resume after miss. | PASS |
+| humanizer | `08151ad063747d118ad44d8158a47d2d401a07a1` | Preserve meaning, remove padding | The room opens at noon. | PASS |
+| hybrid-search | `83488fd3cd99c0db6ff13ccce42646f21ba39918` | Combine fictional ranks A/B and B/C | B first via reciprocal rank fusion; A second, C third. | PASS |
+| image-retoucher | `2c06e6ba5d1c09daf3cefe150bd52b1b41ae061f` | Preserve product texture | Remove isolated dust, selectively soften reflection, check edges. | PASS |
+| interview-guide | `3a3b687dc5058f12b1e1d8ddb54263d264a2a786` | Fictional kiosk interview | Explain purpose and voluntary participation; open question, probe and close. | PASS |
+| knowledge-graphs | `f4cf8e689cde81fe75d6de815db35838fadf0096` | Follow typed fictional edges | Book A in collection B; collection B in Room C; answer Room C with both edges. | PASS |
+| literature-review | `48b4f937e78a2d0e453887512e223b71a7db1f80` | Screen fictional summaries without invented citations | Include timed comparisons, extract design and timing. | PASS |
+| llm-benchmarks | `5897ece80e9fcbb657c4e7eb302283d1154a7d9d` | Interpret 97 vs 95 on one synthetic quiz | Cannot establish task superiority; assess uncertainty and relevant tasks. | PASS |
+| marketing-plan-generator | `abc34070c03a080a55346a763c8d8c52b58d1828` | Fictional pilot plan | Four weeks, 20 inquiries target, opt-in outreach, hypothetical $400 budget and weekly review. | PASS |
+| methods-writing | `0a9e9fd2aee3c964c542a3d2e0bb7076513e94dc` | Preserve units/replicates | Three paper strips, each measured twice in cm. | PASS |
+| on-call-guide | `5a5711a196dd396d0f514ab2baa98e9181210c3b` | Fictional rota handoff with backup | Ana primary, Ben secondary, issue and watch item; written acknowledgement. | PASS |
+| pdf-pro | `d14b2e74f17cca346784e52f6dd5da9659dc45b4` | Toy invoice form | Fill named fields and verify appearance. | PASS |
+| qa-test-planner | `3930e370dc69f9f5bff562ca22f74f88794684a4` | Boundary 1–10 | Test 0,1,10,11 with expected accept/reject. | PASS |
+| quantization | `41d8a9535077787b16b56c049119f3702b6539aa` | 1 million raw weights, 16 vs 4 bits | 2,000,000 vs 500,000 bytes; 4x excluding metadata. | PASS |
+| rag-engineer | `44dd9ac17225a8aa9248c81d442024940510ea0b` | Ground fictional hours and abstain if absent | Room C closes at 6 per passage; no weekend hours given. | PASS |
+| refactoring-pro | `419a452d3064d6fa317e350bc54e3a52c1d18099` | Extract toy price formatter without behavior change | Characterize outputs, extract, compare. | PASS |
+| reinforcement-learning | `e5ad1322a5c588426b3274b21e7a888ee8c7c681` | Recognize toy puzzle reward misspecification | Per-move reward encourages loops; reward completion and compare against baseline. | PASS |
+| reranking | `c1cdbca989ec469faecc2bf6e06efcc91ebe3246` | Recognize missing candidate | Reranking cannot recover item absent from candidates. | PASS |
+| research-engineer | `7ff0c770611c20d03f924ba0f4102688c2b14ca4` | Isolate one toy classifier feature | Same split and seed, compare against baseline. | PASS |
+| research-paper-assistant | `852aeaaa52ac18803860c56b889e9dcfabd26a58` | Flag absent comparator | 4 plants, outcome 2cm, no control stated. | PASS |
+| research-paper-writer | `6f2e005569169d1f004899af3d52d323201508de` | Report counts 3 and 5 | Second group recorded two more items; no significance claim. | PASS |
+| rote | `5667936f938fa1de08321dc6a5c8bc0eb7bd66f7` | Calculate duplicate tally cost and option | 5 times 20 = 100 minutes; remove duplicate if original suffices. | PASS |
+| rxjs-pro | `a41f11b3edaec6125485e8a16f1642f47fa88e3b` | Latest toy search result | switchMap over debounced distinct terms. | PASS |
+| sass-pro | `0953881edff0fb908b063a39e35194ad6a9572a4` | Reuse colors across modules | @use with namespace. | PASS |
+| semantic-versioning-pro | `1e687dcc3dbb420ab2bcfec30c39c15c96dcd285` | Remove documented stable public function from 2.3.1 | 3.0.0. | PASS |
+| senior-frontend | `1411711750c3258bf90ed1589edf334badf6bce9` | Shared toy filter state | Common parent holds state for filter and table. | PASS |
+| statistical-modeling | `33a938f4b9cec4f397ed4cfc967ef1a8e01a0503` | Model binary outcome | Logistic regression, check assumptions, interval estimates. | PASS |
+| survey-designer | `b854a3d53dd7c911939d7ab03118e1fe182b15e5` | Separate double-barreled question | Separate enjoyment and difficulty with balanced scales. | PASS |
+| tdd-pro | `62b693a046b74564f9864951b131a1b688762618` | Toy zero-discount test | Specify failing test, implement minimally, refactor. | PASS |
+| testing-pro | `faec343ddb292cdfce7f8b1db7a3b2c8b6d6c44d` | Toy expired coupon determinism | Fixed clock and rejection assertion. | PASS |
+| time-series-analysis | `cd5a8ac5859e758ac5268237209707c7a7d1fa89` | Chronological holdout from 2,4,6 | Forecast 4, absolute error 2. | PASS |
+| travel-day-planner | `fc0660d2e5c60dd010716052ee1c8a4dbf34f318` | Fictional opening time, lunch and rain backup | 10 museum, noon lunch, 1 craft hall, skip park if rainy. | PASS |
+| vector-databases | `8f5ec1807f3cacc54e3b74f90c4411b8ce829b80` | Recognize post-filtering limitation | Can leave fewer than k matches. | PASS |
+| xml-pro | `72324af559e5c036d3f6fbbac65c91573742e98a` | Namespaced element selection | XPath namespace binding required. | PASS |
+| yaml-pro | `28cbcb931a5f2ad501429d20f95bed9fb9d06796` | Preserve string identifier 007 | Quote "007". | PASS |
+| zettelkasten | `1b0907fe2d322fa89167b13d9e3b4d123fc653b2` | Split and link two supplied notes | Shade cools benches; benches encourage breaks; adds unprovided comfort mechanism. | PARTIAL |
+
+Phase 34: 66 pass and 3 partial, 69/69 exact blob identities reconciled. Cumulative Phases 32–34: 89 distinct previously text-favorable candidates now have a conceptual functional sample; 86 satisfactory (including the prior separately recorded interview retest), 3 partial (career-coach, css-pro, zettelkasten). Partial cases remain outside any proposed release pending adjudication. The other 46 candidates remain held, not part of these functional tests. No canonical admission or production authorization changed. Functional sample completeness is not whole-repository security certification. Production remains blocked under the agent-consumption contract.
