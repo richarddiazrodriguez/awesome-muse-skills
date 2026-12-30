@@ -97,4 +97,27 @@ class BundleTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"outside pinned review shortlist"):
             verify(raw,sha(raw))
 
+    def test_complete_review_snapshot(self):
+        def omit_document(m,c):
+            row=next(r for r in m["entries"] if r["path"]!="LICENSE")
+            m["entries"].remove(row)
+            del c[row["path"]]
+
+        def change_license(m,c):
+            c["LICENSE"]+=b"\nDifferent notice.\n"
+            row=next(r for r in m["entries"] if r["path"]=="LICENSE")
+            row.update(sha256=sha(c["LICENSE"]),bytes=len(c["LICENSE"]))
+
+        def omit_exclusion(m,c):
+            m["excluded"].pop()
+
+        def change_reason(m,c):
+            m["excluded"][0]["reason"]="different disposition"
+
+        for change in (omit_document,change_license,omit_exclusion,change_reason):
+            with self.subTest(change=change.__name__):
+                raw=self.self_pinned(change)
+                with self.assertRaisesRegex(ValueError,"review snapshot mismatch"):
+                    verify(raw,sha(raw))
+
 if __name__=="__main__":unittest.main()
