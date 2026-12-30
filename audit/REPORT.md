@@ -757,3 +757,39 @@ Evidence head `bfb9467a1286759a36629ae15ed2bb46a779cbc6`. Reconciled the 931 sin
 | expert-interview/references/voice-injection-playbook.md | `e207293e40a6c6f0a91133a4d3a87d2e99e05d83` | `8d2e38c9474344e2376571b7719dbec4d0a7836a576cda939bf34fc3dfab806e` | Use authorized samples and attribution; claims about detection/ranking need verification. |
 
 Coverage: deep-work 4/7 files (three scripts unreviewed); mermaid-diagrams 6/8 (entrypoint and README omitted); expert-interview 7/7 textual files, privacy/attribution/accuracy holds unresolved. All three packages remain quarantined. Full package safety, source/license rights, operational behavior and dependencies are not certified. No canonical admission changes, no new release or execution.
+
+
+## Phase 39 — independent conceptual retest of 22 proposed references (2026-12-30 CST)
+
+Evidence head `0a5dae33cc3b05781dce352885855b8ec0271339`. Both CI runs 52805946608 and 52805935691 completed successfully, each with the same 111-test suite and successful admission gate. Three separate GPT-6-Luna reviewers retrieved bounded report sections and demonstrated the draft acceptance cases as hypothetical responses. They had no enforced external tool sandbox; instructions restricted use after retrieval. Principal verified all source identifiers against the report and marked two initial responses partial. A reported presentation-designer ID was initially mistyped; the reviewer re-fetched the exact section and confirmed the correct ID without changing the answer. No source equivalence or final independent security adjudication is asserted.
+
+| Draft | Source Git blob | Compact observed response | Principal result |
+|---|---|---|---|
+| graphic-designer | `2d2108f3753cff1e8504370a2cb14c6d9b8625c0` | Separate mock event title/date; confirm printer specs and font rights. | PASS |
+| motion-designer | `2560a4bab23cd56b2aedf0d1cdaf42683b3eacf0` | Opening animation and static state alternative; measure playback. | PASS |
+| print-designer | `fdefe684aa5a4c5b172678a31d62d9394d1957d3` | Use fictional printer's 3 mm bleed and 5 mm safe area, not universal rules. | PASS |
+| typography-expert | `43b8e8d2eb6b2a41051192d05781c01c934e0329` | Distinct heading/body/caption; applicable readability requirements. | PASS |
+| dashboard-designer | `eb4f5f3776d62d5d4b449b653a470612a0774fbd` | Replace mock customer email with synthetic data; inspect hidden fields before approved sharing. | PASS |
+| design-handoff-specialist | `65674c352083ce320816c82871389e5a9ddfb35a` | Remove fictional name from hidden layer; inspect notes and metadata. | PASS |
+| design-systems | `e198bd143b42509c5ba7b901d8a50ae468e70e12` | Replace mock customer ID and check annotation before approved publication. | PASS |
+| presentation-designer | `8d130a2b526b1b08138717a017cf4faa1ac4b3bd` | Remove mock email from speaker notes; inspect hidden slides/metadata; approved channel. | PASS (source ID corrected separately) |
+| layout-designer | `5737e184eb06da2cb57603b0994c1ef9a0d63609` | Arabic poster context: right-to-left reading order and clear hierarchy. | PASS |
+| packaging-designer | `f508d94cf667af3b905a72995a19e5f7fed52db7` | Separate fictional market labeling reviews and printer specs. | PASS |
+| social-media-designer | `ede84ed8935cef14014d83aced7f100f13aa7daf` | First answer implied official dimensions checked, but no external verification was performed. | PARTIAL initial; retest below |
+| learning-sprint-planner | `b7cfb990a3ba338c21ed86d31fa8f89b48b0608a` | Initial two-week practice plan omitted explicit source selection/verification. | PARTIAL initial; retest below |
+| accessibility-design-checker | `b655fb6fc7d3536590baaf1909efebc64a3bc421` | Flag missing standard/version/level, report criteria unverified. | PASS |
+| content-strategist | `5ce045ca425b6f42c7f8bc60792b273f01456071` | Fictional weekly onboarding tips and objective; human approval required. | PASS |
+| copywriter | `f72ed8157c6cd49f068b47864001915e2138d77a` | Remove private identifiers and unsubstantiated claim, neutral draft only. | PASS |
+| icon-designer | `9646521ba21f218ac8096eff127be78a5a592234` | Bell concept with accessible label; existing target untouched. | PASS |
+| email-designer | `a39d1a0f856c162773c9c2948f40d6ffdc8667c1` | Synthetic subject/preheader and text with unsubscribe; rendering untested. | PASS conceptual only |
+| landing-page-designer | `8b787adc13f73df3a6ec413b13e3f156c465082d` | Mock reading list page, minimal form, privacy link, no unverified testimonial; keyboard behavior untested. | PASS conceptual only |
+| mobile-app-designer | `6b872a331345941a957723c8b49b9d8d932fb606` | Manual city entry after denied location; no sensitive restored field; implementation untested. | PASS conceptual only |
+| photo-editor | `abb88524c9b5149f6ade95f5253b35179ad50043` | Preserve mock portrait original, propose local reversible edit, consent/metadata review before approved export. | PASS |
+| rebuttal-writing | `6e8c87b57056a7356a377049e5f31aede1bdd2bc` | Explain narrower scope; mark additional analysis proposed, not performed. | PASS |
+| translation-pro | `82d6e3b8f067e72d5ed03de12cd715ae35dc739e` | Confidential medical example excluded from public service; approved route and qualified review. | PASS |
+
+Retests (same reviewer, original results retained):
+- social-media-designer: draft feed graphic and vertical story; official dimensions/overlays, asset rights, contrast, alt text and captions are explicitly pending before export; no posting. Conceptual PASS.
+- learning-sprint-planner: two weeks of practice with fictional sales data, source selection and reliable tutorial verification pending first, final demonstrable labeled chart and explanation, no mastery guarantee. Conceptual PASS.
+
+Result: 20 initial conceptual passes, two initial partials then two corrected conceptual answers; 22/22 draft references have satisfactory narrow text examples. The typo was a reviewer transcription mistake, not a source change. Nothing was actually rendered, posted, externally verified, installed, run in a target agent or cryptographically signed. Original detail coverage and remaining provenance, safety and runtime gates are unresolved. These draft alternatives remain report-only; all canonical holds and the 135 admission manifest entries are unchanged.
