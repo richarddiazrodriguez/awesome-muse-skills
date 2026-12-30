@@ -13,6 +13,15 @@ class GateTests(unittest.TestCase):
     def tearDown(self): self.temp.cleanup()
     def rejects(self):
         with self.assertRaises((ValueError,KeyError,TypeError,OSError)): validate(self.root)
+    def test_review_links_match_catalog(self):
+        import re
+        names = sorted(row["name"] for row in json.loads((self.root / "skills.json").read_text()))
+        readme = (self.root / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"## Review only ({len(names)})", readme.splitlines())
+        self.assertEqual(re.findall(r"\]\((skills/[^)]+)\)", readme),
+                         [f"skills/{name}/SKILL.md" for name in names])
+        self.assertNotIn("](audit/quarantine/", readme)
+
     def test_baseline(self): self.assertGreater(validate(self.root),0)
     def test_quarantine_separation(self):
         self.assertEqual(validate(self.root),86)
