@@ -12,6 +12,34 @@ def bundle(entries):
 class BundleTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):cls.raw,cls.manifest=build(ROOT)
+    def test_review_delivery_cli(self):
+        import subprocess, sys, tempfile
+        # A regression fixture only. Release trust must come from outside this repo.
+        pin = "3f2d2b2dd30b33f2d77d3aa1eb5704dd982d66d704831839bc7e20cda42944c5"
+
+        def invoke(*args, expected=0):
+            result = subprocess.run(
+                [sys.executable, "-B", str(ROOT / "audit/export_bundle.py"), *args],
+                capture_output=True, text=True, timeout=60, cwd=ROOT,
+            )
+            self.assertEqual(result.returncode, expected, result.stderr)
+            return result.stderr if expected else json.loads(result.stdout)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            target = pathlib.Path(tmp) / "candidate.zip"
+            built = invoke("build-review-candidate", target)
+            self.assertEqual(built["sha256"], pin)
+            self.assertEqual(sha(target.read_bytes()), pin)
+            self.assertEqual(built["skills"], 86)
+            args = ("verify-review-candidate", target, "--expected-sha256", pin)
+            verified = invoke(*args)
+            self.assertEqual(verified, {"verified": True, "skills": 86, "status": STATUS})
+            invoke("build-review-candidate", target, expected=1)
+            self.assertEqual(sha(target.read_bytes()), pin)
+            target.write_bytes(target.read_bytes() + b"!")
+            self.assertIn("FAIL:", invoke(*args, expected=1))
+            self.assertIn("BLOCKED:", invoke("authorize-production", expected=1))
+
     def test_valid(self):
         m=verify(self.raw,sha(self.raw));self.assertEqual(m["status"],STATUS);self.assertFalse(m["runtime_authorized"])
     def test_reproducible(self):self.assertEqual(build(ROOT)[0],self.raw)
