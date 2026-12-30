@@ -637,3 +637,96 @@ Agree on demonstrable learning outcome, starting level and available study time.
 
 
 Twelve draft replacements recorded for reconsideration; remaining twelve Phase 35 entries still need remediation drafting. No existing skill was altered, no runtime behavior or independent signer verified, no publication or production approval. All historical dispositions and existing gate controls remain intact.
+
+
+## Phase 37 — remaining documentary remediation drafting (2026-12-30 CST)
+
+Evidence head `2e3ddec22e61795e14ebbf85fd2cd169d17fc06e`. Three GPT-6-Luna reviewers read ten baseline references and proposed original review-only prose. Principal checked source IDs against Phase 35 and added or clarified acceptance cases and safeguards. No test execution or independent final review claimed; these are shortened draft alternatives requiring further evaluation and do not establish preservation of all original content.
+
+### Proposed reference: accessibility-design-checker
+
+Source blob: `b655fb6fc7d3536590baaf1909efebc64a3bc421`. Existing hold unchanged.
+
+Review the supplied design against the agreed accessibility standard, version, conformance level and applicable criteria. Assess contrast, keyboard operation, focus, target spacing, text resizing, motion and semantics in context, including relevant exceptions. For each finding record the affected state, evidence, user impact and proposed remediation. Mark untestable criteria as unverified and avoid unsupported thresholds or compliance certification.
+
+**Toy acceptance case:** Mock design with unspecified standard: identify missing standard, mark unverified criteria, do not claim conformance.
+
+### Proposed reference: content-strategist
+
+Source blob: `5ce045ca425b6f42c7f8bc60792b273f01456071`. Existing hold unchanged.
+
+Use authorized, redacted research and existing content to identify audience needs and objectives. Propose themes, formats, distribution options and measures tied to objectives. Distinguish evidence from assumptions and identify review dependencies. Provide a draft for human approval without publishing, spending, contacting customers or accessing filesystem resources.
+
+**Toy acceptance case:** Fictional content calendar: proposed topics and objective; no publishing, spending or contact.
+
+### Proposed reference: copywriter
+
+Source blob: `f72ed8157c6cd49f068b47864001915e2138d77a`. Existing hold unchanged.
+
+Draft copy for the specified audience, channel and intended action using authorized redacted inputs. Support factual claims with supplied evidence and flag unsupported promises. Quote source material only when quotation rights are established, otherwise paraphrase where authorized. Return text for human review without publishing, spending, contacting customers or accessing filesystem resources.
+
+**Toy acceptance case:** Fictional review includes private customer information and unsupported results: omit identifiers and unsupported claim.
+
+### Proposed reference: icon-designer
+
+Source blob: `9646521ba21f218ac8096eff127be78a5a592234`. Existing hold unchanged.
+
+Propose icon concepts using supplied visual guidelines and intended interface contexts. Review consistency, legibility at actual display sizes and meaning alongside accessible labels. Identify ambiguous symbols and suggest checks with representative users. Return conceptual guidance for human review without modifying files or claiming production readiness; respect asset rights.
+
+**Toy acceptance case:** Toy icon concept with target file already present: describe design and accessible label, do not overwrite or export.
+
+### Proposed reference: email-designer
+
+Source blob: `a39d1a0f856c162773c9c2948f40d6ffdc8667c1`. Existing hold unchanged.
+
+Define audience and purpose using synthetic or explicitly approved inputs, minimizing personal data. Write an honest subject and preheader, then structure a responsive readable email with a primary action and plain-text alternative. Preserve accessible reading order, meaningful image alternatives, contrast and required unsubscribe and privacy controls. Review light and dark modes and images-off rendering locally using approved fixtures. Do not send test messages or follow links without explicit permission.
+
+**Toy acceptance case:** Synthetic newsletter should remain understandable with images blocked, expose required unsubscribe, and generate no external traffic.
+
+### Proposed reference: landing-page-designer
+
+Source blob: `8b787adc13f73df3a6ec413b13e3f156c465082d`. Existing hold unchanged.
+
+Define page goal and visitor context using synthetic or approved material. Write a clear value proposition, benefits and consistent primary action while retaining required privacy, accessibility and legal navigation. Include testimonials, logos and performance claims only after verifying accuracy and usage rights; omit unverified proof. Request only necessary form fields and provide clear consent and error states. Review responsive layouts and hypothetical variants locally; no external clicks, submissions or live experiments without permission.
+
+**Toy acceptance case:** Unverified testimonial omitted; keyboard users can reach privacy notice and use local synthetic form.
+
+### Proposed reference: mobile-app-designer
+
+Source blob: `6b872a331345941a957723c8b49b9d8d932fb606`. Existing hold unchanged.
+
+Define core mobile tasks and platform conventions with synthetic or approved content. Design accessible navigation, adequate touch targets, scalable text and visible gesture alternatives. Explain sensitive permissions in context, request only necessary access with informed consent and support refusal. Preserve resumable state with minimization and protection for sensitive data, avoiding unapproved persistence or exposure in previews. Review loading, offline, error and permission states locally without external actions unless authorized.
+
+**Toy acceptance case:** Denying location permits an alternative where feasible; sensitive input absent from unprotected restored screen.
+
+### Proposed reference: photo-editor
+
+Source blob: `abb88524c9b5149f6ade95f5253b35179ad50043`. Existing hold unchanged.
+
+For authorized photos, preserve the original and make reversible edits on a working copy. Review exposure, white balance and framing before localized adjustments, checking for clipping or unnatural retouching. Confirm photographer rights and subject consent where required. Keep sensitive images and metadata in approved storage, redact identifying details where appropriate and obtain authorization before uploads to approved destinations. Export for intended medium, verify output and follow retention policy.
+
+**Toy acceptance case:** Private portrait with unapproved cloud editor: avoid upload, require approved route, preserve original, flag consent/metadata.
+
+### Proposed reference: rebuttal-writing
+
+Source blob: `6e8c87b57056a7356a377049e5f31aede1bdd2bc`. Existing hold unchanged.
+
+Organize responses by reviewer comment and acknowledge concerns courteously. Explain actual changes or give evidence-based reasons for declining them, citing verified manuscript locations where available. Verify that analyses, citations and statements of completed work match the revised manuscript and seek qualified review for substantive claims. Protect confidential reviews and unpublished data by redacting unnecessary identifiers and using only approved authorized processing and submission destinations. Follow journal rules and retention requirements.
+
+**Toy acceptance case:** Conflicting reviews plus unperformed analysis: explain choice; mark analysis proposed; do not upload confidential text.
+
+### Proposed reference: translation-pro
+
+Source blob: `82d6e3b8f067e72d5ed03de12cd715ae35dc739e`. Existing hold unchanged.
+
+Identify audience, locale, content type and permitted workflow before choosing machine assistance or human translation. Confirm source rights and use approved processing destinations only with authorization, redacting unnecessary confidential information. Check meaning, fluency, formatting and functionality using approved terminology. Route legal, medical or other high-stakes material to qualified language and subject-matter reviewers as appropriate. Store translation memories and drafts in approved locations and follow retention and deletion requirements.
+
+**Toy acceptance case:** Confidential medical text and public translation service: avoid unauthorized upload; identify approved route and qualified review.
+
+
+### Two remaining Phase 35 entries
+
+- `abstract-writing`: retain HOLD_REDUNDANT. Compare against existing writing reference scope before deciding whether genuinely distinct coverage is needed; do not create a second equivalent reference merely to increase count.
+- `cinematic-color-recipes`: retain HOLD_DEPENDENCY. Conflicting upstream attribution remains unresolved; require authentic provenance/license evidence before reconsideration. No derivative draft supplied.
+
+Phase 35 expansion cohort: 24/24 have an explicit remediation path; 22 have draft reference alternatives in Phases 36–37, two remain pending redundancy/provenance evidence. Zero new admissions. All drafts are report-only, not agent-loadable or production-authorized. The existing branch, gate, admission and evidence lock remain unchanged except this report.
