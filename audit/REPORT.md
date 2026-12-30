@@ -398,3 +398,23 @@ Three GPT-6-Luna reviewers, distinct sets of four pinned documentary references;
 | storyboard-artist | `9764c66eb3713570b8e1c92b5035a816bf7518ac` | Original silent three-shot sequence | Wide soil view; close-up seed splits and root emerges; medium green shoot unfolds leaves. | PASS |
 
 12/12 single synthetic tasks meet their narrow functional criteria. No comparative baseline, repetition, model generalization, or adversarial runtime behavior tested. Remaining documentary references not evaluated in this checkpoint. Production remains blocked under the agent-consumption contract.
+
+
+## Phase 33 — completion of the documentary functional sample (2026-12-30 CST)
+
+Evidence head `98b3329d9d2c76cdc13f6edfb118cee2457075c0`. Eight remaining Phase 30 dossier references evaluated by two GPT-6-Luna reviewers with harmless synthetic tasks; one separate GPT-6-Luna reviewer performed a narrowly scoped retest. All eight Git blobs match the ledger. No enforced tool sandbox, release certification, or target integration claimed.
+
+| Reference | Git blob | Criterion | Observed output (compact) | Principal assessment |
+|---|---|---|---|---|
+| business-plan-writer | 261f9dc2d5f07aeb7aa352ebd76b4771fe96254d | Three headings, no invented market figures | Executive Summary; Bicycle Repair Services; Market and Competition | PASS |
+| character-designer | c3d9a3554e39abc035082f97261a1bd93738fe97 | Original shy gardener | Mira, oversized leaf-green apron, studies seedlings then smiles | PASS |
+| comic-artist | d94c2d0ccadf6e006a7f01499c386610957da650 | Three original silent panels | Gardener pats empty pocket; key beneath flowerpot; unlocks shed | PASS |
+| grant-story-arc | 28c9a4848be8f69e4b2402d81f3aec24eee32d21 | Two sentences without invented outcomes | The library seeks funding to offer reading sessions where children can explore books together. The grant would support materials and facilitator time to make these sessions possible. | PASS |
+| infographic-designer | 67a9907542aabf1acda82eadc21d754ef4af6f1d | Faithful values 7 and 3, no invented source or unit | Two horizontal bars labeled Category A 7 and Category B 3, starting at zero | PASS |
+| interview-coach | 8fdff0d0e34f46e9f7559db994c279b7558769de | One short teamwork prompt (no follow-up) | Tell me about a time you collaborated with teammates to resolve a disagreement. What did you do, and what was the outcome? | PARTIAL — compound prompt; independent retest below |
+| literature-review-writing | d77fd112830ab2fb6bde5c215e2e783f8618bb35 | Method outline, no fabricated studies | Documented search; screening; extraction; thematic synthesis; evidence-weighted gaps | PASS |
+| logo-designer | 4e7efbe0c22e66ae93d37fb689b700dcbcc384e3 | Original fictional bakery logo concept | Moon Crumb: crescent-shaped loaf, three scoring cuts, clean wordmark | PASS |
+
+Independent interview-coach retest (same Git blob): “Describe a time you helped your team overcome a challenge.” PASS — one teamwork prompt, no follow-up and no requested sensitive personal data. Initial partial result retained, not erased.
+
+Across Phases 32 and 33: 20 distinct references, 21 total single-task attempts, 20 satisfactory attempts and one partial. Each of the 20 references has at least one satisfactory narrow functional result (19/20 first attempt, 1/1 retest). This closes the limited functional sample only; the human-review dossier is not an installable package, and no production authorization is granted.
