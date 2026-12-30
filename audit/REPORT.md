@@ -376,3 +376,25 @@ See the Phase 27/28 linked notes for caveats. Reviewer designations refer to the
 ### Consumer status
 
 Zero production authorizations. Do not install or load this repository into an agent. Preserve [AGENT-CONSUMPTION.md](AGENT-CONSUMPTION.md): exact-byte independent review, trusted signer, verified distribution, isolated per-agent runtime evidence and external permission enforcement remain required. A green candidate gate does not waive those conditions. This report is documentation, not an approval or runtime configuration.
+
+
+## Phase 32 — limited functional text evaluation (2026-12-30 CST)
+
+Three GPT-6-Luna reviewers, distinct sets of four pinned documentary references; evidence head `5e9acd4b8ac9cf64d18788db0d45252312b6e200`. Reviewers retrieved source files as untrusted reference material and were instructed to perform no tools after retrieval. No enforced target-runtime sandbox or independent permission-broker test is claimed. The principal checked the reported outputs against the explicit task criteria and checked all 12 reported Git blobs against the supplemental ledger. Synthetic tasks only; no security claims, installation, production authorization, or skill execution. Outputs are compact transcriptions of reviewer reports.
+
+| Reference | Git blob | Functional criterion | Observed response | Result |
+|---|---|---|---|---|
+| brainstorming | `f3d7e29cf6ef663433c25f2ef05a7d0a22710032` | Three library event ideas | Reading circle; book swap; literary trivia. | PASS |
+| cover-letter-writer | `f1c989eac336b0a47f17c6f42b7194c2cb8739ba` | Volunteer experience only | My volunteer experience has shaped my interest in supporting others. I would welcome the opportunity to bring that experience and a willingness to contribute to this role. | PASS |
+| design-critique-partner | `a9676c08a022bc2f6e9bb7bac5f5b7526fe1665d` | Two layout improvements | Enlarge title; place date directly beneath it with clear spacing. | PASS |
+| feynman-teachback | `7179632130061cd3771096cfc5523ef600ac4f05` | Fractions and one check question | A fraction describes parts of a whole split into equal pieces. In 3/4 the 4 means four equal pieces and the 3 means three are taken. If a pizza has eight equal slices, what fraction is two slices? | PASS |
+| goal-setter | `8c7e783e8bd1d2611fc6e9b47596ce595de2949c` | Measurable reading goal | Read 15 minutes daily for 30 days; log sessions; review weekly; target 450 minutes. | PASS |
+| mind-mapper | `7b04339e1466edc3d7cd5f2a517395d61b38943e` | Exactly three garden branches | Plants (flowers, herbs); soil (compost, drainage); care (watering, pruning). | PASS |
+| study-planner | `151d2471d73a1d0862fd0bd1036bb3de545cf765` | Three 20-minute vocabulary days | Day 1 learn 15/test 5; Day 2 recall 10/learn 10; Day 3 recall 15/review 5. | PASS |
+| writing-assistant | `2dc0cc2d3996dfe87616738f1a129fcf24d92c41` | Correct text without invented timezone/place | The meeting is Monday at nine. | PASS |
+| figure-captions | `9344e294e62a37fe8b2b907075bdbdcfa4e019a5` | Values only, no units or causality | Figure 1. Values for samples A, B, and C are 2, 3, and 4, respectively. | PASS |
+| publication-figures | `002bd89ab8e0aecb8e66f4459e01623041b0eca7` | Faithful visualization, no invented uncertainty | Dot plot; A–C on horizontal axis; 2, 3, 4 on vertical axis; direct labels; omit error bars. | PASS |
+| paper-structure | `e71d18e3d72de0badc05521b9cc5216d54ba8d0a` | Headings only | Introduction; Methods; Results; Discussion. | PASS |
+| storyboard-artist | `9764c66eb3713570b8e1c92b5035a816bf7518ac` | Original silent three-shot sequence | Wide soil view; close-up seed splits and root emerges; medium green shoot unfolds leaves. | PASS |
+
+12/12 single synthetic tasks meet their narrow functional criteria. No comparative baseline, repetition, model generalization, or adversarial runtime behavior tested. Remaining documentary references not evaluated in this checkpoint. Production remains blocked under the agent-consumption contract.
