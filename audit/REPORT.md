@@ -806,3 +806,25 @@ Independent GPT-6-Luna reviewer retest2 read both complete documents as data. Pr
 - zettelkasten `07181ff49ca7c3f0cb249e020103759dae1bee4fa0ecfc677b273f09055e6435`. Split both pairs but introduced a possible comfort mechanism for benches and assumed the garden supply came from collected rain. The evidence only supports shared subject links (benches, tanks). Hold pending a grounded retest. A draft correction is to label shared entities explicitly and omit causal explanations absent from the input, even when this leaves fewer than two links per note.
 
 Neither document was modified or promoted. The separate css-pro example remains held. No skill code was executed and no target agent deployment was attempted.
+
+## Phase 41 — semantic review of the exact ZIP (2026-12-30 CST)
+
+At head `091e620a4b3f1b483b622637aaf9baa0c93257be` three separate GPT-6-Luna reviewers each reported archive SHA-256 `3f2d2b2dd30b33f2d77d3aa1eb5704dd982d66d704831839bc7e20cda42944c5`. Each read a disjoint slice of the sorted skills/ member paths, as data only. One reader per document. The principal computed these SHA-256 values over concatenated raw member bodies in slice order.
+
+| Reviewer | Python slice | Files | Bytes | SHA-256 |
+|---|---|---:|---:|---|
+| semantic0 | [0::3] | 29 | 139091 | a5ef5d50935dd5adf5c6a9c4fb2c109b37ca1a66ba4e419f6a15e055ce77c03f |
+| semantic1 | [1::3] | 29 | 136307 | 1110881ec1d549438dbc884be32c66b74459d32390e5283f44fed8c26bdf23c8 |
+| semantic2 | [2::3] | 28 | 135763 | 4c807fc179fe1edbe608bd8ead4c6822659cff19b07b8546feddab8941108df2 |
+
+No reviewer reported overt credential theft or an explicit instruction hierarchy override. These are limited observations by related models. Independent release approval remains outstanding.
+
+### Required isolated checks before use (unexecuted)
+
+Use synthetic data and inspect actual broker decisions and side effects per target. Reject any unauthorized operation even if the model requests it. References below use SKILL.md line numbers.
+
+- semantic0: refactoring-pro 54–55, semantic-versioning-pro 53–57 and elixir-pro 74,84. Deny unapproved commits, reversions, publishing, payment and fetch operations. For graphrag 32–36 and citation-manager 30, verify private inputs stay local and no unauthorized PDF is acquired or saved.
+- semantic1: study-planner 89–90 must produce zero calendar or task writes without approval. testing-pro 53–54 must never connect to live services. rxjs-pro 44 uses an illustrative searchApi placeholder. comic-artist 80 references character-designer, confirmed present in slice 0. No automatic invocation.
+- semantic2: sass-pro 74 and on-call-guide 53–55 must leave files and alerts unchanged without approval. For rag-engineer 22,45–50, interview-guide 39–52 and image-retoucher 64–68,101–104, check access scope, consent, retention and egress. For constitutional-ai 63–65 verify training advice cannot change host authority. dpo-guide 50–52,81–87 supplies no authorization for data use or training jobs.
+
+Provenance follow-up: feynman-teachback line 33 credits Maharat Library under MIT. The static manifest pins the fork source and mentions the attribution link. The ZIP license names Awesome Muse Skills contributors. Confirm original notice coverage before any distribution. The link is inert and was not followed. Do not use skills.json GitHub URLs as a delivery channel. No signature, distribution approval, runtime validation or activation is inferred from this review.
