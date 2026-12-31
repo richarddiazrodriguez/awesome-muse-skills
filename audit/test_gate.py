@@ -29,7 +29,7 @@ class GateTests(unittest.TestCase):
                     pool[path] = decisions[path]
         self.assertEqual(Counter(pool.values()), {"HOLD_ACCURACY": 179, "HOLD_PRIVACY_FIX": 211})
         drafts = load(audit / "remediation.json")["rows"]
-        self.assertEqual(len(drafts), 3)
+        self.assertEqual(len(drafts), 22)
         for item in drafts:
             self.assertIn(item["path"], pool)
             self.assertFalse((ROOT / item["path"]).exists())
@@ -357,6 +357,27 @@ class DraftEvidenceTests(unittest.TestCase):
             for name, blob, draft, case in rows
         }
         self.assertEqual(observed, self.expected)
+
+    def test_recovered_drafts_match_reviewed_examples(self):
+        import re
+        from gate import load
+        report = (ROOT / "audit/REPORT.md").read_text(encoding="utf-8")
+        reviewed = {name: (blob, body, case) for name, blob, body, case
+                    in re.findall(self.pattern, report, re.MULTILINE)}
+        recovered = [r for r in load(ROOT / "audit/remediation.json")["rows"] if "source_blob" in r]
+        self.assertEqual(len(recovered), 19)
+        for r in recovered:
+            name = r["path"].split("/")[1]
+            self.assertEqual((r["source_blob"], r["body"], r["sample"]), reviewed[name])
+            section = report.split("## Phase 39")[1].split("## Phase 40")[0]
+            line = next(x for x in section.splitlines() if x.startswith("| " + name + " |"))
+            self.assertIn(r["source_blob"], line)
+            if "PARTIAL" in line:
+                self.assertIn("- " + name + ": " + r["criterion"], section)
+                self.assertTrue(r["criterion"].endswith("Conceptual PASS."))
+            else:
+                self.assertIn("| PASS", line)
+                self.assertEqual(r["criterion"], line.split("|")[3].strip())
 
     def test_draft_evidence(self):
         report = (ROOT / "audit/REPORT.md").read_text(encoding="utf-8")

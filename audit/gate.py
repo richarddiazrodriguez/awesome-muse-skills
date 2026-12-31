@@ -580,7 +580,7 @@ def validate(root):
     if len(paths) != len(set(paths)) or set(paths) != remaining:
         raise ValueError("supplemental coverage mismatch")
     drafts = root / "audit/remediation.json"
-    if digest(drafts.read_bytes()) != "194107fa3846797d341aa6f2d2ab0a4d52be0688f58497d43d0d6e972d5030ee":
+    if digest(drafts.read_bytes()) != "f93b89698069f3a6f6ce29801dc2ced0dcd135ff91685c2e317ee782fef9ff61":
         raise ValueError("unreviewed draft bytes")
     packet = load(drafts)
     if packet["status"] != "DRAFT_ONLY" or packet["runtime_authorized"] is not False:
@@ -590,7 +590,8 @@ def validate(root):
         key = draft["path"]
         decision = decided[key]
         if (key in draft_paths or key in {"skills/" + n for n in expected}
-                or decision["status"] != "HOLD_ACCURACY"
+                or decision["status"] not in {"HOLD_ACCURACY", "HOLD_PRIVACY_FIX"}
+                or decision["status"] != draft.get("hold", "HOLD_ACCURACY")
                 or source[key]["file_hashes"] != {key + "/SKILL.md": draft["source_sha256"]}
                 or decision["sha256"] != draft["source_sha256"]):
             raise ValueError("draft provenance mismatch")

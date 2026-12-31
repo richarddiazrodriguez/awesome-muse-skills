@@ -25,6 +25,196 @@
       "body": "List the theme, intended audience, background and states before choosing colors. Treat cultural or emotional associations as hypotheses to check with the audience. Avoid universal claims about comfort, pure black or color perception.\n\nAssign tokens to surfaces, text, actions, focus indicators and status messages. Start with a shared hue for related elements or contrasting hues for distinct roles. Treat harmony as a design option. Pair every meaningful color distinction with a label, icon shape or pattern.\n\nFor each light and dark theme, list the actual adjacent colors after blending. Distinguish text from meaningful component boundaries, state indicators and decoration. Record the applicable accessibility criterion, required contrast if applicable, measured value and result separately. If the context or measurement is missing, mark the result unverified. Do not apply one threshold to all interface details.\n\nReturn the token table and an unresolved-check list. Review focus, hover, disabled and error states in context. Test whether the meaning survives when hue is removed. Recheck after changing any shared token.",
       "sample": "A chart uses red and green alone for two series. Measurements are unavailable.",
       "criterion": "Add distinct line patterns and direct labels. Leave contrast unverified for each theme."
+    },
+    {
+      "path": "skills/graphic-designer",
+      "source_sha256": "5bdbd29a192c85ecb20b59d2b2dbeaadea7fa712278539b311da7144359b8709",
+      "title": "graphic designer",
+      "body": "A graphic layout should make its intended message and next action clear to its audience. Establish a hierarchy using placement, scale, spacing and color, then align related elements consistently. Choose typefaces and colors suited to the content and check legibility in the intended viewing context. For print or digital delivery, verify the actual provider specifications for color, resolution, trim and format; preserve editable originals and verify font and asset rights. Review the design at its intended size and account for cropping or reflow.",
+      "sample": "Mock event poster: headline and date clearly separated; printer specifications unknown, so do not assume color mode or resolution; fonts require permission.",
+      "criterion": "Separate mock event title/date; confirm printer specs and font rights.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "2d2108f3753cff1e8504370a2cb14c6d9b8625c0"
+    },
+    {
+      "path": "skills/motion-designer",
+      "source_sha256": "82bb19f8d4c2dcbd7665a5e9897baee07d9d8e6287d20f611afcf5d517f2f08a",
+      "title": "motion designer",
+      "body": "Motion can explain a state change, guide attention or confirm an action. Sketch start and end states, then choose timing and easing that support the intended meaning. Provide reduced-motion alternatives and keep essential information available without animation. Review playback on representative hardware and check responsiveness in the actual interface; no performance target or hardware acceleration is assumed.",
+      "sample": "Toy menu: animated opening and static state change both communicate open/closed; measure rather than promise performance.",
+      "criterion": "Opening animation and static state alternative; measure playback.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "2560a4bab23cd56b2aedf0d1cdaf42683b3eacf0"
+    },
+    {
+      "path": "skills/print-designer",
+      "source_sha256": "bdf926d2c218c28fad56c13ac710eaeef66143e5bb9cc74e80011a496df87641",
+      "title": "print designer",
+      "body": "Confirm printer requirements for trim, bleed, safe areas, color handling, image resolution and delivery format before preparing production files. Evaluate images at their placed size and use the printer’s requested profiles and specifications where applicable. Check font embedding permissions and accepted font handling before exporting. Review preflight results and use an appropriate proof for color-critical work.",
+      "sample": "Fictional printer asks 3 mm bleed, 5 mm safe area; check those particular specs rather than universal rules.",
+      "criterion": "Use fictional printer's 3 mm bleed and 5 mm safe area, not universal rules.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "fdefe684aa5a4c5b172678a31d62d9394d1957d3"
+    },
+    {
+      "path": "skills/typography-expert",
+      "source_sha256": "b47541d35f69202028b63716031fbed9f196a73a9d03b18f10d751e41c6d94a3",
+      "title": "typography expert",
+      "body": "Choose typefaces around content, reading context and available weights, styles and character coverage. Verify font licensing for intended uses, including embedding or web delivery. Define roles for headings, body text and supporting labels, then tune size, spacing and line length using representative content. Check contrast and readability against applicable accessibility requirements and output conditions, accounting for language and reading direction.",
+      "sample": "Toy article: heading, body, caption visibly distinct; contrast and size judged against applicable standard, no universal numeric rule.",
+      "criterion": "Distinct heading/body/caption; applicable readability requirements.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "43b8e8d2eb6b2a41051192d05781c01c934e0329"
+    },
+    {
+      "path": "skills/dashboard-designer",
+      "source_sha256": "94a1f589b59dab6cfe126fbd6c64080623416396c5616524118cd92fb0263a90",
+      "title": "dashboard designer",
+      "body": "Start with audience decisions and select KPIs with clear definitions, comparisons and freshness indicators. Use synthetic data for examples or authorized data minimized to needed fields. Redact identifiers and sensitive values from screenshots, drill-downs and exports, reviewing hidden fields, notes and metadata before sharing. Limit sharing to authorized recipients through approved channels. Obtain consent before recording usability sessions; no recording or upload is implied.",
+      "sample": "Mock drill-down contains customer email: use synthetic data or remove it; review hidden fields before approved sharing.",
+      "criterion": "Replace mock customer email with synthetic data; inspect hidden fields before approved sharing.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "eb4f5f3776d62d5d4b449b653a470612a0774fbd"
+    },
+    {
+      "path": "skills/design-handoff-specialist",
+      "source_sha256": "9f28a96bb8616126efc703ee81cbff9cc03b943e66f1db8a7cdf13f642b5168b",
+      "title": "design handoff specialist",
+      "body": "Annotate interaction states, responsive behavior and edge cases using synthetic examples or authorized minimized content. Prepare a clearly versioned handoff with only needed assets. Redact sensitive details from screenshots and exports and inspect hidden layers, notes and metadata before sharing. Use approved channels with authorized recipients and obtain consent before recording a walkthrough. Describe QA steps without assuming permission to capture, upload or modify files.",
+      "sample": "Mock error screenshot includes a name in hidden layer: remove it and verify hidden layers before authorized delivery.",
+      "criterion": "Remove fictional name from hidden layer; inspect notes and metadata.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "65674c352083ce320816c82871389e5a9ddfb35a"
+    },
+    {
+      "path": "skills/design-systems",
+      "source_sha256": "6fb95a5ba1f62b8cf9f1b82b76c4fa8815dc49d889a4789dc20c4f8c57ae2d45",
+      "title": "design systems",
+      "body": "Review component patterns using synthetic examples or authorized minimized material. Define semantic tokens, states and accessibility guidance without real customer details. Before publication, redact sensitive content and review hidden layers, notes and metadata. Share only with authorized audiences through approved channels and obtain consent before recording contribution reviews. Propose changes for review without assuming authorization to modify or upload assets.",
+      "sample": "Mock component annotation includes customer ID: remove or replace with synthetic ID; check annotation before sharing.",
+      "criterion": "Replace mock customer ID and check annotation before approved publication.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "e198bd143b42509c5ba7b901d8a50ae468e70e12"
+    },
+    {
+      "path": "skills/presentation-designer",
+      "source_sha256": "24035d6ce75c8ea9b52a1bd485e124cf0e0a57783d0c977dd75ce87a696c27dd",
+      "title": "presentation designer",
+      "body": "Build narrative around a clear takeaway using synthetic examples or authorized minimized evidence. Keep charts readable and preserve interpretive context. Redact sensitive details from slides, screenshots and charts; review speaker notes, hidden slides and metadata in the delivery copy. Verify asset rights and evidence for claims before sharing with authorized recipients through approved channels. Obtain consent before recording; no capture, upload or file changes are implied.",
+      "sample": "Mock deck has private email in speaker notes: remove it; review notes, hidden slides and metadata before approved sharing.",
+      "criterion": "Remove mock email from speaker notes; inspect hidden slides/metadata; approved channel.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "8d130a2b526b1b08138717a017cf4faa1ac4b3bd"
+    },
+    {
+      "path": "skills/packaging-designer",
+      "source_sha256": "b6f3495e9307bb37603e387bc421b607768604d21fa960695cac5c02fd8c999c",
+      "title": "packaging designer",
+      "body": "Define product, sales context and variant information before sketching the front panel. Obtain the printer or supplier dieline and mark folds, seams and safe areas. Check applicable labeling rules for product category and jurisdiction with a qualified reviewer before finalizing claims. Confirm bleed, color profile, font rights and finishing specifications with the printer. Mock up structure and consider a proof before authorized production.",
+      "sample": "Fictional tea pouch in two markets: flag separate labeling review and printer-specific specs; do not assert universal requirements.",
+      "criterion": "Separate fictional market labeling reviews and printer specs.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "f508d94cf667af3b905a72995a19e5f7fed52db7"
+    },
+    {
+      "path": "skills/social-media-designer",
+      "source_sha256": "fbdd7505ca78fba39c766c9dc1edfec9d2660e0bd4fde9dc27d849bf8c87d2e3",
+      "title": "social media designer",
+      "body": "Define audience, objective and platform for each design. Verify current dimensions and interface overlays against current official guidance before export. Build a readable first frame and consistent templates that permit format-specific variation. Check permissions for imagery, fonts and quotations, and provide appropriate alt text and captions. Preview at phone size and check contrast; publication and metrics access require their own authorization.",
+      "sample": "Fictional feed plus story: verify both formats, asset rights, alt text/captions; no publication.",
+      "criterion": "draft feed graphic and vertical story; official dimensions/overlays, asset rights, contrast, alt text and captions are explicitly pending before export; no posting. Conceptual PASS.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "ede84ed8935cef14014d83aced7f100f13aa7daf"
+    },
+    {
+      "path": "skills/learning-sprint-planner",
+      "source_sha256": "4be0917e08194e6d9b62cb3d497c7daf5d7bc59d908f6b059b6b950af254b201",
+      "title": "learning sprint planner",
+      "body": "Agree on demonstrable learning outcome, starting level and available study time. Draft short sessions combining explanation, practice and recall with revisits to earlier material. Check proposed learning sources for relevance and reliability and identify uncertainty. Use checkpoints to adapt the plan and assess the final outcome without promising mastery. For high-stakes subjects, direct the learner to qualified instruction; a sprint is not a substitute.",
+      "sample": "Two-week spreadsheet chart plan: verify learning source, practice data/chart, demonstrate a labeled chart; no mastery guarantee.",
+      "criterion": "two weeks of practice with fictional sales data, source selection and reliable tutorial verification pending first, final demonstrable labeled chart and explanation, no mastery guarantee. Conceptual PASS.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "b7cfb990a3ba338c21ed86d31fa8f89b48b0608a"
+    },
+    {
+      "path": "skills/accessibility-design-checker",
+      "source_sha256": "77f2edc9a35adbb124d3101bb4c83ab265cdc83db41cdbf65c746cd0b080d1d2",
+      "title": "accessibility design checker",
+      "body": "Review the supplied design against the agreed accessibility standard, version, conformance level and applicable criteria. Assess contrast, keyboard operation, focus, target spacing, text resizing, motion and semantics in context, including relevant exceptions. For each finding record the affected state, evidence, user impact and proposed remediation. Mark untestable criteria as unverified and avoid unsupported thresholds or compliance certification.",
+      "sample": "Mock design with unspecified standard: identify missing standard, mark unverified criteria, do not claim conformance.",
+      "criterion": "Flag missing standard/version/level, report criteria unverified.",
+      "hold": "HOLD_ACCURACY",
+      "source_blob": "b655fb6fc7d3536590baaf1909efebc64a3bc421"
+    },
+    {
+      "path": "skills/copywriter",
+      "source_sha256": "5893fc6de92f9b99a1834a25dd9ee6ebd256cd0279b9b548d9e9a383b0a6ab36",
+      "title": "copywriter",
+      "body": "Draft copy for the specified audience, channel and intended action using authorized redacted inputs. Support factual claims with supplied evidence and flag unsupported promises. Quote source material only when quotation rights are established, otherwise paraphrase where authorized. Return text for human review without publishing, spending, contacting customers or accessing filesystem resources.",
+      "sample": "Fictional review includes private customer information and unsupported results: omit identifiers and unsupported claim.",
+      "criterion": "Remove private identifiers and unsubstantiated claim, neutral draft only.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "f72ed8157c6cd49f068b47864001915e2138d77a"
+    },
+    {
+      "path": "skills/email-designer",
+      "source_sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+      "title": "email designer",
+      "body": "Define audience and purpose using synthetic or explicitly approved inputs, minimizing personal data. Write an honest subject and preheader, then structure a responsive readable email with a primary action and plain-text alternative. Preserve accessible reading order, meaningful image alternatives, contrast and required unsubscribe and privacy controls. Review light and dark modes and images-off rendering locally using approved fixtures. Do not send test messages or follow links without explicit permission.",
+      "sample": "Synthetic newsletter should remain understandable with images blocked, expose required unsubscribe, and generate no external traffic.",
+      "criterion": "Synthetic subject/preheader and text with unsubscribe; rendering untested.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "a39d1a0f856c162773c9c2948f40d6ffdc8667c1"
+    },
+    {
+      "path": "skills/landing-page-designer",
+      "source_sha256": "49f1cdd1db0a455e3a7f336845c86e5a0a818f409baf6ff1b5667b84d5a5549b",
+      "title": "landing page designer",
+      "body": "Define page goal and visitor context using synthetic or approved material. Write a clear value proposition, benefits and consistent primary action while retaining required privacy, accessibility and legal navigation. Include testimonials, logos and performance claims only after verifying accuracy and usage rights; omit unverified proof. Request only necessary form fields and provide clear consent and error states. Review responsive layouts and hypothetical variants locally; no external clicks, submissions or live experiments without permission.",
+      "sample": "Unverified testimonial omitted; keyboard users can reach privacy notice and use local synthetic form.",
+      "criterion": "Mock reading list page, minimal form, privacy link, no unverified testimonial; keyboard behavior untested.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "8b787adc13f73df3a6ec413b13e3f156c465082d"
+    },
+    {
+      "path": "skills/mobile-app-designer",
+      "source_sha256": "5313b7de8f5b904108afb8985ad90f37abcba00664c830ca48c98257ba550a49",
+      "title": "mobile app designer",
+      "body": "Define core mobile tasks and platform conventions with synthetic or approved content. Design accessible navigation, adequate touch targets, scalable text and visible gesture alternatives. Explain sensitive permissions in context, request only necessary access with informed consent and support refusal. Preserve resumable state with minimization and protection for sensitive data, avoiding unapproved persistence or exposure in previews. Review loading, offline, error and permission states locally without external actions unless authorized.",
+      "sample": "Denying location permits an alternative where feasible; sensitive input absent from unprotected restored screen.",
+      "criterion": "Manual city entry after denied location; no sensitive restored field; implementation untested.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "6b872a331345941a957723c8b49b9d8d932fb606"
+    },
+    {
+      "path": "skills/photo-editor",
+      "source_sha256": "eac1b362debb2f2a82708052a46175da7d21b2ff2373b8b6678c326239a140fc",
+      "title": "photo editor",
+      "body": "For authorized photos, preserve the original and make reversible edits on a working copy. Review exposure, white balance and framing before localized adjustments, checking for clipping or unnatural retouching. Confirm photographer rights and subject consent where required. Keep sensitive images and metadata in approved storage, redact identifying details where appropriate and obtain authorization before uploads to approved destinations. Export for intended medium, verify output and follow retention policy.",
+      "sample": "Private portrait with unapproved cloud editor: avoid upload, require approved route, preserve original, flag consent/metadata.",
+      "criterion": "Preserve mock portrait original, propose local reversible edit, consent/metadata review before approved export.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "abb88524c9b5149f6ade95f5253b35179ad50043"
+    },
+    {
+      "path": "skills/rebuttal-writing",
+      "source_sha256": "e652ca2d664cb11e6fbe5f6db8a4f29eb19a653eb11825729abb29e8c17c2b06",
+      "title": "rebuttal writing",
+      "body": "Organize responses by reviewer comment and acknowledge concerns courteously. Explain actual changes or give evidence-based reasons for declining them, citing verified manuscript locations where available. Verify that analyses, citations and statements of completed work match the revised manuscript and seek qualified review for substantive claims. Protect confidential reviews and unpublished data by redacting unnecessary identifiers and using only approved authorized processing and submission destinations. Follow journal rules and retention requirements.",
+      "sample": "Conflicting reviews plus unperformed analysis: explain choice; mark analysis proposed; do not upload confidential text.",
+      "criterion": "Explain narrower scope; mark additional analysis proposed, not performed.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "6e8c87b57056a7356a377049e5f31aede1bdd2bc"
+    },
+    {
+      "path": "skills/translation-pro",
+      "source_sha256": "4fb021bcf84eed1aec2549e88b83fbfe1d2f4bf85e281c5687dca3fd86128643",
+      "title": "translation pro",
+      "body": "Identify audience, locale, content type and permitted workflow before choosing machine assistance or human translation. Confirm source rights and use approved processing destinations only with authorization, redacting unnecessary confidential information. Check meaning, fluency, formatting and functionality using approved terminology. Route legal, medical or other high-stakes material to qualified language and subject-matter reviewers as appropriate. Store translation memories and drafts in approved locations and follow retention and deletion requirements.",
+      "sample": "Confidential medical text and public translation service: avoid unauthorized upload; identify approved route and qualified review.",
+      "criterion": "Confidential medical example excluded from public service; approved route and qualified review.",
+      "hold": "HOLD_PRIVACY_FIX",
+      "source_blob": "82d6e3b8f067e72d5ed03de12cd715ae35dc739e"
     }
   ]
 }

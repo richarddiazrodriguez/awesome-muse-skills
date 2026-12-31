@@ -16,9 +16,11 @@ Each baseline path appears once. The first two columns partition the historical 
 
 ## Remediation drafts
 
-The [first three text adaptations](audit/remediation.json) remain outside the review ZIP and catalog. The original holds remain in force. The reproducible pool in test_remediation_scope contains 179 accuracy holds and 211 privacy holds among single-file MIT-declared originals without baseline flags or recorded duplicates. These filters prioritize work only.
+The [22 text adaptations](audit/remediation.json) remain outside the review ZIP and catalog. The original holds remain in force. The reproducible pool in test_remediation_scope contains 179 accuracy holds and 211 privacy holds among single-file MIT-declared originals without baseline flags or recorded duplicates. These filters prioritize work only.
 
-Independent GPT-6-Luna review of draft SHA-256 `194107fa3846797d341aa6f2d2ab0a4d52be0688f58497d43d0d6e972d5030ee` confirmed three source hashes and assessed these examples without execution.
+The packet includes 19 previously reviewed adaptations from phases 36–39 (8 accuracy, 11 privacy). Each preserves its original source blob, baseline SHA-256, reviewed wording and sample. The criterion records the observed response, including two corrected retests. The three separate holds for layout-designer, content-strategist and icon-designer stay in the report. The pool has 368 entries without a packet draft. Conceptual answers do not establish equivalence or runtime approval.
+
+Independent GPT-6-Luna review of the initial three drafts at historical SHA-256 `194107fa3846797d341aa6f2d2ab0a4d52be0688f58497d43d0d6e972d5030ee` confirmed three source hashes and assessed these examples without execution.
 
 - aims-vs-objectives — a declarative archive aim and verifiable checkpoint fit the sample. Include the evidence and decision at the checkpoint. No hypothesis is imposed.
 - color-picker-pro — assuming sRGB, #336699 maps to (51, 102, 153). The exact ink match remains unresolved without an approved proof.
