@@ -29,12 +29,27 @@ class GateTests(unittest.TestCase):
                     pool[path] = decisions[path]
         self.assertEqual(Counter(pool.values()), {"HOLD_ACCURACY": 179, "HOLD_PRIVACY_FIX": 211})
         drafts = load(audit / "remediation.json")["rows"]
-        self.assertEqual(len(drafts), 22)
+        self.assertEqual(len(drafts), 34)
         for item in drafts:
             self.assertIn(item["path"], pool)
             self.assertFalse((ROOT / item["path"]).exists())
             for field in ("title", "body", "sample", "criterion"):
                 self.assertTrue(item[field].strip())
+
+    def test_privacy_draft_scope(self):
+        from gate import load
+        rows = load(ROOT / "audit/remediation.json")["rows"]
+        batch = {r["path"]: r for r in rows if "scope" in r}
+        self.assertEqual(set(batch), set(["skills/calendar-guardian","skills/daily-briefing","skills/gift-idea-finder","skills/home-task-manager","skills/inbox-zero-coach","skills/meeting-notes-ai","skills/meeting-prep-brief","skills/note-taker","skills/reminder-system","skills/scheduling-assistant","skills/task-manager","skills/weekly-review-ritual"]))
+        for path, row in batch.items():
+            with self.subTest(path=path):
+                self.assertEqual(row["hold"], "HOLD_PRIVACY_FIX")
+                self.assertEqual(row["scope"], "REDACTED_TEXT_ONLY")
+                self.assertEqual(row["tools"], [])
+                self.assertIs(row["persist"], False)
+                self.assertIs(row["share"], False)
+                self.assertNotIn("://", row["body"])
+                self.assertNotIn("SKILL.md", row["body"])
 
     def test_reject_draft_change(self):
         p = self.root / "audit/remediation.json"

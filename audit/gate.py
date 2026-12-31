@@ -580,7 +580,7 @@ def validate(root):
     if len(paths) != len(set(paths)) or set(paths) != remaining:
         raise ValueError("supplemental coverage mismatch")
     drafts = root / "audit/remediation.json"
-    if digest(drafts.read_bytes()) != "f93b89698069f3a6f6ce29801dc2ced0dcd135ff91685c2e317ee782fef9ff61":
+    if digest(drafts.read_bytes()) != "99bbad2d33a0f079eb9a2c4c042831361ea8d886404350eb8fcee247cd3a321c":
         raise ValueError("unreviewed draft bytes")
     packet = load(drafts)
     if packet["status"] != "DRAFT_ONLY" or packet["runtime_authorized"] is not False:
