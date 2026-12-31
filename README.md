@@ -6,13 +6,13 @@ The source snapshot is [e879b5fdf396ac9ed5d5955d14970ac549b35d64](https://github
 
 ## Inventory reconciliation
 
-| Source | Review only | Quarantined originals | Held in risk register | Rejected as submitted | Outside both registers | Total |
+| Source | Review only | Quarantined originals | Held in risk register | Rejected as submitted | Supplemental holds | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Original | 85 | 50 | 803 | 11 | 1 | 950 |
 | Imported | 0 | 0 | 1045 | 72 | 1418 | 2535 |
 | Total | 85 | 50 | 1848 | 83 | 1419 | 3485 |
 
-Each baseline path appears once. The first two columns partition the historical admission manifest. The next two reflect the risk register. The last group includes entries with separate supplemental evidence. Absence from both registers grants no approval and does not establish malware. The only original in that group is `skills/ai-video-prompts` (548 files). See the [supplemental review history](audit/REPORT.md).
+Each baseline path appears once. The first two columns partition the historical admission manifest. The next two reflect the risk register. The [supplemental register](audit/supplemental.json) maps each remaining path to its PR comment and phase. Rows contain the baseline path and disposition. Phases 12–25 cover 1158 paths with varying review depth (191 accuracy, 268 privacy, 139 safety, 273 dependency, 287 further review). [Phase 26](https://github.com/richarddiazrodriguez/awesome-muse-skills/pull/1#issuecomment-8201593091) holds 261 administratively, including four partial entrypoint checks counted once. These holds do not establish malware or approval. The only original in that group is `skills/ai-video-prompts` (548 files). See the [supplemental review history](audit/REPORT.md).
 
 ## Remediation drafts
 

@@ -41,6 +41,20 @@ class GateTests(unittest.TestCase):
         p.write_text(p.read_text().replace("false", "true"))
         self.rejects()
 
+    def test_supplemental_dispositions(self):
+        from collections import Counter
+        from gate import load
+        groups = load(ROOT / "audit/supplemental.json")["groups"]
+        self.assertEqual(Counter(status for g in groups for _, status in g["rows"]),
+                         dict(HOLD_ACCURACY=191, HOLD_PRIVACY_FIX=268, HOLD_SAFETY_FIX=139,
+                              HOLD_DEPENDENCY=273, HOLD_REVIEW=287, ADMIN_HOLD=261))
+        self.assertEqual(len({g["comment"] for g in groups}), len(groups))
+
+    def test_supplemental_promotion_rejected(self):
+        p = self.root / "audit/supplemental.json"
+        p.write_text(p.read_text().replace("ADMIN_HOLD", "APPROVED", 1))
+        self.rejects()
+
     def test_inventory_reconciliation(self):
         from gate import load, QUARANTINED
         audit = ROOT / "audit"

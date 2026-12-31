@@ -7,7 +7,7 @@ NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 HEX = re.compile(r"[0-9a-f]{64}")
 BASE = "e879b5fdf396ac9ed5d5955d14970ac549b35d64"
 META_KEYS = {"name","description","category","path","github_url","author","license"}
-STATIC_FILES = {"audit/remediation.json",".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
+STATIC_FILES = {"audit/supplemental.json","audit/remediation.json",".gitignore","README.md","LICENSE","SECURITY.md","CONTRIBUTING.md","CHANGELOG.md",
                 ".github/workflows/admission.yml","audit/REPORT.md","audit/admitted.json","audit/gate.py",
                 "audit/test_gate.py","audit/scan_baseline.py","audit/baseline/index.json","audit/risk-decisions.json",
                 "audit/evidence-lock.json","audit/scan_python.py","audit/test_scan_python.py","audit/export_bundle.py","audit/test_export_bundle.py","audit/scan_scripts.py","audit/test_scan_scripts.py","audit/AGENT-CONSUMPTION.md","audit/scan_text_risks.py","audit/test_scan_text_risks.py","skills.json","skills-imported.json"}
@@ -569,6 +569,16 @@ def validate(root):
         if path in decided or path=="skills/"+origin["name"] and origin["name"] in expected or row["status"] not in {"REJECT_AS_IS","HOLD_PRIVACY_FIX","HOLD_DEPENDENCY","HOLD_REDUNDANT","HOLD_ACCURACY","HOLD_SAFETY_FIX","HOLD_ARTIFACT","HOLD_REVIEW"} or not row["review_note"].strip() or origin["file_hashes"].get(ev)!=row["sha256"]:raise ValueError("invalid risk decision: "+path)
         decided[path]=row
     if not decided:raise ValueError("missing negative decision inventory")
+    supplement = root / "audit/supplemental.json"
+    if digest(supplement.read_bytes()) != "712197715ea1e95e766a379252935857092be2484c32f8c246c5ae3cff957a12":
+        raise ValueError("supplemental ledger drift")
+    ledger = load(supplement)
+    if ledger["baseline"] != BASE or ledger["runtime_authorized"] is not False:
+        raise ValueError("invalid supplemental scope")
+    paths = [path for group in ledger["groups"] for path, status in group["rows"]]
+    remaining = set(source) - set(decided) - {"skills/" + name for name in expected}
+    if len(paths) != len(set(paths)) or set(paths) != remaining:
+        raise ValueError("supplemental coverage mismatch")
     drafts = root / "audit/remediation.json"
     if digest(drafts.read_bytes()) != "194107fa3846797d341aa6f2d2ab0a4d52be0688f58497d43d0d6e972d5030ee":
         raise ValueError("unreviewed draft bytes")
