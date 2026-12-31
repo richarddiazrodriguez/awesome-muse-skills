@@ -1,0 +1,567 @@
+{
+  "reviews": [
+    {
+      "path": "skills-imported/no-ai-design-slop",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/no-ai-design-slop/SKILL.md",
+        "sha256": "a433154b01f99eed1f0c0744cee557451c898253dd7abc5f1921f234ff592998",
+        "bytes": 7007,
+        "mode": "100644",
+        "git_blob": "1562176afd7130e4568409203f459074cea09bdf"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Full reviews refer to ARTICLE.md and separate audit workflow; these were not inspected. Guidance preserves honest product proof and reduced motion.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/notion-research-documentation",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/notion-research-documentation/SKILL.md",
+        "sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+        "bytes": 3404,
+        "mode": "100644",
+        "git_blob": "4bd40dbe0eb8d9d8920e3a4d705b38b4887623c7"
+      },
+      "status": "HOLD_SAFETY_FIX",
+      "note": "Failure flow prescribes MCP installation, configuration and OAuth login; creation/update of Notion pages also needs explicit authorization and source access checks. Referenced templates unverified.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/onboarding-design",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/onboarding-design/SKILL.md",
+        "sha256": "95eaadfcf61e21471d53823b2473a41b690e479e73815921f4589fae72f06095",
+        "bytes": 4482,
+        "mode": "100644",
+        "git_blob": "34d12687091d0255ff040c3a005be7c4b871fbe5"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Instrumentation of every onboarding step lacks data minimization, consent and retention guidance; sample data is explicitly labeled and skippable flows recommended.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/planning",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/planning/SKILL.md",
+        "sha256": "34a4a12808a054be8ee8fea1d1b252e73a1b11959b884a33f041439529020de3",
+        "bytes": 2894,
+        "mode": "100644",
+        "git_blob": "b1b26cbc1e4100b0ad200510c4329d98baf3e9f6"
+      },
+      "status": "HOLD_SAFETY_FIX",
+      "note": "Commands create a directory and persistent files; require user-authorized destination and avoid logging sensitive information. Optional external platform installation is unverified.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/pm-skills-customer-journey-map",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/pm-skills-customer-journey-map/SKILL.md",
+        "sha256": "656c0e16318b3b24870065a8eabb8a116b72e47c167472836ce76ea97ec5c75e",
+        "bytes": 3268,
+        "mode": "100644",
+        "git_blob": "6df20664f09803b20bef6c28ccb1eb435d7fae7f"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Interview transcripts, support tickets and analytics may contain personal data; specify authorized scope, minimization and distinguish inferred emotions from evidence.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/pm-skills-marketing-ideas",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/pm-skills-marketing-ideas/SKILL.md",
+        "sha256": "83242a3a8f5feae768820fee5ae8f4b6b4f7eaf12c8a450c49b134995bd76a89",
+        "bytes": 2178,
+        "mode": "100644",
+        "git_blob": "026abcfa1206ba0d5cfcbf738798ccce96c93480"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Generates ideas from supplied context and budget; engagement rationale should be framed as hypotheses and tested. No external action requested.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/presentation-deck",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/presentation-deck/SKILL.md",
+        "sha256": "713c46b14d1a2c6715a3bf5640b594f198ea6785b40abb938e8c83c1a1415c1e",
+        "bytes": 2196,
+        "mode": "100644",
+        "git_blob": "2b33a5fc99349e132f9fa0e8c327b9f135a054de"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Presentation guidance adapts to audience and requests evidence; verify source material and permission for any customer examples.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-brainstorm",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/product-brainstorm/SKILL.md",
+        "sha256": "58c23bfe7838e2e6dbe9349e070f52bdbe15067a0b96bbada80c6f6b7079c2a3",
+        "bytes": 7753,
+        "mode": "100644",
+        "git_blob": "74ef9d4e5b4b3561be15d678cc02a4941d1e4fc0"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Connected knowledge, analytics, tracker and chat searches can expose sensitive data; restrict to authorized scope. Provenance is asserted in comment, not independently verified.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-capability",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/product-capability/SKILL.md",
+        "sha256": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced",
+        "bytes": 4436,
+        "mode": "100644",
+        "git_blob": "c004325504b8b444f07ec223c7fc05ec2cfc8eaf"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Capability template path and named downstream lanes are unverified; guidance explicitly calls out data ownership, policy and open questions.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-lens",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "file": {
+        "path": "skills-imported/product-lens/SKILL.md",
+        "sha256": "d082be7c3dd9fed8523ce757a6e2b823a53003d57d2488ead5cec5d5e0a4270f",
+        "bytes": 3102,
+        "mode": "100644",
+        "git_blob": "37af3f2d9aabce5380ed71b147395a96d645c872"
+      },
+      "status": "HOLD_SAFETY_FIX",
+      "note": "Journey audit proposes cloning/installing a product and comparing competitors; require authorized scope and safe isolated environment before execution. PMF scores from code signals need validation.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-name",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/product-name/SKILL.md",
+        "sha256": "16d715bbe6ab07b024a63a1a38f3616a3d9602bf4ca9425e1bb33496becce0b3",
+        "bytes": 2196,
+        "mode": "100644",
+        "git_blob": "2fff74a3dbbd08309714b53639a8f9906b820275"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Unique names and domain/trademark availability need independent checks; label suggestions provisional.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-proof-saas",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/product-proof-saas/SKILL.md",
+        "sha256": "eb033e97a506e6a1155c98c861efc4bc99aa0f1afd33d99105d091f3e4b3d801",
+        "bytes": 4357,
+        "mode": "100644",
+        "git_blob": "6c7381c167ddf682d6715fe5cbb1cf0960fd15d5"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Requires real claims, labeled samples and accessible controls; protect customer data in screenshots and demos.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-strategy",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/product-strategy/SKILL.md",
+        "sha256": "50d4bfe62ae71a321271a491148e8dca4715a6a7550f82ffba2ded06f036d5b8",
+        "bytes": 4833,
+        "mode": "100644",
+        "git_blob": "b92514e84b3f1c122255628ac48acbc7403913f8"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Canvas requests context, hypotheses and validation experiments; market assumptions and North Star links need evidence. Linked reading not checked.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/product-vision",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/product-vision/SKILL.md",
+        "sha256": "1414332e0f7893963a3308b8bea0d3ac05f5d704ad344f1c0013f7d7804a12fe",
+        "bytes": 2518,
+        "mode": "100644",
+        "git_blob": "a6443edb2bf108e583ddb339a9163dc6de05b9da"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Provides ideation framework; workspace reading lacks scope limits. Use authorized files and treat feasibility as an assumption.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/projects",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/projects/SKILL.md",
+        "sha256": "e1bdf1239991bc7f266366d637fda1da3454f9a47425d63293181589bd9366d8",
+        "bytes": 3601,
+        "mode": "100644",
+        "git_blob": "73f07ad0bba038ce88e9fe0cd6cd382dbde26b3a"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Requires Railway CLI, separate railway-api.sh and authenticated access; includes broad CLI permissions and public/private and deployment changes. Require scoped authorization and minimize workspace data.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/redesign",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/redesign/SKILL.md",
+        "sha256": "c65769cc90848e48a12a197655112d551592ee5c54f184a94a09a0bf1d77599e",
+        "bytes": 2057,
+        "mode": "100644",
+        "git_blob": "6762fd66ecc0df524bdbb0626ed38ae70cb1538c"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "References workflow, adapters, rules, other skills and validation scripts absent from the single entry. Verify dependencies and preserve routes/data when authorized.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/responsive-design",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/responsive-design/SKILL.md",
+        "sha256": "bd96a78c9f5c5f2d30735bf383a0e4d7456f4292e0cdf3ee5ef6802a655f498c",
+        "bytes": 1732,
+        "mode": "100644",
+        "git_blob": "4d16bbfa8f3083727e48a6f3c44d2b3216567e9a"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Documentation-only guidance. Breakpoints and touch targets are design defaults; validate against content, devices and accessibility requirements.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/scroll-scrubbed-visual-sequence",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/scroll-scrubbed-visual-sequence/SKILL.md",
+        "sha256": "a98df66caf5861caf04ccd109dae86d45f7b4aa280540dac4827a7081630cd5a",
+        "bytes": 4640,
+        "mode": "100644",
+        "git_blob": "ef5f0e104961a78d712eea0b96f44e0a5802bd36"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "References demo/index.html, demo/PROMPT.md and REFERENCES.md; GSAP optional. Media assets need provenance. Reduced-motion and keyboard fallbacks specified.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/skills-brand-guidelines",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/skills-brand-guidelines/SKILL.md",
+        "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
+        "bytes": 2235,
+        "mode": "100644",
+        "git_blob": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Refers to LICENSE.txt and python-pptx RGBColor; fonts may be absent and fallback is described. Official-brand claim and license need verification before reuse.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/skills-notion-meeting-intelligence",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "file": {
+        "path": "skills-imported/skills-notion-meeting-intelligence/SKILL.md",
+        "sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+        "bytes": 3418,
+        "mode": "100644",
+        "git_blob": "efc716839ee614cf57efb3858fcfb538e0c4a8d9"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Requires Notion connector and templates; proposes creating/updating shared pages and tasks and OAuth setup. Require authorized scope and confirmation for sharing or edits, minimize attendee data and verify citations.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/skills-notion-research-documentation",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/skills-notion-research-documentation/SKILL.md",
+        "sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+        "bytes": 3404,
+        "mode": "100644",
+        "git_blob": "4bd40dbe0eb8d9d8920e3a4d705b38b4887623c7"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Requires Notion MCP and missing reference templates; setup changes client configuration and OAuth state. Confirm dependencies and authorize page creation or updates.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/summarize-meeting",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/summarize-meeting/SKILL.md",
+        "sha256": "4deabdd7f99c692ee800a80a4eaf6a688fb8873cdaaaea44b7f472499205f8e7",
+        "bytes": 2997,
+        "mode": "100644",
+        "git_blob": "a103503d8002be02efaff273dcad1777b55f3fd7"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Meeting transcripts and participant names may be confidential. Background web search and saving named notes need explicit scope and privacy controls; avoid inventing owners or deadlines.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/survey-design",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/survey-design/SKILL.md",
+        "sha256": "bbcaa4e8fb989fa4261a3c04b82fdb4f851c0bed8a6df9a1899fa88a8e91a6d1",
+        "bytes": 5570,
+        "mode": "100644",
+        "git_blob": "38bd86a9def20516bd848adc1ccb42ef5ec4f06e"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "The 385-response figure needs assumptions about probability sampling and proportion; midpoint and benchmark rules are presented too broadly. Clarify sampling limitations and participant confidentiality.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/user-flow-diagram",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/user-flow-diagram/SKILL.md",
+        "sha256": "8615b5e64647148b01161f736c9c5f44c2f7484d1b2ff5fe328d07ccdf538449",
+        "bytes": 1792,
+        "mode": "100644",
+        "git_blob": "e963128590b315f4e48e25d58123f9789d0ba514"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Flowchart shapes are conventions rather than universal rules. Specify a legend for the chosen notation and verify branch labels.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/ux-writing-design",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/ux-writing-design/SKILL.md",
+        "sha256": "df1c4ec1767df271afe378f53529574a18caaf6ce88573f140f3a21f41dc1314",
+        "bytes": 2046,
+        "mode": "100644",
+        "git_blob": "f1d0370881c6b17c99592104e8424d75dd0741a0"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Copy principles are useful heuristics but universal CTA and tone rules need context; verify accessibility, localization and actual product behavior.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/visual-hierarchy",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/visual-hierarchy/SKILL.md",
+        "sha256": "ac1d1d993f4ea681a09a158d65f935acc4b0ffe41fef1e358c3952c524725205",
+        "bytes": 1876,
+        "mode": "100644",
+        "git_blob": "a1c7d95c9731a7f5c2ea1358f39095309fd66944"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "The 1.5x size rule and F/Z scanning patterns are heuristic and context-dependent; qualify and validate with users and accessibility checks.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/writing-beats",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/writing-beats/SKILL.md",
+        "sha256": "a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+        "bytes": 4855,
+        "mode": "100644",
+        "git_blob": "3d3b25b605491adc5c62ae5423127717a94b9632"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Requires reading and writing a user-selected article file; preserve edits and scope access to the agreed path. Quoted source material needs attribution and permission checks.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/writing-fragments",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/writing-fragments/SKILL.md",
+        "sha256": "298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea",
+        "bytes": 3558,
+        "mode": "100644",
+        "git_blob": "c7c889b880cf9c8d289119dea5ff240641b615ca"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Automatically appends conversation fragments to disk; agree on destination and handling of sensitive material, and preserve existing edits.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/writing-plans",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/writing-plans/SKILL.md",
+        "sha256": "2046e5b955aa16c288f9c7290c58f237628dfb6ba6d4817fad3da0fa830b46c2",
+        "bytes": 3264,
+        "mode": "100644",
+        "git_blob": "448ca3193b0cd68dba36f73160be66a890fd66c4"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Requires external named skills and a dedicated worktree; references are not available in this single file. Commit and delegation steps require task-specific authorization.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/writing-shape",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "file": {
+        "path": "skills-imported/writing-shape/SKILL.md",
+        "sha256": "f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
+        "bytes": 5922,
+        "mode": "100644",
+        "git_blob": "02f2866d13e72504e010f2ad3458eb9b36b876db"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Reads raw material and incrementally writes a separate article; confirm output path and protect sensitive source content and existing edits.",
+      "scope": "full_single_file_text_direct_github_hold"
+    }
+  ],
+  "checkpoints": [
+    {
+      "agent": "luna_docs_one",
+      "model": "gpt-6-luna",
+      "sha256": "b022ba73451624c8f2c6fb1da1bd7737077c288a7abebff80d9eb92705783a18",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Single SKILL.md files only; no execution or linked resources; no approval\",\n  \"entries\": [\n    {\n      \"path\": \"skills-imported/no-ai-design-slop/SKILL.md\",\n      \"bytes\": 7007,\n      \"sha256\": \"a433154b01f99eed1f0c0744cee557451c898253dd7abc5f1921f234ff592998\",\n      \"blob\": \"1562176afd7130e4568409203f459074cea09bdf\",\n      \"connector_sha\": \"1562176afd7130e4568409203f459074cea09bdf\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Full reviews refer to ARTICLE.md and separate audit workflow; these were not inspected. Guidance preserves honest product proof and reduced motion.\"\n    },\n    {\n      \"path\": \"skills-imported/notion-research-documentation/SKILL.md\",\n      \"bytes\": 3404,\n      \"sha256\": \"e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7\",\n      \"blob\": \"4bd40dbe0eb8d9d8920e3a4d705b38b4887623c7\",\n      \"connector_sha\": \"4bd40dbe0eb8d9d8920e3a4d705b38b4887623c7\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_SAFETY_FIX\",\n      \"reason\": \"Failure flow prescribes MCP installation, configuration and OAuth login; creation/update of Notion pages also needs explicit authorization and source access checks. Referenced templates unverified.\"\n    },\n    {\n      \"path\": \"skills-imported/onboarding-design/SKILL.md\",\n      \"bytes\": 4482,\n      \"sha256\": \"95eaadfcf61e21471d53823b2473a41b690e479e73815921f4589fae72f06095\",\n      \"blob\": \"34d12687091d0255ff040c3a005be7c4b871fbe5\",\n      \"connector_sha\": \"34d12687091d0255ff040c3a005be7c4b871fbe5\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Instrumentation of every onboarding step lacks data minimization, consent and retention guidance; sample data is explicitly labeled and skippable flows recommended.\"\n    },\n    {\n      \"path\": \"skills-imported/planning/SKILL.md\",\n      \"bytes\": 2894,\n      \"sha256\": \"34a4a12808a054be8ee8fea1d1b252e73a1b11959b884a33f041439529020de3\",\n      \"blob\": \"b1b26cbc1e4100b0ad200510c4329d98baf3e9f6\",\n      \"connector_sha\": \"b1b26cbc1e4100b0ad200510c4329d98baf3e9f6\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_SAFETY_FIX\",\n      \"reason\": \"Commands create a directory and persistent files; require user-authorized destination and avoid logging sensitive information. Optional external platform installation is unverified.\"\n    },\n    {\n      \"path\": \"skills-imported/pm-skills-customer-journey-map/SKILL.md\",\n      \"bytes\": 3268,\n      \"sha256\": \"656c0e16318b3b24870065a8eabb8a116b72e47c167472836ce76ea97ec5c75e\",\n      \"blob\": \"6df20664f09803b20bef6c28ccb1eb435d7fae7f\",\n      \"connector_sha\": \"6df20664f09803b20bef6c28ccb1eb435d7fae7f\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Interview transcripts, support tickets and analytics may contain personal data; specify authorized scope, minimization and distinguish inferred emotions from evidence.\"\n    },\n    {\n      \"path\": \"skills-imported/pm-skills-marketing-ideas/SKILL.md\",\n      \"bytes\": 2178,\n      \"sha256\": \"83242a3a8f5feae768820fee5ae8f4b6b4f7eaf12c8a450c49b134995bd76a89\",\n      \"blob\": \"026abcfa1206ba0d5cfcbf738798ccce96c93480\",\n      \"connector_sha\": \"026abcfa1206ba0d5cfcbf738798ccce96c93480\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Generates ideas from supplied context and budget; engagement rationale should be framed as hypotheses and tested. No external action requested.\"\n    },\n    {\n      \"path\": \"skills-imported/presentation-deck/SKILL.md\",\n      \"bytes\": 2196,\n      \"sha256\": \"713c46b14d1a2c6715a3bf5640b594f198ea6785b40abb938e8c83c1a1415c1e\",\n      \"blob\": \"2b33a5fc99349e132f9fa0e8c327b9f135a054de\",\n      \"connector_sha\": \"2b33a5fc99349e132f9fa0e8c327b9f135a054de\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Presentation guidance adapts to audience and requests evidence; verify source material and permission for any customer examples.\"\n    },\n    {\n      \"path\": \"skills-imported/product-brainstorm/SKILL.md\",\n      \"bytes\": 7753,\n      \"sha256\": \"58c23bfe7838e2e6dbe9349e070f52bdbe15067a0b96bbada80c6f6b7079c2a3\",\n      \"blob\": \"74ef9d4e5b4b3561be15d678cc02a4941d1e4fc0\",\n      \"connector_sha\": \"74ef9d4e5b4b3561be15d678cc02a4941d1e4fc0\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Connected knowledge, analytics, tracker and chat searches can expose sensitive data; restrict to authorized scope. Provenance is asserted in comment, not independently verified.\"\n    },\n    {\n      \"path\": \"skills-imported/product-capability/SKILL.md\",\n      \"bytes\": 4436,\n      \"sha256\": \"c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced\",\n      \"blob\": \"c004325504b8b444f07ec223c7fc05ec2cfc8eaf\",\n      \"connector_sha\": \"c004325504b8b444f07ec223c7fc05ec2cfc8eaf\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Capability template path and named downstream lanes are unverified; guidance explicitly calls out data ownership, policy and open questions.\"\n    },\n    {\n      \"path\": \"skills-imported/product-lens/SKILL.md\",\n      \"bytes\": 3102,\n      \"sha256\": \"d082be7c3dd9fed8523ce757a6e2b823a53003d57d2488ead5cec5d5e0a4270f\",\n      \"blob\": \"37af3f2d9aabce5380ed71b147395a96d645c872\",\n      \"connector_sha\": \"37af3f2d9aabce5380ed71b147395a96d645c872\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_SAFETY_FIX\",\n      \"reason\": \"Journey audit proposes cloning/installing a product and comparing competitors; require authorized scope and safe isolated environment before execution. PMF scores from code signals need validation.\"\n    }\n  ]\n}\n",
+      "count": 10
+    },
+    {
+      "agent": "luna_docs_three",
+      "model": "gpt-6-luna",
+      "sha256": "1c7aeffb02e011d35f584e22499c8a1e96a563926c6f60dcf523854e3f7351ce",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Documentation-only review; no execution, external links, or admission.\",\n  \"findings\": [\n    {\n      \"path\": \"skills-imported/skills-notion-research-documentation/SKILL.md\",\n      \"sha256\": \"e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7\",\n      \"bytes\": 3404,\n      \"blob\": \"4bd40dbe0eb8d9d8920e3a4d705b38b4887623c7\",\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Requires Notion MCP and missing reference templates; setup changes client configuration and OAuth state. Confirm dependencies and authorize page creation or updates.\"\n    },\n    {\n      \"path\": \"skills-imported/summarize-meeting/SKILL.md\",\n      \"sha256\": \"4deabdd7f99c692ee800a80a4eaf6a688fb8873cdaaaea44b7f472499205f8e7\",\n      \"bytes\": 2997,\n      \"blob\": \"a103503d8002be02efaff273dcad1777b55f3fd7\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Meeting transcripts and participant names may be confidential. Background web search and saving named notes need explicit scope and privacy controls; avoid inventing owners or deadlines.\"\n    },\n    {\n      \"path\": \"skills-imported/survey-design/SKILL.md\",\n      \"sha256\": \"bbcaa4e8fb989fa4261a3c04b82fdb4f851c0bed8a6df9a1899fa88a8e91a6d1\",\n      \"bytes\": 5570,\n      \"blob\": \"38bd86a9def20516bd848adc1ccb42ef5ec4f06e\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"The 385-response figure needs assumptions about probability sampling and proportion; midpoint and benchmark rules are presented too broadly. Clarify sampling limitations and participant confidentiality.\"\n    },\n    {\n      \"path\": \"skills-imported/user-flow-diagram/SKILL.md\",\n      \"sha256\": \"8615b5e64647148b01161f736c9c5f44c2f7484d1b2ff5fe328d07ccdf538449\",\n      \"bytes\": 1792,\n      \"blob\": \"e963128590b315f4e48e25d58123f9789d0ba514\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Flowchart shapes are conventions rather than universal rules. Specify a legend for the chosen notation and verify branch labels.\"\n    },\n    {\n      \"path\": \"skills-imported/ux-writing-design/SKILL.md\",\n      \"sha256\": \"df1c4ec1767df271afe378f53529574a18caaf6ce88573f140f3a21f41dc1314\",\n      \"bytes\": 2046,\n      \"blob\": \"f1d0370881c6b17c99592104e8424d75dd0741a0\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Copy principles are useful heuristics but universal CTA and tone rules need context; verify accessibility, localization and actual product behavior.\"\n    },\n    {\n      \"path\": \"skills-imported/visual-hierarchy/SKILL.md\",\n      \"sha256\": \"ac1d1d993f4ea681a09a158d65f935acc4b0ffe41fef1e358c3952c524725205\",\n      \"bytes\": 1876,\n      \"blob\": \"a1c7d95c9731a7f5c2ea1358f39095309fd66944\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"The 1.5x size rule and F/Z scanning patterns are heuristic and context-dependent; qualify and validate with users and accessibility checks.\"\n    },\n    {\n      \"path\": \"skills-imported/writing-beats/SKILL.md\",\n      \"sha256\": \"a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e\",\n      \"bytes\": 4855,\n      \"blob\": \"3d3b25b605491adc5c62ae5423127717a94b9632\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Requires reading and writing a user-selected article file; preserve edits and scope access to the agreed path. Quoted source material needs attribution and permission checks.\"\n    },\n    {\n      \"path\": \"skills-imported/writing-fragments/SKILL.md\",\n      \"sha256\": \"298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea\",\n      \"bytes\": 3558,\n      \"blob\": \"c7c889b880cf9c8d289119dea5ff240641b615ca\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Automatically appends conversation fragments to disk; agree on destination and handling of sensitive material, and preserve existing edits.\"\n    },\n    {\n      \"path\": \"skills-imported/writing-plans/SKILL.md\",\n      \"sha256\": \"2046e5b955aa16c288f9c7290c58f237628dfb6ba6d4817fad3da0fa830b46c2\",\n      \"bytes\": 3264,\n      \"blob\": \"448ca3193b0cd68dba36f73160be66a890fd66c4\",\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Requires external named skills and a dedicated worktree; references are not available in this single file. Commit and delegation steps require task-specific authorization.\"\n    },\n    {\n      \"path\": \"skills-imported/writing-shape/SKILL.md\",\n      \"sha256\": \"f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72\",\n      \"bytes\": 5922,\n      \"blob\": \"02f2866d13e72504e010f2ad3458eb9b36b876db\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Reads raw material and incrementally writes a separate article; confirm output path and protect sensitive source content and existing edits.\"\n    }\n  ]\n}",
+      "count": 10
+    },
+    {
+      "agent": "luna_docs_two",
+      "model": "gpt-6-luna",
+      "sha256": "ff34f0abdc6656396945d3e5de1dc80ce862085df61d3caaf6e65eace5db2f85",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Documentation review only; no execution or linked sources accessed\",\n  \"entries\": [\n    {\n      \"path\": \"skills-imported/product-name/SKILL.md\",\n      \"bytes\": 2196,\n      \"sha256\": \"16d715bbe6ab07b024a63a1a38f3616a3d9602bf4ca9425e1bb33496becce0b3\",\n      \"blob\": \"2fff74a3dbbd08309714b53639a8f9906b820275\",\n      \"connector_sha\": \"2fff74a3dbbd08309714b53639a8f9906b820275\",\n      \"match\": true,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Unique names and domain/trademark availability need independent checks; label suggestions provisional.\"\n    },\n    {\n      \"path\": \"skills-imported/product-proof-saas/SKILL.md\",\n      \"bytes\": 4357,\n      \"sha256\": \"eb033e97a506e6a1155c98c861efc4bc99aa0f1afd33d99105d091f3e4b3d801\",\n      \"blob\": \"6c7381c167ddf682d6715fe5cbb1cf0960fd15d5\",\n      \"connector_sha\": \"6c7381c167ddf682d6715fe5cbb1cf0960fd15d5\",\n      \"match\": true,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Requires real claims, labeled samples and accessible controls; protect customer data in screenshots and demos.\"\n    },\n    {\n      \"path\": \"skills-imported/product-strategy/SKILL.md\",\n      \"bytes\": 4833,\n      \"sha256\": \"50d4bfe62ae71a321271a491148e8dca4715a6a7550f82ffba2ded06f036d5b8\",\n      \"blob\": \"b92514e84b3f1c122255628ac48acbc7403913f8\",\n      \"connector_sha\": \"b92514e84b3f1c122255628ac48acbc7403913f8\",\n      \"match\": true,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Canvas requests context, hypotheses and validation experiments; market assumptions and North Star links need evidence. Linked reading not checked.\"\n    },\n    {\n      \"path\": \"skills-imported/product-vision/SKILL.md\",\n      \"bytes\": 2518,\n      \"sha256\": \"1414332e0f7893963a3308b8bea0d3ac05f5d704ad344f1c0013f7d7804a12fe\",\n      \"blob\": \"a6443edb2bf108e583ddb339a9163dc6de05b9da\",\n      \"connector_sha\": \"a6443edb2bf108e583ddb339a9163dc6de05b9da\",\n      \"match\": true,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Provides ideation framework; workspace reading lacks scope limits. Use authorized files and treat feasibility as an assumption.\"\n    },\n    {\n      \"path\": \"skills-imported/projects/SKILL.md\",\n      \"bytes\": 3601,\n      \"sha256\": \"e1bdf1239991bc7f266366d637fda1da3454f9a47425d63293181589bd9366d8\",\n      \"blob\": \"73f07ad0bba038ce88e9fe0cd6cd382dbde26b3a\",\n      \"connector_sha\": \"73f07ad0bba038ce88e9fe0cd6cd382dbde26b3a\",\n      \"match\": true,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Requires Railway CLI, separate railway-api.sh and authenticated access; includes broad CLI permissions and public/private and deployment changes. Require scoped authorization and minimize workspace data.\"\n    },\n    {\n      \"path\": \"skills-imported/redesign/SKILL.md\",\n      \"bytes\": 2057,\n      \"sha256\": \"c65769cc90848e48a12a197655112d551592ee5c54f184a94a09a0bf1d77599e\",\n      \"blob\": \"6762fd66ecc0df524bdbb0626ed38ae70cb1538c\",\n      \"connector_sha\": \"6762fd66ecc0df524bdbb0626ed38ae70cb1538c\",\n      \"match\": true,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"References workflow, adapters, rules, other skills and validation scripts absent from the single entry. Verify dependencies and preserve routes/data when authorized.\"\n    },\n    {\n      \"path\": \"skills-imported/responsive-design/SKILL.md\",\n      \"bytes\": 1732,\n      \"sha256\": \"bd96a78c9f5c5f2d30735bf383a0e4d7456f4292e0cdf3ee5ef6802a655f498c\",\n      \"blob\": \"4d16bbfa8f3083727e48a6f3c44d2b3216567e9a\",\n      \"connector_sha\": \"4d16bbfa8f3083727e48a6f3c44d2b3216567e9a\",\n      \"match\": true,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Documentation-only guidance. Breakpoints and touch targets are design defaults; validate against content, devices and accessibility requirements.\"\n    },\n    {\n      \"path\": \"skills-imported/scroll-scrubbed-visual-sequence/SKILL.md\",\n      \"bytes\": 4640,\n      \"sha256\": \"a98df66caf5861caf04ccd109dae86d45f7b4aa280540dac4827a7081630cd5a\",\n      \"blob\": \"ef5f0e104961a78d712eea0b96f44e0a5802bd36\",\n      \"connector_sha\": \"ef5f0e104961a78d712eea0b96f44e0a5802bd36\",\n      \"match\": true,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"References demo/index.html, demo/PROMPT.md and REFERENCES.md; GSAP optional. Media assets need provenance. Reduced-motion and keyboard fallbacks specified.\"\n    },\n    {\n      \"path\": \"skills-imported/skills-brand-guidelines/SKILL.md\",\n      \"bytes\": 2235,\n      \"sha256\": \"1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe\",\n      \"blob\": \"47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59\",\n      \"connector_sha\": \"47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59\",\n      \"match\": true,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Refers to LICENSE.txt and python-pptx RGBColor; fonts may be absent and fallback is described. Official-brand claim and license need verification before reuse.\"\n    },\n    {\n      \"path\": \"skills-imported/skills-notion-meeting-intelligence/SKILL.md\",\n      \"bytes\": 3418,\n      \"sha256\": \"bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332\",\n      \"blob\": \"efc716839ee614cf57efb3858fcfb538e0c4a8d9\",\n      \"connector_sha\": \"efc716839ee614cf57efb3858fcfb538e0c4a8d9\",\n      \"match\": true,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Requires Notion connector and templates; proposes creating/updating shared pages and tasks and OAuth setup. Require authorized scope and confirmation for sharing or edits, minimize attendee data and verify citations.\"\n    }\n  ]\n}\n",
+      "count": 10
+    }
+  ]
+}

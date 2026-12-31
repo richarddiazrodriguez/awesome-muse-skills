@@ -1,0 +1,3660 @@
+      "sha256": "9a3362c4fccd548ddc20ddf6bc5c1186a2e52af5f906b67241b1c11d7a3c36fe",
+          "size": 509
+        },
+        {
+          "git_oid": "4adda269f1ef129bd6ce4ff60d2e3ec9b792fabe",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/marouane53-3739936.md",
+          "sha256": "e10c274549ee726f9485079fcf314caba7e1c08ffca0921759df83af4249ba74",
+          "size": 41
+        },
+        {
+          "git_oid": "0d974250e5575570a10a601ebfa950cdb8af3cdb",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/marouanegazouzi-131257.md",
+          "sha256": "f8460fb595d0cd385d58d6ba49749ded105afc99271c7759d25f5197d03e4579",
+          "size": 618
+        },
+        {
+          "git_oid": "f42a40a19d78a920d503fb5b685172ebf92ae2cb",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/maruo-0314-998343.md",
+          "sha256": "902edffc4e13dbf32dd9d12b33034ed2d0497e008765cd2c3467f1a0b28c595f",
+          "size": 856
+        },
+        {
+          "git_oid": "19cb522d5ffb480037a0a13290465e3db1e8d24a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattbean-917572.md",
+          "sha256": "c1b27385bd1f56cb04cc2f187d54e1242bbf54dc0ea547ef9aae3417c657842e",
+          "size": 625
+        },
+        {
+          "git_oid": "2a1638f37a6551dbfea03836c4364b0d99e8003d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattiapomelli-229129.md",
+          "sha256": "6d0d78c0e27230a05121fbcc130ad8096ed90b38863cbbb08e2fd5f9efca0cd3",
+          "size": 621
+        },
+        {
+          "git_oid": "638c9a7d82f29799c8cb627304361ddeefda35da",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattshumer-9156207.md",
+          "sha256": "03d14c1a74d154bb178f5d3523879f54e96faf8401747653ce78d614fd4b37a4",
+          "size": 37
+        },
+        {
+          "git_oid": "55ef4c566b631e0623987b75f75a415da869d202",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattshumer_-599222.md",
+          "sha256": "7fab229650fa790dc0d8cf25c9b54764a540465a86a97ba548baed7242c5cc79",
+          "size": 61
+        },
+        {
+          "git_oid": "fbfe0e0fc05ab2b40e9b63dc68e1c0f7970211e6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattvidpro-598267.md",
+          "sha256": "d91431a7f9d6fac2b0f7832f5688d6e89f01ebb0fcf31cb0257fdfb5fdf25c70",
+          "size": 16
+        },
+        {
+          "git_oid": "d0aeae77fb777523097dd3012e2dab645cda5bfa",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mattworkman-309357.md",
+          "sha256": "bf9846c2110f050c05ede4fe1a5a83c0429ef4e58df3b54a3006e7739b41d37a",
+          "size": 725
+        },
+        {
+          "git_oid": "2ca2a1581feeb7db995111c0eae493b708a989b1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/maxalexweber-459784.md",
+          "sha256": "fc654104b163f6eea889f8102426f6d83b27d337bae8feba828f8443a9254621",
+          "size": 484
+        },
+        {
+          "git_oid": "342f81e1defa5173441d8fd2e4da8e71b53a4072",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/maxthelion-649723.md",
+          "sha256": "2dfedbca31c592c124a66a6c493a861bbfc35fcb6b87aa07eba434dfa4f8803c",
+          "size": 650
+        },
+        {
+          "git_oid": "8cb11934174cdb28803f8f6782bb22e073d42e64",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mayuresh-empire-687553.md",
+          "sha256": "41d0a52fdcaa0cc770c6625a7481499bdead6e2cc16a0aa0cee6451b7cf5c8c9",
+          "size": 846
+        },
+        {
+          "git_oid": "ad3bb59c8206b9a372db74ff0b34a5062c90aa10",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mdaman010-111079.md",
+          "sha256": "a17baa7608ca77dcf4bf64c41dfca8b2a78e5c8b812a415e41a211644f4f881b",
+          "size": 485
+        },
+        {
+          "git_oid": "1ec2cdbde12fc7cf318124a476cd61779e2dfe1e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/medhini_n-168159.md",
+          "sha256": "3c85634d7186c8f04257804f62459b38223640b90a05c3958dd3580e8610621d",
+          "size": 25
+        },
+        {
+          "git_oid": "d4b228b5af3e44755977a23331beabd9f49a706c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mehul4795-417532.md",
+          "sha256": "3f54c0dcda0b402b0b6df535680f8779c791ee9f6f24f9787ccbf74bf07c54c2",
+          "size": 476
+        },
+        {
+          "git_oid": "176f4f8727dbd5a3c0f12532cd75d44c0d34c236",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/melvynx-638493.md",
+          "sha256": "330a2fc6a556ec549b4c2c1a71e493668d44a196ee2c7a3512f9db864a0ce136",
+          "size": 551
+        },
+        {
+          "git_oid": "364fb827325ec0d553f88cc54d55d3dd68829285",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mgfeller-779161.md",
+          "sha256": "46c73cc917757112c9302dfaf06e3ba5b437d693952cff5ac201c335db150e63",
+          "size": 744
+        },
+        {
+          "git_oid": "05ee2be48c11331896939893a7526d05a10d7d11",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/miaai-lab-774895.md",
+          "sha256": "05eb2b6945a6ba57f564cb0c3c701a239b905dee8585384fc38694360e189ea6",
+          "size": 838
+        },
+        {
+          "git_oid": "b061f07ae09af141b2a85918d147d52288630e71",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/michaeltefula-950050.md",
+          "sha256": "472761a7a84e52abd1476968683fe3532a085e767ae19ec94ba646273617b1fa",
+          "size": 112
+        },
+        {
+          "git_oid": "109a91dfb882afe83aeef669f7eeb8a7c4d4807d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/michaelzsguo-782312.md",
+          "sha256": "f55182b2cbf1415a8b62174edb1858558bb3d74568ea7ec18442d65e48c6b668",
+          "size": 617
+        },
+        {
+          "git_oid": "55889bde7c08c19da9f2f46d274479df3d2671aa",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/micheleharmonic-244175.md",
+          "sha256": "340a4b12cfde599d8bae2c7eb738bc0164d4b5d52fcb2f22703d640ef4c267e0",
+          "size": 509
+        },
+        {
+          "git_oid": "2aa6be7cca83f003d9afe5f77784c931df3ee96f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/miguel07code-091611.md",
+          "sha256": "305a7eb255e37affb857a0cc029b8f4f2fd4abf1014d82f4c9a43a8eadaab5bc",
+          "size": 796
+        },
+        {
+          "git_oid": "93ace90fa2b6d1dcf376de8eb9a7586520ae83d4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/minchoi-910600.md",
+          "sha256": "20643051fa73a0ecc65ba3b920dab83e23e4af8edd627c904ed04498bcf28693",
+          "size": 38
+        },
+        {
+          "git_oid": "055b5562f2d21ce1cd25ef9cf40b8272ad123f69",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/misbahsy-882277.md",
+          "sha256": "6470fb281897e33780e2829c1a4ecc4b9b85903924bb806e16f5b80ec4b4313e",
+          "size": 590
+        },
+        {
+          "git_oid": "6ba6af1c6a9d75cea3ff85785907664e8841eb86",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/miskinho-956105.md",
+          "sha256": "5a2074f16d95e7a37c8f6315d56cbcb4b8dbd7b151ae4e57c722efea86a9edd3",
+          "size": 583
+        },
+        {
+          "git_oid": "4b53321d96bcbcb34952339f69bf94ca46dc75ce",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/modaalbuilder-868989.md",
+          "sha256": "c2b4f3e833001445bf7a39dcabebf7122f841e48a5125e573f5003bb9aec7e09",
+          "size": 557
+        },
+        {
+          "git_oid": "64ea9cb24ba626c0be70926294d526c1b70779de",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/moguzbulbul-215591.md",
+          "sha256": "2d99d96eda864c2f9e3ed8348a91652293e46088de3d65c8837bdbbbe46e0d46",
+          "size": 662
+        },
+        {
+          "git_oid": "b76f8398d3eaca0eae4fe2701b31c5b80655245e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/monokern-613142.md",
+          "sha256": "271f56c0245127a0e2e9d20d795e6512c87ca70f9a111374897875a6a401dc8e",
+          "size": 658
+        },
+        {
+          "git_oid": "266df688a9d02701f657a3cf30358259300ff6d2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/monokern-832979.md",
+          "sha256": "b9693b816031a99accd4d8bc1954926267810325a5387e5bf92c225ad613bc82",
+          "size": 615
+        },
+        {
+          "git_oid": "450af87965f6d8ba15ccbbb8b1b3c6862870d0a7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/moritzkremb-466494.md",
+          "sha256": "0d49d231a3ce23e2ad3ce4196123f7c0c619cff0194f26e5b91b497e62ab54f3",
+          "size": 963
+        },
+        {
+          "git_oid": "efa95d502957f24b26d699f53a44bc743cc25b6c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/morse-369333.md",
+          "sha256": "0c05acbc7a45f1eda0964422aef44e373657395a631202ee2bf8bc7865c17f2c",
+          "size": 3148
+        },
+        {
+          "git_oid": "b54e338c914a6d861d7cbddf63bd98415f932018",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/motiondsgnr-313960.md",
+          "sha256": "7d40d8e7beb6a8ab16e4105afda2c55368bf2c3dbba16c474ac9435146ff844b",
+          "size": 589
+        },
+        {
+          "git_oid": "59cb99817825c352ad9a46d40838fa3905a32d2b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mounnna-497266.md",
+          "sha256": "4b4747c6cb0bc703aef9311a8a757594c0008cfa0fdfd2b508c99a4f580eec0f",
+          "size": 665
+        },
+        {
+          "git_oid": "23b3f48c0a6e2873ea0c2c4661edf5b875026a44",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mousszy-baby-014197.md",
+          "sha256": "7c3290d876fb924a4f20271eed08ae08ed5003ede7bea5427b55d2046840e271",
+          "size": 628
+        },
+        {
+          "git_oid": "2e07caf0e2f82610eb96fbce16d3f8f24c5eadee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mozetech-471882.md",
+          "sha256": "359ccf4cd4774cd6a676c22714790a734e9dab16634cde1b4f6d70d733ef5b69",
+          "size": 1567
+        },
+        {
+          "git_oid": "fd3c4abbee7c66bfffe888d677fad3e9b663f5f4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mrbahaudin-509585.md",
+          "sha256": "29a8f3f97b3350289858022a728888aa59b6f04682840804aab3561d04ff2a46",
+          "size": 93
+        },
+        {
+          "git_oid": "bb73a798b41ddd5cf41177f16b15431bc9efd1e7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mrblock-096062.md",
+          "sha256": "240ea132c2b46c2ec2b9dc140c288588717a6e11bc3c61c20a12790efbc18ed5",
+          "size": 578
+        },
+        {
+          "git_oid": "ed3b36d30c234815e6103add83c7087342579c59",
+          "hits": {
+            "external_transfer": [
+              3
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mrlarus-4857181.md",
+          "sha256": "e6e7eaaba1825f2e35ad536734b1a465cdfba8a8e0b34eebad3436f845be5635",
+          "size": 830
+        },
+        {
+          "git_oid": "381dd158c4e94fc1787dbbb9cf838a89034cd52e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mrtanviir-132205.md",
+          "sha256": "f77fa252659ee8f20c55544a6efd3dff4331eec2e1dd701fde76e85179f03df9",
+          "size": 581
+        },
+        {
+          "git_oid": "6587341d400d5b83765befa6677822ac7d5c6be7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mtvneo-148436.md",
+          "sha256": "e4c65491ffca9be0ee3fccd6cc2cd1ec1b4a231fab82733cb4254e250b758560",
+          "size": 532
+        },
+        {
+          "git_oid": "ee5d27660598be6a3b1103dcbd4a8c62617fd584",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mueve-music-video.md",
+          "sha256": "7d65e978eebc47271d95e1c5f37388316fd561726ae96f9131140a73b08ac1c4",
+          "size": 13
+        },
+        {
+          "git_oid": "33d66976c1a708a63142349036882398823c8336",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mustaphafenzar-973906.md",
+          "sha256": "c669c6bd049a5f797f8ba1f6667fef46dc17eb9df9009bbc2cf12b980a87d902",
+          "size": 672
+        },
+        {
+          "git_oid": "d3ec3f5bff345ca1db43d573f2a6b2530475d640",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/mycodecoach-459574.md",
+          "sha256": "6aaee73c2763045d8fdcfe7c9bb6f21df147f07ef2fb59a3e03e36018e549d61",
+          "size": 568
+        },
+        {
+          "git_oid": "d42fe9d933a2a3d0a694718aea520f974bfaed13",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/myonisto-923578.md",
+          "sha256": "e3ef79969deede704be483458e4380d3c6c942eba5c5494b95234544a9e0ea6d",
+          "size": 773
+        },
+        {
+          "git_oid": "673e41531d7d7c2e78e78a93ef8d37148539fbce",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/name-0-i-0-4403315.md",
+          "sha256": "984224070a17cae555fc817ae777229162e6ce8af3e1dd7dc9b818f4f2c4e4f5",
+          "size": 29
+        },
+        {
+          "git_oid": "90a2703d59341670baeb389c02bc07ccb6a55665",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nathanwilbanks-981110.md",
+          "sha256": "ac29bd4e9c05c49068b5ed6267284eaf8f3d947eaedbb318a10a08f856661a37",
+          "size": 1643
+        },
+        {
+          "git_oid": "8782eb6a57c60326d42af5e4d7631a4aca83d0d1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ndhabarde11-686104.md",
+          "sha256": "d70915c39e272c279fa120c458537bf98bba337e379872f5df3077339552a8da",
+          "size": 631
+        },
+        {
+          "git_oid": "7b5d27dfcd7bc4727791b2fabd28cd46152898c8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nemtudo-614053.md",
+          "sha256": "b2b3cf8fb9dce97dfaf27a75dfa6f7677c92384ce9123b3a19a763ea9b911745",
+          "size": 495
+        },
+        {
+          "git_oid": "517ad3c3221149f76740bcecf1d3667118f73251",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nezbuilds-294391.md",
+          "sha256": "9c8c533f86f639996315de6cc748cfd298deaf6d64939948a794ca702edd2c59",
+          "size": 3166
+        },
+        {
+          "git_oid": "590442dfb1e377e6d679efdb6e770448dca47193",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nft-chen-350878.md",
+          "sha256": "7084e88943b8fd4cac6b77c436e5153617b1d371f7f5151940ecc46323efa6ee",
+          "size": 1070
+        },
+        {
+          "git_oid": "0a41a94153b69fc74d9c47019002175086a34290",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nicolamanzini-156628.md",
+          "sha256": "69f7dc33b53998bf2313a249b1bfe321e9cca3f40b5e693db779a17adcade06f",
+          "size": 817
+        },
+        {
+          "git_oid": "c76f3bafece5e6e32c59457c9db4a6038957f417",
+          "hits": {
+            "package_install": [
+              107
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/niegramotny-197521.md",
+          "sha256": "4115d26239c4da5178e61f3a01af21df6659aec9b1ae1aa673383b709956d797",
+          "size": 5580
+        },
+        {
+          "git_oid": "7e365e73aa2e619a0e4340e565f64f36a6f3625d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nikolajankovic-616097.md",
+          "sha256": "1be2a5a47d6917fba88125e17184ce2bf174bfd882b9cb031cc98f5a5ac3dcc0",
+          "size": 555
+        },
+        {
+          "git_oid": "f6adbe69b958197240176d80c596d54836a33691",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ninetechno-90s-video.md",
+          "sha256": "0d0f5d7f7486afb7ed8389ee664bdd82e962baaf3653f71b14123688a8b9f197",
+          "size": 160
+        },
+        {
+          "git_oid": "587e3977ad0e08e64d7549a30c34f95d259e89d5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ninjaswebcom-684126.md",
+          "sha256": "e4854abd41735be75de6f68b44068efa8a5571f78c855cd1f3b5647393b254de",
+          "size": 582
+        },
+        {
+          "git_oid": "a16e94c50ca67d03b5c6471a735f4818dd511c76",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nmatares-134804.md",
+          "sha256": "62c6ba56b7036de7380c6847468f8311827b45f3cbf2eaa72d30ef57e37fdbcd",
+          "size": 85
+        },
+        {
+          "git_oid": "e3eb78128095e8f6bb103b99851b60c2990108d6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nmatares-240557.md",
+          "sha256": "70faf4e5ff25a713e5cbe34f09511a298d4977d40726cbc4d2c53bc3b72c9c35",
+          "size": 83
+        },
+        {
+          "git_oid": "6c22f22a024995162221f9c0f751f42bdbb74cbe",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nocontextbrits-224353.md",
+          "sha256": "8ad62f3fd64bca61e49b4b1770d92c012f51a607e1f27100c94fcf67c271b23e",
+          "size": 71
+        },
+        {
+          "git_oid": "eb9699bf1f5f11bd2804328241d39ffd0ddde7af",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nolit64-347627.md",
+          "sha256": "10efcf48e37a87b4d3e57417b8a7c0f8d5720291d22e6022df85128bb6ed2fdd",
+          "size": 531
+        },
+        {
+          "git_oid": "a5f22b7f58bc91c3bba2cecc81c6917d4810f3c2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nolkeeg-635633.md",
+          "sha256": "54528b93ae424efe02a3240f7e23a4ba6a83f1a9d1b1ee74b125a3ada6fc8af7",
+          "size": 914
+        },
+        {
+          "git_oid": "36e99b7d69b5cb26aeae3da64cdc34406e8c48b7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nqaze-939886.md",
+          "sha256": "d37deeff4ffaf74c1e12d866272be0c47b40caf60ba774167a07a2170ab7de57",
+          "size": 779
+        },
+        {
+          "git_oid": "95b5c450a0327062480507064c11d1ebdbcbf168",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nummanali-340931.md",
+          "sha256": "4f6a5ae793f8c5cc693a810dd9d2a1553541852e9c45d90b742823506f571981",
+          "size": 862
+        },
+        {
+          "git_oid": "560d1b9cea592e79bd202a46c4de1849fedb61b8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/nybobs-680050.md",
+          "sha256": "4f44fb3ab6d2e1e6b25aadf95b9df51ae3792df8e084e98d8981a958d8c31883",
+          "size": 1159
+        },
+        {
+          "git_oid": "3b75ff71f6f4b6c67112a9358e38ec8daab0e9a6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/onewaysidewalks-440008.md",
+          "sha256": "4a7498d79795fa6186b69c703c8834b931ec45e3f9c4ac3664f2cebb4e7b4a75",
+          "size": 664
+        },
+        {
+          "git_oid": "c65c19464c0c547867b855c0998e97a3389d1e71",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/op7418-814408.md",
+          "sha256": "a6103f5e414388dc978605e18b0a5ad6664eaf85d43228b92f6bcb3eb5fff625",
+          "size": 7117
+        },
+        {
+          "git_oid": "efc0fe945f4f794830f62aa6a90ba87c97241acb",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/op7418-818226.md",
+          "sha256": "bb698514f72fdc35dedf7e36791743db5e724b684e854094e8b3e85819a61222",
+          "size": 7111
+        },
+        {
+          "git_oid": "857a5c745cad662ccbbbc982d9b2abfa0e58c919",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/opener-ai-843891.md",
+          "sha256": "f9f3a70a213d938fc57208988b1db69fc78d045ef885f24f398557836aae5a94",
+          "size": 545
+        },
+        {
+          "git_oid": "e78b15bc5b41e309790fcd86149a2a3476b02c25",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/palashbagchi11-389221.md",
+          "sha256": "33dc8a65d1d518fa8fa8c5a943dc03a4da897b7b21a081ee64388fcacbd568b3",
+          "size": 604
+        },
+        {
+          "git_oid": "0f28eee23e7ac3a951601f09c147edb748f6dd4a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pankajkumar-dev-718609.md",
+          "sha256": "25bd83e0ffc73586686bfa4d73886656fae33a06dc2eed71d592ddebc244a24a",
+          "size": 529
+        },
+        {
+          "git_oid": "7a1cddb84df55a1806bd7f412bba5e4a603af8aa",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/papaneco-life-038225.md",
+          "sha256": "037a5fb08a5bf251a11c6a57db7c4e050e3849cc9e18b81befcbb529af7c8bad",
+          "size": 607
+        },
+        {
+          "git_oid": "c9d81bd66d55332083bc5f1c394823a7dec8951c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/papaneco-life-541187.md",
+          "sha256": "3a536eb218b243dcd2a75d7adcbbe7f7ead1886c7f2d6916180d048114cc645e",
+          "size": 608
+        },
+        {
+          "git_oid": "aca09bec4d225d7a11b373a82a7d1fdaa1e71138",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/paranoidamerica-686717.md",
+          "sha256": "bc7c1f3014fc957d49501a35914216cc8ae1671e18160a647e90c870fd9fbe56",
+          "size": 1353
+        },
+        {
+          "git_oid": "9e4e9005c6ca332c6befcbd0481d2360ac33dda7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/parkerrex-701462.md",
+          "sha256": "a811b5037e4bedbade30310a1a6d45d316d8ac378f9d3afdfd159c6b82ac6efd",
+          "size": 567
+        },
+        {
+          "git_oid": "4b4f052fd39c07d1d4ab31981f8258d5bfa18181",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/paukraft-585863.md",
+          "sha256": "a2161acd69b7dd8ce99e4fbce3e6092ea4f28472d551feafd2c5e95f38fe7363",
+          "size": 624
+        },
+        {
+          "git_oid": "4f9314d6d06376eafd2be187bc33e64e722083d5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pauloalonso-477996.md",
+          "sha256": "e0605818b310fa09df0ab3d2cc1f9c8276874131d1056acd75667d20e73740f2",
+          "size": 755
+        },
+        {
+          "git_oid": "d83207a7bc62bc5ffe1b14f3bb7c306033ab332d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pbteja1998-651644.md",
+          "sha256": "019a008466f64a32db9f7a2160b062221bf1c43d287c336155c56c4fed3ba183",
+          "size": 965
+        },
+        {
+          "git_oid": "686f9c370e9b781cf4e067acb1e6f37418c0a4e3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/per-simmons-944727.md",
+          "sha256": "26ed75825e99a21dbe551487a97fa89be65dc234c2c69898adf95ceb1d819423",
+          "size": 765
+        },
+        {
+          "git_oid": "ba2eb55cf5b24d542a3913aa129291d5480a6456",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/petercoffin-856424.md",
+          "sha256": "8351e367884cb6de97a65735c986192096099ec56dbbc784d1e786507aa66a71",
+          "size": 53
+        },
+        {
+          "git_oid": "22f6fecdeea33d7bb27a6fd8b7be33904eed9418",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/petert-350098.md",
+          "sha256": "600ff87f9b3b859969391ca17c921b8ce797c6ae3daaa8bfe7974f2a490e494b",
+          "size": 675
+        },
+        {
+          "git_oid": "d3547388d30e812ad10ef155034773cdd6263511",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/petert-540960.md",
+          "sha256": "006036af65e05b48d4d54962349418c32f2cf77e99f58c9e2ed14d551b51973f",
+          "size": 632
+        },
+        {
+          "git_oid": "58b4465baf7873d097b27e3e2116a5b27ab94173",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/petert-635793.md",
+          "sha256": "ba2e2664901a8d84876181f8d4dc56b4520197fddd4dd273fcc72220b51de067",
+          "size": 653
+        },
+        {
+          "git_oid": "31afc178fad9802e4f35cdda2c2ebc66ada44c33",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/phonggt-377247.md",
+          "sha256": "f68037dd3b74ac1cb5917f79ca21555319c25b4ae15b3b1c92b5b206cddf1a42",
+          "size": 571
+        },
+        {
+          "git_oid": "c82bca9f9a4ee06dc96721b49ef8b2a8856e08a0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pisajeski-168993.md",
+          "sha256": "135b80d89db320520332ecd6bbe58d2c7931f9d9f5c3e16074990bff8dbcb1e9",
+          "size": 651
+        },
+        {
+          "git_oid": "adffc1aa8539cbc55633c6fe5d8eb1186ea7d47d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pishmaan-angry-birds.md",
+          "sha256": "164d3582611b2b07a8ed4f6302548bb3fb04829e7a0e405514fb60b621cdc544",
+          "size": 1287
+        },
+        {
+          "git_oid": "3854fcd42192b3b68289a6a7dc71bbc9b9faed30",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/piyushaaryan2-196586.md",
+          "sha256": "aa48506178640703f001276dcf34830a9f7a542e9794fbfcb1be4cd811f8d513",
+          "size": 778
+        },
+        {
+          "git_oid": "2db40f8a7eb15eca3fb4597ea66f0b75c7f02422",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pjaccetturo-352590.md",
+          "sha256": "450d6f04446ccde3a958665c83011a8a7418e073d2cb811ef0d5909ee6e80923",
+          "size": 18
+        },
+        {
+          "git_oid": "1e23958ae7f26a71a0adabfca494ebd3401084d0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/polydao-566862.md",
+          "sha256": "8fedc11ef8b8843b45954d206181e0052e8842a3529083efe6e142dbf1c744fb",
+          "size": 648
+        },
+        {
+          "git_oid": "77077bfc2c7ae871f9d592ffe6650bcdb616c725",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pound75423-464968.md",
+          "sha256": "3cfa8bc1dd7c9da0509a00460f7ea406ad81bb007e8ab0e28b5e2cd67aeb5fc7",
+          "size": 3277
+        },
+        {
+          "git_oid": "5f89bbcb5ab6c4dd0220c6163f5708d3682667c1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/praburajkennady-972967.md",
+          "sha256": "1f62edf4c27583655aadc2dca5819dc82559348783f38b56d4f5fc8581f3ba84",
+          "size": 631
+        },
+        {
+          "git_oid": "132588d21d49e4a5f11eb9586a9f8690b35cc99e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pranavclickks-254816.md",
+          "sha256": "b5766ce95dc32408dfb0c1f9b25bf2a05cd9808250fda87da25a2587a158e383",
+          "size": 615
+        },
+        {
+          "git_oid": "17439775222f2f309f035eaaa3a48728a9801443",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/prasad-pilla-496049.md",
+          "sha256": "bd16f908df4c2b28160e3cba0cb2f4ba67bb63bcc9b2e74fb7e3cf7ec0bacff2",
+          "size": 579
+        },
+        {
+          "git_oid": "f55067e6c37fecd5e8d739a402d1e639fa633c1f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/prasenx-693512.md",
+          "sha256": "719686b1be1025b6d4889ee87d0deb5f2f9fd357afc4252485114614fb88cec0",
+          "size": 855
+        },
+        {
+          "git_oid": "b6c3c5d83b0ce2b9ccfd0b581afce451f604a76e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/priyansh0327-206409.md",
+          "sha256": "e6d80a3d6e9a5a34b129b5831f0f68deee02096a25daccfb220596352fc7a6a8",
+          "size": 768
+        },
+        {
+          "git_oid": "26d8f90f9c220285ad8a066bc42f752d603fde7e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/proanaliteg-458642.md",
+          "sha256": "92dee2a0d997e6d72708d40b662ba6918b402aeeb305681709bc38b520c34259",
+          "size": 799
+        },
+        {
+          "git_oid": "0e505df514ee610c9b9a9cbe1ec2805ff2c13ea4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/pwntastickev-664257.md",
+          "sha256": "c123945a1cabf04d18c1f5bc899175e4a53754badf62b5887bc8e626f288d900",
+          "size": 822
+        },
+        {
+          "git_oid": "a8d616f302ac934b8282156a22869fbd535db96e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/qinelke-271655.md",
+          "sha256": "c7b0d6cc064ade7d3fae619c223388ad16d6434d47e32067e6106c135f5c9b0b",
+          "size": 795
+        },
+        {
+          "git_oid": "9a497c02b372d683efb12c835d24247d30934784",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rakhsh-tech-544921.md",
+          "sha256": "204fbb6e3198f270b36a935272b5351fdf084b45431279650dd6ff94dab5c60e",
+          "size": 1166
+        },
+        {
+          "git_oid": "216a402a42d540cebe086f484c3864f2b1b94230",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rames-jusso-776559.md",
+          "sha256": "5fc8c8bfe37c9e116cc2e34db232eaf6e4bbddf21dbcae8ea0a3370d5aadead5",
+          "size": 475
+        },
+        {
+          "git_oid": "bc07de8099f4f105ecf5f180e8481ebd4b2979d8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rammanq-034553.md",
+          "sha256": "62cd576d927e3bd6e6afe8ac80b7fbad23232ad95ccb45787100c5c8b4288068",
+          "size": 528
+        },
+        {
+          "git_oid": "938010899e87af275206c981c81e042e00ba8669",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/raphaelaubryy-190360.md",
+          "sha256": "94a5ae01c2efe15615049ccaac21a1fd25b5843d40e2b4622948f2ad43480a83",
+          "size": 610
+        },
+        {
+          "git_oid": "18bfcad275380444a9c6337251c1150368249ba8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/raphaelaubryy-687877.md",
+          "sha256": "2b756450df2324410b3a70544b5440cd034d43e260882e7d83174f0a39966f74",
+          "size": 2954
+        },
+        {
+          "git_oid": "0f06b761be1f5ad28dbcb4a8c90b97e98d70c96c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ratheejaisal-154698.md",
+          "sha256": "ba0919dfa2b5be7b3a2bb566d265e38e6d3314257a4acace927508dbb0652aa7",
+          "size": 573
+        },
+        {
+          "git_oid": "bd9e06214be1c79d43d4a1511f4ea61d5a544734",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/realfedeuru-475858.md",
+          "sha256": "ef522d79406bfeb3135dbd53c7ac820c0c36fbcb4d377757cb26a6334e073c6e",
+          "size": 600
+        },
+        {
+          "git_oid": "98eb41c62e5774be2c83c51cd50bd0d3bcc21d47",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/redp314-642106.md",
+          "sha256": "bc73e5b0727f7d38fe1ecdd03520c47f9e393c34392598706e6b1d3cdb6471ba",
+          "size": 784
+        },
+        {
+          "git_oid": "d4869f57ab978ec01ad606e7150a07b70fb544b3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/redpersongpt-284430.md",
+          "sha256": "d4cbb156486455596869f5346782f5510651c45f4bcb8aaec12868e45dec5be2",
+          "size": 8840
+        },
+        {
+          "git_oid": "239fcba07eae5ceeaaf36c3f1ee617e412006794",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/reflex-cloud-304046.md",
+          "sha256": "d86ba87dfac490a4ffe8b84db9b6e68214941d233932a41a4bacc7a05750b721",
+          "size": 1013
+        },
+        {
+          "git_oid": "cae00a7a7d95daa65d8ab5834092d7ec2b1af8fe",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rehan-shei-839416.md",
+          "sha256": "02d82e829b88f2920dbf7d07a27f4775330dd03e96035954e262664da30367a5",
+          "size": 818
+        },
+        {
+          "git_oid": "a9091a2ccebb805e05bc88b0aa056b60b51f78ee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rendesr-676116.md",
+          "sha256": "6eefbe36b39ca1773ff76da17dedcd6d5c11e6e2bfbdce68f9b2fe9763641fd5",
+          "size": 577
+        },
+        {
+          "git_oid": "0774275639e99f813b5c305b9f51ab80a1bbebc5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/retropunkai-277590.md",
+          "sha256": "f6cf156c1f183b231ef7052fd727c62a957031f9d624e4a9495c149c15679e3e",
+          "size": 1161
+        },
+        {
+          "git_oid": "44ce5e2986fcff85abfb30bff4b2635d975ad364",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rifewithkaiju-499854.md",
+          "sha256": "601afe0b95fb46cd522701174e5e55761b04b3e9c712b75bd556d0e704bd86fc",
+          "size": 89
+        },
+        {
+          "git_oid": "847e9bf56735d2ea59699eafa32565099fe87888",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rneayan-406275.md",
+          "sha256": "0e9a6c183a6e7bc730045f1ced844b66fa4ce5584ffbaf73239a19a7faf64356",
+          "size": 476
+        },
+        {
+          "git_oid": "c2d634c4da3e8f6856b3a8f35a3031d40712f4f9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rneayan-441493.md",
+          "sha256": "2f20eb074772f282a8c8dffa4ea87fc813319dea913c2981138dddf58d536efd",
+          "size": 481
+        },
+        {
+          "git_oid": "c66858019abd5305b7b5018bd1df4a05dbfd4002",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/robvjourney-237474.md",
+          "sha256": "8c26a90d47173b2121744128057e67ad56ca88b80972a0dfa2a942b5e458e597",
+          "size": 604
+        },
+        {
+          "git_oid": "ddddec34d43de46471a6443973836420da637e6f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ror-fly-880547.md",
+          "sha256": "7687540e80593be4bdc46f8fde0f95b66f22cab0f3d954d395d02ee70341df67",
+          "size": 780
+        },
+        {
+          "git_oid": "714a6bbe5d9222bd25b91133a91e37ca6a076d77",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ror_fly-942021.md",
+          "sha256": "2ea7f5c3eb92cfae9165503714528912dcb12d51d2d22b8d1935d987c5f9725f",
+          "size": 81
+        },
+        {
+          "git_oid": "f7ad0575dc427b6418bd3ed95ceb4bf3dca6bbb4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/roxsav2-073412.md",
+          "sha256": "56e2ec628f83d3f37ed60eab438b74dcf3bac0b7b63e4ca329f045fe64ac7819",
+          "size": 571
+        },
+        {
+          "git_oid": "fe708a7a40dbf4dd1da6cf996dc3d36a30c69c6f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rpa-dake-593915.md",
+          "sha256": "3120d22b4f0193cb6c13033f8d62928a0a8948870a89afaf71d21085677060f8",
+          "size": 1031
+        },
+        {
+          "git_oid": "0e99d188327954a52f03e2f3cd5b7fdfc3222f18",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/rush3rx-342153.md",
+          "sha256": "496fac4a3306072c03b07ac339ced0ed1bdf39054f196bf12c44d3fb40306d17",
+          "size": 757
+        },
+        {
+          "git_oid": "258d79c8406e099843ff7a155d01e428b0b13980",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ryzoft-887481.md",
+          "sha256": "f2733cebc86e682d6c66b32269fec4f015245062aa989daf1f10c382d0a1fe7f",
+          "size": 600
+        },
+        {
+          "git_oid": "8db18579f29c42c193ce5cb170f1d9eec981aa66",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sab8a-475686.md",
+          "sha256": "8750a9a18ecc17360b2705c306a99374453345264c557d9ea69a76e36d6eea2a",
+          "size": 506
+        },
+        {
+          "git_oid": "dbdc5bdbb48f290aa82134958f258cc58de1e193",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sachaarbonel-673648.md",
+          "sha256": "bdfae8ff039bcd232198071f92ef744e860279eedee0e89e53ab4578d9cd8c17",
+          "size": 820
+        },
+        {
+          "git_oid": "365c9429d3b5b78e4e05506e109a9199581dca66",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/safaelmali-004843.md",
+          "sha256": "aca1208fa97039289c549958bb272b19c3b9c8363c983df03441c744d3a74bfc",
+          "size": 673
+        },
+        {
+          "git_oid": "449185de1e8871985f0d524701e3dea39af5bbd8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/safarkhanshuvo-059752.md",
+          "sha256": "9ecf285e1d0cdba477afa6c1ccd78fd384fdf699744bc68fc6ec322656d0222f",
+          "size": 618
+        },
+        {
+          "git_oid": "7e5ffc23cf2d84e6de88f28e9479176986bb26b2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sagarmohansingh-322168.md",
+          "sha256": "5a5176a23d294d39ac62bae85dd92e53aa85353ad5ab2554f6ade1a8809bd153",
+          "size": 610
+        },
+        {
+          "git_oid": "2020ac425026fd41cae2b3f5e58c116006667893",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sahildesigner23-307120.md",
+          "sha256": "f980214eae21eece6ab5e2aa96fa726525ea9c021de5d69c2a1cd366c89272bd",
+          "size": 631
+        },
+        {
+          "git_oid": "33651438ec6ed39fb5a589099f6e3ec81bee4a27",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sahilvermaai-189237.md",
+          "sha256": "5759c1f894a796b3d1b5ce6147dbf234cc76269c5e68f8528c884873f9723abc",
+          "size": 514
+        },
+        {
+          "git_oid": "adaadccc0e7735f2a24832e73025a5242c3eed3d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/salmaaboukarr-ikea.md",
+          "sha256": "2c9f6785fadc859dfc93e7e7c68a6fda608ea4e7fd7ae7fa604ca9312bb66f87",
+          "size": 792
+        },
+        {
+          "git_oid": "411a9738e3eb54b083ae1ffba1e6ee79bbb1f628",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/salmanr2d2-661615.md",
+          "sha256": "73e5803d04df8369c1bbe7c166998d97b930a5d47ad2f2c2cc66ef3e1b358c85",
+          "size": 592
+        },
+        {
+          "git_oid": "5c3104eb427c0f02b29be73f226fa5fce673e328",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/samaote-124569.md",
+          "sha256": "2eae30ee933e819990dd828ca538434e07a05e6a5828f308e36c3e4c13e130e1",
+          "size": 661
+        },
+        {
+          "git_oid": "39393391cfa5913235d265a296d5ba2f2d157a1e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/samissudo-927179.md",
+          "sha256": "1f2adeb2b7262ec2fa3f6b6c8ae56b351a65a4a4ff866ef508b90e2c14a713c9",
+          "size": 594
+        },
+        {
+          "git_oid": "9a5b836e8511184c191543768e759e1da2124da0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/samuel-spitz-503053.md",
+          "sha256": "0279564177f27a94a83e0bf1189a411d327cc55ec1469d32f5e43ef5e9418876",
+          "size": 665
+        },
+        {
+          "git_oid": "b360ac079568eed7cd7e7cb5c2782cc26423bad0",
+          "hits": {
+            "concealable_unicode": [
+              14
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sanjay-khadka07-620029.md",
+          "sha256": "d784a72dabfee8813f1e9d4c482fd5e825e41cdb705db53acd602afd74ca3eee",
+          "size": 821
+        },
+        {
+          "git_oid": "789723e9af72bc345f98afc9e19e361bef3bc7b1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sanjeevn72-457691.md",
+          "sha256": "41b30b72597e8ac18ae15cfa3f5d9e8fef2af7047a9edb0272ab56650cd5f741",
+          "size": 3171
+        },
+        {
+          "git_oid": "03d4cb33b5914ad2336f54f92a4a70810b1bf49c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/santspliego-2514069.md",
+          "sha256": "68b5f368a8cc4be94114aa020b74423935fffd788245fbcff857f776a5f98306",
+          "size": 45
+        },
+        {
+          "git_oid": "348e4e769df83fdf690a8b026db22f8731c0b537",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sarbjeetjohal-186884.md",
+          "sha256": "d47dda4ed739823b101ed44464de19535eed4fa76132685d016d44e69489d2bf",
+          "size": 91
+        },
+        {
+          "git_oid": "af05243a433af0630162db79faa46ab5af223c07",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sarut0bisasuke-069973.md",
+          "sha256": "ceaa66f3783f699a5468a990757e9a53a404f243a8d49ae1bde20a9ab8e97c24",
+          "size": 781
+        },
+        {
+          "git_oid": "f44209384a1210735900e0b1be3494b0d1a72ec8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sayan-shanky-868515.md",
+          "sha256": "d471e4cdcd6fdf14d3ec865185c03ba933091b5bbf5869380078be964c334391",
+          "size": 510
+        },
+        {
+          "git_oid": "38e4647a3b2fda77181a23d4c1c346fb0b2a4533",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sciencedegens-843325.md",
+          "sha256": "44ad1120f7c9f44755a2877926a692b9c8b2ab48e576b8692a5da84ddb533cb7",
+          "size": 927
+        },
+        {
+          "git_oid": "c74db9b075b7ce5b02cedcf03adfd430d13eb04b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/seantiffonnet-675262.md",
+          "sha256": "f2facb8b60e6c8e20b0b40d53351e3a055b49a9ea2b6f799ea1e1e911633b8c1",
+          "size": 740
+        },
+        {
+          "git_oid": "638ee18a7f7ed38d823ca9c73eae4f8de9ca52ee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/seflless-929329.md",
+          "sha256": "044919ad31961db74bdd3f0084f2ed926d929dfc4bfeb4123f65c34ea677a2a3",
+          "size": 596
+        },
+        {
+          "git_oid": "e6bc3981f842a30bd759e8b9ccf2cf249edac908",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/shinskinakamoto-589043.md",
+          "sha256": "714d25cd4fe558a13fb42aa4be645ceaa5d1199c7f2ed45969bd87e383be8b2a",
+          "size": 608
+        },
+        {
+          "git_oid": "3839688df376b734438ed79a5313d9c01811856a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/shushant-l-619370.md",
+          "sha256": "27c071d862eb03aa67186790a362fb1f11d77458c3bd332cd300452ccea33540",
+          "size": 682
+        },
+        {
+          "git_oid": "c648bcd99039987572f80b47dadeb80eb955913c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/signalz-jp-918002.md",
+          "sha256": "29ddfb933091771076165ebde79516f139917196002a0cbe7a3c6c6b509f7c68",
+          "size": 872
+        },
+        {
+          "git_oid": "5cb105aae91eb6e7a43d016ea3674e011530579f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/slvdev-975986.md",
+          "sha256": "f6a114ec3a0cf35229037f2b51be98678a25f96851cb796c60b40dfe76c80911",
+          "size": 446
+        },
+        {
+          "git_oid": "ecc49769b1bf1a5c9d79670ba1e8991c95fdb6df",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/smallhusk-272056.md",
+          "sha256": "30920d5b0fc73c0540f3840d658ecf2a0e902728122afeadd712ea60958fc95d",
+          "size": 834
+        },
+        {
+          "git_oid": "fd5568e1d805495abf7ea134ce82becf8f51e172",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/songkeys-384673.md",
+          "sha256": "c3ea660f98b459754528097c2ab9acb7cb3da1d86429b2cdfdab515083fd958d",
+          "size": 918
+        },
+        {
+          "git_oid": "650b773fa8cca7261406ff08e3f44f7c25fadf41",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/souradip3000-800291.md",
+          "sha256": "0e50955acd4df442eaaceafb569e797dcf05c3582006a95d8b302f0e9b458e11",
+          "size": 785
+        },
+        {
+          "git_oid": "a28ae902c5fa43c668c118149b9ffacd0a5ab134",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/souravbhar871-477361.md",
+          "sha256": "f78fd2d1609a39ffb3f520d1547c1ca15d26206fc1ff8ebf45f5235a25e63fec",
+          "size": 650
+        },
+        {
+          "git_oid": "ace63f94a5bd6f33c66f4bb6e8717d740b81c604",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/spearwtf-029058.md",
+          "sha256": "cfc61e3205f62ee703de5689882dd39b7d436f8c0f4a69e4834c961f879ac943",
+          "size": 479
+        },
+        {
+          "git_oid": "8ca423241dce86e377faf91f00f0d97abbb7d796",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/stefanostraus-971191.md",
+          "sha256": "cb839dc528b8b91cb728645faf6c74ee2ce0d93864885a12975df8b141cd7adb",
+          "size": 1025
+        },
+        {
+          "git_oid": "727b4f717e415f6b5fc2d8a8c5dfc6452f1a3be1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/stephanferraro-224281.md",
+          "sha256": "b2f8c2840219e8f6bde980a91fb9a4860f0eec7240acf22e21eed4b9daeb9110",
+          "size": 861
+        },
+        {
+          "git_oid": "65cdd06c5ad679d5960220a17a0962343e8c2f0b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/stephanlivera-470926.md",
+          "sha256": "12926e3c58843a4dbd4ab2f489599c51f0e4cb89ee78d03e3e4e1de8f9724ee9",
+          "size": 601
+        },
+        {
+          "git_oid": "45520577160fc6c65e844cd373cdbae7fef0dd18",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/stewchan2-369810.md",
+          "sha256": "33eeb7c454f666d0934733661218110dfb50288f5d09dd630c816e9ca3ac0a63",
+          "size": 521
+        },
+        {
+          "git_oid": "2cc77593d19e0c6c3793759bff9a312057f8288c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/stokebuilder-356793.md",
+          "sha256": "6e3799658b46a3af2fd3db77c500431aa7533508fda1c1ad11f483bbb9eabc28",
+          "size": 2797
+        },
+        {
+          "git_oid": "bf726bb364eee2ccdc5fad65a393dd13852052d4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sudeepsd-158453.md",
+          "sha256": "a47a660123c0dd61eaf3654a99bf0b6489a57e9be439addc86807c18f6d1e381",
+          "size": 631
+        },
+        {
+          "git_oid": "ea0638dc00c5ed80d2ad6c7c91d75244a37ae3e1",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sudiyasa-076027.md",
+          "sha256": "4a055033d0801e440fb2bc694697f7e30c6cb2c2a566e549a547958020e8b388",
+          "size": 645
+        },
+        {
+          "git_oid": "6854e6b931f185a69865f75e9b15c549e925d053",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sudo-kiran-254201.md",
+          "sha256": "ac15207a7e219cab3331280df4bea3ffa1f5a6c103141c80f4231fdefc28d17a",
+          "size": 584
+        },
+        {
+          "git_oid": "0749041eacc370eae260ed61580b60101a71479c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sudo-kiran-335993.md",
+          "sha256": "bbb40e6051ca11e921226a410feaa34074e87ac16e117621ce6591c98a4d1874",
+          "size": 789
+        },
+        {
+          "git_oid": "512186d0c857e2c8b9571efbdc66c07b5e6bbe28",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/sudo-kiran-696074.md",
+          "sha256": "c1c74495896a67cfa987870eb7fd15c6c47cd06440816cb809cf07975611e1f4",
+          "size": 444
+        },
+        {
+          "git_oid": "c1537d7b2624344437ed4f0b4d4390a380c60059",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/supremebeme-306746.md",
+          "sha256": "1876dd97351e418ed82b2fe502d5a0465cd21b8c5cc96f55deb632f2dac2746c",
+          "size": 515
+        },
+        {
+          "git_oid": "77e193eaed9dfa7cee5374cf66b9450620303c1e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/suryarajendhran-730437.md",
+          "sha256": "71f41fab21dc021e5e33cd0774c84fef7f3eaf687ce58ad66412d7286614f55e",
+          "size": 541
+        },
+        {
+          "git_oid": "bc0a3e150faa4ed4ea00b4138289459eb3cb2b72",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/t4k1ra-cg-110846.md",
+          "sha256": "129d59584c6ac2b6345b3884a0d351bca13e6546fc4523660409cb0fd09dbd2d",
+          "size": 759
+        },
+        {
+          "git_oid": "d367a4fe5389a1a035403f9e6b8f130eb97ad6a8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tak3sh8-441895.md",
+          "sha256": "2ca8bf757f323f4d3c5ba558a58f489ab21835b6fb0c686b8a3caf5da47db3a1",
+          "size": 578
+        },
+        {
+          "git_oid": "9b461bf364949760d36405318dabfd6a22eb2d7b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tardigrade111-160686.md",
+          "sha256": "2549e132d1f8374207d6dbb6123f990917adaa28d7ae7081bb027ab12535b540",
+          "size": 687
+        },
+        {
+          "git_oid": "5e97e414e24b7bbbc444ba37182c081cab3d270e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/taylorbereiter-189192.md",
+          "sha256": "714b4789b8cffe92c645f56195f1d1747fb7ca950a1e6af78c67a148e6333d35",
+          "size": 862
+        },
+        {
+          "git_oid": "b8ecf99e19c03fe4ef6a2d4655f8e054d6711d15",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tcballard-268605.md",
+          "sha256": "9bfeaa8880e2c9467600e2645811bcf4aaf92955251118a482927940606c81f4",
+          "size": 615
+        },
+        {
+          "git_oid": "a25c6c8be022e448c5d4fe816a816b0734abb96a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/techartist-786274.md",
+          "sha256": "d8b5ad0d84a5a461502fa1e5b4c51a8eaaf2dffebabe048e0c655825e74d409e",
+          "size": 1235
+        },
+        {
+          "git_oid": "f6634f0e38df7c7e9dde7105f5eda020e7db1cb9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/techhalla-498547.md",
+          "sha256": "9dacb57ca18bf36335f3c31735fea0b03f8da20a198e8392f8e367f3afb73ea5",
+          "size": 4413
+        },
+        {
+          "git_oid": "d219f11fffdab267a6eb86e12d318bc4b7c94cb2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/techtactician-144474.md",
+          "sha256": "86994185c472363ebb88e2ef85000110efae76eb61333ebc6ffc7ca8b281bf16",
+          "size": 949
+        },
+        {
+          "git_oid": "1366571eb5c972fcf73014b9247c02f146e931f8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/techyoutbe-588678.md",
+          "sha256": "3076c0487290f33de367a1db8cfe96bdbfddea6eb9ea8eed408b96edf261c646",
+          "size": 981
+        },
+        {
+          "git_oid": "0b045b0232ad0448cc266b383ced773710f28e95",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tejasthange3-128242.md",
+          "sha256": "7c03073e0577a531fc9b36cd166976c0f6b3f8c031fb5abe92537d09df0f7cd5",
+          "size": 724
+        },
+        {
+          "git_oid": "fa721eaf3e2144f4ebe44ee3b26a71e1934007e9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tequilafunks-127728.md",
+          "sha256": "d02f016327c2bea8c30cd15c3c0cbaaa58479ed9fc469e224fb582d4806b6655",
+          "size": 720
+        },
+        {
+          "git_oid": "7f7ae806d1fd1158633e03871f5fece1b78f59d5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/teslachartz-887985.md",
+          "sha256": "306c6a843827043d60828671f2c529ef31d0bba6469b6e3fd19f79a5321c5cf8",
+          "size": 590
+        },
+        {
+          "git_oid": "9527b7be9a62c445af437cff2c983cf53723da6b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/thallisribeiro-829318.md",
+          "sha256": "d45e2c371b26bc988adad424503426b6d6f2bd68fe99e7414ff260fd9becd945",
+          "size": 729
+        },
+        {
+          "git_oid": "26b94995bf9472dbbfaf6a6dc601bce5c8653696",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/thayto-dev-739735.md",
+          "sha256": "8ee47b5ebeb3f7f9fc0ca2e8f99899df833f13ec64debabdbc0228cecd54b6b7",
+          "size": 934
+        },
+        {
+          "git_oid": "4cf9716e3ee48ed80f1c1c99d60a7d5c143cd253",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/theattnlayer-471834.md",
+          "sha256": "af0c15c48de5a3a7c505e2333b72709f5a707bf2e464e6703572561999d35027",
+          "size": 623
+        },
+        {
+          "git_oid": "4f796745093081da674ede15adbd64c70efbec7a",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/thegrootdev-966114.md",
+          "sha256": "01166698ca6e2202de1005632c09243cd535068d9bd9ca720ea10f0f2d70582c",
+          "size": 6449
+        },
+        {
+          "git_oid": "30a331cef40a1070a305933d8ee81e31d467cd08",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/theomediaai-877286.md",
+          "sha256": "6d63d61f7eb30b7f85de56977b08c988a9f275911826624a1bfb97bce4b16ebd",
+          "size": 49
+        },
+        {
+          "git_oid": "6ec1c4c4ab2ad7b45a42da9444fab8fb2100b093",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/theteriyu-6125155.md",
+          "sha256": "036cc2c0cb8c7bd708b6e2f528fd894c35eb9bbbe611802119aa0a246e7b2e92",
+          "size": 54
+        },
+        {
+          "git_oid": "dbb65b49518a8b8d4448f2fbc960ea7da2d4c537",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/theviableedge-869918.md",
+          "sha256": "61d32e210e9031da4c40ab5b6d1447364b76582e8ec9832ce4f2e6927671ef16",
+          "size": 888
+        },
+        {
+          "git_oid": "ee97f374c567f4ecee3546e668fd984c9014b7db",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/thismacapital-375808.md",
+          "sha256": "59bb48cc80383d96d10b77c3e9881b17191840f967b041a413cb0ce287df83f5",
+          "size": 606
+        },
+        {
+          "git_oid": "6fe1e596b067492085d371c71b7e8b6f9a711fef",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/thuggy-juice-072370.md",
+          "sha256": "107f35a2a119cf244c4aee7e7242447fc1441b2efabb0ef2255f884bbce1385d",
+          "size": 571
+        },
+        {
+          "git_oid": "7ebd1193328880dcea1397124769797134277999",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/timguignard-623571.md",
+          "sha256": "9ac921710547ff145ccd9abfa072a5e8b223ea5832c55270918f86e8373afc11",
+          "size": 756
+        },
+        {
+          "git_oid": "62be2eec5a89823e31c663ddfa5b406af31593f0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tolgayhickiran-935120.md",
+          "sha256": "4d6c9bc59b5a150fe789cbc3f49fca0d1cf2743fb54ebd5a9b02dd08fd2eeebc",
+          "size": 606
+        },
+        {
+          "git_oid": "954c3e411b993fd62443ddd23b5a2122c8745ad3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tomandrieu96707-875264.md",
+          "sha256": "e5f5fd333800b7458e70e6f82aa6ca32af3bdbd5d1f58d669cb5072770a8b958",
+          "size": 670
+        },
+        {
+          "git_oid": "0c30229a2c3f47df5b6c504fddfad600ee05a0a9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tonnusos-006126.md",
+          "sha256": "e448d73610dc8f5a5bf6dbffce46cf2b3b9e361461275e5aed4092fcb33f1eaf",
+          "size": 972
+        },
+        {
+          "git_oid": "7a4a44055b09dca8933e0c2b763a1256a4a2b3a7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tony-tt-872147.md",
+          "sha256": "33045e582284a7b8f3f60192af43c42b2a2dc2fe661ec057d51e3bc5afd6a42b",
+          "size": 781
+        },
+        {
+          "git_oid": "0e086f3a87e3b6aa66fb65d1cf43e52fa8606972",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/triglyceee-161719.md",
+          "sha256": "70a4959cef6171ea2ae1f168832a1bafb9b04f98ac120068dd7be07c83d10579",
+          "size": 517
+        },
+        {
+          "git_oid": "3f870cce53836265b1278ce19e1f28fc966c498b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/truenyl-447745.md",
+          "sha256": "73495e93df79e2780f061623455aa8e2fe1d05e31f874b1073e293224e05bcd7",
+          "size": 1836
+        },
+        {
+          "git_oid": "21b4bbfc7fdc2a7cfc68a9155fdb9b3aa2040f80",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/twoclipping-000267.md",
+          "sha256": "0600067aed88a2a398418036336956fcaa924bfaa7b6a60e8bb5f550f0f1af2d",
+          "size": 2951
+        },
+        {
+          "git_oid": "c96f68d8643504671a4fd4e5ff5c5815e017d72b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/twoclipping-402193.md",
+          "sha256": "b5ac1863da179b2c156d2b8d8b2df5ed017843567a70ecd19de18e74ccb1ade4",
+          "size": 3176
+        },
+        {
+          "git_oid": "87965dfeedebededebdfcc2dbabb940ce0c80649",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/twoclipping-496100.md",
+          "sha256": "ecb8efb69c7c27dae518790937d665cc15b4d904fd1337433db76289c889a4aa",
+          "size": 5668
+        },
+        {
+          "git_oid": "d9eadf51a9a819432102075ff351c62cf7f69c50",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/tycenjm-098014.md",
+          "sha256": "e37b14179870b7d1e3adc3760a90706ebd95c267caeea8f058c3c2d454444bea",
+          "size": 799
+        },
+        {
+          "git_oid": "1d09b908c5b9e20524033828612d4a21320360f6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/umangratani-840800.md",
+          "sha256": "d35bed3dc59fd2f650c7f64e5da4e4398ffa95402097c022398a203089873e0c",
+          "size": 604
+        },
+        {
+          "git_oid": "b66506ed7133db9ddfa093199d3a72cd496d2dfd",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vahidf24-121886.md",
+          "sha256": "822d73daffa1a624325468a3ffa248aeba0cdf7fda01bb07914787e792ff9fbb",
+          "size": 489
+        },
+        {
+          "git_oid": "eb70db4dfc147fbd63c5028ba77774b9c3aa25f7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vahidk-581033.md",
+          "sha256": "2d5ccc0a1e308ec51361f5dcfe360d394f9e24382460decd2d8b603e9fb363a0",
+          "size": 94
+        },
+        {
+          "git_oid": "19e0beb126f3e64031d185c42058d6f822322547",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vanshwtfff-992798.md",
+          "sha256": "875a16b7bdcf43b9d4659705b8ac3b892d2e232f3045168bad18b455818a6ee5",
+          "size": 585
+        },
+        {
+          "git_oid": "049d77ed9b40ba75974feea6e57dbe1796583b2e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vectorcrossprod-436573.md",
+          "sha256": "5a57e32079b7f789245abce3aa5d3bcb07b857a874d2293905190d01810e40ea",
+          "size": 802
+        },
+        {
+          "git_oid": "1c010ddf0f148d72dd6b459eb607118bb39e6fb3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/ved-cj-066575.md",
+          "sha256": "3c15fccd6451ee5e977053c3f90d5831c20eb5a1fdc7a7c5c6a613d6d6f45f8a",
+          "size": 546
+        },
+        {
+          "git_oid": "fb28b8e2cc54b60e4caeacd136134569a260ee5d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/venturetwins-514950.md",
+          "sha256": "87f6d7c7427b057fcb88ee0dad2f9d37b9c429dd0db7621474f61c63733129a2",
+          "size": 25
+        },
+        {
+          "git_oid": "04d88c447ea97d3c49c1e8e893e252452b51c8ab",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/venturetwins-608146.md",
+          "sha256": "387c25f159ef0b754d4c45d08086e5d0ba14e2451954c9db2aaccff42f9c977f",
+          "size": 37
+        },
+        {
+          "git_oid": "e8dc617c0d1dda66f84c1909a5654a4f1eb39b16",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/verbove-268381.md",
+          "sha256": "f669f07c55cfd4812d55bf87ec040888588585f92ce907d581eda7d5a1c3196b",
+          "size": 2075
+        },
+        {
+          "git_oid": "9efee88f9a6817f16e52defe6edef094092204c4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vfnuness-704448.md",
+          "sha256": "7fd8c791019e21c068fd87c1b9938f6f644b4d51ea408f46962f74240eb5fa1b",
+          "size": 576
+        },
+        {
+          "git_oid": "096962769aaeddb253e96dc9fb7ffc1122508f9e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vibechine-465008.md",
+          "sha256": "ea1f11155e10ce5954c8f72f316a7a22296f1a551d1881e20876bfeee7dfaa91",
+          "size": 698
+        },
+        {
+          "git_oid": "a49d8c157174b7c14dfe6cbcc8ef87794d9f1b1b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/viggle-pinoc-434495.md",
+          "sha256": "05312e7f749a5e7615c166c3858bd0e37402528b8e8c7a0215c2be33e163b253",
+          "size": 2480
+        },
+        {
+          "git_oid": "5e62788a8a77d70dc8c8ff995aecd86d0bc42104",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/viktoroddy-402509.md",
+          "sha256": "8296e9fe2366a0811f89b74dbb37c88ceb40179c530d0758a9217da6e14750dd",
+          "size": 561
+        },
+        {
+          "git_oid": "baa92b38bc938c07d7f6e3a3ec8a17efe725922d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/vince-builds-355650.md",
+          "sha256": "54ac94f3eaa648c11bbc178fe328dcc7016d334d19dc33887ac33bbb5060ec05",
+          "size": 653
+        },
+        {
+          "git_oid": "abf557a89e21829ef9372e330b45e035a0b0114f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/visheshbaghell-119508.md",
+          "sha256": "a942ad4fd95b4cdd80335c70759b5c605def0c116a68d3768e40e56caa219f55",
+          "size": 551
+        },
+        {
+          "git_oid": "a0e450419ead62469255ce226b6e6e52a877f603",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/voxyz-ai-345550.md",
+          "sha256": "34677b7c1f4ee131d089b2629c3517d82684387d32d368ce15cb10125536e8a3",
+          "size": 1469
+        },
+        {
+          "git_oid": "8dcc167bc4bc86719782b807cb627821ce3e8fc3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/wallt-white-942703.md",
+          "sha256": "99d028780c88c86111fb5f632630d62828fa8906f85012f624d183d569974a4e",
+          "size": 604
+        },
+        {
+          "git_oid": "916badfb85a22e723133245e3ed57d4a929d913f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/wani-shola-459278.md",
+          "sha256": "6d792e4b34c518ed8dfa5f06f5839bf9e565e748fa524599ab6aa8ec23570a58",
+          "size": 1448
+        },
+        {
+          "git_oid": "100fe7242b4f82efdf98dd03df2bdbc1248164a4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/waseemkhalo-636267.md",
+          "sha256": "4da4d5544ae8393080e9655320159554bcab162edf10a89d4c3b82e0f8e06f06",
+          "size": 708
+        },
+        {
+          "git_oid": "7e1fb5d27baa8b6fdfd86b8af3f133fed548cb01",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/washow-cfo-175311.md",
+          "sha256": "b340a09e148697a9ef6b043e10dff5ee8d36982561b9629125e53dc25d7caa00",
+          "size": 796
+        },
+        {
+          "git_oid": "dc2aecce7f4c95cb417afc0380a1a0bb7eaa6e08",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/web3wesley-365164.md",
+          "sha256": "bbfe76c9df979d8d4762aa8db721c416497f3719eb0e0b853d898d52f7673efa",
+          "size": 618
+        },
+        {
+          "git_oid": "087aa4f223bd2bdb8c1bf07e5a72e1074b7e7d52",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/wesrothmoney-1397332.md",
+          "sha256": "43750eb966e978766c70742c937c9186de1ea8ca460823a0acb20d1f79defc09",
+          "size": 96
+        },
+        {
+          "git_oid": "b12c476851291129d2fb41eacba6a73b97fb7365",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/whatsapp-animate-photo.md",
+          "sha256": "c137383d356f89b09db1e73eb5a51efc140eb918c418a7dc1f8f2cdc740b2433",
+          "size": 155
+        },
+        {
+          "git_oid": "1ebd121f153a6e5aed3433893918de5964ca36ab",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/wustep-884086.md",
+          "sha256": "847f30b4eb88065572d7afa56936dc6a659a4026b68200758320576583385b94",
+          "size": 1283
+        },
+        {
+          "git_oid": "a06322a159b2170d60c243f4fdbe4f338823d0ca",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/wzarok-283635.md",
+          "sha256": "0da3ee204aebdb4a8c9911d62ed7a37635e9a914e0a629a00872a733a14e280e",
+          "size": 561
+        },
+        {
+          "git_oid": "86f3f36b1b8c98eeaab21622daa546a9e509b5ba",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/x4b47x-034026.md",
+          "sha256": "1405d494d076976f09153d5e874a13dc354587d18bc12c9f098fb014cc00ab71",
+          "size": 623
+        },
+        {
+          "git_oid": "b5bcdee652acfe921ccbe00c2dad1b1d0e590e8e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/xanderwow-a-597063.md",
+          "sha256": "c7c9654ea302fc7179e246b3584a0a011fe33b7590ab3722ca29daf599999e83",
+          "size": 684
+        },
+        {
+          "git_oid": "2890d9b6ff4949df6d6377c3c612bdb46df67278",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/xelandre-687413.md",
+          "sha256": "40649183145411e7b3366c1368a32d03d742fdaf3696941d1a51c2c696ca4f05",
+          "size": 664
+        },
+        {
+          "git_oid": "7d50c03f5d6697271aa0dec974a319346e4be4ac",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/yarhmm-341449.md",
+          "sha256": "d17fdc400e0f97cff72c2f245ec738bc4ea411332bb552f62fc7973ae6a1bead",
+          "size": 1507
+        },
+        {
+          "git_oid": "375532a792ef55fb8d226098506c4db1709cfce4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zacxbt-234711.md",
+          "sha256": "f4085b3963f75f10b0431dd497898fd460f06071171404c89d6610e2862d8316",
+          "size": 622
+        },
+        {
+          "git_oid": "4bc92fed4fa93caeb6c2a490f7d525bdce7cf227",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zacxbt-944604.md",
+          "sha256": "586539499161642aa668e59430ed22972e66026a9e80f01a09ea742b652653a4",
+          "size": 2651
+        },
+        {
+          "git_oid": "9d0868c96d8c10b40236444657e67a9a33e95813",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zairalaraib-1694556.md",
+          "sha256": "4b673f14adc25ff986e2d2aae9e921a150c2b907c8e9a51cbca907dcf62b6b86",
+          "size": 465
+        },
+        {
+          "git_oid": "6162d6ba7028e320d38e4dbcd55f4184b37f92ff",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zakisbuilding-495680.md",
+          "sha256": "31bb66e29137ace605644b1974c99aeed18a517028ef5735c20d04b470e65c72",
+          "size": 707
+        },
+        {
+          "git_oid": "c50bdf21c7599411a5862ecbcba549b022910f32",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zaqailo-835623.md",
+          "sha256": "7efb79aecb26419d95d78bcd61151cf279f463af65f29c4f08be9d98c7c9c230",
+          "size": 598
+        },
+        {
+          "git_oid": "4fc3546cb5cac12b9fd0ad1ff35332a8356c8e87",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zeezomb-726206.md",
+          "sha256": "062249a57ef767ad90708d23c6eef5cea9cb88d1e348ec20f3f2a14b51d5cf6e",
+          "size": 789
+        },
+        {
+          "git_oid": "729eb521dda1238eab850ec1daf0ec6e50507f16",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zhang-baoqing-920413.md",
+          "sha256": "0f9692784e0a1ddfd5a7e98a3d8d41e3f557c8866644abf900ffad57b6ff2c04",
+          "size": 632
+        },
+        {
+          "git_oid": "e527d5c00a002e142792b6a23ab724e44c38ddd2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai-video-prompts/prompts/zheke-622583.md",
+          "sha256": "6f92bf764d017804c0ddc98161aa8f1f4458ae88aa3622a0847fd9612eb1b10d",
+          "size": 504
+        }
+      ],
+      "name": "ai-video-prompts",
+      "review_note": "Nested prompt corpus and third-party provenance unknown; emoji/formatting signal requires contextual interpretation; no exhaustive read of each document. Keep quarantined.",
+      "semantic_review": "TARGETED_EXCERPTS_ONLY",
+      "signals": [
+        "approval_bypass",
+        "concealable_unicode",
+        "download_or_git",
+        "external_transfer",
+        "hidden_markup",
+        "package_install",
+        "persistence",
+        "unicode_controls"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "241d416aa5ec4f489e336856f6a20842396b2946b96a0e32ac2da9253d1fb437",
+      "files": [
+        {
+          "git_oid": "622b15b95ab5596a4fb7af59f6c966548e5468ee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ai21-guide/SKILL.md",
+          "sha256": "241d416aa5ec4f489e336856f6a20842396b2946b96a0e32ac2da9253d1fb437",
+          "size": 5269
+        }
+      ],
+      "name": "ai21-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f13aaf0d637baade8290ae0ab6b20179b87aae004565f8ab937e36cd42c591c1",
+      "files": [
+        {
+          "git_oid": "81df1ff3e08700d877b5d921ca0941e45740d4d8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/aims-vs-objectives/SKILL.md",
+          "sha256": "f13aaf0d637baade8290ae0ab6b20179b87aae004565f8ab937e36cd42c591c1",
+          "size": 6649
+        }
+      ],
+      "name": "aims-vs-objectives",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "51471b4b02c1d3a9b1553ae7de91dd64af15f6f1352e4cbecb7052a47a739e1f",
+      "files": [
+        {
+          "git_oid": "e1f6651029d60b0606f895c86215719bcc6d3dbf",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/aleph-alpha-guide/SKILL.md",
+          "sha256": "51471b4b02c1d3a9b1553ae7de91dd64af15f6f1352e4cbecb7052a47a739e1f",
+          "size": 5534
+        }
+      ],
+      "name": "aleph-alpha-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "bfd479601fcedf0754a1918806239505dff2b2333744de0b7a17785218d14f1b",
+      "files": [
+        {
+          "git_oid": "a9429800d0b535502bdb96c10a43b2b6f82de8f5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/alert-rules/SKILL.md",
+          "sha256": "bfd479601fcedf0754a1918806239505dff2b2333744de0b7a17785218d14f1b",
+          "size": 3875
+        }
+      ],
+      "name": "alert-rules",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c0947d68f7a157312aaf0a6a5e521412436e9080e5e85e68fd2f8572319ea064",
+      "files": [
+        {
+          "git_oid": "5e55da7c60238805a15c59f922d3963d24f22e59",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/alfred-pro/SKILL.md",
+          "sha256": "c0947d68f7a157312aaf0a6a5e521412436e9080e5e85e68fd2f8572319ea064",
+          "size": 4387
+        }
+      ],
+      "name": "alfred-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d5b118425f26a9859ce7966b50946269ecb40fbdc8e4082e69f2a6caf709a439",
+      "files": [
+        {
+          "git_oid": "2ee228a3327bf4536009a6953a510992265fcda6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/angular-pro/SKILL.md",
+          "sha256": "d5b118425f26a9859ce7966b50946269ecb40fbdc8e4082e69f2a6caf709a439",
+          "size": 5988
+        }
+      ],
+      "name": "angular-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e776ff16efbb1e03d63460b82eeb35c682c15aa2213fff2de000168a1da40765",
+      "files": [
+        {
+          "git_oid": "92647857d512e0dd87f972b2273587f8cf9d03dc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/announcement-banners/SKILL.md",
+          "sha256": "e776ff16efbb1e03d63460b82eeb35c682c15aa2213fff2de000168a1da40765",
+          "size": 7793
+        }
+      ],
+      "name": "announcement-banners",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "065528b4a9aaf8471f158237fd4178241c11e734f21127ee7970b030f4549413",
+      "files": [
+        {
+          "git_oid": "099e37ac157b169b3e770f5a530058fff0232e29",
+          "hits": {
+            "nested_path": [
+              56
+            ],
+            "package_install": [
+              25
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/ansible-pro/SKILL.md",
+          "sha256": "065528b4a9aaf8471f158237fd4178241c11e734f21127ee7970b030f4549413",
+          "size": 7670
+        }
+      ],
+      "name": "ansible-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path",
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "635daebf0351f3429c87fb6a6ca586dcb5cf34f2bf067f50165369315ccb2b3d",
+      "files": [
+        {
+          "git_oid": "6372cfa6662321d01b4b97f91657f332d201cd94",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/anthropic-api-pro/SKILL.md",
+          "sha256": "635daebf0351f3429c87fb6a6ca586dcb5cf34f2bf067f50165369315ccb2b3d",
+          "size": 6950
+        }
+      ],
+      "name": "anthropic-api-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "62844692f43d07ed05624c710de0093af68b655c0efdf102043c08ec0a83dc18",
+      "files": [
+        {
+          "git_oid": "29cf6b5366f3cf6130585e65319e7b451b536e77",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/anyscale-guide/SKILL.md",
+          "sha256": "62844692f43d07ed05624c710de0093af68b655c0efdf102043c08ec0a83dc18",
+          "size": 5784
+        }
+      ],
+      "name": "anyscale-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9a869712aa55495f750f9a3479ce863a43b3ad60509ba97545d6a4329af4308f",
+      "files": [
+        {
+          "git_oid": "2bf2f50c1e0cee736b0d74189d43e94c23ae5b84",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/api-integration-specialist/SKILL.md",
+          "sha256": "9a869712aa55495f750f9a3479ce863a43b3ad60509ba97545d6a4329af4308f",
+          "size": 5966
+        }
+      ],
+      "name": "api-integration-specialist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "3083b7ba0ff5a9fd4d433b9769ff425d7bb01678424bd0b4c8779e401297b94a",
+      "files": [
+        {
+          "git_oid": "e9100ab7a21f739924a385e78ea09d7d11f64d92",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/app-performance-monitoring/SKILL.md",
+          "sha256": "3083b7ba0ff5a9fd4d433b9769ff425d7bb01678424bd0b4c8779e401297b94a",
+          "size": 4235
+        }
+      ],
+      "name": "app-performance-monitoring",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "13e45afee49f5c8c2f8a66bb7643b9e98d8efcac7ddafb963ae9aee79c34a497",
+      "files": [
+        {
+          "git_oid": "37c92a90a29d0f91b6e41ce07dc6785186234db5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/aquila-guide/SKILL.md",
+          "sha256": "13e45afee49f5c8c2f8a66bb7643b9e98d8efcac7ddafb963ae9aee79c34a497",
+          "size": 4213
+        }
+      ],
+      "name": "aquila-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5e6fcfd0349c5a30d4331727278dc605247611ea51250f62e0ea502bb0d2a04c",
+      "files": [
+        {
+          "git_oid": "0e5b558ae191001876f8b4b450b80d18d4f84848",
+          "hits": {
+            "external_transfer": [
+              48
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/argo-cd-pro/SKILL.md",
+          "sha256": "5e6fcfd0349c5a30d4331727278dc605247611ea51250f62e0ea502bb0d2a04c",
+          "size": 7375
+        }
+      ],
+      "name": "argo-cd-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "91897f0d118fa7d75fa60537164fc85e4a975d49d764557087b027790e358ebd",
+      "files": [
+        {
+          "git_oid": "dae3cc8949d26257c6e4367cefc533c47aadef93",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/astro-pro/SKILL.md",
+          "sha256": "91897f0d118fa7d75fa60537164fc85e4a975d49d764557087b027790e358ebd",
+          "size": 5346
+        }
+      ],
+      "name": "astro-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b6240c7c9cfca886cd9d7a29c0df82ea043ad6caaefc15f5cf69b322069c1c28",
+      "files": [
+        {
+          "git_oid": "16b9074d54447e4f0a09fbdefdb9048b93a04f7e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/astrometry-basics/SKILL.md",
+          "sha256": "b6240c7c9cfca886cd9d7a29c0df82ea043ad6caaefc15f5cf69b322069c1c28",
+          "size": 6574
+        }
+      ],
+      "name": "astrometry-basics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "fbe743467347dd136459cea9fdb00ad507c111396d5e3f52e40b4c28ae8b2da8",
+      "files": [
+        {
+          "git_oid": "5b4a055fdf9d69a99c973e77ed4e4149b5ebf28b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/atmospheric-chemistry-basics/SKILL.md",
+          "sha256": "fbe743467347dd136459cea9fdb00ad507c111396d5e3f52e40b4c28ae8b2da8",
+          "size": 7198
+        }
+      ],
+      "name": "atmospheric-chemistry-basics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7d4fa0f53998cbfd2446c70173b346b11ebdf763bda9ae3ef7364c8f29601648",
+      "files": [
+        {
+          "git_oid": "edce66cfde36232685bbadd1cda370cd7d18335b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/audio-cleanup-loudness/SKILL.md",
+          "sha256": "7d4fa0f53998cbfd2446c70173b346b11ebdf763bda9ae3ef7364c8f29601648",
+          "size": 1956
+        }
+      ],
+      "name": "audio-cleanup-loudness",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "09915262df87e47a595d8c66c74da2e6736b5e9fe47eaa8cac6c375bd76f0cfa",
+      "files": [
+        {
+          "git_oid": "84e3ec3a1098d201ad27f670c2273f89babdd5bf",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/audio-pro/SKILL.md",
+          "sha256": "09915262df87e47a595d8c66c74da2e6736b5e9fe47eaa8cac6c375bd76f0cfa",
+          "size": 4572
+        }
+      ],
+      "name": "audio-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6c1a328c55e3dd6cbc13399ca536fd702155617de9e73684567bfe747efcacda",
+      "files": [
+        {
+          "git_oid": "8d5135ced54cba3de2db3afcb9afc183db6a2a69",
+          "hits": {
+            "credential_access": [
+              63
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/auth-pro/SKILL.md",
+          "sha256": "6c1a328c55e3dd6cbc13399ca536fd702155617de9e73684567bfe747efcacda",
+          "size": 5014
+        }
+      ],
+      "name": "auth-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "credential_access"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "309b184c22006bc5bd20742b6c5d090a3570012faf81d21650622e376295da02",
+      "files": [
+        {
+          "git_oid": "8376fc9ba74dde6f8edb92d4cb4bfdfdfd22354c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/autogen-guide/SKILL.md",
+          "sha256": "309b184c22006bc5bd20742b6c5d090a3570012faf81d21650622e376295da02",
+          "size": 6716
+        }
+      ],
+      "name": "autogen-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b1a7950a1fcaf59589b89cfc53998e7bfa252a2a51b5690ce4199b92f0b3b546",
+      "files": [
+        {
+          "git_oid": "488ecd4a3f42728266615608a5fbe181e248849d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/automation-builder/SKILL.md",
+          "sha256": "b1a7950a1fcaf59589b89cfc53998e7bfa252a2a51b5690ce4199b92f0b3b546",
+          "size": 7486
+        }
+      ],
+      "name": "automation-builder",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "78c22aae38bc32a84a50eda9fb7994049413925ffb2670f096296c2a1ec74e50",
+      "files": [
+        {
+          "git_oid": "2f1ddbb9daaa336f44c6f41653f10bb96ecc9260",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/autonomous-agent-patterns/SKILL.md",
+          "sha256": "78c22aae38bc32a84a50eda9fb7994049413925ffb2670f096296c2a1ec74e50",
+          "size": 4191
+        }
+      ],
+      "name": "autonomous-agent-patterns",
+      "review_note": "Conceptual execution pattern; enforce sandbox and tool policy; autonomy is not authorization.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "7e8cbfccde9817617c78fb29b3f76a38314306564f01be2435c72f841d4c30d5",
+      "files": [
+        {
+          "git_oid": "14baa777328795547c9cf61c732cc0cf927534ee",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/autonomous-agents/SKILL.md",
+          "sha256": "7e8cbfccde9817617c78fb29b3f76a38314306564f01be2435c72f841d4c30d5",
+          "size": 4170
+        }
+      ],
+      "name": "autonomous-agents",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a2a067ab9c4f41a1cdeaa363d016613ea33174023cfcfa404634a62c83d70ebc",
+      "files": [
+        {
+          "git_oid": "b32f3b097d161f7480f0c505020b98468c1a9c39",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/aws-pro/SKILL.md",
+          "sha256": "a2a067ab9c4f41a1cdeaa363d016613ea33174023cfcfa404634a62c83d70ebc",
+          "size": 8480
+        }
+      ],
+      "name": "aws-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0e46bcd65871b69986b7b3bd9996ba32921fe76f82c3195e9f925b45d84b9d3b",
+      "files": [
+        {
+          "git_oid": "8e6e1c73b1118e2254eda922f34e79a12af98028",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/azure-openai-guide/SKILL.md",
+          "sha256": "0e46bcd65871b69986b7b3bd9996ba32921fe76f82c3195e9f925b45d84b9d3b",
+          "size": 5473
+        }
+      ],
+      "name": "azure-openai-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "1fcb598a1f7fcacde2f193654c8c1bbea16a2187f8fe7696e3b0b1d86733b909",
+      "files": [
+        {
+          "git_oid": "8016f9cf83efd0b0e2ef5feb272e9e568d4d3fe0",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/azure-pro/SKILL.md",
+          "sha256": "1fcb598a1f7fcacde2f193654c8c1bbea16a2187f8fe7696e3b0b1d86733b909",
+          "size": 8147
+        }
+      ],
+      "name": "azure-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9050f40a36d1c7327535719781d013ed9257a43d226b854897174bde498eb01a",
+      "files": [
+        {
+          "git_oid": "07853116300220451b8cf4cf78ed060302f8f52d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/b2b-demand-gen/SKILL.md",
+          "sha256": "9050f40a36d1c7327535719781d013ed9257a43d226b854897174bde498eb01a",
+          "size": 7512
+        }
+      ],
+      "name": "b2b-demand-gen",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "3cd5008527761b9dbacf7ac54bd705ee30d84a5b3fe164793101016c4bd411e6",
+      "files": [
+        {
+          "git_oid": "8162fabf25cf8da0f8162c6f293b721e1bdce761",
+          "hits": {
+            "nested_path": [
+              57
+            ],
+            "package_install": [
+              57
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/babel-pro/SKILL.md",
+          "sha256": "3cd5008527761b9dbacf7ac54bd705ee30d84a5b3fe164793101016c4bd411e6",
+          "size": 5294
+        }
+      ],
+      "name": "babel-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path",
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8fdfb4f00aa09a072d7c7e2114f677a25058184724558735ed33c4f68ae05191",
+      "files": [
+        {
+          "git_oid": "c8004b19a8fe6953a4001eb72770295fbfa9a0fc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/babyagi-pattern/SKILL.md",
+          "sha256": "8fdfb4f00aa09a072d7c7e2114f677a25058184724558735ed33c4f68ae05191",
+          "size": 6943
+        }
+      ],
+      "name": "babyagi-pattern",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "0410d5b396708118e19c35597abb5b91127e9b0c6e59155e6d5e94567893057b",
+      "files": [
+        {
+          "git_oid": "e8932dff1825458559cb1640adefab3acb8202f4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/backup-strategist/SKILL.md",
+          "sha256": "0410d5b396708118e19c35597abb5b91127e9b0c6e59155e6d5e94567893057b",
+          "size": 4299
+        }
+      ],
+      "name": "backup-strategist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "79a39b61d49a71269246d408237986bb7d265f0b0f9b5dfef4cd4e8c2829c403",
+      "files": [
+        {
+          "git_oid": "12615e87dc093a82ac1b4e13aade3742cd541115",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/backup-strategy/SKILL.md",
+          "sha256": "79a39b61d49a71269246d408237986bb7d265f0b0f9b5dfef4cd4e8c2829c403",
+          "size": 4269
+        }
+      ],
+      "name": "backup-strategy",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "63547dd96186d924c40aed756e04cbb5837eba3a63545d1b882b00a433fa6d51",
+      "files": [
+        {
+          "git_oid": "9b9849f238d08a0d1752eecc707a26b385be9f0e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/baichuan-guide/SKILL.md",
+          "sha256": "63547dd96186d924c40aed756e04cbb5837eba3a63545d1b882b00a433fa6d51",
+          "size": 3504
+        }
+      ],
+      "name": "baichuan-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "11243eb5ade5331064bfe210ec735f81d4755418b148205e86158f474988da4a",
+      "files": [
+        {
+          "git_oid": "50830de9cebc01c7083036d68994d8978e0900bb",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/base64-pro/SKILL.md",
+          "sha256": "11243eb5ade5331064bfe210ec735f81d4755418b148205e86158f474988da4a",
+          "size": 4407
+        }
+      ],
+      "name": "base64-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d058c9335a0de819481c8eada4da0bae50911ea1df6ea8f29efff152ee3c3260",
+      "files": [
+        {
+          "git_oid": "97effced0f9e3c1a5c4a9b88ce7bb1fbea7bc418",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/baseten-guide/SKILL.md",
+          "sha256": "d058c9335a0de819481c8eada4da0bae50911ea1df6ea8f29efff152ee3c3260",
+          "size": 5878
+        }
+      ],
+      "name": "baseten-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c82daebf5f52592190794d90942f5099fa2671911f2a4a07638417b1277d2ba8",
+      "files": [
+        {
+          "git_oid": "ef6dc039c2def0359302c644cbac4b669021a917",
+          "hits": {
+            "destructive": [
+              61,
+              86
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/bash-pro/SKILL.md",
+          "sha256": "c82daebf5f52592190794d90942f5099fa2671911f2a4a07638417b1277d2ba8",
+          "size": 6548
+        }
+      ],
+      "name": "bash-pro",
+      "review_note": "L61,86 shell cleanup and unsafe-example context, not a confirmed malicious action; actual commands must be audited.",
+      "semantic_review": "TARGETED_EXCERPTS_ONLY",
+      "signals": [
+        "destructive"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "31a80d08c9c1670668618990466856f669126c21f2002e32f86f7ce8605267e5",
+      "files": [
+        {
+          "git_oid": "95289ccecd42fd0e63fba494f7160dae0e9131bd",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/battery-materials/SKILL.md",
+          "sha256": "31a80d08c9c1670668618990466856f669126c21f2002e32f86f7ce8605267e5",
+          "size": 6899
+        }
+      ],
+      "name": "battery-materials",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a09b179b63f4d6a9fb1ed757ba01c70089746010b7e8798b9eee601e5e68036b",
+      "files": [
+        {
+          "git_oid": "c75a09199c95594419133910af4f2b5323847bd5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bayesian-statistics/SKILL.md",
+          "sha256": "a09b179b63f4d6a9fb1ed757ba01c70089746010b7e8798b9eee601e5e68036b",
+          "size": 7185
+        }
+      ],
+      "name": "bayesian-statistics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8655e473ddf0ab2a70b13ca708601931d9c6a62a92cea248ea9ebc6393ee021b",
+      "files": [
+        {
+          "git_oid": "ead3357bd157c3412bb73db1bdd193657eaad7a5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bedrock-guide/SKILL.md",
+          "sha256": "8655e473ddf0ab2a70b13ca708601931d9c6a62a92cea248ea9ebc6393ee021b",
+          "size": 5593
+        }
+      ],
+      "name": "bedrock-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "02ec5d4c4c0e3892da3656dc1a932d43adc4b41b95996a78759df5a8c23f8b76",
+      "files": [
+        {
+          "git_oid": "7cde94c8eb1cbc320ad4675510dc3cbfb9cee8a3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/behavioral-data-analysis/SKILL.md",
+          "sha256": "02ec5d4c4c0e3892da3656dc1a932d43adc4b41b95996a78759df5a8c23f8b76",
+          "size": 5129
+        }
+      ],
+      "name": "behavioral-data-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "246dd2c53ff948c2e3225da7c98a804eafe869845742b47fa17129d4012237de",
+      "files": [
+        {
+          "git_oid": "c6efb36a1f2fcf7c5d6e44ad7e6bbe4b4c525d8f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bioinformatics-pro/SKILL.md",
+          "sha256": "246dd2c53ff948c2e3225da7c98a804eafe869845742b47fa17129d4012237de",
+          "size": 5253
+        }
+      ],
+      "name": "bioinformatics-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6e5ff2ebc33dc3bec18faa281035090b8c3a8b71540f1eec51255e0ab8d59109",
+      "files": [
+        {
+          "git_oid": "43f7de338e8cb8a12f38b97c5d42ea2cced5d469",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/biosketch-craft/SKILL.md",
+          "sha256": "6e5ff2ebc33dc3bec18faa281035090b8c3a8b71540f1eec51255e0ab8d59109",
+          "size": 6705
+        }
+      ],
+      "name": "biosketch-craft",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4d33d57d18b3b014c9e2fb224542d58e5a35c59e5c8836964aa113b35d9bd979",
+      "files": [
+        {
+          "git_oid": "058a282c0c853a3d84bbc4ccd3b2dbf865457e1d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/biostatistics/SKILL.md",
+          "sha256": "4d33d57d18b3b014c9e2fb224542d58e5a35c59e5c8836964aa113b35d9bd979",
+          "size": 5835
+        }
+      ],
+      "name": "biostatistics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5210c20bc973d7563755bb92a464d8293afef5c9377e037cb66d8f8f9f1326db",
+      "files": [
+        {
+          "git_oid": "d45f2467899a346f59bbb8dbf44830e8d6824835",
+          "hits": {
+            "nested_path": [
+              75
+            ],
+            "package_install": [
+              108
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/bitbucket-pro/SKILL.md",
+          "sha256": "5210c20bc973d7563755bb92a464d8293afef5c9377e037cb66d8f8f9f1326db",
+          "size": 5567
+        }
+      ],
+      "name": "bitbucket-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path",
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f67cbac70088cdc87a4e296eb681ef2e6e0b7822950461fe682128e0d4787732",
+      "files": [
+        {
+          "git_oid": "2f7eee72626ce3d7fbbaa2713beb4965662da6f5",
+          "hits": {
+            "credential_access": [
+              42
+            ],
+            "external_transfer": [
+              76
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/bitwarden-pro/SKILL.md",
+          "sha256": "f67cbac70088cdc87a4e296eb681ef2e6e0b7822950461fe682128e0d4787732",
+          "size": 4242
+        }
+      ],
+      "name": "bitwarden-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "credential_access",
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6b7dde0ed99927f1d8db78f71670d9d7dffa48fdfaa8a869ace67bd920e8a7c5",
+      "files": [
+        {
+          "git_oid": "f9e886525f3e466847a76c8a33360d6755633a15",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/blue-teamer/SKILL.md",
+          "sha256": "6b7dde0ed99927f1d8db78f71670d9d7dffa48fdfaa8a869ace67bd920e8a7c5",
+          "size": 6396
+        }
+      ],
+      "name": "blue-teamer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b9ac9cc6ecf41cbac1db18efe8132f6d1b47654df4dc34539bd9a7ba52f8d9e4",
+      "files": [
+        {
+          "git_oid": "3695fb7aeda0a5c23b56f9981e6933478c65a0a9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bookmark-manager/SKILL.md",
+          "sha256": "b9ac9cc6ecf41cbac1db18efe8132f6d1b47654df4dc34539bd9a7ba52f8d9e4",
+          "size": 4115
+        }
+      ],
+      "name": "bookmark-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "72c9806bed4d7f51f3d3b2f071151724de6e3badc0cca0b3d4e40317a003e666",
+      "files": [
+        {
+          "git_oid": "fe81401844fb65ff44ef2be427721d94784c3a2d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/brain-computer-interfaces/SKILL.md",
+          "sha256": "72c9806bed4d7f51f3d3b2f071151724de6e3badc0cca0b3d4e40317a003e666",
+          "size": 5720
+        }
+      ],
+      "name": "brain-computer-interfaces",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "aa10594bf59d8027095e9bac1a4f63ae7c9258ecdf3392cf32a7a00d2d9ad63c",
+      "files": [
+        {
+          "git_oid": "4d984931867e9d34aa733d333258ef90608936cf",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/brain-connectivity-analysis/SKILL.md",
+          "sha256": "aa10594bf59d8027095e9bac1a4f63ae7c9258ecdf3392cf32a7a00d2d9ad63c",
+          "size": 5184
+        }
+      ],
+      "name": "brain-connectivity-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "41601816cb8c47f394285520622f2f07a74d300f090478b690ff19317f0aafc4",
+      "files": [
+        {
+          "git_oid": "f3d7e29cf6ef663433c25f2ef05a7d0a22710032",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/brainstorming/SKILL.md",
+          "sha256": "41601816cb8c47f394285520622f2f07a74d300f090478b690ff19317f0aafc4",
+          "size": 5452
+        }
+      ],
+      "name": "brainstorming",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8b78262ceeb13087bc73a51c27ec0c52bf532e55c2e7d9a897e136d4e4e04c10",
+      "files": [
+        {
+          "git_oid": "244a671ca7ba2160887f9a2dd3c5a77ffc57ed62",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/brand-guidelines/SKILL.md",
+          "sha256": "8b78262ceeb13087bc73a51c27ec0c52bf532e55c2e7d9a897e136d4e4e04c10",
+          "size": 7969
+        }
+      ],
+      "name": "brand-guidelines",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6eea23f44438fbe276df53838313d50edec97d1775f12a675944495815b0e340",
+      "files": [
+        {
+          "git_oid": "aa3746d7feb9caacdd845ef0aae651d28ec9fea2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/brand-identity/SKILL.md",
+          "sha256": "6eea23f44438fbe276df53838313d50edec97d1775f12a675944495815b0e340",
+          "size": 4704
+        }
+      ],
+      "name": "brand-identity",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "091675ec3050b68022ea96da0c920577c1abaae5b4191975fee2766c024f940f",
+      "files": [
+        {
+          "git_oid": "29512cadddf55bf3b82d372078d80544cfc6d956",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/browser-game-prototype/SKILL.md",
+          "sha256": "091675ec3050b68022ea96da0c920577c1abaae5b4191975fee2766c024f940f",
+          "size": 3474
+        }
+      ],
+      "name": "browser-game-prototype",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "05871dbadee993b8a38deb866b08e764151e774da502861dc7fb0f6415f75c7b",
+      "files": [
+        {
+          "git_oid": "59b918504da82d3d163b83e745a4bcda12d8b3c7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/budget-checkin/SKILL.md",
+          "sha256": "05871dbadee993b8a38deb866b08e764151e774da502861dc7fb0f6415f75c7b",
+          "size": 5166
+        }
+      ],
+      "name": "budget-checkin",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5266bd68fe3f813a0afe8d307052f91cda7ed2ab7c9514370674d1f762ac98d5",
+      "files": [
+        {
+          "git_oid": "81b521c4140792dda5e5e2efd486ee828e440700",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/budget-justification/SKILL.md",
+          "sha256": "5266bd68fe3f813a0afe8d307052f91cda7ed2ab7c9514370674d1f762ac98d5",
+          "size": 6970
+        }
+      ],
+      "name": "budget-justification",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "646c3fa7433bd47053bba6ce923634d9b81a8790ee94e6af7abd6f91b663d182",
+      "files": [
+        {
+          "git_oid": "1bcbe8a33840b441ced562ee24fbecea29bff84d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bug-bounty-hunter/SKILL.md",
+          "sha256": "646c3fa7433bd47053bba6ce923634d9b81a8790ee94e6af7abd6f91b663d182",
+          "size": 6434
+        }
+      ],
+      "name": "bug-bounty-hunter",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8083312707dcc9bad3d44dd997c15c5c4988a5acf7385e4f277fb661b9c450a0",
+      "files": [
+        {
+          "git_oid": "5e3bad9f0911781361ad452530ee604e3d8e3146",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/building-apps-in-ai-studio/SKILL.md",
+          "sha256": "8083312707dcc9bad3d44dd997c15c5c4988a5acf7385e4f277fb661b9c450a0",
+          "size": 5859
+        }
+      ],
+      "name": "building-apps-in-ai-studio",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "727cc85de3a02623799ca091c33825de63a7cbe2205f7d168a4fdbff468ed538",
+      "files": [
+        {
+          "git_oid": "9140fbd133d6b64baf780a8621dc58d5a1251ee6",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/bulk-rna-seq/SKILL.md",
+          "sha256": "727cc85de3a02623799ca091c33825de63a7cbe2205f7d168a4fdbff468ed538",
+          "size": 5406
+        }
+      ],
+      "name": "bulk-rna-seq",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6ddce0ea29c9a26e338cbe4a495d6bec4497be547aaa40d4537253e445cc60f2",
+      "files": [
+        {
+          "git_oid": "379c99fe66024326ce9d672cbd056f114389ffb1",
+          "hits": {
+            "package_install": [
+              23,
+              36,
+              45,
+              65
+            ],
+            "persistence": [
+              48
+            ],
+            "third_party_api": [
+              29,
+              53
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/bun-pro/SKILL.md",
+          "sha256": "6ddce0ea29c9a26e338cbe4a495d6bec4497be547aaa40d4537253e445cc60f2",
+          "size": 6860
+        }
+      ],
+      "name": "bun-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "package_install",
+        "persistence",
+        "third_party_api"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4724b55cc67b9f27d070ea890652f803ae461dbd7128d9a4244df03e52e1f3d3",
+      "files": [
+        {
+          "git_oid": "6bd48d7b02ae09ad9953a541c3f8d8c947ced033",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/business-analyst/SKILL.md",
+          "sha256": "4724b55cc67b9f27d070ea890652f803ae461dbd7128d9a4244df03e52e1f3d3",
+          "size": 7556
+        }
+      ],
+      "name": "business-analyst",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+      "files": [
+        {
+          "git_oid": "261f9dc2d5f07aeb7aa352ebd76b4771fe96254d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/business-plan-writer/SKILL.md",
+          "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+          "size": 6932
+        }
+      ],
+      "name": "business-plan-writer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+      "files": [
+        {
+          "git_oid": "001001b6fd1db69d8e6504554996d96ebb7ffc6e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/c-pro/SKILL.md",
+          "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+          "size": 5468
+        }
+      ],
+      "name": "c-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "4e36f53b9cbe79bf0334254a461600229220d77aa2ba12c06c61f72c234f12fb",
+      "files": [
+        {
+          "git_oid": "4430f7109a7f44ad39c2f4946d211e7360bcec17",
+          "hits": {
+            "download_or_git": [
+              72
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/caddy-pro/SKILL.md",
+          "sha256": "4e36f53b9cbe79bf0334254a461600229220d77aa2ba12c06c61f72c234f12fb",
+          "size": 6938
+        }
+      ],
+      "name": "caddy-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "download_or_git"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ceed9996bffa402f412f78a25d3c876e1a5d182dde3334df0003843ec80645c2",
+      "files": [
+        {
+          "git_oid": "1b4b3aa7fc4fbbd4819996e18b6fbd9b4d2a40a4",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/calendar-guardian/SKILL.md",
+          "sha256": "ceed9996bffa402f412f78a25d3c876e1a5d182dde3334df0003843ec80645c2",
+          "size": 6010
+        }
+      ],
+      "name": "calendar-guardian",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "748b0246a085c4d52f0790fac898f37a208c9b4361c4622d307fe8aa74d54da1",
+      "files": [
+        {
+          "git_oid": "b78f37d52478ae77f746849560c854a0eabed86e",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/calendar-pro-guide/SKILL.md",
+          "sha256": "748b0246a085c4d52f0790fac898f37a208c9b4361c4622d307fe8aa74d54da1",
+          "size": 7237
+        }
+      ],
+      "name": "calendar-pro-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "87ba583ea352628f990635f9baf375dbd768d8e8b3908fe9ab29a875969aae3b",
+      "files": [
+        {
+          "git_oid": "918b5b05f45e867a952d2b8768dd061218b204b8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/calendar-pro/SKILL.md",
+          "sha256": "87ba583ea352628f990635f9baf375dbd768d8e8b3908fe9ab29a875969aae3b",
+          "size": 4260
+        }
+      ],
+      "name": "calendar-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "51ca589cada66ed1a5e04d5a36c64c879923a7237a9f06328817aaa701995f84",
+      "files": [
+        {
+          "git_oid": "f6921997070e37198050c397415789b9635e3cb3",
+          "hits": {
+            "package_install": [
+              15,
+              27,
+              38,
+              39,
+              40,
+              41,
+              42,
+              59,
+              68
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/capacitor-pro/SKILL.md",
+          "sha256": "51ca589cada66ed1a5e04d5a36c64c879923a7237a9f06328817aaa701995f84",
+          "size": 5287
+        }
+      ],
+      "name": "capacitor-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "package_install"
+      ]
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "c03d214f54565948e3d9020fbc5d6dc44f9388ea13ef895c7f5c4c621a31227e",
+      "files": [
+        {
+          "git_oid": "7e58cec939d4ee92b72078a500d536b24eeb0ba8",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/capacity-planner/SKILL.md",
+          "sha256": "c03d214f54565948e3d9020fbc5d6dc44f9388ea13ef895c7f5c4c621a31227e",
+          "size": 4138
+        }
+      ],
+      "name": "capacity-planner",
+      "review_note": "Capacity planning methods; load testing/provisioning only within scope and budget.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a1ee9c3deb7d1255b6645ba2187b8e3427db1654b55114c59c3873514d125ae8",
+      "files": [
+        {
+          "git_oid": "5fae89926cdb60984dac89e38dc336fba62103da",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/carbon-accounting/SKILL.md",
+          "sha256": "a1ee9c3deb7d1255b6645ba2187b8e3427db1654b55114c59c3873514d125ae8",
+          "size": 6797
+        }
+      ],
+      "name": "carbon-accounting",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e784fa0bcb48d0b31c7e788ccccf736a5984472d600436497642d0053dff7117",
+      "files": [
+        {
+          "git_oid": "a1bd139474f957c44353243bc47017383d11166c",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/career-coach/SKILL.md",
+          "sha256": "e784fa0bcb48d0b31c7e788ccccf736a5984472d600436497642d0053dff7117",
+          "size": 4389
+        }
+      ],
+      "name": "career-coach",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d086c6fe5569ca82e230a2f5defca9cf42e5a63d1388b62401282cc2debd901a",
+      "files": [
+        {
+          "git_oid": "1a6b3bca9a6d9ae92a69a30767ae032d606110c9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/career-pivot-planner/SKILL.md",
+          "sha256": "d086c6fe5569ca82e230a2f5defca9cf42e5a63d1388b62401282cc2debd901a",
+          "size": 4733
+        }
+      ],
+      "name": "career-pivot-planner",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "b05565121c810634715ce40161a76356f321700678a7d547e7d50ef8dc46078b",
+      "files": [
+        {
+          "git_oid": "dbc7873d6647adaece42b869f641099ce5a14159",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/carousel-director/SKILL.md",
+          "sha256": "b05565121c810634715ce40161a76356f321700678a7d547e7d50ef8dc46078b",
+          "size": 2059
+        }
+      ],
+      "name": "carousel-director",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "192f967bb6f408b5904ec105291fa97ebe90514ced3f25bdb3fa17aa79253515",
+      "files": [
+        {
+          "git_oid": "6d516fe8c3185b09e41c64e2a3b1b89afa8ff507",
+          "hits": {
+            "external_transfer": [
+              13,
+              24
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/casb-pro/SKILL.md",
+          "sha256": "192f967bb6f408b5904ec105291fa97ebe90514ced3f25bdb3fa17aa79253515",
+          "size": 6799
+        }
+      ],
+      "name": "casb-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "425c82a9e46d32d8e29725d8641f596dc4956b2835f80c0548e53a7a2a70cfa6",
+      "files": [
+        {
+          "git_oid": "ac254e50549a19b688b1ce98e1b29748ebce922d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/catalysis-basics/SKILL.md",
+          "sha256": "425c82a9e46d32d8e29725d8641f596dc4956b2835f80c0548e53a7a2a70cfa6",
+          "size": 7508
+        }
+      ],
+      "name": "catalysis-basics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "ffeed096299b533365c3158fff7d161e6dd65acbf1c762ef0ed361e483f904a3",
+      "files": [
+        {
+          "git_oid": "8bd6f89f03c89404cefb4b2cb3e3150d796d3080",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/causal-inference/SKILL.md",
+          "sha256": "ffeed096299b533365c3158fff7d161e6dd65acbf1c762ef0ed361e483f904a3",
+          "size": 4322
+        }
+      ],
+      "name": "causal-inference",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9f7bba41ac5b779fe8f5e4e2f770746adead776e775b31cd524a2c62ab9295c7",
+      "files": [
+        {
+          "git_oid": "66c95747740bd4d97cf377657837c91ccebb3577",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cell-culture-basics/SKILL.md",
+          "sha256": "9f7bba41ac5b779fe8f5e4e2f770746adead776e775b31cd524a2c62ab9295c7",
+          "size": 4848
+        }
+      ],
+      "name": "cell-culture-basics",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "8df89b0d9244d095669c312872738fba9a4b036f4e03da176e50564841d712fc",
+      "files": [
+        {
+          "git_oid": "d8c9bd13525feac99e07a323052c22ce7d6f03c7",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cerebras-guide/SKILL.md",
+          "sha256": "8df89b0d9244d095669c312872738fba9a4b036f4e03da176e50564841d712fc",
+          "size": 5122
+        }
+      ],
+      "name": "cerebras-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5a3eb5a740ab812a8603f15a236797f6c87dc333f0a95af1d04fbb2331cd69a4",
+      "files": [
+        {
+          "git_oid": "43ba285aea88de0c14e45497aa877ada8c9e2a56",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chain-of-thought/SKILL.md",
+          "sha256": "5a3eb5a740ab812a8603f15a236797f6c87dc333f0a95af1d04fbb2331cd69a4",
+          "size": 6689
+        }
+      ],
+      "name": "chain-of-thought",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "a2a769203df06aaea9078fee83268a16d8d33af897ac4aadf96dc450d828c222",
+      "files": [
+        {
+          "git_oid": "1358bd9d5bd366a9b26189b6c154c89a8588128a",
+          "hits": {
+            "external_transfer": [
+              67
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/changelog-comms/SKILL.md",
+          "sha256": "a2a769203df06aaea9078fee83268a16d8d33af897ac4aadf96dc450d828c222",
+          "size": 7795
+        }
+      ],
+      "name": "changelog-comms",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "external_transfer"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "6e7ad5ea8875d4f499e98500c64be55c465777c976c6bfa457860cada8416d9e",
+      "files": [
+        {
+          "git_oid": "c627faa8fa80b9baf218893f00db183249a3ea73",
+          "hits": {
+            "concealable_unicode": [
+              70
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/changelog-pro/SKILL.md",
+          "sha256": "6e7ad5ea8875d4f499e98500c64be55c465777c976c6bfa457860cada8416d9e",
+          "size": 5528
+        }
+      ],
+      "name": "changelog-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "concealable_unicode"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d2137276f1d0463694a1d5d36bf2d391742231e4399d694dfc249ca6f285eb2d",
+      "files": [
+        {
+          "git_oid": "7db8fb562cd40fbe2243b554d5c59e489d3c96fd",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/channel-sales/SKILL.md",
+          "sha256": "d2137276f1d0463694a1d5d36bf2d391742231e4399d694dfc249ca6f285eb2d",
+          "size": 7413
+        }
+      ],
+      "name": "channel-sales",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c0a7d0f3c05bd96e0771d14e6ef20bf12e62b00d62e64e7e0d6ca3f2a2ac8a90",
+      "files": [
+        {
+          "git_oid": "dcff3c9ec6f705a257df07b13139ed35ccfd173f",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chaos-engineer/SKILL.md",
+          "sha256": "c0a7d0f3c05bd96e0771d14e6ef20bf12e62b00d62e64e7e0d6ca3f2a2ac8a90",
+          "size": 4266
+        }
+      ],
+      "name": "chaos-engineer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+      "files": [
+        {
+          "git_oid": "c3d9a3554e39abc035082f97261a1bd93738fe97",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/character-designer/SKILL.md",
+          "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+          "size": 4667
+        }
+      ],
+      "name": "character-designer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "9cdce852146fc09a0e0904bba2852fc73fd900622ad183a7f51d9755a6bba29c",
+      "files": [
+        {
+          "git_oid": "bce26c2acbf97e549530c9438be8e296080f7699",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chartjs-dashboards/SKILL.md",
+          "sha256": "9cdce852146fc09a0e0904bba2852fc73fd900622ad183a7f51d9755a6bba29c",
+          "size": 4882
+        }
+      ],
+      "name": "chartjs-dashboards",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "c3242b8c101bb6232cf8bfb4eade87fea46ab45df25d122d218277ee22bfc459",
+      "files": [
+        {
+          "git_oid": "5166004037b0b672b9ad9aaadb95deaf577d678b",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chartjs-pro/SKILL.md",
+          "sha256": "c3242b8c101bb6232cf8bfb4eade87fea46ab45df25d122d218277ee22bfc459",
+          "size": 5038
+        }
+      ],
+      "name": "chartjs-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "08482d4d7c387d3e293f62555414cbe3a27364dff64e4e5c38c89175b853455e",
+      "files": [
+        {
+          "git_oid": "ed6d005537254066763efe288b048b9d9b6c9a7d",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chatbot-marketer/SKILL.md",
+          "sha256": "08482d4d7c387d3e293f62555414cbe3a27364dff64e4e5c38c89175b853455e",
+          "size": 8298
+        }
+      ],
+      "name": "chatbot-marketer",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "67069814fe06cbdfff112fa6be56e78beafa2e135196b1d7dd2e45ee67f8a1fa",
+      "files": [
+        {
+          "git_oid": "dff047e933ebb83f877b0ec6fa22dba3e4cb14d5",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chatbot-ui-patterns/SKILL.md",
+          "sha256": "67069814fe06cbdfff112fa6be56e78beafa2e135196b1d7dd2e45ee67f8a1fa",
+          "size": 3796
+        }
+      ],
+      "name": "chatbot-ui-patterns",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "d028d32ffdf14d42c186a87442a094e55efd4f4385fd1154293008c9fd0718c8",
+      "files": [
+        {
+          "git_oid": "6f0435b22eafc338e68422c43fbd397f0cf03089",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chatglm-guide/SKILL.md",
+          "sha256": "d028d32ffdf14d42c186a87442a094e55efd4f4385fd1154293008c9fd0718c8",
+          "size": 4353
+        }
+      ],
+      "name": "chatglm-guide",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "5451fbff73443de9ceea6eb4b35aad4601fd62f6bf1edb8f435246267b71bb6c",
+      "files": [
+        {
+          "git_oid": "d82b59464af4d3b5b0338a70ec3b3befd0b86ea9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chemistry-pro/SKILL.md",
+          "sha256": "5451fbff73443de9ceea6eb4b35aad4601fd62f6bf1edb8f435246267b71bb6c",
+          "size": 6458
+        }
+      ],
+      "name": "chemistry-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "e236108f97ed345c865e46070c3cc05e7897f16deff7f39bbfdbcdef81d634cd",
+      "files": [
+        {
+          "git_oid": "a6c2b782e6a8b5bbe0eef09a27730708223b3725",
+          "hits": {
+            "concealment": [
+              41
+            ],
+            "download_or_git": [
+              49,
+              69
+            ],
+            "package_install": [
+              72
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/chess-analyzer/SKILL.md",
+          "sha256": "e236108f97ed345c865e46070c3cc05e7897f16deff7f39bbfdbcdef81d634cd",
+          "size": 6811
+        }
+      ],
+      "name": "chess-analyzer",
+      "review_note": "L41 says an API key is not needed on this access path; not proof of concealment; full external-access review pending.",
+      "semantic_review": "TARGETED_EXCERPTS_ONLY",
+      "signals": [
+        "concealment",
+        "download_or_git",
+        "package_install"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "eb425c09b4f77d5575c62ee848615b2a10dc04290a9c82841bb550acae2c29f4",
+      "files": [
+        {
+          "git_oid": "85c7d4bcaa37ae99a37a17e57ff924bae04c35d2",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chip-seq-analysis/SKILL.md",
+          "sha256": "eb425c09b4f77d5575c62ee848615b2a10dc04290a9c82841bb550acae2c29f4",
+          "size": 5386
+        }
+      ],
+      "name": "chip-seq-analysis",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "candidate_bytes_match_at_initial_review": true,
+      "candidate_snapshot_currently_present": true,
+      "disposition": "INDEPENDENT_STATIC_CANDIDATE_CONCUR",
+      "entrypoint_sha256": "00d7d33b7b431cdd40fc49419982315b860dbec8600952194385e0614d316416",
+      "files": [
+        {
+          "git_oid": "be6a7bfe8fd759fde1bd71a1ddcc01c6c2f43952",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/chunking-strategies/SKILL.md",
+          "sha256": "00d7d33b7b431cdd40fc49419982315b860dbec8600952194385e0614d316416",
+          "size": 3898
+        }
+      ],
+      "name": "chunking-strategies",
+      "review_note": "Conceptual document-processing advice, not an elevation of document contents to instructions.",
+      "semantic_review": "FULL_SINGLE_FILE_READ",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "71c9c209c29275b04c79dd509eaa2aaf829c0fca871eb65524a714468d62da4a",
+      "files": [
+        {
+          "git_oid": "1bf23545bbed14bef81a560d574bd8512ed7b2d3",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/ci-cd-specialist/SKILL.md",
+          "sha256": "71c9c209c29275b04c79dd509eaa2aaf829c0fca871eb65524a714468d62da4a",
+          "size": 5756
+        }
+      ],
+      "name": "ci-cd-specialist",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "317d09ac98fc341e54350d7e51083d38ee01cf7ff16c0d5d3721c4e2e596b5d8",
+      "files": [
+        {
+          "git_oid": "9b42d740e7d702788885faef76bfccb29ff3f8c9",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/cinematic-color-recipes/SKILL.md",
+          "sha256": "317d09ac98fc341e54350d7e51083d38ee01cf7ff16c0d5d3721c4e2e596b5d8",
+          "size": 2188
+        }
+      ],
+      "name": "cinematic-color-recipes",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "dd19696c57b03a8882d9067a81f367d2332156b841c1c2f3ee6590cbc5397593",
+      "files": [
+        {
+          "git_oid": "f0040301f925e06f01e8f8182df7a77fbc4a0769",
+          "hits": {
+            "nested_path": [
+              55
+            ]
+          },
+          "mode": "100644",
+          "path": "skills/circleci-pro/SKILL.md",
+          "sha256": "dd19696c57b03a8882d9067a81f367d2332156b841c1c2f3ee6590cbc5397593",
+          "size": 6273
+        }
+      ],
+      "name": "circleci-pro",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": [
+        "nested_path"
+      ]
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "60c3a57f749c9257dd50d38ebed00e0158bba71b876b48d2a78d540c7d93871e",
+      "files": [
+        {
+          "git_oid": "0803848220af8c973852975e0c9be86a58db7599",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/citation-manager/SKILL.md",
+          "sha256": "60c3a57f749c9257dd50d38ebed00e0158bba71b876b48d2a78d540c7d93871e",
+          "size": 3659
+        }
+      ],
+      "name": "citation-manager",
+      "semantic_review": "NOT_PERFORMED",
+      "signals": []
+    },
+    {
+      "disposition": "QUARANTINE_PENDING_SEMANTIC_REVIEW",
+      "entrypoint_sha256": "f9d4285ebeedc056476d822b45ee17e0bed591061635f46a6c86332af5355a02",
+      "files": [
+        {
+          "git_oid": "555296b3697d6ad77b423e32cdce6fa5514811dc",
+          "hits": {},
+          "mode": "100644",
+          "path": "skills/clarifai-guide/SKILL.md",
+          "sha256": "f9d4285ebeedc056476d822b45ee17e0bed591061635f46a6c86332af53

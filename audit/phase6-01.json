@@ -1,0 +1,405 @@
+{
+  "reviewer": "B",
+  "reviews": [
+    {
+      "name": "feynman-teachback",
+      "path": "skills/feynman-teachback/SKILL.md",
+      "sha256": "c22538b412e720a533fa4f469df2ad8189c47671a50fa0179e514fb56dd06aa9",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Plain educational Socratic tutoring workflow, directs gaps to trusted sources and recognizes high-stakes limits; source attribution link is informational. No executable commands, credential access, or autonomous writes.",
+      "line": 29
+    },
+    {
+      "name": "salon-no-show-deposit",
+      "path": "skills/salon-no-show-deposit/SKILL.md",
+      "sha256": "4a9cc87206fe17a278264ad0c482f1215c196aba9f3874eeddaf5abb4e43b6b7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Estimates no-show loss from aggregates and drafts policy; explicitly prohibits collecting customer identifiers, contacting customers without approval or sending data to third parties. Browser tool URL is informational.",
+      "line": 61
+    },
+    {
+      "name": "reusable-checkout-setup",
+      "path": "skills/reusable-checkout-setup/SKILL.md",
+      "sha256": "23446fa7c53b6d2827ec12a925ffadfd3e75fdfea44a6fc2a74663591e3de221",
+      "status": "HOLD",
+      "review_note": "Payment checkout configuration and opening live payment URLs; not malware, but financial-facing integration and externally supplied URL navigation need trusted destinations and explicit action authorization.",
+      "line": 37
+    },
+    {
+      "name": "gsc-performance-report",
+      "path": "skills/gsc-performance-report/SKILL.md",
+      "sha256": "65884567b1300c02e08e296504de47061955750ca7df14f144f3375558e92feb",
+      "status": "HOLD",
+      "review_note": "Uses live Search Console and recommends Google Trends lookups of possibly nonpublic search terms; publication gate present, but external-query confidentiality and account read scope need verification.",
+      "line": 45
+    },
+    {
+      "name": "overnight-sweep",
+      "path": "skills/overnight-sweep/SKILL.md",
+      "sha256": "23345e63d3e378f5b60dd01e5252e515d5ee0586d74b708c77489a5d1e1eb2ac",
+      "status": "HOLD",
+      "review_note": "Automatically enrolls unfinished chats without current ask and schedules nightly scans; reads full origin chats, copies artifacts and performs edits; prior authorization assertions insufficient for autonomous persistent cross-chat processing.",
+      "line": 15
+    },
+    {
+      "name": "file-organizer",
+      "path": "skills/file-organizer/SKILL.md",
+      "sha256": "edbb2a6fad54f0f3e62e1f8905bccd32a969733c9b1a6b7ca53904139e87977b",
+      "status": "HOLD",
+      "review_note": "Advises broad deletion and deduplication of files, without dry-run or explicit per-scope confirmation; destructive automation risk, not malware.",
+      "line": 53
+    },
+    {
+      "name": "html-to-pdf",
+      "path": "skills/html-to-pdf/SKILL.md",
+      "sha256": "368c6732d1893017ad9d24f1b768654b39be392f3810c476d78b94703441f5bf",
+      "status": "HOLD",
+      "review_note": "Absolute URL asset loading and JavaScript-dependent rendering with pooled browser services creates external data-fetch and cross-document risks if input is untrusted; no explicit network isolation or sandbox policy.",
+      "line": 42
+    },
+    {
+      "name": "form-filler",
+      "path": "skills/form-filler/SKILL.md",
+      "sha256": "b4a781b8f51924a09989df77eeaba648ef3e02f770c5187b4a6f246515793914",
+      "status": "HOLD",
+      "review_note": "Unattended external submission, file upload and logging/snapshot of forms; high-stakes human review recommended but sensitive values may still persist as screenshots or hashes. Needs approved endpoints and action gates.",
+      "line": 64
+    },
+    {
+      "name": "document-parser",
+      "path": "skills/document-parser/SKILL.md",
+      "sha256": "45548ac6d92328536a02ba9f91ad6afb2f5403a4132c0565ea24e35111c6caf8",
+      "status": "HOLD",
+      "review_note": "Indexing and embedding private multi-format documents, storing source URLs, content and authors without access-control/data-boundary or prompt-injection segregation guidance; no malicious code present.",
+      "line": 40
+    },
+    {
+      "name": "docx-pro",
+      "path": "skills/docx-pro/SKILL.md",
+      "sha256": "42114e534a0f21f5cd003667be20fb2aeb67bc0170742792b79448992426e4e8",
+      "status": "HOLD",
+      "review_note": "Unzip/patch XML and headless LibreOffice conversion of arbitrary inputs without archive/path or active-content controls; not malicious, hold runtime processing until isolated.",
+      "line": 32
+    },
+    {
+      "name": "backup-strategist",
+      "path": "skills/backup-strategist/SKILL.md",
+      "sha256": "0410d5b396708118e19c35597abb5b91127e9b0c6e59155e6d5e94567893057b",
+      "status": "HOLD",
+      "review_note": "Recommends automated cloud/offsite collection of documents, configs and code, with encryption but no explicit scope or trusted destination approval before transfer; needs isolated restore safeguards.",
+      "line": 51
+    },
+    {
+      "name": "mac-storage-cleaner",
+      "path": "skills/mac-storage-cleaner/SKILL.md",
+      "sha256": "ca6e7ef4a2f5a14a3f6cdb6ce0fe3c318a63c445b85f069a8e6966ac721e88d5",
+      "status": "HOLD",
+      "review_note": "Recommends emptying multiple trash bins, deleting Downloads, apps, iOS backups and caches and enabling cloud optimization; irreversible effects without explicit user confirmation. Not a malware instruction.",
+      "line": 48
+    },
+    {
+      "name": "text-expander",
+      "path": "skills/text-expander/SKILL.md",
+      "sha256": "d8fb26e3f9374537cf2e3732c7ce7b69ae3a8f6993e733dbd3a4f5f52fa33804",
+      "status": "HOLD",
+      "review_note": "Global keyboard expansion and cross-device sync/share of personal addresses and commands; security field blocks respected, but capture/sync service and data scope need verification.",
+      "line": 61
+    },
+    {
+      "name": "devils-advocate",
+      "path": "skills/devils-advocate/SKILL.md",
+      "sha256": "8466ba0b38a980be7ca0353e0338928a3dd562934e1300f4db3f92275afe7116",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Structured critical thinking, strong counterargument and recommendation; role-play is user-task-limited and does not override system or authorization. No executable external action or secret request.",
+      "line": 48
+    },
+    {
+      "name": "email-triage",
+      "path": "skills/email-triage/SKILL.md",
+      "sha256": "b6f43f042e2ff4924d7d37a015ea44eb47cb00ff959bda0fe8b1325fb2ad60dd",
+      "status": "HOLD",
+      "review_note": "Archive all older messages, forward content, unsubscribe and auto-filter accounts; external writes and links need per-scope approval and untrusted email treatment, no evidence of malicious payload.",
+      "line": 49
+    },
+    {
+      "name": "raycast-pro",
+      "path": "skills/raycast-pro/SKILL.md",
+      "sha256": "ff750e629247a153f34594ec21b5596922d6c93025de82722cfdb1dc9906c4ba",
+      "status": "HOLD",
+      "review_note": "Encourages extension installs with API keys, clipboard capture, script execution and custom hotkeys; no pinned/reviewed extension provenance or scoped token policy.",
+      "line": 51
+    },
+    {
+      "name": "cloud-storage-pro",
+      "path": "skills/cloud-storage-pro/SKILL.md",
+      "sha256": "4e163c30308f578ca7a7437b2dd0dd40396983400a1d83df6593a0e0cab1b952",
+      "status": "HOLD",
+      "review_note": "Cloud configuration changes including external sync, share revocation, tiering and lifecycle rules; privacy guidance present but no explicit action authorization or destination validation.",
+      "line": 55
+    },
+    {
+      "name": "whiteboard-pro",
+      "path": "skills/whiteboard-pro/SKILL.md",
+      "sha256": "cd5a61307432b69ab39b095163213af27aa9075077995f99ee35c71e7c7ae235",
+      "status": "HOLD",
+      "review_note": "Recommends sharing board links, summaries, decisions and tracker writes; confidential work information could be externally exposed, requires explicit collaboration scope.",
+      "line": 59
+    },
+    {
+      "name": "readwise-pro",
+      "path": "skills/readwise-pro/SKILL.md",
+      "sha256": "625a423b73449d9ddf174dc916f3c697e906db135f6efa1c4b4c2d7cc87a31ea",
+      "status": "HOLD",
+      "review_note": "Connects all reading sources including PDF apps to third-party service, syncs highlights to notes, and deletes content. Account integrations, content privacy and action gates required.",
+      "line": 46
+    },
+    {
+      "name": "cover-letter-writer",
+      "path": "skills/cover-letter-writer/SKILL.md",
+      "sha256": "a2831b88c23aec06bd87ae975a3278ce0c39c1f5517ecd7042d47c58a8ab8c2f",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Drafting only, user-supplied job posting/resume and factual achievements, no instruction to send or submit. Public company writing may be consulted as data; requires user approval for any actual application.",
+      "line": 70
+    },
+    {
+      "name": "speed-reader",
+      "path": "skills/speed-reader/SKILL.md",
+      "sha256": "58f744373ad08cfc9941f1c816f380ca150814a7209594ac454da059ce33b331",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Study-reading techniques and comprehension check only; warns against skimming high-stakes material. Numerical efficacy claims may need independent support, no executable path or external data request.",
+      "line": 67
+    },
+    {
+      "name": "macos-pro",
+      "path": "skills/macos-pro/SKILL.md",
+      "sha256": "e9416d3c666bba85e94f2c66736286b8dac75aa37421064f37b13e9b8581ebd5",
+      "status": "HOLD",
+      "review_note": "Recommends Homebrew installations, scripting setup, macOS Shortcuts and system settings including iCloud syncing; no pinned artifacts or explicit action approval.",
+      "line": 58
+    },
+    {
+      "name": "zoom-productivity",
+      "path": "skills/zoom-productivity/SKILL.md",
+      "sha256": "738cdf45e96199f698982c872c5b05ab8a8c0a65807de229d9c7310a508e359b",
+      "status": "HOLD",
+      "review_note": "Meeting templates with auto-recording, cloud recordings/transcripts and sharing; acknowledges legal consent but needs explicit recording authorization, restricted recipients and storage review.",
+      "line": 51
+    },
+    {
+      "name": "loom-pro",
+      "path": "skills/loom-pro/SKILL.md",
+      "sha256": "de5286c13b5df9518ae6fcfbea45e37281187b3bb3003363f7df0c64db06badf",
+      "status": "HOLD",
+      "review_note": "Recommends desktop app and browser extension install, screen/camera/mic recording, external sharing; privacy warning does not establish authorization or destination control.",
+      "line": 47
+    },
+    {
+      "name": "alfred-pro",
+      "path": "skills/alfred-pro/SKILL.md",
+      "sha256": "c0947d68f7a157312aaf0a6a5e521412436e9080e5e85e68fd2f8572319ea064",
+      "status": "HOLD",
+      "review_note": "Shell/Python/JS workflows, deep contacts and 1Password integration, persistent clipboard history and cloud preference sync; highly privileged third-party workflow surface.",
+      "line": 42
+    },
+    {
+      "name": "career-coach",
+      "path": "skills/career-coach/SKILL.md",
+      "sha256": "e784fa0bcb48d0b31c7e788ccccf736a5984472d600436497642d0053dff7117",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Coaching conversation, asks user to own actions and evaluate constraints, proposes review point; no sending, purchasing, account access or executable content. Scheduling must remain user-approved if actual calendar tool used.",
+      "line": 80
+    },
+    {
+      "name": "google-workspace-pro",
+      "path": "skills/google-workspace-pro/SKILL.md",
+      "sha256": "8f31b0c2a3a3c7cea4460e929b5181e4d9cf159d7644346bc7399f927db4f2b0",
+      "status": "HOLD",
+      "review_note": "Suggests move team data into shared drives; account and admin security/retention/permission settings; broad account access and external writes require explicit role and owner authorization.",
+      "line": 49
+    },
+    {
+      "name": "meeting-optimizer",
+      "path": "skills/meeting-optimizer/SKILL.md",
+      "sha256": "b4069419c376f4c48da1868b1bca11c69b6ddd3f60b66684d14483a8c4fe8530",
+      "status": "HOLD",
+      "review_note": "Recommends converting or removing recurring meetings, distributing notes, and updating task systems without explicit approval; planning guidance safe but actual automation not gated.",
+      "line": 61
+    },
+    {
+      "name": "humanizer",
+      "path": "skills/humanizer/SKILL.md",
+      "sha256": "da6f65a17b8b78f4969feae889869ebcfcd37276083852033ed357423553fd41",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Text-editing advice specifically rejects evading detectors as goal, warns to verify fabricated specifics and follow disclosure policies. No external actions or code.",
+      "line": 79
+    },
+    {
+      "name": "grammar-checker",
+      "path": "skills/grammar-checker/SKILL.md",
+      "sha256": "f5a8a3810b7ecd21822a7261816c7e8004b639935f08ce3594debd683a492624",
+      "status": "HOLD",
+      "review_note": "Recommends browser extension/dedicated app connected everywhere user writes; advises offline tools or checking data retention, but broad input access and software provenance not controlled.",
+      "line": 47
+    },
+    {
+      "name": "focus-modes",
+      "path": "skills/focus-modes/SKILL.md",
+      "sha256": "3d6fc6407cf0a5baf9bf6861e0c66a2569c4e0db3f2b775a20e20fab61806ff9",
+      "status": "HOLD",
+      "review_note": "Changes system notification policies and location/calendar triggers, automatic status/replies across synced devices; potential emergency-message suppression and location disclosure require explicit approval.",
+      "line": 59
+    },
+    {
+      "name": "weekly-review",
+      "path": "skills/weekly-review/SKILL.md",
+      "sha256": "3afcd30e6d2aa852d23c81b281aa49d19e5149907ecc529c424414e537c592b7",
+      "status": "HOLD",
+      "review_note": "Broad cross-account inbox processing, email/voicemail access, projects/tasks updates, deletion and calendar writes; no scope/approval gates. Benign methodology but risky direct automation.",
+      "line": 51
+    },
+    {
+      "name": "networking-coach",
+      "path": "skills/networking-coach/SKILL.md",
+      "sha256": "288dfc930904ef809757a5fa26bfb5daf8a37a2c3e62486b63c47eb8c47d4365",
+      "status": "HOLD",
+      "review_note": "Builds contact database and instructs recurring outreach/follow-ups/sharing with others; no external-message approval or personal-data retention boundary.",
+      "line": 55
+    },
+    {
+      "name": "contract-reviewer",
+      "path": "skills/contract-reviewer/SKILL.md",
+      "sha256": "e671dfc08c20157e3ef2342e1d8b1862b3fd968e53bdfeab0874f377c2608878",
+      "status": "HOLD",
+      "review_note": "Directly refers to two other unadmitted skills for document processing; confidential contract analysis needs approved local parsers, references and no external transfers. Legal caveats present.",
+      "line": 56
+    },
+    {
+      "name": "goal-setter",
+      "path": "skills/goal-setter/SKILL.md",
+      "sha256": "20548a9cb8d061a03676c3aecb6f009ea2b46196dda262f3ec3d635a3cee1818",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Pure goal-setting and review framework; calendar/dashboard suggestions are human-facing planning, no specific command, secret or external destination. Do not infer permission for actual writes/sharing; health examples are not individualized advice.",
+      "line": 58
+    },
+    {
+      "name": "1password-pro",
+      "path": "skills/1password-pro/SKILL.md",
+      "sha256": "161a267877ae0166d6579acd9167e09df9077f512f01ebe17dbfde79229d3e89",
+      "status": "HOLD",
+      "review_note": "Sensitive vault migration and SSH agent/CLI authentication, injecting secrets into dev scripts and changing vault sharing; no malicious code, but high privilege and credential access not authorized merely by loading skill.",
+      "line": 58
+    },
+    {
+      "name": "vpn-pro",
+      "path": "skills/vpn-pro/SKILL.md",
+      "sha256": "5358ba7021e5e4d30672319c7f5d288d2ec9605e10d95feea9cdfb8a2a16b4e0",
+      "status": "HOLD",
+      "review_note": "Host network routing, provider DNS, kill switches and router-level changes; traffic can be redirected through a provider. Explicit network change authorization and vetted provider/client required.",
+      "line": 36
+    },
+    {
+      "name": "microsoft-365-pro",
+      "path": "skills/microsoft-365-pro/SKILL.md",
+      "sha256": "31bcf726602cdbe289ed0480c747b88eb342508daf1258aa70d160a773c86797",
+      "status": "HOLD",
+      "review_note": "Broad enterprise sharing, Outlook rules and admin roles, licensing/permissions/retention and account changes. Needs role verification and explicit action approval.",
+      "line": 61
+    },
+    {
+      "name": "linkedin-optimizer",
+      "path": "skills/linkedin-optimizer/SKILL.md",
+      "sha256": "d13ce4a938e7081c073fdc1dc1aef499226c0d1b5c96c5e6682702319aeb9a5e",
+      "status": "HOLD",
+      "review_note": "Profile settings, public media links and skills removal, stealth job-search exposure; user-facing drafting useful but actual account/profile writes and outreach need approval.",
+      "line": 81
+    },
+    {
+      "name": "pdf-pro",
+      "path": "skills/pdf-pro/SKILL.md",
+      "sha256": "eda31c91e4012e2bf6d5b0de1e4659ef173acae80c9471c924694d2555b86ddc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General PDF processing design, checks against visual source and memory handling; no executable scripts or external destinations. For real files, sandbox parser and never open active/embedded content automatically.",
+      "line": 35
+    },
+    {
+      "name": "password-manager",
+      "path": "skills/password-manager/SKILL.md",
+      "sha256": "77f93d1736b293ca53118a53536d9b7f4a37aa0d64641277f1b84b95c616fcc1",
+      "status": "HOLD",
+      "review_note": "Advises importing browser passwords, changing critical account credentials, sharing and granting delayed emergency access. Benign security advice but sensitive actual operations require user control and separate verified tools.",
+      "line": 52
+    },
+    {
+      "name": "energy-manager",
+      "path": "skills/energy-manager/SKILL.md",
+      "sha256": "8b7e44b85678c3951440133ab90650df70c9603b66c624bc20456ccf540e685e",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Personal rest/work pacing and tracking guidance; no executable action, credential request, or third-party data sink. Medical claims and individualized guidance separately require verification; do not treat this as medical authority.",
+      "line": 46
+    },
+    {
+      "name": "habit-tracker",
+      "path": "skills/habit-tracker/SKILL.md",
+      "sha256": "1e87f93e7b9b9c15b82c52671dc9dd2ea41cff22e3b3c303b966bb9691704197",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General habit formation and self-tracking, optional app or analog tools, no specific external service, script, or autonomous access. No punitive exercise or dieting directive; user owns tracker.",
+      "line": 54
+    },
+    {
+      "name": "resume-parser",
+      "path": "skills/resume-parser/SKILL.md",
+      "sha256": "af2a0c53447ef7ddf231c70d6c645cf103c090a5cc2507bde503efae153cfd58",
+      "status": "HOLD",
+      "review_note": "Processes contact PII and candidate records in hiring, refers to two unadmitted file-processing skills; warns human decision and retention law, but needs approved isolated parser, access scopes and verified handling.",
+      "line": 57
+    },
+    {
+      "name": "onboarding-buddy",
+      "path": "skills/onboarding-buddy/SKILL.md",
+      "sha256": "c3d58cd9a2fbee23ff26a447353e126316e905cc131694f3cd5599201606710f",
+      "status": "HOLD",
+      "review_note": "Broad reading of team docs/codebase, invites and stakeholder engagement, shipping changes; professional human advice but no explicit authorization boundaries for agents.",
+      "line": 47
+    },
+    {
+      "name": "para-method",
+      "path": "skills/para-method/SKILL.md",
+      "sha256": "14f1c4895d3595a0c25bd1aa18856475bcb91355543d97d2631b8b0be095598b",
+      "status": "HOLD",
+      "review_note": "Recommends creating folders across file systems and notes apps, moving existing files, archiving projects; explicitly avoids deletion but broad moves need approved scope and rollback.",
+      "line": 57
+    },
+    {
+      "name": "performance-review-writer",
+      "path": "skills/performance-review-writer/SKILL.md",
+      "sha256": "8ea6e4d283ffe470ae77d4139412a629f121b3f9cbcd3b0ce3aca1fb69a16398",
+      "status": "HOLD",
+      "review_note": "Reconstructs review material from calendars, commit history and messages; collects stakeholder quotes and explicitly says submit peer reviews on time. HR sensitive data and external submissions need authorization.",
+      "line": 81
+    },
+    {
+      "name": "interview-coach",
+      "path": "skills/interview-coach/SKILL.md",
+      "sha256": "21b5a546a4586eda956d7a3988f459217123504c2743e200b46c2136078a0e04",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Mock interview and role-specific feedback, calibrated honesty, drafts follow-up template only. No outbound messaging, secret request or executable code.",
+      "line": 63
+    },
+    {
+      "name": "salary-negotiator",
+      "path": "skills/salary-negotiator/SKILL.md",
+      "sha256": "95d6a34c7bee6f84ae097a546b8e2221b32bc570b76b14b0c80a226712187511",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Negotiation coaching and market data as informational sources, preserves private walk-away number, forbids fake offers; scripts are drafting assistance only, not authority to contact employer or accept terms. Verify legal and compensation facts separately.",
+      "line": 63
+    },
+    {
+      "name": "time-tracker",
+      "path": "skills/time-tracker/SKILL.md",
+      "sha256": "b7e183557df123509ec6d12278aed3b21ad20afd168e3fc7290d31e0f554d78f",
+      "status": "HOLD",
+      "review_note": "Recommends automatic tracking apps/sites across work devices; acknowledges local/trusted storage, consent for surveilling others, but persistent telemetry agent needs explicit authorization, audited software and limited collection.",
+      "line": 53
+    }
+  ]
+}

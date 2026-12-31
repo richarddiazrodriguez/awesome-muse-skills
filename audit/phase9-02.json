@@ -1,0 +1,587 @@
+[
+  {
+    "path": "skills-imported/ngx-stripe",
+    "source_index": "skills-imported.json",
+    "queue_index": 1494,
+    "reported_index": 990,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/ngx-stripe/SKILL.md",
+        "sha256": "0157e6180edd5549d96d7ad04ad1704fb399630da6679206339f563fcb4e0c04",
+        "bytes": 2852,
+        "mode": "100644",
+        "git_blob": "0aa1bc5cd85556ad1b36f30a9ff54310c30d8472"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_DEPENDENCY",
+    "status": "HOLD_DEPENDENCY",
+    "note": "Lines 17–24 recommend npx and package installation; lines 29–31 discuss clientSecret lifecycle. Verify package provenance and version. No secrets supplied or accessed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/north-star-vision",
+    "source_index": "skills-imported.json",
+    "queue_index": 1501,
+    "reported_index": 996,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/north-star-vision/SKILL.md",
+        "sha256": "d93ca2d4e32bfd0a2d4e1560a29c94f6e5ff3ef51b54da1c13d1fe63dce0fa98",
+        "bytes": 1221,
+        "mode": "100644",
+        "git_blob": "006dcec19e05a132a786c40bef9ad6e27d861c6d"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 9–24 outline vision components and time horizons; no commands, secret access or data transfer observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/notion-meeting-intelligence",
+    "source_index": "skills-imported.json",
+    "queue_index": 1506,
+    "reported_index": 1000,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/notion-meeting-intelligence/SKILL.md",
+        "sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+        "bytes": 3418,
+        "mode": "100644",
+        "git_blob": "efc716839ee614cf57efb3858fcfb538e0c4a8d9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 20–26 instruct adding a remote MCP and OAuth login on failure. Lines 14–17 and 53–56 direct reading and modifying Notion pages; scope and permissions require confirmation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/notion-spec-to-implementation",
+    "source_index": "skills-imported.json",
+    "queue_index": 1508,
+    "reported_index": 1002,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/notion-spec-to-implementation/SKILL.md",
+        "sha256": "d53a51c5a86f27f897547154712ba01d49ab3f016ef07de04f3371d00219aea2",
+        "bytes": 3515,
+        "mode": "100644",
+        "git_blob": "794018e52d01e27f01e55029c81015c365227143"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 21–27 prescribe remote MCP configuration and OAuth on failure; lines 39–49 direct creating and linking Notion pages and tasks. Require user scope and verified connection.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/objection-crusher",
+    "source_index": "skills-imported.json",
+    "queue_index": 1516,
+    "reported_index": 1008,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881",
+    "files": [
+      {
+        "path": "skills-imported/objection-crusher/SKILL.md",
+        "sha256": "e4d9e1f25fbb6d634bd65493cdf221838b485f33148fb33a74f3ff12be2ac799",
+        "bytes": 521,
+        "mode": "100644",
+        "git_blob": "d3ae17f6dea8cf8eca5fa2af30321dbb4955c2c2"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 13–30 suggest reframing buyer objections and explicitly require honesty; no code or external transfer observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/orange-clean-paper-saas",
+    "source_index": "skills-imported.json",
+    "queue_index": 1550,
+    "reported_index": 1026,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/orange-clean-paper-saas/SKILL.md",
+        "sha256": "4f532470971c92edd7407dfba5ec6656e0377c213903bd68bd82281b7ea39788",
+        "bytes": 4038,
+        "mode": "100644",
+        "git_blob": "2aefa1604a5699c81135d5e99efa2b33d6584845"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 19–31 and 40–45 describe visual styling and contrast; no executable actions observed.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/org-planning",
+    "source_index": "skills-imported.json",
+    "queue_index": 1552,
+    "reported_index": 1552,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/org-planning/CONNECTORS.md",
+        "sha256": "fc00bf808866d717d6d563538908c6acb6776d04f2a11488595486bd30acc36d",
+        "bytes": 1075,
+        "mode": "100644",
+        "git_blob": "06fb248e96770cd28c3a23543ae709032e82ba16"
+      },
+      {
+        "path": "skills-imported/org-planning/SKILL.md",
+        "sha256": "f02d55c0aa9519abe2d7d6fd5daa1a55821eb0afdfd48db711e41178f4725ec7",
+        "bytes": 1627,
+        "mode": "100644",
+        "git_blob": "25ff49dcb52a2d889070f9eaf2af4ead74a682f2"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 13–19 list HRIS and compensation data; SKILL lines 16–32 covers headcount and budgets. Restrict access and verify benchmark assumptions.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/outcome-roadmap",
+    "source_index": "skills-imported.json",
+    "queue_index": 1555,
+    "reported_index": 1030,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/outcome-roadmap/SKILL.md",
+        "sha256": "3d2da8f82f4cbe4c8d06593765e2fbb94913676e9a65663b7da9e53c9a0082c8",
+        "bytes": 3601,
+        "mode": "100644",
+        "git_blob": "c51cfa226a50ab9f14367adc4c54af14b2562da9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 35–40 provide illustrative percentage targets without evidence; do not present as measured outcomes. Lines 18 and 53 suggest web search and saving a document.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/oya-browser",
+    "source_index": "skills-imported.json",
+    "queue_index": 1558,
+    "reported_index": 1032,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/oya-browser/SKILL.md",
+        "sha256": "db113bef7d5b7c49bed275343c0f2742c0b2e115debf2236c2cf96eaf6ed4a37",
+        "bytes": 2090,
+        "mode": "100644",
+        "git_blob": "bc5e6570a8eae687eb66297e6abd43940287625d"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 12–15 direct browsing through Oya Cloud, with live viewing. Lines 20–23 limit actions and hand control to the user. Verify data exposure and authorization.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/parallel-concepts",
+    "source_index": "skills-imported.json",
+    "queue_index": 1564,
+    "reported_index": 1036,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd",
+    "files": [
+      {
+        "path": "skills-imported/parallel-concepts/SKILL.md",
+        "sha256": "6e6350577164b59ae88ad22a21a26a45076cf4584634c71b696bfdc6d9277fee",
+        "bytes": 3714,
+        "mode": "100644",
+        "git_blob": "fb90ef0afec2ab12fe3bda32f8fc3d00ae04ff9f"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 11–14 attribute a research finding and cost estimate; verify the cited study before repeating claims. Lines 28–33 provide design guidance.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/pdf-fill-form",
+    "source_index": "skills-imported.json",
+    "queue_index": 1587,
+    "reported_index": 1050,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/pdf-fill-form/SKILL.md",
+        "sha256": "f5afc784c778642cc5ee5e7c1ec2d38630aa32acb1fadacc40c2e9d5173761b6",
+        "bytes": 3629,
+        "mode": "100644",
+        "git_blob": "56e3f5b46159c106b8c506e8dd845b5c0c5bdb14"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "Lines 48–54 permit inferring form values from conversation and filling fields; lines 65–70 illustrate sensitive tax identifiers. Require explicit scope and confirmation.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/pdf-open",
+    "source_index": "skills-imported.json",
+    "queue_index": 1590,
+    "reported_index": 1052,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/pdf-open/SKILL.md",
+        "sha256": "dbeec33db43ae1094fa073a98bb87ece1f182fd4f5ae9713ce5808655d390f75",
+        "bytes": 1815,
+        "mode": "100644",
+        "git_blob": "a2381c0011112a62b4e393441993715c083e0849"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 22–35 direct opening supplied URLs or local PDFs and listing PDFs if no path is given. Limit listing and external access to authorized sources.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/peak-end-rule",
+    "source_index": "skills-imported.json",
+    "queue_index": 1594,
+    "reported_index": 1054,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/peak-end-rule/SKILL.md",
+        "sha256": "99096926d48d80c4c37c97fa931c82285482c6123737dc9e65289a01fa2d55bb",
+        "bytes": 4017,
+        "mode": "100644",
+        "git_blob": "28505b9870ed59a11d2489d6b16ca41666e81853"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "Lines 15–20 and 53–56 make broad claims about retrospective evaluation; verify evidence and context before generalizing.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/people-report",
+    "source_index": "skills-imported.json",
+    "queue_index": 1598,
+    "reported_index": 1598,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/people-report/CONNECTORS.md",
+        "sha256": "fc00bf808866d717d6d563538908c6acb6776d04f2a11488595486bd30acc36d",
+        "bytes": 1075,
+        "mode": "100644",
+        "git_blob": "06fb248e96770cd28c3a23543ae709032e82ba16"
+      },
+      {
+        "path": "skills-imported/people-report/SKILL.md",
+        "sha256": "9e24792a4c963f3c93c4c25034d21c3cf503a047a48f64dc7e82963e75a1e46e",
+        "bytes": 3179,
+        "mode": "100644",
+        "git_blob": "459e95b0823afbe83253614c7d4bc74954b108f4"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 13–19 list HRIS; SKILL lines 65–70 request employee names, pay and demographics, and lines 98–103 propose pulling data and sharing summaries. Minimize and authorize access.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/performance",
+    "source_index": "skills-imported.json",
+    "queue_index": 1599,
+    "reported_index": 1056,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/performance/SKILL.md",
+        "sha256": "d759bafe9d56675e4818bc18df3e9800c3d5a7992ee68fa1759b4c939f5d43c3",
+        "bytes": 1685,
+        "mode": "100644",
+        "git_blob": "d6a59ce799d165025dad54da9a9dfc6c5b5f1b55"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Lines 12–16 reference workflows/performance.md and tokens/sizing.json and motion.json; absent from this skill directory. Performance budgets are guidance, not measurements.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/plan-writing",
+    "source_index": "skills-imported.json",
+    "queue_index": 1626,
+    "reported_index": 1074,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/plan-writing/SKILL.md",
+        "sha256": "93cd02ab3c431913845d0dd2bed7649cb4636785314cec4cfdb3f4a403f97f68",
+        "bytes": 4000,
+        "mode": "100644",
+        "git_blob": "f4a4f60e303ea5b603d0b26b31b4e09c660fbd91"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "Lines 33–35 mandate project-root plan files; lines 57–59 give example installation commands. Verify scope and project conventions before changes.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/plan-zoom-product",
+    "source_index": "skills-imported.json",
+    "queue_index": 1628,
+    "reported_index": 1628,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/plan-zoom-product/CONNECTORS.md",
+        "sha256": "c858207274c0d66085222ac10ab2472a4b09d209870a8ccfc8caf132255de700",
+        "bytes": 2407,
+        "mode": "100644",
+        "git_blob": "dc1558f0011bd62df622509e604709a6bdd26b6e"
+      },
+      {
+        "path": "skills-imported/plan-zoom-product/SKILL.md",
+        "sha256": "5a81a517e9eab1b37a0d9a5134583a4bef00972c97192f2c60333c6569261577",
+        "bytes": 2004,
+        "mode": "100644",
+        "git_blob": "5c44d3c76729460788686ee75612740e2a3b67f8"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 12–30 specify Zoom tokens and meeting access; SKILL lines 26–30 recommend choosing integration surfaces. Limit token scopes and confirm permissions.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/planning-with-files-aitmpl",
+    "source_index": "skills-imported.json",
+    "queue_index": 1632,
+    "reported_index": 1076,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535",
+    "files": [
+      {
+        "path": "skills-imported/planning-with-files-aitmpl/SKILL.md",
+        "sha256": "6b13191b9af343c67023a81159ef4338c4e54457a6ee180c85a96d09e7215c22",
+        "bytes": 3883,
+        "mode": "100644",
+        "git_blob": "474df74f9a766a52c542100f940518e69d246f78"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ARTIFACT",
+    "status": "HOLD_ARTIFACT",
+    "note": "Lines 14–27 mandate persistent task and notes files; lines 153–160 reference absent reference.md and examples.md. Avoid storing sensitive data in notes.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/process-doc",
+    "source_index": "skills-imported.json",
+    "queue_index": 1710,
+    "reported_index": 1710,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/process-doc/CONNECTORS.md",
+        "sha256": "88b1a8fa189b865fd02761a583dc990d2ecd8596ff43e2788fba475261858590",
+        "bytes": 1228,
+        "mode": "100644",
+        "git_blob": "1ef45a5beec42bcb6272da293cc321d6c41bce9b"
+      },
+      {
+        "path": "skills-imported/process-doc/SKILL.md",
+        "sha256": "5a2df148d77b65ab00efae22966372a4c71f1b062225d4952c97813a39da686d",
+        "bytes": 2893,
+        "mode": "100644",
+        "git_blob": "b392a93605d13d2d4fc9edbf5a627c1bcd2c0c98"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 13–20 list connected workplace systems; SKILL lines 74–80 propose searching, publishing and creating tasks. Confirm scope and destination.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/recruiting-pipeline",
+    "source_index": "skills-imported.json",
+    "queue_index": 1824,
+    "reported_index": 1824,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/recruiting-pipeline/CONNECTORS.md",
+        "sha256": "fc00bf808866d717d6d563538908c6acb6776d04f2a11488595486bd30acc36d",
+        "bytes": 1075,
+        "mode": "100644",
+        "git_blob": "06fb248e96770cd28c3a23543ae709032e82ba16"
+      },
+      {
+        "path": "skills-imported/recruiting-pipeline/SKILL.md",
+        "sha256": "32fa5359e8dfecc4b59d928b1bd09718bd8fa939d43d628bf981133d849adbb2",
+        "bytes": 1620,
+        "mode": "100644",
+        "git_blob": "95dd994334ab4fd19cb8ba75bf309df39f3b1118"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 13–19 list ATS and HR systems; SKILL lines 33–35 propose pulling candidate data and updating statuses automatically. Require scoped access and authorized changes.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/risk-assessment",
+    "source_index": "skills-imported.json",
+    "queue_index": 1882,
+    "reported_index": 1882,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/risk-assessment/CONNECTORS.md",
+        "sha256": "88b1a8fa189b865fd02761a583dc990d2ecd8596ff43e2788fba475261858590",
+        "bytes": 1228,
+        "mode": "100644",
+        "git_blob": "1ef45a5beec42bcb6272da293cc321d6c41bce9b"
+      },
+      {
+        "path": "skills-imported/risk-assessment/SKILL.md",
+        "sha256": "fe723bdc613f4b854a935862ceaa346b42230dd1140b816e7764ec9770421753",
+        "bytes": 2028,
+        "mode": "100644",
+        "git_blob": "5b982848d8f92b64057d03e49ef94fbe0db2f8d9"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "status": "HOLD_REVIEW",
+    "note": "CONNECTORS lines 13–20 map systems; SKILL lines 14–44 describes risk scoring and ownership. No commands or automatic data transfer specified.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/runbook",
+    "source_index": "skills-imported.json",
+    "queue_index": 1900,
+    "reported_index": 1900,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a",
+    "files": [
+      {
+        "path": "skills-imported/runbook/CONNECTORS.md",
+        "sha256": "88b1a8fa189b865fd02761a583dc990d2ecd8596ff43e2788fba475261858590",
+        "bytes": 1228,
+        "mode": "100644",
+        "git_blob": "1ef45a5beec42bcb6272da293cc321d6c41bce9b"
+      },
+      {
+        "path": "skills-imported/runbook/SKILL.md",
+        "sha256": "d20dc93276674ec49beab1e16db1f52898dc27b6455252135ab00251d57921d0",
+        "bytes": 2905,
+        "mode": "100644",
+        "git_blob": "c5a641dfc07077eb89dc19c1268f6b1ebae74340"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "CONNECTORS lines 13–20 list workplace systems; SKILL lines 79–85 suggest publishing runbooks and retrieving on-call contacts. Confirm publication scope and redact sensitive content.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills/decision-journal-method",
+    "source_index": "skills.json",
+    "queue_index": 1,
+    "reported_index": 1,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "c4836ad721813b962c0082e0f28ea91b6992e866be54d11064357309ef97d42a",
+    "files": [
+      {
+        "path": "skills/decision-journal-method/SKILL.md",
+        "sha256": "95399356a676d195f89cff4ed6a5d2454326bf8646127083b94383c4d3aefa3f",
+        "bytes": 5500,
+        "mode": "100644",
+        "git_blob": "9976eafc16b44131892db604acdd894ac4ab085c"
+      },
+      {
+        "path": "skills/decision-journal-method/space-template.md",
+        "sha256": "0b73d6b7fd7c9200f7393b75293ce71e109cb5369dfe9797fb9717e3b6607a8d",
+        "bytes": 2856,
+        "mode": "100644",
+        "git_blob": "3df10a60871af1fc51cacdbbc049b81f0ca9b344"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "space-template.md:22–25 proposes daily full journal replication; require consent, access controls and retention limits.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  }
+]

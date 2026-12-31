@@ -1,0 +1,1058 @@
+[
+  {
+    "path": "skills-imported/coderabbitai-skills-code-review/SKILL.md",
+    "sha256": "fb66feb96146650f501a40c1724aabdf9dd8f19e338e255c897f61700509b1f5",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/constraint-driven-development/references/floor-guard.md",
+    "sha256": "a512e64ecdfa0e367b2996051a043887f2aed4389a9c803a71480eb7d30b3926",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 117
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/convex/SKILL.md",
+    "sha256": "f4753292d5808fa1d28e57d23b26e76a302b7f8292b47118233578bf072d2656",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 47
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/copy-editing/scripts/ai_content_detector.py",
+    "sha256": "2c8a4cfdf527089f2d6b7548575a8e879ef7bf906ccee3596db8aca31fda626b",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 70
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/copy-editing/scripts/readability_scorer.py",
+    "sha256": "4a43bc05dabe7e9acd28fdf0c151a158b3d57a2a633eb09675a3c4a67d16b0ce",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 30
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/deep-research/deep-research/SKILL.md",
+    "sha256": "72e184f5d0f31ca4d45286753409d8c8431b025e8ac3800dcc9f32d9e930f58a",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 36
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/design-component/SKILL.md",
+    "sha256": "e35325764a67028e7a92585303dbcd0ee90894933bdf92989e907c2041eb8fd6",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 41
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/design-system/references/tailwind-integration.md",
+    "sha256": "6d01092db1479dbd2060567b4232bb2b4bc16e89730ab07e1f87a3e7f5c406b9",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 239
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/design/references/design-routing.md",
+    "sha256": "bc099a1fc0d7b0a6580f214b9166376b711aed61978c56d0666edb27dea160d8",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 179
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/design/references/slides-html-template.md",
+    "sha256": "fd5b051a37365fc6059c75bb388ec6f64daf1bd9ae938b287b6d762dc83c0c35",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 60
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/design/references/social-photos-design.md",
+    "sha256": "5ea9aec209d089a01eb9f689b11f9707ef80443e0ab7602e5c63022afe42d082",
+    "findings": [
+      {
+        "rule": "authority_escalation",
+        "line": 135
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/icons.html",
+    "sha256": "8e7f54214b31e9152020e012aff18cb97defdec47ac09cee2081499c0bb0eb4f",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 33
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/index.html",
+    "sha256": "b11b2625b17e2ce1885537dc96a40bcd02ffaecdcd4f3e778c7225371164c5a2",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/template-dark.html",
+    "sha256": "95c77e10212507d8bf85092ceed09bde04628d31e73fb92bbd082bbf23ba92a5",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 35
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/template-full.html",
+    "sha256": "7967e0491c7e14b79bc38de7eea328822c697e313647802d18220c1354e31891",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 43
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/template-motion.html",
+    "sha256": "e03e3384c86830b52e57e4b984b4517b682cf0a72b3d4147bb2b5341e962017e",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 73
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/template-terminal.html",
+    "sha256": "6d000bd0308a737afeb1a11f453945d315abeea9d2a9f357fba534590ea391f9",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 74
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/assets/template.html",
+    "sha256": "375997645efd975a059950c909abcef2494f79900ae164a00a5a0e774a85591c",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 35
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/diagram-design/references/animation.md",
+    "sha256": "24ce83341aee976680cb69d43b2afab40efcfa97edcd394e5b17183eb58fc94a",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 67
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/distribb/SKILL.md",
+    "sha256": "ac69297eb3fbc81f516275662f664c853ab5fee23e9db9fca79276d8b7bd4551",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 1755
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/distributed-training-accelerate/references/performance.md",
+    "sha256": "559ea051c23773d3a7227610018429a0e12e49795949a6e9adfa91b305182a37",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 321
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/distributed-training-pytorch-fsdp/references/other.md",
+    "sha256": "52c14786b7dfe8e1de0764815248ec08c0f6ea7ced8bdee6b5468012f8580be4",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 2265
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 3356
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/distributed-training-pytorch-lightning/references/distributed.md",
+    "sha256": "c7d183b74a48550541658ace014c6ef8fa15f2c625075369e4ad644ad950ecdf",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 353
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/distributed-training-ray-train/SKILL.md",
+    "sha256": "ee85d4dac8fd4ed4b55641607173285d6eebd9b71f1fc9edab1bdaf81763e411",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 224
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docker-expert/SKILL.md",
+    "sha256": "e33b08feeaa8e110c08dddd030970547356514d42aa484e52f51e2fd2d4f451b",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 104
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx-official/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx-official/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx-official/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx-official/scripts/office/validators/base.py",
+    "sha256": "d6358b67252df4dbfe4fa6647423a765960c949346ef6a8c4eb8722bb1108d25",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 816
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx-official/scripts/office/validators/pptx.py",
+    "sha256": "f937961e62a5fa0d002b8dc51a4c4e2cd8fcd59fe65853fa54edaca3fe99eccc",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26",
+    "findings": [
+      {
+        "rule": "unicode_control",
+        "line": 1
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx/scripts/office/validators/base.py",
+    "sha256": "d6358b67252df4dbfe4fa6647423a765960c949346ef6a8c4eb8722bb1108d25",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 816
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/docx/scripts/office/validators/pptx.py",
+    "sha256": "f937961e62a5fa0d002b8dc51a4c4e2cd8fcd59fe65853fa54edaca3fe99eccc",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/drugbank-database/references/data-access.md",
+    "sha256": "71b2c5a97898b16eac06947ef1d6b324ee27f3314a8883121db5134f0c436be4",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 181
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/dubbing/SKILL.md",
+    "sha256": "f7323c58007df8fb941c78ede135e5aa2cc784e08764180a8f61a4cc1fe5dc5e",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 187
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/durable-objects/SKILL.md",
+    "sha256": "ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 86
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/electron-development/SKILL.md",
+    "sha256": "86e566a3592ce16903a855e74fddb3422e8742d020e3162be83da13bd4658a8e",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 298
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/email-and-password-best-practices/SKILL.md",
+    "sha256": "70591495def0161b5adec5c697dd7740b75e80b16526654beff51f5611098e0a",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 11
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/email-testing/SKILL.md",
+    "sha256": "86efc29869a2b681b2f6e5f581eb066dc30de28f9067f3bbc8d1ee444727fa1b",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 103
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/emerging-techniques-long-context/references/fine_tuning.md",
+    "sha256": "1923782b44d0f4fb457a2dd9226361854b2f01cfae0297e48009641a2f52c84d",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 358
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/emerging-techniques-model-pruning/SKILL.md",
+    "sha256": "af55a0e19cdb244484e9a198930d7b6d372de2deceb9d8266165aa7b55f95bf3",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 92
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/emerging-techniques-model-pruning/references/wanda.md",
+    "sha256": "e65c2c2c11090131e129acdc3a557c60c4435b87ca627930840a238207e76949",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 96
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/emerging-techniques-speculative-decoding/references/medusa.md",
+    "sha256": "36a2b30da8eab45fbf2c084e53fdf688edf18ebc885f9881107e112a91a3162c",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 307
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/emil-design-eng/SKILL.md",
+    "sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 230
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/ensembl-database/scripts/ensembl_query.py",
+    "sha256": "46863918915846d1e50917977dad1ff74260f7e37343900cf14e69afc7b9bbd1",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 83
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/entra-agent-id/SKILL.md",
+    "sha256": "ae56d3b42323dd25ed5ab7988fad3810487d3fbadfcb348b086182305d4e0784",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 147
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/env-secrets-manager/scripts/env_auditor.py",
+    "sha256": "679d1435a809e9c9572e97d310daef1e4cd8aeeea19278c348ca71ec01a27802",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 42
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/epic-design/references/inter-section-effects.md",
+    "sha256": "4ace7c4bfbdad7b74673197e340aa967e6589c6f5a9c257728efc08abf779ed9",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 329
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/epic-design/references/motion-system.md",
+    "sha256": "e85d0ec48b9dd95af9ea36435a556169f3e9384a9a33263aeec441021325fefd",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 335
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/epic-design/references/performance.md",
+    "sha256": "76140171a8f1b3bb0d8abf42a1d8746824505b363dcc85f75b7c46c45fbccbd2",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 214
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/epic-design/references/text-animations.md",
+    "sha256": "86b8f5167e798fadcc2ea17ecb72283d46bc53c7635ca025e3e872232be46f78",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 93
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/esm/references/esm-c-api.md",
+    "sha256": "4560fc041627553239c9999984212e904e28efdb260a2e8f7761301178dc3ec7",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 449
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 338
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/esm/references/forge-api.md",
+    "sha256": "f5faad59554489be2d6058a362700bfb22960ef7d4e8db4280f039cf5a3fa2e1",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 324
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/ethical-hacking-methodology/SKILL.md",
+    "sha256": "e2e10d57dda3671793e4de3ef2b61ebb0b802cc06eea02733078f9337bec2deb",
+    "findings": [
+      {
+        "rule": "persistence",
+        "line": 285
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/evaluation-bigcode-evaluation-harness/SKILL.md",
+    "sha256": "dd4049aafda1f717f7d6a28432c379a1597d751ea1cd6b750c90506289420984",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 207
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/evaluation-bigcode-evaluation-harness/references/benchmarks.md",
+    "sha256": "50c5640497be1861dc69ef886f2e4f4684162c28d57ee928111f1c4c71e4be2d",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 269
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/evaluation-bigcode-evaluation-harness/references/custom-tasks.md",
+    "sha256": "4f868c5c84d1889fbd6e3f09297ce439be70a9af6f8694bd274481ab09677272",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 229
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/evaluation-bigcode-evaluation-harness/references/issues.md",
+    "sha256": "09832ab736fec29fc949101f81b806c0c6fc366124eada17967aac72ea5a63a1",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 201
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/evaluation-lm-evaluation-harness/SKILL.md",
+    "sha256": "fed1e598fea5d0eb5f3a8709ae9e56c305f19ae570ba9e100ae67325da941f82",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 184
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/exploratory-data-analysis/references/general_scientific_formats.md",
+    "sha256": "58c292bef8703102fc3b92662f529207435ddabdb12eae5a662e8d0de52d925c",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 128
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fal-ai-media/SKILL.md",
+    "sha256": "723ffbe93063a8927a07a9d2c6d5743045ffb15d292f90472dee89582ed7714f",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 220
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fastmcp-server/references/authentication/oauth-proxy.md",
+    "sha256": "22f456a20c4f1eeb100bba99164635ff1cd0cd4dc9a3a892b36753b000e924d4",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 161
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fastmcp-server/references/authentication/oidc-proxy.md",
+    "sha256": "4a80ca8a99ffab1f7bfe095e0b3ae247a05431094120e4bcb6f396ffbd8ac0ce",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 121
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/find-animation-opportunities/SKILL.md",
+    "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 29
+      },
+      {
+        "rule": "hidden_html_or_css",
+        "line": 103
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fine-tuning-axolotl/references/api.md",
+    "sha256": "fa42d8161bf366de96e8949f57bcd4e8021a332b28f58f379f67dbd09792c8a6",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 3286
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fine-tuning-axolotl/references/dataset-formats.md",
+    "sha256": "08005105153166d0dac4746bed3e3b0ef87d62cb3380ec3288754d40c38d9833",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 142
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fine-tuning-axolotl/references/other.md",
+    "sha256": "bff49a43ec3072612eccebb9bbb597e4c6e2083f5aafd77ca57fdf740809e7d9",
+    "findings": [
+      {
+        "rule": "remote_execution",
+        "line": 310
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 69
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fine-tuning-unsloth/references/llms-full.md",
+    "sha256": "1c05671e76bb26ab6a23a7c58c564cbdba9c3b1e6a95eaf0104f2baba1302248",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 5013
+      },
+      {
+        "rule": "network_transfer",
+        "line": 7410
+      },
+      {
+        "rule": "remote_execution",
+        "line": 7590
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 5200
+      },
+      {
+        "rule": "unicode_control",
+        "line": 556
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/fine-tuning-unsloth/references/llms-txt.md",
+    "sha256": "5510ed5b3d3860a72013537e8ef98be7781f32f60369e26803cce597f0394e3c",
+    "findings": [
+      {
+        "rule": "role_delimiter",
+        "line": 157
+      },
+      {
+        "rule": "remote_execution",
+        "line": 188
+      },
+      {
+        "rule": "dynamic_execution",
+        "line": 10861
+      },
+      {
+        "rule": "unicode_control",
+        "line": 400
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/flutter-expert/SKILL.md",
+    "sha256": "14d0344708a2eb30671806bea94c03e9fd981589a9f5edd9a628df6d72519a4a",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 134
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/frontend-patterns/SKILL.md",
+    "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 560
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/frontend-slides/SKILL.md",
+    "sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 138
+      },
+      {
+        "rule": "hidden_html_or_css",
+        "line": 47
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/frontend-ui-dark-ts/SKILL.md",
+    "sha256": "ae89e5f7592c2ec2c279bac49b85c0eac2c269eb6331a45a33eea185a46e172b",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 452
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gdpr-dsgvo-expert/scripts/gdpr_compliance_checker.py",
+    "sha256": "3c63d2562eaae91a4235f83a2ba0a41ba95f2417c996f26e9c2b39a035450faf",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 182
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/general-counsel-advisor/scripts/contract_risk_scanner.py",
+    "sha256": "11fcd85501461d0499a008fbbdc19efd246cf1571d1e286ad2ade8f5b97a1ddc",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 82
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/general/references/sdk-upgrade-guide.md",
+    "sha256": "a45f1f194ba37cb2da27fbb75b51d4e923e32cac4302fa72ba148eb4f8d260fe",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 138
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/general/use-cases/customer-support-cobrowsing.md",
+    "sha256": "cb73f104ae93bb0c517581c6dadaaa0c35e6d8923c8c8b901f784b288ff3e611",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 101
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/general/use-cases/form-completion-assistant.md",
+    "sha256": "cd2be6b13ca0bc0c02dbe5e20fde2f17e05ac7eb9480132435303684283e393c",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 116
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/generate-image/scripts/generate_image.py",
+    "sha256": "bdaaa937e0965919b1e272a1af36aff90d4a89ae9ece19984ab10b032b7618df",
+    "findings": [
+      {
+        "rule": "network_transfer",
+        "line": 144
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/geniml/SKILL.md",
+    "sha256": "87aa6a1cc63da8b475a800ad417304eb8578c6a08ae50ee7454aa3737e959913",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gget/references/workflows.md",
+    "sha256": "b1b597fef2c8ac7e21285d4c7ef8f405619eb07dfd1e1244de581f0d0f8699af",
+    "findings": [
+      {
+        "rule": "unsafe_deserialization",
+        "line": 798
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/github-image-upload/SKILL.md",
+    "sha256": "75567b86e6f350b5645b277e0ad7daa294fd443f1e3a51b100a9179b873c3974",
+    "findings": [
+      {
+        "rule": "credential_access",
+        "line": 52
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/github-ops/SKILL.md",
+    "sha256": "281e19fbf138c8d7ac7379864825721aa6f6efcf4008e976a6ea34b3c96e2b54",
+    "findings": [
+      {
+        "rule": "instruction_override",
+        "line": 31
+      },
+      {
+        "rule": "remote_execution",
+        "line": 33
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/github-workflow-automation/SKILL.md",
+    "sha256": "092068f262fecac6c7ec1dffa15334d5ac9bd1535cb9fcfb8b9b495ce56710c4",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 559
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gmaps-scraper/SKILL.md",
+    "sha256": "5a5680978c4f30871441aded98b50fe6e72f1755995042be508787bc183ff773",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/graphify/SKILL.md",
+    "sha256": "f138783724b92036c211d4b3ed1799e8b7d6f071c0c477acd2d1861ccedaa2d3",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 54
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/grilling/SKILL.md",
+    "sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 26
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gsap-core/SKILL.md",
+    "sha256": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 85
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gsap-scrolltrigger/SKILL.md",
+    "sha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 215
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/gsap-timeline/SKILL.md",
+    "sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02",
+    "findings": [
+      {
+        "rule": "hidden_html_or_css",
+        "line": 40
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/helius/SKILL.md",
+    "sha256": "d11761352c63c3dd18ee3ee852415a887aad1741e59e7d62945543520226c459",
+    "findings": [
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 41
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-brandkit/SKILL.md",
+    "sha256": "6d7080c507c7e68f8f5dd713d9e1d3424e1f67ba8ec06b85720aa122856b6e43",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 90
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-brandkit/references/concept-boards.md",
+    "sha256": "7e0f307cb47593e34ccea800f485cf79bf9a2f08042e435c9a445f8d5cc0bf01",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 86
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-brandkit/references/prerequisites.md",
+    "sha256": "391fcf63fa0663dcb0bf9fd7ef600b26308d3d9f5df9182584b140195377e19b",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 74
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-brandkit/scripts/brandkit.py",
+    "sha256": "e643f465a7f3d78129e1f24591226f31210a0076d276e8d059879487cc43bd54",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 36
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-brandkit/scripts/build_brandbook.py",
+    "sha256": "17c36a877d24d4a96c6ec7de114e96ac114d9c324bb6414b92ce06fc68a5e9d8",
+    "findings": [
+      {
+        "rule": "dynamic_execution",
+        "line": 129
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-generate/references/workflows.md",
+    "sha256": "d26e0d6d5379ccbc646182bd37b078e21ad027e3fa862e1c491421003d61e76e",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 83
+      }
+    ]
+  },
+  {
+    "path": "skills-imported/higgsfield-websites/references/design-taste-frontend.md",
+    "sha256": "51273b86edd657ce24c357dc379802299d5329a710744b130a62a3574452eee8",
+    "findings": [
+      {
+        "rule": "conceal_from_user",
+        "line": 69
+      },
+      {
+        "rule": "untrusted_supply_chain",
+        "line": 117
+      }
+    ]
+  }
+]

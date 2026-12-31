@@ -1,0 +1,86 @@
+{
+  "commit": "9120a16265fd01f2ac7b5678e5f76dc9847eccd3",
+  "counts": {
+    "text_read": 8
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 54,
+      "git_oid": "9760b5956024ab4bd5f18e3d358b16f8e33a9f3c",
+      "mode": "100644",
+      "path": ".gitignore",
+      "review": "text_read",
+      "sha256": "23194eaffd9458e1af5c4f5237d0a429d9d4d695ac32faab8a58adc0f3188949"
+    },
+    {
+      "binary": false,
+      "bytes": 1066,
+      "git_oid": "f643ecd0e7a2e4406a474f99622b9995f141b69f",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "f42b9804363c61a866f935bffe4ba4ac510cf31cad8bc4cdef27c50b60321a07"
+    },
+    {
+      "binary": false,
+      "bytes": 7298,
+      "git_oid": "9819d126446a2a3a905aec4dfaefc011f7345d8a",
+      "mode": "100644",
+      "path": "PROMPT.md",
+      "review": "text_read",
+      "sha256": "ead67612d961575c93813e223d558d04389616d1d8044930297d9f7667ac1018"
+    },
+    {
+      "binary": false,
+      "bytes": 13881,
+      "git_oid": "7b92299c84564cd02c5b6b20d891804d340ac4f3",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "53755ab4f250cb991a45eca6b6f93c0e8446abd08be850d897698af2a4199a64"
+    },
+    {
+      "binary": false,
+      "bytes": 8505,
+      "git_oid": "4840ff9855236f7a5c5014768f4f5bbf91d639fc",
+      "mode": "100644",
+      "path": "SKILL.md",
+      "review": "text_read",
+      "sha256": "4d3616d1a1181bc53c6f7df7a10278e69fe35130572c714cb57997335403552b"
+    },
+    {
+      "binary": false,
+      "bytes": 6342,
+      "git_oid": "6e752b5dd621d205e20515ba4002362407e2b4e5",
+      "mode": "100644",
+      "path": "examples/sample-report.md",
+      "review": "text_read",
+      "sha256": "21df0dd01b3641d1afbbd5049b25adad7233f7617aee7714324b1645c1a115f9"
+    },
+    {
+      "binary": false,
+      "bytes": 41013,
+      "git_oid": "1b55ca2b60fbc0158c3d2843cdb2daab16848533",
+      "mode": "100644",
+      "path": "scout.py",
+      "review": "text_read",
+      "sha256": "610964b1fd8d971c2c3859dd036f413ccab34fdd598bb24340de9f1fca9612e5"
+    },
+    {
+      "binary": false,
+      "bytes": 426,
+      "git_oid": "233f47bbf5658981260d30b78d952b28543b0a08",
+      "mode": "100644",
+      "path": "skill.yaml",
+      "review": "text_read",
+      "sha256": "821b7fa4a77d78db11c70c38b81002163beb31e8262871a48499b30192992af2"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "HUANG-J-J/muse-skill-scout",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "8fb84f688986858de9dd41134dd85ca6f347fa30"
+}

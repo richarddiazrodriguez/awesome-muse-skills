@@ -1,0 +1,150 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase9-00.json",
+    "phase9-01.json",
+    "phase9-02.json",
+    "phase9-03.json",
+    "phase9-04.json",
+    "phase9-05.json",
+    "phase9-06.json",
+    "phase9-07.json"
+  ],
+  "skills": 166,
+  "counts": {
+    "HOLD_PRIVACY_FIX": 66,
+    "HOLD_SAFETY_FIX": 12,
+    "HOLD_DEPENDENCY": 24,
+    "HOLD_REVIEW": 30,
+    "HOLD_ACCURACY": 23,
+    "HOLD_ARTIFACT": 11
+  },
+  "checkpoints": {
+    "cb9b4b5053fe863664a07b9cd0caf0e1ef5c24c1cbaeea8ec95a8e7b7babeffd": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "7a20f6c2d1a2e29bb68f85fc5c7a45ab6582cd55c6d970fb7ab6ae3d85de6535": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 10
+    },
+    "437138bcd1ca4dc11843d771bab59232375065157a2079c47065750d9aed544a": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "bf69d49d6cfcf358a971bf2f8cde138bd3678e9eeb12e8f5748560c037664a81": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 9
+    },
+    "043b90ee090c0b85a0801d637010b5cdd89194b8515f5621417af134d2f78881": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 12
+    },
+    "767081102dd1cd45c72cc66c5216f8adab649e874bd0da4a28f1b11822206370": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 9
+    },
+    "fe3ccb8703343a7c493040ef0d5cbcfb7979a8f927f03727e80ae82fb5383b10": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 5
+    },
+    "18507422b535afce5c71fd98fd3b0dc5d9a039559b4b277af4300c64452d1ce3": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 6
+    },
+    "c4836ad721813b962c0082e0f28ea91b6992e866be54d11064357309ef97d42a": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 8
+    },
+    "031ae159dfe0510e2e0d6de30d20e9e1c33ba07d6825fb2cd8d705f5349cdc49": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 10
+    },
+    "2fb89494b0c04f09cf9a818db10a9d22af196efb056eda4650a5947565eab52e": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 17
+    },
+    "2e4f6d1c48b6b286eaf688f6f60733014f55cf97b180caa05d225823feebfa5b": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 13
+    },
+    "5e0582c813ee0c197b43db59d2ec2d2318790cf56fefad6cf6544da3058d3d28": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 4
+    },
+    "721e04075e177fd2a69f994958cd4a0aba3c0eb9288ada4a3b67350c2831d679": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 7
+    },
+    "bbb972c90c23d0ac0cfc23cdc17e98d84cbed17f24414f03b1a64269e3f78f07": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 6
+    },
+    "74a13fc5f13adc939507f3b01da6eddd9d1c4fdb5abfc68312c1f3f87632958c": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 3
+    },
+    "79e4ce51f7340f4d05598669f60902368ffd99a347db7f5da95320d9464384af": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 4
+    },
+    "843c353011afde0da567b9275dfc52818dba05a8d6b5945c67a25dd96da2da5e": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "a16635160bc2d2c2fe9805864b101502edfe128d12b6fe44f1648ffd7d695759": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "970bada7f82cd718bd4a4f7420c7bfc5d0b3f41584c757bcf6ed12310b7f9aa7": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "8b160cf9672fa690bbeea876916d2c4a9ae07898b52b141d19d4f7bbfaea9b99": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "55307c5cbcfa857c583d0aa9ed6370ba2288680d928d8f58ec4cfe06b2a21e87": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    },
+    "4ca5a149262fde3fa08b0686c51979fa6d92111f798657ad2ed8729f01b4f0ab": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 6
+    },
+    "63710f8083383548e4975b5a3b97338400080ece1ed383ac3d8e136c573a10c5": {
+      "agent": "queue_a",
+      "model": "gpt-6-luna",
+      "count": 2
+    }
+  },
+  "scope": "full_tracked_text_static_or_artifact_hold"
+}

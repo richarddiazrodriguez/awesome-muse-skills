@@ -1,0 +1,189 @@
+[
+  {
+    "path": "skills-imported/contact-research",
+    "source_index": "skills-imported.json",
+    "queue_index": 564,
+    "reported_index": 564,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/contact-research/CONNECTORS.md",
+        "sha256": "76b121982eaaef87df71a3b6639050019064716c17aaf051236a4ed916316857",
+        "bytes": 1346,
+        "mode": "100644",
+        "git_blob": "ec3b9019d1a504e1bdb53ee87c7597d427f2b035"
+      },
+      {
+        "path": "skills-imported/contact-research/SKILL.md",
+        "sha256": "6d312e721c18ded989b1aa515a56f6e4621703660390b44ae59e033c5b08d4e4",
+        "bytes": 5802,
+        "mode": "100644",
+        "git_blob": "22d9f29f409ceaadcc66753bb36a8e5c77f78ec5"
+      },
+      {
+        "path": "skills-imported/contact-research/references/contact-signals-guide.md",
+        "sha256": "ab364d6f20c2e90f8caf2ea6911a5a92a34f3a1bd145ff1d9bf2cd763deae5c9",
+        "bytes": 2396,
+        "mode": "100644",
+        "git_blob": "b0a853d746144c39c6df68e1671a5913e95d1d81"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 27–47 and 56–62 requests contact activity, website visits and inferred personas; reference lines 35–41 describes persona labels. Restrict collection and distinguish inference from evidence.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/crm-hygiene-check",
+    "source_index": "skills-imported.json",
+    "queue_index": 624,
+    "reported_index": 624,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/crm-hygiene-check/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/crm-hygiene-check/SKILL.md",
+        "sha256": "56becbfcf9e206d857da37baad2a5f5a0fb5ae11705a9e720d74f261a53d6bec",
+        "bytes": 7940,
+        "mode": "100644",
+        "git_blob": "be6877f7d03aee96750a86e860f22ed8bc130985"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 45–58 reads opportunity records and contacts; lines 77–95 proposes changes. Confirm scope and user acceptance before write handoff.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/customer-health",
+    "source_index": "skills-imported.json",
+    "queue_index": 640,
+    "reported_index": 640,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/customer-health/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/customer-health/SKILL.md",
+        "sha256": "16d500ab2116e5221b6b68be2e355673f94b0eae7683c5fe84ba8fdf441e9151",
+        "bytes": 8747,
+        "mode": "100644",
+        "git_blob": "d720476ebf6b9682e8da8ea3824f3c36d9bb40fd"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 54–63 gathers account, email and calendar signals; lines 79–86 proposes CRM updates. Limit access and verify evidence and permissions.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/customer-voice",
+    "source_index": "skills-imported.json",
+    "queue_index": 644,
+    "reported_index": 644,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/customer-voice/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/customer-voice/SKILL.md",
+        "sha256": "11e41ea93c364fdb6ca4e28313c54d588dd6acbde45591c664ecd8cd8e77cc85",
+        "bytes": 7578,
+        "mode": "100644",
+        "git_blob": "872a8937c228a0ce1874c296073451f7c9c96195"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 52–69 searches transcripts and email; lines 74–86 includes named verbatim quotes. Verify scope, consent and disclosure.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/deal-review",
+    "source_index": "skills-imported.json",
+    "queue_index": 682,
+    "reported_index": 682,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/deal-review/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/deal-review/SKILL.md",
+        "sha256": "94e6a41b259b1b309243fcedda3822e2d433b892e36ead1e52ac69cba98b2f2e",
+        "bytes": 8267,
+        "mode": "100644",
+        "git_blob": "41f2b560f3d8eaa7cb37f23f451c91679ec88b97"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_ACCURACY",
+    "status": "HOLD_ACCURACY",
+    "note": "SKILL lines 60–80 assigns probability adjustments with fixed weights; verify calibration against historical outcomes. Lines 94–99 require evidence before updates.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  },
+  {
+    "path": "skills-imported/deal-slip-scenario",
+    "source_index": "skills-imported.json",
+    "queue_index": 684,
+    "reported_index": 684,
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_a",
+    "checkpoint_sha256": "188f20e619e0358db763c6afb6af2be6c98585b7c31d57ee4de95f23d0f2dea5",
+    "files": [
+      {
+        "path": "skills-imported/deal-slip-scenario/CONNECTORS.md",
+        "sha256": "4b5e8fca9aefc4ff1bb25e87071d9e782e160eb18becdb648a3854b2486a1b51",
+        "bytes": 2533,
+        "mode": "100644",
+        "git_blob": "6811148fc94ef9c7c917f9fd296d8919184e645c"
+      },
+      {
+        "path": "skills-imported/deal-slip-scenario/SKILL.md",
+        "sha256": "43e0970c67e36d2f56d06ba8cc8bb178e3a566a67c37011638197b00acaecfae",
+        "bytes": 7829,
+        "mode": "100644",
+        "git_blob": "22f09c36db035683e7cd06a1fdd64d8db66310f7"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_PRIVACY_FIX",
+    "status": "HOLD_PRIVACY_FIX",
+    "note": "SKILL lines 50–70 reads pipeline records and models scenarios; lines 102–105 hands off any changes. Verify scope and distinguish assumptions from actual results.",
+    "scope": "full_tracked_text_static_or_artifact_hold"
+  }
+]

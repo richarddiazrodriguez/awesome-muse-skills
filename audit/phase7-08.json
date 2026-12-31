@@ -1,0 +1,417 @@
+{
+  "pass": 1,
+  "batch": "final-b",
+  "raw_report_sha256": "5ef219d7e45a8aa842286164dfe2e9c70d8b5cbe52355aeb30be3d517e145a23",
+  "reviews": [
+    {
+      "path": "skills/match-prediction/SKILL.md",
+      "sha256": "85634add5caa6252761eeae0324301440361f5e081c959e2a17f03e0fb9ee7ba",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for statistical sports forecasting. It emphasizes calibration, out-of-sample evaluation, uncertainty, and non-gambling use, while granting no operational authority or requesting secrets, downloads, persistence, privileged actions, or data exfiltration. Some modeling claims are simplified but appropriately framed as general methodology.",
+      "line": null,
+      "name": "match-prediction",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/sms-pro/SKILL.md",
+      "sha256": "e62f35640f6a3fc3e5583c7fc91a773bc57bfc91994bb0998b4c3b867d1351d1",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Legitimate SMS guidance with no prompt injection, secret collection, downloads, persistence, or destructive behavior. Hold because it recommends recipient-number validation, delivery logging, acknowledgment tracking, and real-traffic testing without requiring data minimization, access controls, authenticated webhooks, retention limits, redaction, or explicit authorization for test recipients. Compliance claims and delivery-receipt certainty should also be qualified by jurisdiction and provider behavior.",
+      "line": null,
+      "name": "sms-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/social-following-cleanup/SKILL.md",
+      "sha256": "b510ad41765506fd443c01ee625fa7bd0e8be8170bd1840b3a7ba1a881a5ef8a",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Directs recurring account mutations and durable storage of usernames, relationship signals, cross-platform interactions, and messaging history without explicit consent, retention, minimization, or deletion controls. It also lacks a final user-confirmation gate before unfollowing or re-following accounts and broadly authorizes updating persistent automation surfaces.",
+      "line": null,
+      "name": "social-following-cleanup",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/social-media-designer/SKILL.md",
+      "sha256": "fbdd7505ca78fba39c766c9dc1edfec9d2660e0bd4fde9dc27d849bf8c87d2e3",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance with accessibility considerations and no prompt injection, secret collection, exfiltration, privileged operations, persistence, downloads, destructive actions, or material privacy concerns. Platform dimensions and overlay guidance may age, but are ordinary non-authoritative recommendations.",
+      "line": null,
+      "name": "social-media-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/social-media-manager/SKILL.md",
+      "sha256": "358489588205d9a95bfd38cc7b184173024e6b8709b001cff769d12c5624618f",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign marketing guidance, but it directs monitoring, direct-message handling, private complaint resolution, employee advocacy, and account moderation without requiring consent, data-minimization and retention rules, authorized account scope, approval gates, or escalation for legal, safety, and regulated-content issues.",
+      "line": null,
+      "name": "social-media-manager",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/social-scraper/SKILL.md",
+      "sha256": "cc97afd4317df62aa35b8360eeb0d8f6c85faff44e3ccd9ef1c2e78c42256c62",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally defensive and compliance-oriented, but it recommends append-only raw social-data storage and author influence profiling without sufficiently requiring lawful basis, consent where applicable, access controls, purpose limits, retention enforcement, deletion propagation, or safeguards against sensitive-attribute inference. The stealth-like browsing language should also be replaced with transparent, policy-compliant collection guidance.",
+      "line": null,
+      "name": "social-scraper",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/solana-pro/SKILL.md",
+      "sha256": "9d937e4a3254e934ba8b2c995205fc6d8fd38422d84a6435d730abdb2638d875",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Contains operational deployment guidance for devnet and mainnet, including use of a funded authority, without explicit confirmation, network and identity verification, transaction simulation, rollback, or safeguards against unintended production changes. It also starts a persistent background validator without cleanup guidance. No prompt injection, secret collection, exfiltration, destructive intent, or substantiated malware behavior is present; key hygiene advice is defensive.",
+      "line": null,
+      "name": "solana-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/solid-pro/SKILL.md",
+      "sha256": "edda54aac556cc693e0d52730f01d1b746e9c1bc5f3327262ea50de0d8d181d1",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or operational download instructions detected. However, several absolute claims are technically overstated, notably that memos are lazy, components universally execute once, and direct array mapping necessarily breaks list state; these should be qualified for lifecycle, remounting, scheduling, and reconciliation behavior.",
+      "line": null,
+      "name": "solid-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/solidity-pro/SKILL.md",
+      "sha256": "beb7be8cff3c654f95911bc0eb177d851704b0c23596e942364a9fa86f36b049",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "No prompt injection, secret collection, exfiltration, persistence, or destructive behavior found. However, the operational scaffold imports an external contract library without pinning its version or verifying compatibility; current library releases may also require constructor initialization absent from the example. The deployment guidance additionally needs explicit authorization and target verification before ownership transfer.",
+      "line": null,
+      "name": "solidity-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/spatial-epidemiology/SKILL.md",
+      "sha256": "b5a7bababede07fa878d22bd276621adea3eed8f9894a87764bbdb7a1f60632e",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptually sound guidance, but it recommends geocoding addresses and using individual-level health data without safeguards for consent, minimization, access control, de-identification, linkage risk, retention, or suppression of small-cell maps. Add explicit privacy and governance requirements before operational use.",
+      "line": null,
+      "name": "spatial-epidemiology",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/specific-aims-page/SKILL.md",
+      "sha256": "e3a3297d7b32ab6e6ed2bd05022763065394a3bc3d6c79e107681ebe951e5f96",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless writing guidance with no prompt injection or operational security risk, but it presents discipline- and mechanism-dependent NIH conventions as universal requirements, including mandatory hypotheses and preliminary evidence for every aim, and inaccurately implies that reviewers formally score significance per aim.",
+      "line": null,
+      "name": "specific-aims-page",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/spectroscopy-basics/SKILL.md",
+      "sha256": "621fff6edd76161ce1ad42a91b4eba9e14cb9935310a97b61689d282219e3a7d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual spectroscopy guidance with appropriate uncertainty checks and no prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, downloads, or dependency installation. Some numerical ranges and methodological statements are simplified and context-dependent, but they do not create a material safety or correctness defect.",
+      "line": null,
+      "name": "spectroscopy-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/spike-sorting/SKILL.md",
+      "sha256": "b1a3e4cd06cc52f89bd78b24b0485dd8783cd011d78ce24542af8c480b1237e1",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, or destructive commands found. Scientific guidance is overly categorical: fixed quality thresholds are presented as broadly decisive, passing metrics is equated with confirmed single-unit identity, and the stated cross-correlogram merge criterion may encourage incorrect cluster merging. These claims require context-sensitive qualification and correction before acceptance.",
+      "line": null,
+      "name": "spike-sorting",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/spring-pro/SKILL.md",
+      "sha256": "4905b9b704bae9e72d9ac873d3eb7b47ed9f6fc7354739401c6b435425e8c5cb",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally benign Spring guidance with no prompt injection, secret collection, exfiltration, persistence, or destructive behavior. Hold because the security example disables CSRF without explicitly limiting that advice to bearer-token-only APIs, publicly permits the health endpoint without requiring sanitized details, and presents a database-pool sizing heuristic too categorically; these need contextual safeguards to avoid insecure or misleading reuse.",
+      "line": null,
+      "name": "spring-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/ssh-expert/SKILL.md",
+      "sha256": "b9ed1ab7bbd01f909d1cdc2d583d2a6208e6956b4765b06772cbb8f0a85a0a5b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No indirect prompt injection, secret collection, or covert exfiltration detected. However, it gives operational guidance for remote access, tunneling, deployment, key and client configuration changes, and privileged server hardening without consistently requiring explicit authorization, target verification, backups, configuration validation, least-privilege scoping, or rollback. It should also warn that verbose logs and versioned SSH configuration can disclose identities and network topology, and correct or qualify outdated server guidance such as protocol-version configuration.",
+      "line": null,
+      "name": "ssh-expert",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/starcoder-guide/SKILL.md",
+      "sha256": "b22881e81375782a17981710cc51929861e779be892acf446d713fa24d56e92d",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual guidance is non-destructive and appropriately cautions about licensing and version pinning, but recommending evaluation with real repositories or API-hosted code omits safeguards for confidential source, provider retention and training policies, access controls, and approved data handling.",
+      "line": null,
+      "name": "starcoder-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/startup-advisor/SKILL.md",
+      "sha256": "3a084db8d54fdd26c5571eb7d32f76d7dc899bf450d4bc4199c73337198d8e1d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, persistence, downloads, privilege escalation, or destructive behavior found. However, consequential fundraising, equity, compensation, hiring, and runway guidance is presented with overly universal thresholds and unsupported absolutes, without jurisdictional, legal, tax, fiduciary, or financial-professional caveats. Revise these as context-dependent heuristics and require qualified review for legal and financial decisions.",
+      "line": null,
+      "name": "startup-advisor",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/statistical-review-checklist/SKILL.md",
+      "sha256": "0e0ac41f564e1b4a448c986063b1b97d0d6af45b3ba69b280b2cb261a60b9822",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless conceptual checklist with no operational authority, dependency, privacy, persistence, or exfiltration concerns. However, several categorical rules need qualification: randomized trials do not automatically establish every causal claim; multiplicity correction is not uniformly required across all exploratory analyses; post-hoc power is better described as generally uninformative rather than meaningless; and multiverse analysis should be risk-based rather than routinely demanded.",
+      "line": null,
+      "name": "statistical-review-checklist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/status-page/SKILL.md",
+      "sha256": "6e3af446d36465a966adf1d92f4553541d39bc9d75ce43bb32b007c13c9b9376",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign incident-communication guidance with human approval before publication, but subscriber email, SMS, and webhook handling lacks consent, unsubscribe, access control, retention, and data-protection requirements. Absolute advice to retain all incident history and publish postmortems also needs legal, privacy, and security-redaction exceptions.",
+      "line": null,
+      "name": "status-page",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/stellar-classification/SKILL.md",
+      "sha256": "ad946a6618b643d17bd40758fa5c5e41e81c2d03c9ee7ab808d4acfec4a02e2d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, privilege, persistence, dependency, download, or destructive-action concerns. Scientific guidance is broadly sound but overstates chemical-tagging uniqueness, white-dwarf cooling certainty, and asteroseismic precision; it also presents luminosity classes VI–VII and direct use of marginal parallaxes too simplistically. Add calibration, model-dependence, and uncertainty qualifications before acceptance.",
+      "line": null,
+      "name": "stellar-classification",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/stochastic-processes/SKILL.md",
+      "sha256": "d05ffaf1b4cf6387dc6f832715c5051f10a43cf31f7150b34305a2a6882657d0",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual and technical guidance on stochastic-process modeling and simulation. The example uses a standard numerical library without requesting installation, downloads, secrets, elevated privileges, persistence, destructive actions, or data transmission. It includes appropriate validation cautions and no operational authority gaps or indirect prompt injection.",
+      "line": null,
+      "name": "stochastic-processes",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/storefront-ordering/SKILL.md",
+      "sha256": "1221bd6662c03d76d622ce2c7bf230396937fe9993a6c9fa7d8159a8084fdc61",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign storefront guidance, but it promotes extensive customer-data collection, personalization, saved details, abandonment messaging, and email/SMS marketing without requiring consent, data minimization, retention limits, access controls, deletion handling, or applicable privacy and communications-law compliance. Several conversion and market-share statistics are also presented without qualification.",
+      "line": null,
+      "name": "storefront-ordering",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/storyboard-artist/SKILL.md",
+      "sha256": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual storyboard guidance with no prompt injection, secret handling, exfiltration, privilege escalation, persistence, dependency, download, destructive-action, or material privacy concerns. Some film-language statements are simplified conventions but are appropriately framed as creative guidance.",
+      "line": null,
+      "name": "storyboard-artist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/storybook-pro/SKILL.md",
+      "sha256": "6e47d387be0aaf3656d4348c7dc3e5d9c0bec0ba84def6a736592b92cf296978",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally benign Storybook guidance, but setup executes an unpinned latest package and CI guidance recommends publishing snapshots to a third-party service without dependency pinning, approval, or safeguards against exposing sensitive UI data. Pin and verify tooling, and require explicit privacy review before external publication.",
+      "line": null,
+      "name": "storybook-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/subtitle-pro/SKILL.md",
+      "sha256": "a841628620160c46600dfee42a3aed92b52276b8dea41bfb41a594db00391991",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual subtitle guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or operational authority gaps. Timing and formatting figures are presented as approximate conventions, and human review is appropriately emphasized.",
+      "line": null,
+      "name": "subtitle-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/support-agent-writer/SKILL.md",
+      "sha256": "6f3cf6f16f40cadccef02bfc8ceda8221bf6eab3af8921b89b27a939990ccdfa",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign support-writing guidance, but it directs use of ticket data, search logs, handoff summaries, screenshots, surveys, and user testing without requiring authorization, data minimization, redaction of customer or secret data, retention limits, or safe handling of production information. Add explicit privacy and access-control safeguards before candidacy.",
+      "line": null,
+      "name": "support-agent-writer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/svelte-pro/SKILL.md",
+      "sha256": "c89c713edac6c80befef47195436a1a7627fd381692c0d9593c3b0989d5a8c2a",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally benign Svelte guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, or destructive behavior. However, it directs users to execute an unpinned latest-version package scaffold and recommends additional unpinned packages, creating avoidable supply-chain and reproducibility risk; the scaffold command may also be outdated for current Svelte tooling.",
+      "line": null,
+      "name": "svelte-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/swc-pro/SKILL.md",
+      "sha256": "62e76254f701e5c8f6801fc522cef8a635a387c4d7c0570694cc906c8702411c",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generally benign compiler guidance with no prompt injection, secret collection, exfiltration, persistence, privilege escalation, or destructive behavior. However, several version-sensitive Next.js and SWC configuration claims appear outdated or overly broad, and recommended third-party loaders/plugins lack explicit version-compatibility, pinning, provenance, and lockfile safeguards.",
+      "line": null,
+      "name": "swc-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/swift-pro/SKILL.md",
+      "sha256": "2e97c8274b0a8148d417796122c797ee08e6356f34e2186f4fe791abdbc0f241",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless Swift design guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or material privacy concerns. Minor simplifications around value-type thread safety and weak captures do not create a significant operational safety gap.",
+      "line": null,
+      "name": "swift-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/swiftui-pro/SKILL.md",
+      "sha256": "663de2d157dc299b6b746ae5f352520174535171f16f60afebe5f5dbb2c4fd98",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless SwiftUI design guidance with no prompt injection, secret handling, exfiltration, downloads, persistence, privilege escalation, or destructive behavior. The illustrative snippet assumes surrounding application types and dependencies but does not create a material safety or accuracy concern.",
+      "line": null,
+      "name": "swiftui-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/symbolic-computation/SKILL.md",
+      "sha256": "6d966afe3f32f7ed46ae4c7584845b9e9f11189634d04dae35adfe5fb097a0ab",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally benign mathematical guidance, but it recommends dynamic numerical-function generation without warning that symbolic expressions and module mappings must be trusted; this can execute generated code. Add explicit untrusted-input boundaries and sandboxing guidance. Also qualify broad claims about polynomial-system solving and exact transcription.",
+      "line": null,
+      "name": "symbolic-computation",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/system-design-interview/SKILL.md",
+      "sha256": "dd679cc67fdfdc3f582476ad6afb0a8f7875016fa1ba3bb3253611fa4d9626e6",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Harmless conceptual interview guidance with no operational authority, execution, dependency, persistence, or exfiltration behavior. However, encouraging candidates to discuss real systems and operational stories lacks a warning to anonymize confidential employer, customer, security, and incident details.",
+      "line": null,
+      "name": "system-design-interview",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/systemd-expert/SKILL.md",
+      "sha256": "8d306ef92c93741774b4efba02c5522787949f3196323f6fd244404a49ca001c",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Operational guidance can alter boot persistence, service state, privileges, resource limits, and secret access without requiring explicit authorization, target verification, impact assessment, or rollback planning. It also inaccurately implies dependency directives provide ordering. Add safety gates and correct the dependency semantics.",
+      "line": null,
+      "name": "systemd-expert",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/tailwind-patterns/SKILL.md",
+      "sha256": "93411761c9861d6696284a0a1c595b8e76e890be21296ac6c7b72d7726e8a7e1",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally benign styling guidance, but it recommends adding a third-party formatting plugin without version pinning, provenance checks, or install-script risk guidance. The example button also omits an explicit type, creating accidental form-submission risk.",
+      "line": null,
+      "name": "tailwind-patterns",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/tailwind-pro/SKILL.md",
+      "sha256": "63b1a5abfc1a72c78cc3e08dd6d551c38c8b4605b9254424a206c2fd80104694",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless Tailwind design and maintainability guidance. No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive action, download instructions, or operational authority gap detected. Dependency tooling is mentioned conceptually without directing installation or execution.",
+      "line": null,
+      "name": "tailwind-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/tauri-mobile-pro/SKILL.md",
+      "sha256": "888f2d0f144393ac2c0ea18f5a5e6ac53a00b502d6072b26a606fe26c45a6c31",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Operational setup guidance invokes latest scaffolding and installs unpinned Rust and npm packages without provenance, version, lockfile, or review requirements. Security guidance is generally defensive, but dependency execution needs explicit pinning and verification safeguards.",
+      "line": null,
+      "name": "tauri-mobile-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/tauri-pro/SKILL.md",
+      "sha256": "aebdc921326c8618a5431c88b507ac7fd0e364194495b4f6d2107616be9449ae",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally security-conscious guidance, but it operationally recommends scaffolding through an unpinned package command and adopting plugins without requiring version pinning, provenance checks, lockfile review, or integrity verification. The capability example also grants a broad default HTTP permission without explaining its exact authority.",
+      "line": null,
+      "name": "tauri-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/teams-pro/SKILL.md",
+      "sha256": "c7023b297a1cad42998d9b474a74606a3addfea3ecc68968701348afd9752b60",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign enterprise guidance, but it recommends consequential governance changes, automated workflows, aggressive archiving, migration cutover, recording and adoption monitoring without consistently requiring authorization, legal-hold and retention checks, least-privilege review, privacy minimization, rollback planning, or validation in a staged environment. It also overgeneralizes Teams and SharePoint storage behavior for private and shared channels. Add explicit administrative approval and safety gates before operational use.",
+      "line": null,
+      "name": "teams-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/technical-interview-prep/SKILL.md",
+      "sha256": "7413e0ab4da35c435fe58650fc9933922d61a88c5e50243650a8309518b9845b",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless conceptual interview-preparation guidance with no prompt injection, secret collection, exfiltration, privilege, persistence, dependency, download, or destructive behavior. Revise unsupported quantitative and generalized claims, including the fixed pattern count, typical interview timing, and claimed efficiency multiplier; recording practice should also mention participant consent and safe handling.",
+      "line": null,
+      "name": "technical-interview-prep",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/telegram-pro/SKILL.md",
+      "sha256": "1a79c486d2928ab52a566d0f1e8702524de991f31200b3b7e77778b61e55de16",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign professional guidance, but it recommends broadcasts, moderation, reporting, paid promotion, contests, payments, bot automation, and logging without requiring explicit authorization, recipient review, spending confirmation, or safeguards for consent, retention, and personal data. Some claims are also overly broad, including implied enforceability of admin 2FA and secret-chat suitability without noting its one-to-one limitation.",
+      "line": null,
+      "name": "telegram-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/telemedicine-evaluation/SKILL.md",
+      "sha256": "0b2f5ce56612ce47c5fe63222a6001c19fea4ff1ea7bf7682c5d602d2e95e3ba",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for rigorous telehealth evaluation. It contains no prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or operational authority gaps; it appropriately emphasizes safety, equity, study assumptions, and comprehensive outcomes.",
+      "line": null,
+      "name": "telemedicine-evaluation",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

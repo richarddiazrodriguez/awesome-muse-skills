@@ -1,0 +1,200 @@
+[
+  {
+    "path": "skills-imported/notebooklm",
+    "prior": {
+      "path": "skills-imported/notebooklm",
+      "evidence_path": "skills-imported/notebooklm/scripts/config.py",
+      "line": 34,
+      "status": "REJECT_AS_IS",
+      "review_note": "Disables Chromium sandbox for persistent authenticated automated browser.",
+      "sha256": "e614bb83a1b2fa230a9848b6480e6ff62fd3d7e37aee4349f40298e7e582b65b",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "715157cbfe9d9f4f5d9cd2c8a660bd6ab1be18703bf3cb9532c86e07dda94c17",
+    "files": [
+      {
+        "path": "skills-imported/notebooklm/CHANGELOG.md",
+        "sha256": "04c7d84879cd07d7ac2012fb190ea3587bf91515e1af7b8a57ea00a11ddf03c2",
+        "bytes": 1774,
+        "mode": "100755",
+        "git_blob": "a60278e69ed1a480fbcb6640a0e2aef47263e657"
+      },
+      {
+        "path": "skills-imported/notebooklm/LICENSE",
+        "sha256": "0ad77d6e05eea79c29fbadce21fb7ed7aad883acde73f4a2c5fef77c9536cd07",
+        "bytes": 1072,
+        "mode": "100755",
+        "git_blob": "5b2d7518e7a19e425741c0c556ac2122ca5298a6"
+      },
+      {
+        "path": "skills-imported/notebooklm/README.md",
+        "sha256": "1c009fc025e0bcff9fa9c0126644d60011f38f50a4f61dcfd9f74a4df050b450",
+        "bytes": 15901,
+        "mode": "100755",
+        "git_blob": "0a46e9ca0a3c130583a5a5f285a8c80aa289f058"
+      },
+      {
+        "path": "skills-imported/notebooklm/SKILL.md",
+        "sha256": "8fcfe1aa04523483c1d1a5aa10835bc796228d2de9a66460a767bf2d6ed7432e",
+        "bytes": 9442,
+        "mode": "100755",
+        "git_blob": "2be7e1615889f128c87c6938ca2c4f262f861a9a"
+      },
+      {
+        "path": "skills-imported/notebooklm/references/api_reference.md",
+        "sha256": "bb4b57b7f39f213961be77fedf83fd5a8ebe30746a6d212e5c36ac1d64bb8eac",
+        "bytes": 7630,
+        "mode": "100755",
+        "git_blob": "a0ce65ee2ec1fb548b45d1dc48a16949bb3c67db"
+      },
+      {
+        "path": "skills-imported/notebooklm/references/troubleshooting.md",
+        "sha256": "b32709f82c66564ed5c1948f37f80a7d7b3f49a250e10ffb37e579733a4a0b45",
+        "bytes": 8994,
+        "mode": "100755",
+        "git_blob": "992aeb7c4328cb2d2bffd4588dd8faf45eef14a2"
+      },
+      {
+        "path": "skills-imported/notebooklm/references/usage_patterns.md",
+        "sha256": "be990a67326e1f1612e7a00cca6a6a2263593dd7a623a137194b87f55446a650",
+        "bytes": 9574,
+        "mode": "100755",
+        "git_blob": "ad517e9d22f6221894421a100d496f856f1e3082"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/__init__.py",
+        "sha256": "b8ccc9d7d23f336fb570f946bd015367a73cc27d5eef7f5fc2eb74f1503a9e46",
+        "bytes": 2627,
+        "mode": "100755",
+        "git_blob": "e77fffc911bcad8c099766aa6f8942a3f44b04aa"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/ask_question.py",
+        "sha256": "29ee6d8744783ef81bf09145ad64bfa1f7f7aff217b0de1ba21e0f4c80bda1b6",
+        "bytes": 8196,
+        "mode": "100755",
+        "git_blob": "aa47e4bf75fd0dcc65dc8c75198bcf04235cc979"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/auth_manager.py",
+        "sha256": "2494af0da219bad907b097d26f663eb2557ee5f1db25b8a926d8945b1c1e9d30",
+        "bytes": 11544,
+        "mode": "100755",
+        "git_blob": "54c8b3bc1b1234dc85ec3309a22d1c5f470f414f"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/browser_session.py",
+        "sha256": "6c2de8e83be0e2843b27d502744978f45c563cb8334f109938ac557e27f78496",
+        "bytes": 8725,
+        "mode": "100755",
+        "git_blob": "b121af83cf2e31e7da23bbb79617d2c04ddd4393"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/browser_utils.py",
+        "sha256": "98172e3e02e42348093ec6e9ddfa754ba3fa2603ad2d188fc9838ca27e44a39a",
+        "bytes": 3525,
+        "mode": "100755",
+        "git_blob": "60a121085d1cd155f128f4777aed91e7928093fa"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/cleanup_manager.py",
+        "sha256": "0a85a8d0164eb3ae7aa15356af814a28717cfc1000a43f0291a2a1946401d7e0",
+        "bytes": 9777,
+        "mode": "100755",
+        "git_blob": "c4a8fc2abcaa0fcdee82b9f5a501ab026648e743"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/config.py",
+        "sha256": "e614bb83a1b2fa230a9848b6480e6ff62fd3d7e37aee4349f40298e7e582b65b",
+        "bytes": 1228,
+        "mode": "100755",
+        "git_blob": "4486b55e3a99b208f3ef80b179292a7ee8b79776"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/notebook_manager.py",
+        "sha256": "759384d94eabab346e9c4da73ee968d68277498d8ec19d261554a63ec3ac0238",
+        "bytes": 13843,
+        "mode": "100755",
+        "git_blob": "e10e156d16478e1ce3de5d36f26240e9d421daf7"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/run.py",
+        "sha256": "7f81301b8dde236a5a15a01f4db9530e5cd90bd2bcc1d7b0eb13bc58da81d79f",
+        "bytes": 2967,
+        "mode": "100755",
+        "git_blob": "7c47a92e6d9c684ee74c9f1db2977b1fb1d001a8"
+      },
+      {
+        "path": "skills-imported/notebooklm/scripts/setup_environment.py",
+        "sha256": "895c9055577e8e0bad8801681ad9becd9ff6b6bb72107b6b359c1cf8512f0ac0",
+        "bytes": 7168,
+        "mode": "100755",
+        "git_blob": "a4167d07c411079926491feda0fd07d6dc2f9099"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/browser_utils.py injects stored browser cookies and simulates human input; scripts/config.py disables browser sandbox. scripts/__init__.py performs automatic environment setup on import. Require review of consent, credential handling, browser isolation and dependency provenance.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/brenda-database",
+    "prior": {
+      "path": "skills-imported/brenda-database",
+      "status": "REJECT_AS_IS",
+      "review_note": "Python 3.12 AST parser rejects malformed conditional expression. Reject executable as-is; not a malware verdict.",
+      "evidence_path": "skills-imported/brenda-database/scripts/brenda_queries.py",
+      "line": 559,
+      "sha256": "44a55a7552cb35fc39e57edf8c31baf791818a75e8fb495ed9f17c3ad2dbde8c",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "c4e37683bc11299ff3f1f0d215069a89349ff7d29f70161dfa980e506b966ffa",
+    "files": [
+      {
+        "path": "skills-imported/brenda-database/SKILL.md",
+        "sha256": "93eb9554ed3d2569d4da9b1f4092bbbc7ac56d019d9fb70127a09203072a33b1",
+        "bytes": 22108,
+        "mode": "100644",
+        "git_blob": "3b7b6a22713a77cdac47c78008de2a8fd60d2889"
+      },
+      {
+        "path": "skills-imported/brenda-database/references/api_reference.md",
+        "sha256": "d13581b618933107350d5199804ed1caf2df5c7dcfd0644fae9c101a2802410d",
+        "bytes": 15857,
+        "mode": "100644",
+        "git_blob": "ff1bd9063af62ab2e7fa57111ebbc7023b831b26"
+      },
+      {
+        "path": "skills-imported/brenda-database/scripts/brenda_queries.py",
+        "sha256": "44a55a7552cb35fc39e57edf8c31baf791818a75e8fb495ed9f17c3ad2dbde8c",
+        "bytes": 30872,
+        "mode": "100644",
+        "git_blob": "898ce19ef962e06d071c41aef38d975d770f64aa"
+      },
+      {
+        "path": "skills-imported/brenda-database/scripts/brenda_visualization.py",
+        "sha256": "669cb52d2adb8630f35446fb4e6d469ccfa06a37c181a78f334a7eb0ebf1db2d",
+        "bytes": 29361,
+        "mode": "100644",
+        "git_blob": "e070c105847d2570db29936a37ac61766537dd7f"
+      },
+      {
+        "path": "skills-imported/brenda-database/scripts/enzyme_pathway_builder.py",
+        "sha256": "8726be9a7eb0be1d483ec521dd732418b64baf22294beb6adf1ef883d9522bbf",
+        "bytes": 44863,
+        "mode": "100644",
+        "git_blob": "ce8b786aff5ffcf2ddf47cf66ad3b8838440169a"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_REVIEW",
+    "recommendation": "HOLD_REVIEW",
+    "note": "scripts/enzyme_pathway_builder.py supports general pathway search and optimization without target restrictions; scripts/brenda_queries.py accesses external services via credentialed client. Require biological safety review and dependency/credential validation before use. Static review only.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  }
+]

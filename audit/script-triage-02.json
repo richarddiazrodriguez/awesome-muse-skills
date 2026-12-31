@@ -1,0 +1,70 @@
+[
+  {
+    "path": "website/app/skills/page.tsx",
+    "sha256": "f83d27f89d2840191e12e9a3c1d87bf8f93bcf1ae609a25cfb2a33b0a38a710f",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "website/lib/basePath.ts",
+    "sha256": "54e96c2b442ebc7ab5110f1416f540645c8c9eb0603cc46f1b9bcc04bbc5f3b0",
+    "kind": "typescript-or-jsx",
+    "signals": [
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "website/lib/skills.ts",
+    "sha256": "a42113a48f4ca867c4de6b7cfbfac423987e87e0e62dc1cfbeb03d6749be292c",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "website/next-env.d.ts",
+    "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6",
+    "kind": "typescript-or-jsx",
+    "signals": [],
+    "syntax": {
+      "status": "LEXICAL_ONLY"
+    }
+  },
+  {
+    "path": "website/next.config.mjs",
+    "sha256": "a21939f96075748358390286a33850468309364cb8972f3d3d644a511151bcf8",
+    "kind": "esm",
+    "signals": [
+      {
+        "rule": "dynamic_evaluation",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "rule": "sensitive_access",
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "syntax": {
+      "status": "OK",
+      "modes": {
+        "esm": "OK"
+      }
+    }
+  }
+]

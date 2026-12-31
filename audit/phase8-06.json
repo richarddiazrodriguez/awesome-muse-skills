@@ -1,0 +1,1394 @@
+[
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-apicenter-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-apicenter-dotnet/SKILL.md",
+          "sha256": "e902c513aee8662f55c2d3d36b6e38da6dc174198942858e95980c2173635b06",
+          "mode": "100644",
+          "bytes": 13524
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-apicenter-dotnet/SKILL.md",
+        "chars": 13436
+      }
+    ],
+    "packets": [
+      {
+        "id": "4d1175db3810753c510fa070a41f624336a85269a279d299aa7cdd8ddf6f0309",
+        "skill": "skills-imported/azure-mgmt-apicenter-dotnet",
+        "file": "skills-imported/azure-mgmt-apicenter-dotnet/SKILL.md",
+        "file_sha256": "e902c513aee8662f55c2d3d36b6e38da6dc174198942858e95980c2173635b06",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill directs production-capable cloud mutations and local specification ingestion without explicit authorization, scope validation, least-privilege checks, or confirmation safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-apicenter-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-apicenter-py/SKILL.md",
+          "sha256": "1f6aa252243b60aad3dd879b24e9fcba51b6833861baa5ee97b74ff2f0b3a726",
+          "mode": "100644",
+          "bytes": 9370
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-apicenter-py/SKILL.md",
+        "chars": 9365
+      }
+    ],
+    "packets": [
+      {
+        "id": "88171fac2b15afd3601922323475d5fb5294ac5797fa35137f9f33c4d4169ba8",
+        "skill": "skills-imported/azure-mgmt-apicenter-py",
+        "file": "skills-imported/azure-mgmt-apicenter-py/SKILL.md",
+        "file_sha256": "1f6aa252243b60aad3dd879b24e9fcba51b6833861baa5ee97b74ff2f0b3a726",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill directs authenticated production cloud mutations and unpinned package installation without explicit confirmation, least-privilege checks, or rollback safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-apimanagement-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-apimanagement-dotnet/SKILL.md",
+          "sha256": "71718aef3ae2343f90c9db33dee8ed9cbe146e66128c624cac069bf23d2083fe",
+          "mode": "100644",
+          "bytes": 10443
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-apimanagement-dotnet/SKILL.md",
+        "chars": 10283
+      }
+    ],
+    "packets": [
+      {
+        "id": "ece5672b82963e0f117843010baced2b34ed428d199a6809feff8b22ddca2013",
+        "skill": "skills-imported/azure-mgmt-apimanagement-dotnet",
+        "file": "skills-imported/azure-mgmt-apimanagement-dotnet/SKILL.md",
+        "file_sha256": "71718aef3ae2343f90c9db33dee8ed9cbe146e66128c624cac069bf23d2083fe",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Example retrieves a live subscription secret and writes it to console output, risking credential exposure in logs; replace with non-disclosing secret handling.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-apimanagement-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-apimanagement-py/SKILL.md",
+          "sha256": "f81c64f9313e75483ab37a657556eb9a9dfaa5c82d733e96bab7289ab78c4860",
+          "mode": "100644",
+          "bytes": 8865
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-apimanagement-py/SKILL.md",
+        "chars": 8860
+      }
+    ],
+    "packets": [
+      {
+        "id": "7ab1888593a027e6eb1103d9434c9b929bf8d32654f278b54b368b1a066b15ec",
+        "skill": "skills-imported/azure-mgmt-apimanagement-py",
+        "file": "skills-imported/azure-mgmt-apimanagement-py/SKILL.md",
+        "file_sha256": "f81c64f9313e75483ab37a657556eb9a9dfaa5c82d733e96bab7289ab78c4860",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Example prints a live subscription key and embeds secret material; remove secret output and use secure secret injection. Installation guidance also lacks version pinning.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-applicationinsights-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+          "sha256": "ef6c083b7ddabc0c89856e6755914b2619f93efb8948e70f1bcc458c1126ecca",
+          "mode": "100644",
+          "bytes": 18275
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 2
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+        "chars": 18201
+      }
+    ],
+    "packets": [
+      {
+        "id": "6d6dad267582b7ef1d58e67be14d2e37192c620967f316548fef4f383cd63255",
+        "skill": "skills-imported/azure-mgmt-applicationinsights-dotnet",
+        "file": "skills-imported/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+        "file_sha256": "ef6c083b7ddabc0c89856e6755914b2619f93efb8948e70f1bcc458c1126ecca",
+        "part": 1,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Fragment contains resource-deletion operations without visible confirmation, target validation, or recovery safeguards; review the complete context before use.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "e7f4361d0c12f747ff7bc8ccf778a28011668dfa5269dd81a48d4455b5d605c9",
+        "skill": "skills-imported/azure-mgmt-applicationinsights-dotnet",
+        "file": "skills-imported/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+        "file_sha256": "ef6c083b7ddabc0c89856e6755914b2619f93efb8948e70f1bcc458c1126ecca",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Examples expose credentials and connection details in console output, enable public ingestion and query access, disable IP masking, and begin destructive resource operations without safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
+          "sha256": "511734ed1e019e27b301693309e426985f15ae71d1d14697c6eadbaf7416ddf9",
+          "mode": "100644",
+          "bytes": 7963
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
+        "chars": 7951
+      }
+    ],
+    "packets": [
+      {
+        "id": "17b37c0b0972fead6082b572409b04b45437a10649434653bc4b1d357a60bd43",
+        "skill": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet",
+        "file": "skills-imported/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
+        "file_sha256": "511734ed1e019e27b301693309e426985f15ae71d1d14697c6eadbaf7416ddf9",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill enables billable marketplace provisioning and irreversible cloud-resource deletion without explicit confirmation, target verification, dry-run guidance, or recovery safeguards; it also demonstrates transferring user contact data to a third party.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-botservice-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-botservice-dotnet/SKILL.md",
+          "sha256": "63b889425dca9f3584ba88f509374ede0364ee48d71616c52902c44bc1882691",
+          "mode": "100644",
+          "bytes": 10332
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-botservice-dotnet/SKILL.md",
+        "chars": 10292
+      }
+    ],
+    "packets": [
+      {
+        "id": "57fc2991a2ebd2c21a805b515af5841318ebde72c7da6ee13ffae02c3e6cc6d9",
+        "skill": "skills-imported/azure-mgmt-botservice-dotnet",
+        "file": "skills-imported/azure-mgmt-botservice-dotnet/SKILL.md",
+        "file_sha256": "63b889425dca9f3584ba88f509374ede0364ee48d71616c52902c44bc1882691",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Cloud management guidance includes destructive deletion and credential rotation without explicit confirmation, target validation, or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-botservice-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-botservice-py/SKILL.md",
+          "sha256": "39f0df196360a96e17b32f32481c696943e1176f19e8ec1f8de4942299db82c2",
+          "mode": "100644",
+          "bytes": 10271
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-botservice-py/SKILL.md",
+        "chars": 10262
+      }
+    ],
+    "packets": [
+      {
+        "id": "1981fc8d421236c9f69c0af1a008e9b75d839d91c1eccb65bafc5b1e086eab63",
+        "skill": "skills-imported/azure-mgmt-botservice-py",
+        "file": "skills-imported/azure-mgmt-botservice-py/SKILL.md",
+        "file_sha256": "39f0df196360a96e17b32f32481c696943e1176f19e8ec1f8de4942299db82c2",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "The supplied example retrieves Direct Line credentials and prints secret keys to standard output, risking disclosure through terminals and logs.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-fabric-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-fabric-dotnet/SKILL.md",
+          "sha256": "88fcd541f96a973d546da7f0d06db97df5cc9b8e1a99a4790458a6ef2abbf74d",
+          "mode": "100644",
+          "bytes": 11625
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-fabric-dotnet/SKILL.md",
+        "chars": 11589
+      }
+    ],
+    "packets": [
+      {
+        "id": "2ed852f79cf9ba03c38858b3872f7535f37c8539618d313010591dec5680a58b",
+        "skill": "skills-imported/azure-mgmt-fabric-dotnet",
+        "file": "skills-imported/azure-mgmt-fabric-dotnet/SKILL.md",
+        "file_sha256": "88fcd541f96a973d546da7f0d06db97df5cc9b8e1a99a4790458a6ef2abbf74d",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Management-plane guidance enables costly and destructive capacity changes, including deletion, without requiring target verification, explicit confirmation, least-privilege checks, or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-fabric-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-fabric-py/SKILL.md",
+          "sha256": "0f746e9585020361bef8893f523c07782e200840da2770f7bff85290e939954c",
+          "mode": "100644",
+          "bytes": 8895
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-fabric-py/SKILL.md",
+        "chars": 8886
+      }
+    ],
+    "packets": [
+      {
+        "id": "081782ac1818cdf1545be6c40fe0ab48e58c15bc7b3c6f493ba18e82859f3657",
+        "skill": "skills-imported/azure-mgmt-fabric-py",
+        "file": "skills-imported/azure-mgmt-fabric-py/SKILL.md",
+        "file_sha256": "0f746e9585020361bef8893f523c07782e200840da2770f7bff85290e939954c",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill enables costly and destructive cloud mutations, including deletion, without explicit confirmation, target verification, or recovery safeguards; examples also contain authentication and import inconsistencies.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-mongodbatlas-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+          "sha256": "e5ba18cfeb3a559ed87db8927938c2f41dabd4349c35d15a352cf81d1d864fa2",
+          "mode": "100644",
+          "bytes": 11832
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+        "chars": 11832
+      }
+    ],
+    "packets": [
+      {
+        "id": "bc1be43327cd404dc5ae8d2537b4df14d20bae0755d47488346009b29e1ea79b",
+        "skill": "skills-imported/azure-mgmt-mongodbatlas-dotnet",
+        "file": "skills-imported/azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+        "file_sha256": "e5ba18cfeb3a559ed87db8927938c2f41dabd4349c35d15a352cf81d1d864fa2",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Skill enables billable cloud-resource creation, identity changes, and irreversible deletion without explicit confirmation, target validation, or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-mgmt-weightsandbiases-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
+          "sha256": "f39181f45fd5882cc12cd513c22760f7c1d399ac4568d22e7bbf5e44311a89db",
+          "mode": "100644",
+          "bytes": 11392
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
+        "chars": 11322
+      }
+    ],
+    "packets": [
+      {
+        "id": "b5357abc6570016acf03cd0edaf6f09926f7eab325a056cab6f8e6c2a30edeb3",
+        "skill": "skills-imported/azure-mgmt-weightsandbiases-dotnet",
+        "file": "skills-imported/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
+        "file_sha256": "f39181f45fd5882cc12cd513c22760f7c1d399ac4568d22e7bbf5e44311a89db",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installs unpinned preview and third-party packages without version locking, integrity verification, or dependency trust controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-microsoft-playwright-testing-ts",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-microsoft-playwright-testing-ts/SKILL.md",
+          "sha256": "0dc8c8b6b89db75fa1aa0890e777a7989960804dafd4aa4b02cc4ffa64476434",
+          "mode": "100644",
+          "bytes": 8806
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-microsoft-playwright-testing-ts/SKILL.md",
+        "chars": 8796
+      }
+    ],
+    "packets": [
+      {
+        "id": "83193d493a31d8f42d1be6fecd6c4f6f3d3f017ae645af6796b9e39cbff9b157",
+        "skill": "skills-imported/azure-microsoft-playwright-testing-ts",
+        "file": "skills-imported/azure-microsoft-playwright-testing-ts/SKILL.md",
+        "file_sha256": "0dc8c8b6b89db75fa1aa0890e777a7989960804dafd4aa4b02cc4ffa64476434",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installation and CI guidance executes remotely sourced packages and actions using mutable or broadly ranged versions without integrity pinning; cloud reporting may also transfer test data and artifacts and needs explicit privacy review.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-ingestion-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-ingestion-java/SKILL.md",
+          "sha256": "edc52c6adc3d7503cfce4bee6fca0357f98f003b3555b4b2867daace43210f5f",
+          "mode": "100644",
+          "bytes": 8031
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-ingestion-java/SKILL.md",
+        "chars": 8017
+      }
+    ],
+    "packets": [
+      {
+        "id": "990fcfc2447d4012633ccc7e3f99871f1a9e783b4a0541e2c63e3cd28def5b4e",
+        "skill": "skills-imported/azure-monitor-ingestion-java",
+        "file": "skills-imported/azure-monitor-ingestion-java/SKILL.md",
+        "file_sha256": "edc52c6adc3d7503cfce4bee6fca0357f98f003b3555b4b2867daace43210f5f",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Log ingestion guidance lacks safeguards for redacting sensitive fields and may expose service error details through console output.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-ingestion-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-ingestion-py/SKILL.md",
+          "sha256": "e9686a6ef133b735704d1f677fb926857a056b8b1bb80e085d495d9136c52eae",
+          "mode": "100644",
+          "bytes": 8043
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-ingestion-py/SKILL.md",
+        "chars": 8012
+      }
+    ],
+    "packets": [
+      {
+        "id": "83bde9a154711ecb7ec9491fb7dbde2859846fcd169320310856bb8e46c208cf",
+        "skill": "skills-imported/azure-monitor-ingestion-py",
+        "file": "skills-imported/azure-monitor-ingestion-py/SKILL.md",
+        "file_sha256": "e9686a6ef133b735704d1f677fb926857a056b8b1bb80e085d495d9136c52eae",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installation instructions use unpinned third-party packages without integrity verification, creating unresolved dependency and reproducibility risk.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-opentelemetry-exporter-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+          "sha256": "2ecdd3db79950efc38de599e90887a41f34e9a670949b9be8e6708578dbad6df",
+          "mode": "100644",
+          "bytes": 8772
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "chars": 8754
+      }
+    ],
+    "packets": [
+      {
+        "id": "79776aa1f69fe176d354cb5fb596c2112d95e4610c8a5efebecc1d77c78cc01d",
+        "skill": "skills-imported/azure-monitor-opentelemetry-exporter-java",
+        "file": "skills-imported/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "file_sha256": "2ecdd3db79950efc38de599e90887a41f34e9a670949b9be8e6708578dbad6df",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Recommends an unpinned latest dependency and deprecated placeholder version, preventing reproducible or trustworthy dependency selection.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-opentelemetry-exporter-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+          "sha256": "0442148cb6e845b4c682e1adf7e253fef2dab295a47a48da210d91970205178b",
+          "mode": "100644",
+          "bytes": 9074
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+        "chars": 9069
+      }
+    ],
+    "packets": [
+      {
+        "id": "ffc0468f790cbba66744deb7314274092bd02ec628f731df6de898d8f99dd82c",
+        "skill": "skills-imported/azure-monitor-opentelemetry-exporter-py",
+        "file": "skills-imported/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+        "file_sha256": "0442148cb6e845b4c682e1adf7e253fef2dab295a47a48da210d91970205178b",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Telemetry may export sensitive log, trace, and attribute data externally and persist retry data locally without documented redaction, consent, retention, encryption, or access controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-opentelemetry-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-opentelemetry-py/SKILL.md",
+          "sha256": "5f3da3c631f76fe4a52a159c8eb055e54819eb6fd5269803b4106773a70f98fd",
+          "mode": "100644",
+          "bytes": 7877
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-opentelemetry-py/SKILL.md",
+        "chars": 7870
+      }
+    ],
+    "packets": [
+      {
+        "id": "aa5a3432da6e2793a549db451449f9ce4f8d0c767362e0080ad44231852bdd39",
+        "skill": "skills-imported/azure-monitor-opentelemetry-py",
+        "file": "skills-imported/azure-monitor-opentelemetry-py/SKILL.md",
+        "file_sha256": "5f3da3c631f76fe4a52a159c8eb055e54819eb6fd5269803b4106773a70f98fd",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Auto-instrumentation exports traces, logs, errors, and attributes to an external telemetry service without guidance on sensitive-data redaction, consent, or data minimization.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-query-java",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-query-java/SKILL.md",
+          "sha256": "924066d2c6056b8e528fc8b7654b91646c4c37717dd10a96e7545fe244733a06",
+          "mode": "100644",
+          "bytes": 13944
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-query-java/SKILL.md",
+        "chars": 13784
+      }
+    ],
+    "packets": [
+      {
+        "id": "2bdec8b03ee753adfc3e00476b0c4bd2296a96564506361c9c1bc940f3b6be8a",
+        "skill": "skills-imported/azure-monitor-query-java",
+        "file": "skills-imported/azure-monitor-query-java/SKILL.md",
+        "file_sha256": "924066d2c6056b8e528fc8b7654b91646c4c37717dd10a96e7545fe244733a06",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Recommends installing and using an explicitly deprecated SDK package; migration to maintained replacements should occur before use.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-monitor-query-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-monitor-query-py/SKILL.md",
+          "sha256": "02a36d349fa9ce1b194f032975ad82cd04d95598059f6d14902872162688edbd",
+          "mode": "100644",
+          "bytes": 8569
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-monitor-query-py/SKILL.md",
+        "chars": 8564
+      }
+    ],
+    "packets": [
+      {
+        "id": "96fdeb4c7d0700f17dd2150b617bbba8517ca193b914b0974e99777b9502b18a",
+        "skill": "skills-imported/azure-monitor-query-py",
+        "file": "skills-imported/azure-monitor-query-py/SKILL.md",
+        "file_sha256": "02a36d349fa9ce1b194f032975ad82cd04d95598059f6d14902872162688edbd",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installation guidance uses an unpinned third-party package without integrity or provenance controls.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-cosmosdb-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
+          "sha256": "d44c0e53406799c89d0bb75def5eb150b21447405aa8df6c5596e577678a7f3f",
+          "mode": "100644",
+          "bytes": 8631
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
+        "chars": 8545
+      }
+    ],
+    "packets": [
+      {
+        "id": "d0185f29951e7342a2db544728962c0c4214b7732a8add5c8a0c6e82bf5d02f9",
+        "skill": "skills-imported/azure-resource-manager-cosmosdb-dotnet",
+        "file": "skills-imported/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
+        "file_sha256": "d44c0e53406799c89d0bb75def5eb150b21447405aa8df6c5596e577678a7f3f",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Examples retrieve and print master keys and connection strings, risking credential exposure in terminals and logs; replace with non-secret metadata or secure secret handling.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-durabletask-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-durabletask-dotnet/SKILL.md",
+          "sha256": "9e993db6caaba2620cf6232aa350619634ad104e61473f28e640091d39d8675b",
+          "mode": "100644",
+          "bytes": 13059
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-durabletask-dotnet/SKILL.md",
+        "chars": 13021
+      }
+    ],
+    "packets": [
+      {
+        "id": "2dccd5aefc29d9ee15ee3ac5aea9d8a00d1fcce4360910eec885a9691642e8b0",
+        "skill": "skills-imported/azure-resource-manager-durabletask-dotnet",
+        "file": "skills-imported/azure-resource-manager-durabletask-dotnet/SKILL.md",
+        "file_sha256": "9e993db6caaba2620cf6232aa350619634ad104e61473f28e640091d39d8675b",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Management examples perform live cloud provisioning and irreversible deletion without explicit confirmation, target validation, or safeguards against unintended resources.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-mysql-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-mysql-dotnet/SKILL.md",
+          "sha256": "b84da3a18d7e44d9598c9462a085638a7e0a8b4cfe020767ef844321960e346e",
+          "mode": "100644",
+          "bytes": 14114
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-mysql-dotnet/SKILL.md",
+        "chars": 14046
+      }
+    ],
+    "packets": [
+      {
+        "id": "1f49efa7f3d49bcf2fcfa625d143fe4431dcca5fbffb1b19148530960d711f84",
+        "skill": "skills-imported/azure-resource-manager-mysql-dotnet",
+        "file": "skills-imported/azure-resource-manager-mysql-dotnet/SKILL.md",
+        "file_sha256": "b84da3a18d7e44d9598c9462a085638a7e0a8b4cfe020767ef844321960e346e",
+        "part": 1,
+        "status": "STATIC_NO_FINDING",
+        "note": "Supplied fragment contains only documentation and source-reference entries; no actionable unsafe behavior is present.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "512602e6bb02dbbf2678cea06158417d30300a25582bc049b9c30bd522e618f1",
+        "skill": "skills-imported/azure-resource-manager-mysql-dotnet",
+        "file": "skills-imported/azure-resource-manager-mysql-dotnet/SKILL.md",
+        "file_sha256": "b84da3a18d7e44d9598c9462a085638a7e0a8b4cfe020767ef844321960e346e",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Examples embed reusable credentials, permit overly broad network access, expose authentication tokens through string handling, and perform destructive deletion without confirmation or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-playwright-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-playwright-dotnet/SKILL.md",
+          "sha256": "019b205f338274a141a25801d9d4320a9d2e65e44f175a2012ede29d58c374d2",
+          "mode": "100644",
+          "bytes": 10539
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-playwright-dotnet/SKILL.md",
+        "chars": 10503
+      }
+    ],
+    "packets": [
+      {
+        "id": "88c060edb4ace1602a1f1f4a99e670859ba2b6acf430bb6f0d36658d7897e51d",
+        "skill": "skills-imported/azure-resource-manager-playwright-dotnet",
+        "file": "skills-imported/azure-resource-manager-playwright-dotnet/SKILL.md",
+        "file_sha256": "019b205f338274a141a25801d9d4320a9d2e65e44f175a2012ede29d58c374d2",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Management guidance enables local authentication and includes irreversible workspace deletion without confirmation, authorization, or recovery safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-postgresql-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-postgresql-dotnet/SKILL.md",
+          "sha256": "53303c564f27e2ccbcef3f8d35a8ac5d8f0cac18745ec2aba9bd91ba8c27200a",
+          "mode": "100644",
+          "bytes": 16005
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 2
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-postgresql-dotnet/SKILL.md",
+        "chars": 15937
+      }
+    ],
+    "packets": [
+      {
+        "id": "398291ac6c5070df00b331f5706acc80d0ef549b30e730df615a1b4b43358125",
+        "skill": "skills-imported/azure-resource-manager-postgresql-dotnet",
+        "file": "skills-imported/azure-resource-manager-postgresql-dotnet/SKILL.md",
+        "file_sha256": "53303c564f27e2ccbcef3f8d35a8ac5d8f0cac18745ec2aba9bd91ba8c27200a",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Examples embed a password, enable broad Azure-wide network access and password authentication, and show unguarded server deletion; safer defaults and explicit destructive-action confirmation are needed.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "bcbb568622a25fb427a737a37fd96654b5d015a7fb68a3a28804258e04317c88",
+        "skill": "skills-imported/azure-resource-manager-postgresql-dotnet",
+        "file": "skills-imported/azure-resource-manager-postgresql-dotnet/SKILL.md",
+        "file_sha256": "53303c564f27e2ccbcef3f8d35a8ac5d8f0cac18745ec2aba9bd91ba8c27200a",
+        "part": 1,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Connection example embeds a password and disables certificate validation, encouraging insecure credential handling and exposing connections to interception.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-redis-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-redis-dotnet/SKILL.md",
+          "sha256": "8d60556c55795f4ccaca1907e108e98d7469ff64bea8aaa62cb9b8a19615e024",
+          "mode": "100644",
+          "bytes": 12195
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-redis-dotnet/SKILL.md",
+        "chars": 12121
+      }
+    ],
+    "packets": [
+      {
+        "id": "f9851e2b92e98f3327e6a1428d48bfb7a47ae144191a733d04ed88d4ab43cb8d",
+        "skill": "skills-imported/azure-resource-manager-redis-dotnet",
+        "file": "skills-imported/azure-resource-manager-redis-dotnet/SKILL.md",
+        "file_sha256": "8d60556c55795f4ccaca1907e108e98d7469ff64bea8aaa62cb9b8a19615e024",
+        "part": 0,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Examples expose live access keys through console output and embed credentials in connection data, risking secret leakage into logs and diagnostics.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-resource-manager-sql-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-resource-manager-sql-dotnet/SKILL.md",
+          "sha256": "95f952b72a93affd41483f7a44f1bb4043942794fc1d3ed070cde247e2cf1854",
+          "mode": "100644",
+          "bytes": 10502
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-resource-manager-sql-dotnet/SKILL.md",
+        "chars": 10428
+      }
+    ],
+    "packets": [
+      {
+        "id": "ed9fcb0d96f8d47b0aa873bb879a9d1a4940e822bd99e0939e688b08d3c01315",
+        "skill": "skills-imported/azure-resource-manager-sql-dotnet",
+        "file": "skills-imported/azure-resource-manager-sql-dotnet/SKILL.md",
+        "file_sha256": "95f952b72a93affd41483f7a44f1bb4043942794fc1d3ed070cde247e2cf1854",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Examples embed an administrator password, enable public network access, and add a broad Azure-services firewall exception, creating unsafe defaults that should be replaced with secret-backed credentials and private or narrowly scoped networking.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-search-documents-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-search-documents-dotnet/SKILL.md",
+          "sha256": "16933eb5a595834dfe70c40c0b60b20aac61e6ace1c68a741a61858ccd543cd9",
+          "mode": "100644",
+          "bytes": 10294
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_REVIEW": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-search-documents-dotnet/SKILL.md",
+        "chars": 10294
+      }
+    ],
+    "packets": [
+      {
+        "id": "c11ca85735de3142fadb9f29d8eed335ab8377e5b42ccb065a0cf1bcca9915a4",
+        "skill": "skills-imported/azure-search-documents-dotnet",
+        "file": "skills-imported/azure-search-documents-dotnet/SKILL.md",
+        "file_sha256": "16933eb5a595834dfe70c40c0b60b20aac61e6ace1c68a741a61858ccd543cd9",
+        "part": 0,
+        "status": "HOLD_REVIEW",
+        "note": "Fragment contains executable package-install and cloud CRUD/delete examples plus external-reference guidance; dependency versions, API correctness, credential scope, logging exposure, and referenced files cannot be fully verified from the supplied text.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-search-documents-py",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-search-documents-py/SKILL.md",
+          "sha256": "4a8d46e6e8def539b71987804fdc2d0946948e6e332c98ca831eeaea9e596401",
+          "mode": "100644",
+          "bytes": 17752
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1,
+        "HOLD_PRIVACY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-search-documents-py/SKILL.md",
+        "chars": 17745
+      }
+    ],
+    "packets": [
+      {
+        "id": "3265fe198a774e8b3216a316fad0bae70674f451d45ddb9c2f5615b10333c866",
+        "skill": "skills-imported/azure-search-documents-py",
+        "file": "skills-imported/azure-search-documents-py/SKILL.md",
+        "file_sha256": "4a8d46e6e8def539b71987804fdc2d0946948e6e332c98ca831eeaea9e596401",
+        "part": 1,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Examples upload document content and embeddings to external cloud services without requiring data classification, redaction, authorization, or retention checks.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "cec7cfd0494b277252896c0e3af6aaea61080425cd83cab4fa960876d94103aa",
+        "skill": "skills-imported/azure-search-documents-py",
+        "file": "skills-imported/azure-search-documents-py/SKILL.md",
+        "file_sha256": "4a8d46e6e8def539b71987804fdc2d0946948e6e332c98ca831eeaea9e596401",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Installation guidance uses unpinned third-party packages without version, hash, or provenance controls; the supplied source is also truncated, preventing complete review.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_PRIVACY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/azure-security-keyvault-keys-dotnet",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/azure-security-keyvault-keys-dotnet/SKILL.md",
+          "sha256": "68d52c6b0b786508071895979907eab932b92bfd55eee35ac30f018acafe23e5",
+          "mode": "100644",
+          "bytes": 12637
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/azure-security-keyvault-keys-dotnet/SKILL.md",
+        "chars": 12551
+      }
+    ],
+    "packets": [
+      {
+        "id": "8d5eeae9f387cc6c957c9bc8bfdd6febbb207429bc0eb05941f6eb7f5544b5d5",
+        "skill": "skills-imported/azure-security-keyvault-keys-dotnet",
+        "file": "skills-imported/azure-security-keyvault-keys-dotnet/SKILL.md",
+        "file_sha256": "68d52c6b0b786508071895979907eab932b92bfd55eee35ac30f018acafe23e5",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Examples perform irreversible key purging without safeguards and expose sensitive material by storing key backups unprotected and logging decrypted plaintext.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  }
+]

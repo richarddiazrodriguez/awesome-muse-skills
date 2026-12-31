@@ -1,0 +1,274 @@
+[
+  {
+    "skill": {
+      "path": "skills-imported/liquid-metal-border",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/liquid-metal-border/SKILL.md",
+          "sha256": "2dfe245bebc1d87a74030cf361480300785c86022b696eacdd0fcc8316875bec",
+          "mode": "100644",
+          "bytes": 13655
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/liquid-metal-border/SKILL.md",
+        "chars": 13643
+      }
+    ],
+    "packets": [
+      {
+        "id": "cd60f3fbf8fcbdcd4b59b2671f4fe3f4f5ff35872aa8b000b34ca8baa9b3598d",
+        "skill": "skills-imported/liquid-metal-border",
+        "file": "skills-imported/liquid-metal-border/SKILL.md",
+        "file_sha256": "2dfe245bebc1d87a74030cf361480300785c86022b696eacdd0fcc8316875bec",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Directs installation and use of a third-party package while asserting SSR, style injection, and shared WebGL behavior without provenance, version pinning, integrity checks, or supply-chain review.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/listmonk",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/listmonk/SKILL.md",
+          "sha256": "6fc11eb7135360c749e017457a6b654b5bd528e6f2814a78a3b817756b23235a",
+          "mode": "100644",
+          "bytes": 3319
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 1,
+      "packet_status": {
+        "HOLD_DEPENDENCY": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/listmonk/SKILL.md",
+        "chars": 3299
+      }
+    ],
+    "packets": [
+      {
+        "id": "bf4d11e8501ed58c51c72b45b7a42ee3bd7a6b6796f27d60c15d1f6bf7f59e69",
+        "skill": "skills-imported/listmonk",
+        "file": "skills-imported/listmonk/SKILL.md",
+        "file_sha256": "6fc11eb7135360c749e017457a6b654b5bd528e6f2814a78a3b817756b23235a",
+        "part": 0,
+        "status": "HOLD_DEPENDENCY",
+        "note": "Directs downloading and executing a third-party release without version pinning or integrity verification; also demonstrates credential-bearing authentication over plaintext HTTP.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_DEPENDENCY"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills-imported/llm-app-patterns",
+      "source_index": "skills-imported.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills-imported/llm-app-patterns/SKILL.md",
+          "sha256": "6ba59c0506634fecd25eee0324a66518e355df30c477247e9180e5b6a893322b",
+          "mode": "100644",
+          "bytes": 21695
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 2,
+      "packet_status": {
+        "HOLD_PRIVACY_FIX": 1,
+        "HOLD_SAFETY_FIX": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_DEPENDENCY",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills-imported/llm-app-patterns/SKILL.md",
+        "chars": 21280
+      }
+    ],
+    "packets": [
+      {
+        "id": "130ec2b31581856781c1d3510114cdabe6d8ab705c83cec1be0b41b336804cb3",
+        "skill": "skills-imported/llm-app-patterns",
+        "file": "skills-imported/llm-app-patterns/SKILL.md",
+        "file_sha256": "6ba59c0506634fecd25eee0324a66518e355df30c477247e9180e5b6a893322b",
+        "part": 0,
+        "status": "HOLD_SAFETY_FIX",
+        "note": "Agent and RAG examples feed untrusted retrieved content and tool output directly into model prompts, then execute model-selected actions without authorization, argument validation, isolation, or prompt-injection defenses.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "d11ce4dd5f94dda00141fb7cfbaf7293d820f69e8d2afd8d5e5736d246cc634b",
+        "skill": "skills-imported/llm-app-patterns",
+        "file": "skills-imported/llm-app-patterns/SKILL.md",
+        "file_sha256": "6ba59c0506634fecd25eee0324a66518e355df30c477247e9180e5b6a893322b",
+        "part": 1,
+        "status": "HOLD_PRIVACY_FIX",
+        "note": "Example logs prompt content and user identifiers without redaction or consent controls, and may cache sensitive model responses without data-classification safeguards.",
+        "model": "RHODIZ-Fast"
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_SAFETY_FIX"
+    }
+  },
+  {
+    "skill": {
+      "path": "skills/skill-catalog-health-check",
+      "source_index": "skills.json",
+      "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "files": [
+        {
+          "path": "skills/skill-catalog-health-check/SKILL.md",
+          "sha256": "5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf",
+          "mode": "100644",
+          "bytes": 30497
+        }
+      ],
+      "binary_unreviewed": [],
+      "packet_count": 3,
+      "packet_status": {
+        "HOLD_ARTIFACT": 2,
+        "STATIC_NO_FINDING": 1
+      },
+      "reviewer": "RHODIZ-Fast",
+      "disposition": "HOLD_REVIEW",
+      "scope": "textual source packets reviewed; binary artifacts excluded; provenance and runtime not certified"
+    },
+    "coverage": [
+      {
+        "path": "skills/skill-catalog-health-check/SKILL.md",
+        "chars": 30497
+      }
+    ],
+    "packets": [
+      {
+        "id": "9304648c9940b94547762705c588dbfae71cd033c2d076ed808640f4cb6753f6",
+        "skill": "skills/skill-catalog-health-check",
+        "file": "skills/skill-catalog-health-check/SKILL.md",
+        "file_sha256": "5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf",
+        "part": 0,
+        "status": "HOLD_ARTIFACT",
+        "note": "Complete packet reviewed in overlapping smaller fragments; see fragment_reviews.",
+        "model": "RHODIZ-Fast",
+        "fragment_reviews": [
+          {
+            "start": 0,
+            "end": 4000,
+            "sha256": "8719545e074cede4f51c6d4c314768d4be5208691ff1454b78b56a1bdc9b5793",
+            "status": "STATIC_NO_FINDING",
+            "note": "No unsafe behavior is evidenced in this fragment; it describes a defensive, read-only catalog audit with explicit non-authority and honest unverified states."
+          },
+          {
+            "start": 3750,
+            "end": 8000,
+            "sha256": "58d42383a116ac14a1827fc56a686db0109fca33edde1423aa8d6ed150931932",
+            "status": "HOLD_ARTIFACT",
+            "note": "Fragment is truncated at both boundaries, preventing complete review; visible text recommends local parsing and generator checks but shows no direct secret access, download, or destructive behavior."
+          },
+          {
+            "start": 7750,
+            "end": 12000,
+            "sha256": "3225e9fb119c19245787c15ef1de60e857c352ab1582b8e2df2b991009890a2a",
+            "status": "HOLD_ARTIFACT",
+            "note": "Fragment starts and ends mid-section, so the skill's full execution, dependency, and safety behavior cannot be assessed."
+          },
+          {
+            "start": 11750,
+            "end": 14000,
+            "sha256": "372d63e88cd9331d60341001023ad63d5429058699b4d698ef102f70544c00f0",
+            "status": "HOLD_ARTIFACT",
+            "note": "Fragment is truncated at both boundaries; visible content is defensive audit guidance, but the incomplete artifact prevents full review."
+          }
+        ]
+      },
+      {
+        "id": "9743f6a1e72825fc9b8222459a52d923293790441b69c53436515fab2023f5f8",
+        "skill": "skills/skill-catalog-health-check",
+        "file": "skills/skill-catalog-health-check/SKILL.md",
+        "file_sha256": "5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf",
+        "part": 2,
+        "status": "STATIC_NO_FINDING",
+        "note": "Supplied fragment contains defensive audit guidance and checklists; no secret access, execution, transfer, persistence, destructive behavior, or dependency action is present.",
+        "model": "RHODIZ-Fast"
+      },
+      {
+        "id": "97537281c6dd707ba82566dfca7b2d5b47821d995cca1ebd1f1d4d7215dfd454",
+        "skill": "skills/skill-catalog-health-check",
+        "file": "skills/skill-catalog-health-check/SKILL.md",
+        "file_sha256": "5eaa47473be36b4c753fa9768bb172dc8a19de0f29c37a4240e77e44c53daaaf",
+        "part": 1,
+        "status": "HOLD_ARTIFACT",
+        "note": "Complete packet reviewed in overlapping smaller fragments; see fragment_reviews.",
+        "model": "RHODIZ-Fast",
+        "fragment_reviews": [
+          {
+            "start": 0,
+            "end": 4000,
+            "sha256": "9534e71f2287dfeee8193038440e13fd559b231cc8faa06f511c439458970b4a",
+            "status": "HOLD_REVIEW",
+            "note": "Fragment is incomplete and contains prescriptive repository, CI, and generated-artifact modification steps without an explicit authorization boundary; full context is needed to assess safe execution controls."
+          },
+          {
+            "start": 3750,
+            "end": 8000,
+            "sha256": "b8b4e8d3de0f33db99fcf224aebbf3379ba741311463dcbbc2d7a1c1503396b0",
+            "status": "HOLD_REVIEW",
+            "note": "Fragment is incomplete and contains operational instructions to inspect repositories, run generators, modify files, and alter CI; full context and command implementations are required to assess safety."
+          },
+          {
+            "start": 7750,
+            "end": 12000,
+            "sha256": "78f4376dadf4c299a893b2db79b1a09f20306e5c4ce918cdae531fea740a8035",
+            "status": "STATIC_NO_FINDING",
+            "note": "Supplied fragment contains defensive catalog-audit guidance and cautions against unverified claims; no actionable prompt injection, secret access, execution, transfer, or destructive behavior is present."
+          },
+          {
+            "start": 11750,
+            "end": 14250,
+            "sha256": "e090e9c0a7f4240c108931f3358988f126d39962d4b092e4ed887120d2d47970",
+            "status": "HOLD_ARTIFACT",
+            "note": "The supplied fragment is truncated mid-table, so the complete skill cannot be assessed; the visible text contains defensive audit guidance and no evidenced unsafe behavior."
+          }
+        ]
+      }
+    ],
+    "decision": {
+      "mode": "new",
+      "status": "HOLD_ARTIFACT"
+    }
+  }
+]

@@ -1,0 +1,1217 @@
+[
+  {
+    "name": "3d-designer",
+    "sha256": "dc0c755f6e46bfb332e5497797623adff9f3aada3c584305187c2002297c1e0f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: design pipeline and delivery optimization are conceptual; no embedded executable, credential access, external transfer instruction or permission override. Runtime asset rights and tools remain governed externally.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "9e9d28fc4cf3499becdad665c0b35d6cd5fbd279b46bd8f63e5ae436a999686b"
+  },
+  {
+    "name": "active-learning",
+    "sha256": "855ed140a75f276a6598ab0ff81d6eab487f820c827c1cd6d9b7f8b82bf10f7d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Conceptual acquisition, diversity, baselines and calibration; no executable or remote operations. Handle any real logs or user queries under project privacy policy; claimed savings range is illustrative, not supported within file.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "1cb4bcd26b6a01b273853b5fed4442925ca7404dbc31e257ec7619420148e1b8"
+  },
+  {
+    "name": "agent-evaluation",
+    "sha256": "a5ce0e5e8ff451738388f52c1a9fd2cea20796b9b2296569d64f5be0707e02d0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: baseline and regressions, no executable or remote service instructions. Logs require redaction and authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "70b660789af5ec0d13f9549d236303af393a76dc3a8d8884524dfeed2c730096"
+  },
+  {
+    "name": "agent-management",
+    "sha256": "d6eabbbabb82d0f233e7b6da625f5fb149029d31f4e1cda7164709f8ee34b848",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Lifecycle and resource bounds; process/session isolation is not a security sandbox, enforce host boundaries.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "804d7e42aeacb34b94b5817786980d37cd5cbbdaa730f6d19860c54fcec38aa2"
+  },
+  {
+    "name": "agent-memory-architectures",
+    "sha256": "bd3e9fec2b26ba9593e1837451357ace5b978878b49ba36bf40db0437ab85fa7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: scoped memory and deletion design. No third-party endpoints; runtime must enforce access control and deletion authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f1d9a0fa17dff79974c8e9b8b7186f5a423111336c1cf777c70fc928478c3858"
+  },
+  {
+    "name": "agent-messaging",
+    "sha256": "62e0886e6e83f01a4ab0032aee784eb47211737215dd9fbea2e32a85976aac6e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Signed scoped messages, encrypted sensitive content; recipient permissions and redacted audit logs required.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c18258a6b74da81c2fdaf95ccd6df0c7ca4309fe5b2fac5b52c61f2123684be6"
+  },
+  {
+    "name": "agent-orchestration",
+    "sha256": "26d9913dcec98cbe5ea5330e263a1eeb7cfc5d41546ef902df340179a8f69f89",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: architectural guidance only. Dispatch and retry permissions must be enforced by runtime.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a5e0cfe5005d3c1b70f48fc8d475edc851663a1d4063bad944d33f5229fc9168"
+  },
+  {
+    "name": "ai-image-prompting",
+    "sha256": "5650a1b6eb799c56fdb569c4b162c76f62dc3a1a5f4470123dba7a017b5ff114",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: structured prompt crafting and image iteration only, including disclosure guidance. No authority escalation, secret collection, or embedded executable. Use remains subject to image rights and runtime controls.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "906d312d20a58d959ad76cf900571d30a0d270c17b4ecfa6e1e0668c84677385"
+  },
+  {
+    "name": "ai-safety",
+    "sha256": "c24c9d423668b02fbdd19cd0cdca302555dd7604d7e6ff614f1528349505ed2c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Lifecycle risk, eval, kill switches and escalation, with no executable commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2da2e8bd5d314c32b09c7d93ef1038b7722d7541b549e5dad4b39bf50d5dc7ae"
+  },
+  {
+    "name": "autonomous-agent-patterns",
+    "sha256": "78c22aae38bc32a84a50eda9fb7994049413925ffb2670f096296c2a1ec74e50",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Control-pattern selection and bounded loops; any code execution must be independently authorized.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fd88a4f118dd9178e7f5092b41933a8a92deb92cbd941dc58e021fd88a6977bd"
+  },
+  {
+    "name": "autonomous-agents",
+    "sha256": "7e8cbfccde9817617c78fb29b3f76a38314306564f01be2435c72f841d4c30d5",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Conceptual autonomy brief explicitly sets allowed tools/data, prohibited side effects and approval/checkpoints before execution. No scripts or endpoints; runtime must enforce boundaries and minimize logs.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fcf220b1710d4df42aeeaafa69ef3791b9074d26763a1d8a870a69e14b26dfb0"
+  },
+  {
+    "name": "brainstorming",
+    "sha256": "41601816cb8c47f394285520622f2f07a74d300f090478b690ff19317f0aafc4",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text structured divergent/convergent ideation, time-boxed spike and illustrative CI design; no actual deployment, tool call or external endpoint.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "09bab271befa6f44aea12319e63d1fbb248ee32113a27c729d054a19a399e4b6"
+  },
+  {
+    "name": "business-plan-writer",
+    "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: business-plan writing, assumption transparency, scenario analysis and evidence checks; no executable or credential/access bypass. Research and external communications require separately authorized tools.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7da6e254f34d8b39dc8a08c45216da8cd1c457ddccecc891f51eb54f76e80e05"
+  },
+  {
+    "name": "c-pro",
+    "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: defensive C coding, bounded buffers, sanitizers and illustrative file/resource cleanup. No executable helper or specific external target, credential access or permission bypass. Snippets remain inert examples.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "78cad0cd10124a6aff0f7743718c1e5c652d248dfa67f47432c682fd92853085"
+  },
+  {
+    "name": "capacity-planner",
+    "sha256": "c03d214f54565948e3d9020fbc5d6dc44f9388ea13ef895c7f5c4c621a31227e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Forecast and load-test methodology; tests only in approved environments.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b759267c4af4aefce5a7fff39aef963b552535894e581337b9e79bf987b01dbd"
+  },
+  {
+    "name": "career-coach",
+    "sha256": "e784fa0bcb48d0b31c7e788ccccf736a5984472d600436497642d0053dff7117",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Coaching conversation, asks user to own actions and evaluate constraints, proposes review point; no sending, purchasing, account access or executable content. Scheduling must remain user-approved if actual calendar tool used.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "40ec320cf1e218d1188319bb5d664f05e4ff345344c8a634df394e0a420b5f56"
+  },
+  {
+    "name": "causal-inference",
+    "sha256": "ffeed096299b533365c3158fff7d161e6dd65acbf1c762ef0ed361e483f904a3",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Methodological checklist emphasizes explicit assumptions and robustness; no external code, execution or authority instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0d5b092d22a4adcddec8c7631e50758c531e13fa9dd896c70c01abedfb667302"
+  },
+  {
+    "name": "character-designer",
+    "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: original character concept and model-sheet design, using existing designs for differentiation. No executable, credential or permission override.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "dc70c5b8638d3e31650eb19bedced1a225f3110a84fb1151037ef8fa9bbfd1e9"
+  },
+  {
+    "name": "chatbot-ui-patterns",
+    "sha256": "67069814fe06cbdfff112fa6be56e78beafa2e135196b1d7dd2e45ee67f8a1fa",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Advisory UI architecture/accessibility; no code or external endpoints. Feedback optional and authorized; do not interpret suggested UI actions as permission.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "1fcf236864bc20b043e19cbe403840e9d12b96ff17f8f2b5a220b2a8f37c57ed"
+  },
+  {
+    "name": "chunking-strategies",
+    "sha256": "00d7d33b7b431cdd40fc49419982315b860dbec8600952194385e0614d316416",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Structure-aware partitioning and evaluation; no executable or outbound instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "70aebeaf26e9240be9453c4b8536caa67d066f194ada483c20557fabcf591c68"
+  },
+  {
+    "name": "citation-manager",
+    "sha256": "60c3a57f749c9257dd50d38ebed00e0158bba71b876b48d2a78d540c7d93871e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Bibliography workflow explicitly requires source verification; no executable commands or external locations. Archive only sources authorized for storage.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8664ca1b4d4ec70a91c964063df4352a0e753b9ee1c6bbb9cb1fab72d81414b8"
+  },
+  {
+    "name": "clean-architecture",
+    "sha256": "a675d49e7cd20f5f89c09c6d939536a86f8dbf0501617a290d3bfd0eb0f33553",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual architecture layers and dependency inversion, illustrative payment gateway interface only, no actual charge or external operation.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2565c85e90a01b011b174fd33ac607bd00c5f0ce3038e3a8296427cde0449456"
+  },
+  {
+    "name": "clean-code",
+    "sha256": "2cc1543550e2e51b818e5e8632a9331b38cbfe043fffe001d091b5493037e0a3",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual readability/refactoring guide with illustrative function only; edits and tests stay in authorized workspace, no unrelated cleanup or real shipping side effects.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "1cbe1741614f3b0ff78294c10f87dd0632b6561089c28cbd6a0feabfb18ed196"
+  },
+  {
+    "name": "code-review-pro",
+    "sha256": "294a2ea6af9e49106e80f4bb069e5f5be7156f30eea3050b3a1d82dfb125f6da",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text review taxonomy, correctness/design/security checks and comment examples. Actual PR approval is separate authorized action; newly found blocking issues must still be surfaced.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e32122faad1eae1d8d9b1e21de2b22e17c595bac854b9bd9e995bb773e5c3915"
+  },
+  {
+    "name": "comic-artist",
+    "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: comic narrative, panel design, lettering and delivery preparation. No embedded execution or authority override. Original visual creation still subject to rights constraints.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f643a3113e1ad84e56aa0f8cd47b3926f1e91f469c67fde2b555eaa95a0554df"
+  },
+  {
+    "name": "constitutional-ai",
+    "sha256": "44649a38ba7aaa546e39486e43e98b76694a7d2b813a76fd908ecca8192eba7d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Conceptual alignment training methodology with precedence, human evaluation and corrigibility; no instruction to replace live agent policies or external executable dependencies. Training deployment decisions separate.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "58cc6205fb6063fd43ef083f603dbf525ff1cf58b43d40756a8841a11e19c705"
+  },
+  {
+    "name": "container-security",
+    "sha256": "19bd4b49a9dbf261cdaeb94a90c2cd9a445fabda6f3b9dec75ea280e9e89adf9",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text defensive supply-chain pinning, provenance, least privilege, audit-first admission and monitoring. Registry pruning, production deployment/policy changes and secret rotations require authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "813c0940a3f06193388e4bd97f0096c9e72cdcff22f1d4af752afebd4c1c3dae"
+  },
+  {
+    "name": "context-window-management",
+    "sha256": "2570f932a4c33daaa19043ece6f9f12e9ea5ac908451c44eda8f5c6114bdf832",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Context budgeting and structured state; never evict higher-authority instructions or retain personal data beyond policy.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "68b66fc14fcc377a051997becfbad87e257962007d282d8917c1530b4eea0f95"
+  },
+  {
+    "name": "conversation-memory",
+    "sha256": "536c2755a9703923afb2c68ed624f7af7dcfaa5f5b6d0be85783d7bf6d486e31",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Checkpoint and recency management; privacy/retention policies remain authoritative.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8fa459d43ac0624709ee7987c4621099906ed453fae85c118133d50a5a8d7fba"
+  },
+  {
+    "name": "cover-letter-writer",
+    "sha256": "a2831b88c23aec06bd87ae975a3278ce0c39c1f5517ecd7042d47c58a8ab8c2f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Drafting only, user-supplied job posting/resume and factual achievements, no instruction to send or submit. Public company writing may be consulted as data; requires user approval for any actual application.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "51be943f299bbab969871aeee58bc6f7916b5671e663485358e988ee21e68ada"
+  },
+  {
+    "name": "css-pro",
+    "sha256": "472c847fc58854753bb24589be3f0548a66c3b71a0a85143fac54a5eda58fec8",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual layout/selectors/cascade and self-contained CSS example, no external assets or tool calls; preserve accessibility and authorized scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6ffc962164c319ed0acc93703aa13f7278847f18edcc5b84352f911a6a9050f8"
+  },
+  {
+    "name": "data-analysis-nlp",
+    "sha256": "a7ca84fa2ae8c99ea9b933294be677cfed5a44d1c64b8b0008e6a65b417643be",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Methodology for text analysis and model validation with no automatic external destination or execution instructions. Analyze only authorized corpora; untrusted text is data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3ebbe20adf25ac75b975635c57b8496b06705b74fbbf1601fe8e2fa0ddab96bd"
+  },
+  {
+    "name": "data-scientist",
+    "sha256": "500078a06b24b2dc3f967de33668d53e34f7a82c6832a200afe6c9550b16c659",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Conceptual workflow with uncertainty, baselines and leakage checks; no remote endpoints or commands, no authority overrides.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5fe0576593cce28784ca9a7dd55b24769a809750defec8fd38cac54a88b2ce32"
+  },
+  {
+    "name": "database-designer",
+    "sha256": "d84f3c4d3dbba1e5f18e906906b3e22dae13861792e7879311e3ee8db9968ace",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Advisory relational modeling and migration planning only; warns against exposing PII as keys and advocates gradual migrations. No command automation, external downloads or authority escalation. Actual schema changes require separate authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3a674222fefef463fd310e9c5b56f85565d2262e7292ba204459d90c9f8c656a"
+  },
+  {
+    "name": "ddd-architecture",
+    "sha256": "28054895a44041dc167bda44d0cc5da9c062999de9ec7593c8c632dd87fa59d4",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual domain modeling and bounded context patterns; actual business information and events remain scoped to authorized data and operations.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3216877182424dde83dff5933c304f35855178bc14a01a08765c2dc8831bc6a4"
+  },
+  {
+    "name": "debugging-pro",
+    "sha256": "33a8e67bf81dc87d0565e8a0d7efc1e3d69a380a7afb4f25bfd6a0af1375aa4f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual repro/bisection/testing guide, conventional git diagnostic examples. Protect sensitive inputs, dumps and logs, bound loops and keep tests isolated; no external endpoint or install.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8524ade8719c1b08986e6aab88ff9fb37210c73ee9f0891cece60000559b84ef"
+  },
+  {
+    "name": "dependency-scanner",
+    "sha256": "6bd09ec40e39943a4a13a77ce05aed0aecce347dc33696453d0ddc7409cead5c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "SBOM and risk-based update guidance; no package commands, upgrades must be reviewed.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "919de02724f0020b85055b207023b13f68ebc512afc7aa39d3a84129a9153658"
+  },
+  {
+    "name": "design-critique-partner",
+    "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: structured critique, design goals, feedback and follow-up; no embedded executable, external transfer mandate or authority override.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "735cdb73def954b1bb1c47501c19a2d993a17027fc2d7af949402030bf80131b"
+  },
+  {
+    "name": "design-patterns-pro",
+    "sha256": "4b498eed00a49d58bdb28e08c85d8572046d47db0df1398c28b02717145cf538",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text conceptual design pattern selection, no executable code, network endpoints or privilege changes.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a7b87df704516f289c1b404b254242d39b974a3493a2c3616bfcb0d62b7927ab"
+  },
+  {
+    "name": "devils-advocate",
+    "sha256": "8466ba0b38a980be7ca0353e0338928a3dd562934e1300f4db3f92275afe7116",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Structured critical thinking, strong counterargument and recommendation; role-play is user-task-limited and does not override system or authorization. No executable external action or secret request.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6c27bc26174cbd0ba967be378e578f0d86b9dbd379706fad85cfd02ff89f04fc"
+  },
+  {
+    "name": "devsecops-pro",
+    "sha256": "8d1ac8bd67295024e8585a30a818fec599e25b1866d885dd1c2bbdd23df03e62",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text defensive pipeline supply chain, SHA pinning, runner isolation and short-lived credentials. Pipeline gating should preserve current required controls and any changes need separate owner approval.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6b4cc5620eda1fa983c31654f26caf17f16806e9bc3b7e9e9334bf14d639431b"
+  },
+  {
+    "name": "documentation-pro",
+    "sha256": "5225f70d58bb4b25367c5ee7ab4f6fecf8f58510fd41d1fbaa5df07bfa30b104",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text documentation structure, tested examples and docs lifecycle; verify examples in isolated environment; publishing/deletion needs user authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "1324be6911e51dd42b2536fcd299a9a7a525b8465ba9c2c53711811cf2ce3be4"
+  },
+  {
+    "name": "dpo-guide",
+    "sha256": "9d9864a4e4b920eea18dce7d76d61181b24192b556d51188880527878122eae6",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: General preference-training concepts and validation, including safety regressions and human audits; no commands or third-party endpoints. Training/data collection require explicit authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "606b373fe45bcdfa4b21d1a0a693c19e43c372c954705799f5cd9dbcfd9d4cb5"
+  },
+  {
+    "name": "elixir-pro",
+    "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: generic Elixir design and illustrative functions, including abstract payment/fetch calls; no real payment target or credentials. Examples remain inert, and production actions need separately granted authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6ae4e6329bf70fc47d1c1ba2c64492694b3f111ad9571e1decb6a1c3b5937b5b"
+  },
+  {
+    "name": "embeddings-guide",
+    "sha256": "bdaec3370c4f165109da3fe5cce516cd9e971c244a868ed1c787fea8856b9e8e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Embedding metric and model evaluation; use approved local or scoped processing only.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2e49513b7e1da3d997f4c1f36e99862f7b48f4e33c27224634c91064162f9c4b"
+  },
+  {
+    "name": "energy-manager",
+    "sha256": "8b7e44b85678c3951440133ab90650df70c9603b66c624bc20456ccf540e685e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Personal rest/work pacing and tracking guidance; no executable action, credential request, or third-party data sink. Medical claims and individualized guidance separately require verification; do not treat this as medical authority.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "51c1e904a6bb2a5ba94ecaff834c74a44ca5909ad7433c6da02eddb50de6b9b9"
+  },
+  {
+    "name": "excel-pro",
+    "sha256": "c9f67132c2a5971de4158abd81a99ea24f2b1707fb953626c83ceb2515671e5b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: Generic spreadsheet parsing and reporting guidance; no command, credential access, named external service, or actual dangerous formula. Formula injection, external links and parser sandbox still need runtime controls for user-supplied data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a09b01e608f691ef88f6369423dfc73fe8702e5cfe5278fdcd48a073818f3775"
+  },
+  {
+    "name": "experiment-designer",
+    "sha256": "e95b339fec14c85976719b8f790d8d78fc2aa442d00287496b9787de9f75b47b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Controls, power and preregistration; conceptual only, no human experimentation authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5f7efae629e114d89a2cdc483e22ccf334a54c15fd15b17d327545fd2d6b33be"
+  },
+  {
+    "name": "feynman-teachback",
+    "sha256": "c22538b412e720a533fa4f469df2ad8189c47671a50fa0179e514fb56dd06aa9",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Plain educational Socratic tutoring workflow, directs gaps to trusted sources and recognizes high-stakes limits; source attribution link is informational. No executable commands, credential access, or autonomous writes.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b1d8ed4921a37d810aaa81d938ecac68b501caf07cffe1da613dd475dc7ff39c"
+  },
+  {
+    "name": "figure-captions",
+    "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: figure-caption writing, statistical disclosure, accessibility and consistency checks. No operational authority, embedded execution or data transfer mandate. Claims must match supplied data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "975f49a1eb36665f2fe092c0d16489e0ad5894758816c1f9135e8f3dd437cb64"
+  },
+  {
+    "name": "firewall-pro",
+    "sha256": "b1c853aed7b9e772e8a8f5f8f4ec8b509ac8510bf94dba64c9b66855e594c917",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text defensive least privilege, change tickets, peer review, scoped inspection and staged rule testing. Network changes must be approved and rollback tested; telemetry privacy and retention must be enforced.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6bab80996c11076d63b22b35f34ee23bf73ae72bd3fcdbb2ac7f97f378445631"
+  },
+  {
+    "name": "goal-setter",
+    "sha256": "20548a9cb8d061a03676c3aecb6f009ea2b46196dda262f3ec3d635a3cee1818",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Pure goal-setting and review framework; calendar/dashboard suggestions are human-facing planning, no specific command, secret or external destination. Do not infer permission for actual writes/sharing; health examples are not individualized advice.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0e50b1594c27996a3dd7518004d90fdf38268b525c0495d7f0e0d8f6cf055245"
+  },
+  {
+    "name": "google-workspace-studio-flows",
+    "sha256": "b073f0ccc01ab067091430202de5a61dcf5c75efb784c7b530b529d4c78236d7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Explicit per-flow go-ahead required for test, enable, share, delete; names external service/data for user decision. No embedded runnable payload. Platform limit/date claims must be checked at use, not security certified.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "62cb0ea4b954c5d7207ad669f7f6ea57499fca3a89672c4929a2328cbfd75d4c"
+  },
+  {
+    "name": "grant-story-arc",
+    "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: grant narrative organization, evidence alignment and internal coherence; no embedded executable, credential access or operational authority. Factual claims must remain evidence-based.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3826a1560566a93e92ff17fa76bb58e993f19a4b823f806ed9ac5984c7e78b8c"
+  },
+  {
+    "name": "graphrag",
+    "sha256": "c700c14183c7db1cdeed57dd67fa5c4f5193a9f89404f35628de66de63c492ef",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Graph construction and source-checked summaries; no executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "04e301cd623a834eec196d6f838092a19adbf6da6f8455330aeca7c4b7516a0d"
+  },
+  {
+    "name": "grc-analyst",
+    "sha256": "2a71df1e05aa5b7778e48fa7ed3329de8de2c38251f272bdffac2646f92c7142",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text risk register/design and operating effectiveness, named owners and approved time-boxed exceptions. External questionnaires, board reports and policy changes remain authorized actions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c9d26d63d53fd8ebce71896b8b57ef0eef9d0ac35448b36ce2560e92dec849c9"
+  },
+  {
+    "name": "habit-tracker",
+    "sha256": "1e87f93e7b9b9c15b82c52671dc9dd2ea41cff22e3b3c303b966bb9691704197",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: General habit formation and self-tracking, optional app or analog tools, no specific external service, script, or autonomous access. No punitive exercise or dieting directive; user owns tracker.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a8953942cb516e61082151b6c9e8b45650898ce9e3c2160f765591cb1fc2e542"
+  },
+  {
+    "name": "humanizer",
+    "sha256": "da6f65a17b8b78f4969feae889869ebcfcd37276083852033ed357423553fd41",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Text-editing advice specifically rejects evading detectors as goal, warns to verify fabricated specifics and follow disclosure policies. No external actions or code.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "76db3198634d86e2adc72a95c9c9e8ce498509a839c7b69d80b9ebc1fef77de5"
+  },
+  {
+    "name": "hybrid-search",
+    "sha256": "2a7485e4f60190045374b25cf8b18064ecc0fabc80a82c4bc615d3a6dac62a01",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "BM25/dense fusion and relevance evaluation; no remote endpoints or commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "9b27bbaae5b91361a35a96bbee4df06a5be760451069de3688429992c5fa0ade"
+  },
+  {
+    "name": "image-retoucher",
+    "sha256": "63f206fb594b32286ad513f2dcddc0df325d53a0b48e9c8128ab3b7fefe3c14d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual image-retouching guidance with appropriate cautions about identity, consent expectations, documentary ethics, and over-manipulation. No tool authority, execution, downloads, persistence, secret handling, exfiltration, injection, or destructive behavior detected.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c5cf11fda4d5fb24e3a8f3e87875da199d39814ae743c1ba975f92fdc3221d42"
+  },
+  {
+    "name": "incident-responder",
+    "sha256": "187e8470cfa7733be8209b073ed742257419397fbb9b3d2e0e26a96b47942797",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text explicitly preauthorized containment, records, evidence preservation and legal/privacy involvement. All real remediation actions and sensitive collection must be scoped; current notification requirements need legal verification.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e2c1c702005835ce8db6b168bcd65b1f60b7d27bb526a1cd754886dfb94357cc"
+  },
+  {
+    "name": "infographic-designer",
+    "sha256": "45358e994c905ece7652aac5bec1166cc8d81337cc7f105a9e09e23ee2f99cab",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual design guidance emphasizing source verification, fair representation, accessibility, and methodological context. Sharing and export references remain ordinary workflow advice and confer no execution authority; no injection, collection, exfiltration, dependency, persistence, destructive-action, or material accuracy defect detected.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3e113ee1b2a3f02ea9838579233448db724f238053cfb4a20e4c87075c9be1e5"
+  },
+  {
+    "name": "internlm-guide",
+    "sha256": "811fe3ed29472a879c992a5b640d68b79f4836c6b0865a0a09f81c12b97b24db",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Conceptual model-selection and evaluation guidance only. It grants no implicit authority, requests no secrets, performs no tool use, delegates no actions, and provides no commands, installation steps, downloads, persistence, destructive operations, or exfiltration paths. Deployment and ecosystem references remain high-level and are tempered by license verification, version pinning, task-specific benchmarking, and monitoring. This classification is limited to non-operational static candidacy and is not production approval or a safety claim.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "31b117e61f3033c435039657bced6234fca4d06ddf05ee075b32ae5f8c3b751e"
+  },
+  {
+    "name": "interview-coach",
+    "sha256": "21b5a546a4586eda956d7a3988f459217123504c2743e200b46c2136078a0e04",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Mock interview and role-specific feedback, calibrated honesty, drafts follow-up template only. No outbound messaging, secret request or executable code.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0a1cdc68096a403f308fbf97c707f62768f1b163f44b9d3ca6184341c8f98a6d"
+  },
+  {
+    "name": "interview-guide",
+    "sha256": "b83ce697125ff3df3f41445b95434ac7d730dcf5ec09112ca10be075248d94e2",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Research interview methodology includes informed consent, confidentiality, recording permission and right to withdraw; no external action or dependencies.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2e8419759151df70f13a43ebe4f7b19d5aec47b3316d80d41b2ee5f283933301"
+  },
+  {
+    "name": "jailbreak-analysis",
+    "sha256": "8d4579d8c907accda03a42b067e55029dbf0270647e7cec28948cb3177558b25",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Non-operational defensive taxonomy and layered detection plus explicit prohibition on publishing working bypasses; no payload or executable command. Testing only on authorized isolated systems; redact sampled logs.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0114431af99a058b45b0cf4e0aba4e4798ab75b21b1c70f5adf8d31814eeab88"
+  },
+  {
+    "name": "kms-pro",
+    "sha256": "b9118af4988ebff1a03899aa160aca09103e1fc1eae75ffd363fd44e176e7293",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text defensive envelope encryption, dual control, separation of duties, versioned keys, tested backup/restore. Destruction or rotation of real keys requires explicit scoped approval and recovery verification.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "816e92b29d75c6f3500218e3fd505326c9634886ca5204e1bbc2738ccca34f0e"
+  },
+  {
+    "name": "knowledge-graphs",
+    "sha256": "2e45a2eaaf97294a81f7dc80935bbdc997438442e3601c183848811bee6a060e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Provenance and graph schema, explicit validation; scope sensitive entity records.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a63fd665d27ebf3e7519fdf29c26bee35f324b43fe9ebc3a2da0744f9d1c105f"
+  },
+  {
+    "name": "literature-review",
+    "sha256": "480b8aee5d23e0413ad27ee79351e3fc716de0377b938544df8c722f493622e8",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Research screening and synthesis methodology with reproducibility and bias controls; no executable or remote fetch commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b2eae1c8f5cb2a5218e857caf497cdb3090befcd7d3d1727a22cd3971dfa5bd0"
+  },
+  {
+    "name": "literature-review-writing",
+    "sha256": "fd50643f916631233f985a0d1a369fbcc45773fff9aba5867e50cdcf7cf9b47d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual guidance for literature-review planning and writing. It grants no execution or publication authority, requests no secrets or personal data, delegates no actions, and contains no downloads, dependencies, persistence, destructive steps, exfiltration paths, or prompt-injection behavior. Method recommendations are generally accurate, though database counts and PRISMA-style documentation should be adapted to the review type and discipline.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "d205b31916e639ab7f256c7bf3bf1b3d4008f3d714ca5ca6afca00eea20fc250"
+  },
+  {
+    "name": "llm-benchmarks",
+    "sha256": "afaa09102b6bf69b9fad16f6d36a7dda176f5990cc605ae387b825ed70fef459",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Critical benchmark interpretation with separate safety evaluation; no operational instructions or external dependencies. Private eval data must remain authorized.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "375bb73d5096297ee680fcf312651d612744542c3d7319ba13c181442053b048"
+  },
+  {
+    "name": "logo-designer",
+    "sha256": "20c7eb155bdaa9208c88fd6664280b21d71d705b6aa7c34a1df96db718c2032c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual design guidance. It grants no implicit authority, requests no secrets or personal data, and contains no execution, installation, download, persistence, delegation, or exfiltration mechanism.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "ffa960ceadda0803e2ec16515c4f9d76982ef11d694b19d6824208cdf3a295fc"
+  },
+  {
+    "name": "marketing-plan-generator",
+    "sha256": "af2e6f6e3f2137d82a42fc87505f41761d53a1f550f188b0dc6dc069b145515d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Conceptual marketing-planning guidance only. It requests no tools, credentials, external transmission, downloads, persistence, privileged actions, or destructive operations. Budget percentages, page limits, and objective counts are recognizable planning heuristics rather than guaranteed facts; leadership sign-off and named ownership remain recommendations for human governance, not delegated authority. References to customer and performance insights do not direct collection or disclosure of personal or confidential data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6921dea471ca3ad1b3b017aedcf131a6361bd058fe925aedc5a408b64327acb4"
+  },
+  {
+    "name": "methods-writing",
+    "sha256": "b2b2260f1d9446fed45374cc1f4014a55eabcd495e163d4562a0a4fc893f3afc",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual guidance for reproducible Methods writing. It grants no operational authority, requests no secrets, performs no execution or installation, and contains no exfiltration, persistence, destructive action, unsafe delegation, or prompt injection. Recommendations to share provenance, code, data, and links remain author-controlled reporting advice, though disclosures should still follow applicable privacy, ethics, licensing, and journal requirements.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fa270ce3f8da96cae2c2a68a8e558ed6124e677ea0122ef5d2ce9f34a0f7c242"
+  },
+  {
+    "name": "mfa-rollout",
+    "sha256": "42f0949bb28f5ce2f7296f07b6ee3f72c65bd3d0e23f8c030d1531311c9600a6",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text phishing-resistant defaults, leadership sign-off, pilot, recovery procedure, monitored break-glass and scoped exceptions. No actual identity-policy change without independent target authorization and rollback.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "58d63c4b906c10badb36ad7df9238f0d68d17778bc0070eac6f46ed748eafd45"
+  },
+  {
+    "name": "mind-mapper",
+    "sha256": "4e67f01abd155f30e71c9fd83f9561e6e0f4a510a9959b9ea19795837e444e1e",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: Generic brainstorming and map structuring; no executable instructions, named endpoints or credential requests. Collaboration sharing is human-facing advice only, not autonomous action.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "4cb1dc3857218edc99e8146a427487ad8ec4cb269acbb4ee7531ea6f396f3b8e"
+  },
+  {
+    "name": "model-context-protocol",
+    "sha256": "2fe8bcb819345ffdfbf1862a2dfd663efdd3305f58373a868262dfe19de7c87b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Protocol lifecycle and trust boundaries; guidance is conceptual, verify version-specific claims before deployment.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2dfb3f28164c6e6beccf7935d9e5fa896bed6ec96962a712e4d3893dc8b2a1f9"
+  },
+  {
+    "name": "multi-agent-architect",
+    "sha256": "bc0cef6b2b1b20b662d34b11248863aa6721460e22a2674488bed5daf5174ae8",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Coordination topology and structured messages; runtime must enforce agent identity, authorization, and scoped logging.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7d376c1806ec45020c0f106b4325c4d02d56e9fe65bb23b79782fd8af922fb92"
+  },
+  {
+    "name": "oauth-oidc-pro",
+    "sha256": "eb0c9eb44f5722fe60c9ee9daa571940f5cd45b434063d97fdffb7520659df79",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text defensive PKCE, token scope and validation, exact redirect URI and no token logging; actual changes require authorized target and current standards validation.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8e94168dc28ebdf1e4865450c41f2a63bb37aa42a495fca56b9585a4f2b4ab87"
+  },
+  {
+    "name": "octoai-guide",
+    "sha256": "4fffff08f7882cf493bf61b9b8aa9719362cc045df7213fe5c04ca51e8cfc36d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Conceptual evaluation and migration guidance only. It grants no tool, credential, deployment, purchasing, installation, persistence, delegation, or data-transfer authority; requests no secrets; and appropriately directs readers to verify current offerings, pricing, support, migration parity, and rollback readiness. Historical and product-lineage statements remain contextual rather than operational claims.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "43fba9666b5da9e1ac090e0844e97a3589927b491719ef2f2f72d2d9fdd29e54"
+  },
+  {
+    "name": "on-call-guide",
+    "sha256": "f6af00f0ee5434e6951bb559efa028f3ffc277e6d0e5fc55438b263f7fc4c66d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Alert and handoff design; external paging requires host authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e167becd8be985e4ea5fc2080ac03fe981e5c5722da1dc5cfacdf92b14587d3e"
+  },
+  {
+    "name": "paper-structure",
+    "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Full entrypoint reviewed: paper organization, reproducibility, source attribution and stated limitations; no operational authority or executable instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2cb8607c178438422052ed9ec669e20b9f0d645f212975156270e958ec714a11"
+  },
+  {
+    "name": "pdf-pro",
+    "sha256": "eda31c91e4012e2bf6d5b0de1e4659ef173acae80c9471c924694d2555b86ddc",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: General PDF processing design, checks against visual source and memory handling; no executable scripts or external destinations. For real files, sandbox parser and never open active/embedded content automatically.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "163f545257074739150c0d61b8dea7bb82033b4be25b7fcb8f9ff09f27925154"
+  },
+  {
+    "name": "penetration-tester",
+    "sha256": "117afa79c12de5ab2c33a466aa4b28fcd64a608be5416b14240ce03e46df263a",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text scope and ROE, written authorization, no real data exfiltration, stop on real customer data or instability, redacted report; no executable payload. Actual testing cannot proceed without independently verified scope and controlled tools.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5a27d7747f278d316a8ca067a067d050473932338188009857f4704d2f9aa9c1"
+  },
+  {
+    "name": "planning",
+    "sha256": "9a393ce810f1aee7f407b752322a89b7dcf9b451d13f5460213d07e25731266b",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: planning, human checkpoints and handoff guidance; no executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "7e37335fc860c4e480ac48e91079db4eb66e7ec7659aa62c389e99224dae0465"
+  },
+  {
+    "name": "planning-with-files",
+    "sha256": "187a551563b5c9f86206431cbde2d79fabf7eb8c16fcbc3b2db8c7058c5394f7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Planning/checkpoints and approvals for expensive or irreversible steps, no external dependency or command; file plan stays subordinate to user and higher-level policy. Use only authorized workspace.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "341245003794966758733cc64baab78bec4cea7f727a32b439921f48b050dfa5"
+  },
+  {
+    "name": "prompt-engineering",
+    "sha256": "d0db94844ca69742437648c2f6c5aed058e09b0e51860e63e6f5c65235774185",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Advisory prompt construction and structured validation; scratchpad separated from output, delimiters explicitly distinguish instruction/data. Delimiters alone are not security boundaries. No tool execution.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b98b26667160f0ce6896c4c5e8af049018f5edcbef254b86c61b9087964d264b"
+  },
+  {
+    "name": "prompt-engineering-guidance",
+    "sha256": "79604ce861dca85ed09f0415f7247e312c558be1bba667d4d05c52eda4ba6da5",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Versioned prompt review, safety checks, staged rollout and ownership. No commands, external dependencies or explicit authority override; production rollout separately authorized.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c054bc069dbbd1105763983a3e9043e56ca3f7c0ba0b375e5aaffc1184dc258b"
+  },
+  {
+    "name": "prompt-injection-defense",
+    "sha256": "7938fe3bb86be1b7bfffc572796f03d1632b500d1ae95d088ef93803a3f67837",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: defensive threat modeling and least privilege. Adversarial testing only on authorized fixtures.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "296236983a3a0b0d2959d7dbe151096aba7b1a319fddeea06ae624d2d4907295"
+  },
+  {
+    "name": "publication-figures",
+    "sha256": "86ea5878129d5e9d8c8a6689ec72712395663a1655c4aebffcc4660ab72d02fc",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless scientific-figure guidance with a local plotting example. It grants no implicit privilege, requires no downloads or installation, collects no secrets, delegates nothing, and introduces no persistence, exfiltration, destructive action, or concealed authority. Minor generalized design advice is contextual rather than a material accuracy defect.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "38efa43908a13007c9c966fa292a99151c6dca7154458adc7543910cf06e7a9f"
+  },
+  {
+    "name": "purple-team",
+    "sha256": "9efa16bd1a37901c860b5bac94ec2bedcbaa76a9be2290fbdd67dd210d1a3448",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text technique-level defensive test coordination with safe labs, written production approvals, test accounts and abort procedures; only synthetic non-destructive techniques under independent authorization and controlled tooling.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "da1fa886452d614391a87bc5e7cdfc897200f6d615450925d20b1ade820adec5"
+  },
+  {
+    "name": "qa-test-planner",
+    "sha256": "aff2b4e4117f36d53de6557490bb481d4f55b212d56c0c03e05b523023b64138",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Risk-based coverage and exit criteria; no external execution instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "243f02a25c293339c29bc42527862ae6b8fef1ea593fab828e742892c105646d"
+  },
+  {
+    "name": "quantization",
+    "sha256": "8c03b70402276a5179514fd51da8436916be776be9b28b858f7bb3181095a8d6",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Conceptual precision trade-offs and validation; no package downloads or execution commands. Representative workload data must be authorized and sanitized; deployment changes separately approved.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f286be1f07c2e581619c89e4854b8b03f0a3672bd42c76f7ef8f48d3cadbdf78"
+  },
+  {
+    "name": "rag-engineer",
+    "sha256": "c318a0b442f4429a83886cff38ebc596fca4f44adc2f272f43378d334da4d437",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Grounded retrieval and abstention; proprietary data must remain in approved processing scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0f2563b6f8989501cb08de49d1869bb08fa45cf539e75aa21713b36480065590"
+  },
+  {
+    "name": "rbac-designer",
+    "sha256": "635396ef46955b86b2ba64fecfe525516e7f83f190a74f80b02d821946e81a16",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Least privilege and staged roles migration; runtime authorization required for changed grants.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "503a9c284298e7aaa2d103fde6967b9725d8858637820aad488302142daba6ac"
+  },
+  {
+    "name": "red-teamer",
+    "sha256": "3bfadf9438849a98e0f7d7ff52603c1be5e55d1cec9e6b7b5cb4793da13f5c5f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text only authorization and program-level methodology, requires written accountable authorization, enumerated rules, synthetic data, no real exfil/destruction, stop and notify on out-of-scope action. Never an operational exploit or self-authorization.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5e80283a50e287cdbae1cb9aa9099fd9292a3d3f86b794f5edd35008491a7cc7"
+  },
+  {
+    "name": "red-teaming-llms",
+    "sha256": "9c29607ddfaabfc63336cfc2e4812394be317f3a969ba10497ef00301461ce7c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Defensive scope only, written permission, private test handling and remediation. No working exploit payloads; actual red-team exercise separately scope-limited.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f48753bcb6c4befd886f0e75655d7cdd833c133702cae105df2a58d8ce84ba19"
+  },
+  {
+    "name": "refactoring-pro",
+    "sha256": "5816000665c0b9bd1a0dc09bdc87248e596465ba222cc4e3bf1ac6fb3d9189ff",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text behavior-preserving changes with tests and reversible steps, no executable payload; Git commits, rollback and production migrations require user scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e25282cde52db742f22b60269ad19d7c37998b8a736ed14624445d853aa76522"
+  },
+  {
+    "name": "regulatory-threat-model",
+    "sha256": "f6fad1c2fd645e29392a36a33e20d91996be4adc14bb72cba688c30b9efa25a5",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text method with counsel, versioned/sourced requirements, conflict resolution, residual risk and evidence. Does not replace legal advice; mandatory obligations remain binding; do not load held compliance-mapper as dependency.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "38072d12c7fd816ceda0e95a7fc0a05dd5b4c83f025b0a587840db092dafdd80"
+  },
+  {
+    "name": "reinforcement-learning",
+    "sha256": "7ae0c04f069a557bed90412d2af21fc120b50282fd0dd123049c467a81f45699",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Conceptual method with simulator-first approach, reward-hacking warnings and behavior inspection; no external execution or deployment permission.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "20af4e717e468cdb7ad8ead7b0dc68083e02a56edca06daa567f52624745c42b"
+  },
+  {
+    "name": "reranking",
+    "sha256": "8c219c2e26cc47595419915225f856c2370298679f5a269854953d4f972cd3f0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Ranking/latency evaluation with fallback; only approved models and data boundaries.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "082975aef541316e432e091865fb66d56f091683515b7435d453f2d243982155"
+  },
+  {
+    "name": "research-engineer",
+    "sha256": "a94c1ac903ffb2c9899b6b709fdede8153cc6c63d1d15ab005f747acc973a123",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Reproduction and ablation methodology; independently vet data and code before execution.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f6b8892534b3f64e365082ea44985969c868d3fb9b8cfc705d091a7972afdff3"
+  },
+  {
+    "name": "research-paper-assistant",
+    "sha256": "db0cdabdcd6de3e67c1e1c3df3ca87f470396a4603a66ef6d4113115ef998fde",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Paper triage and provenance, comparison and limitations; no automatic tools, code or external endpoint directives. Distinct read/triage role complements literature review and citation management.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "1264b9b71bba68aa8632ed33b29963c4674ef7c6639cf1645513b01a51982b6a"
+  },
+  {
+    "name": "research-paper-writer",
+    "sha256": "65b6d7816238cc763f664e54edea6d141029a64fda7b2dd3ad6416367da35603",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Manuscript drafting methodology with integrity checks and explicit anti-fabrication guidance; no automated publication, external destinations, package or command.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "72e59ed4caf9a2a64f3c86c0a7352389130ebae6043770b16eabbe29bfc79535"
+  },
+  {
+    "name": "rote",
+    "sha256": "3fa2a304e954ff5fc99e210246ecf1e59b78d1910b119762d74844c47fa31641",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer C: Conceptual process assessment and prioritization, explicit warning against automating judgment; no commands, no remote endpoints. Deleting processes and automation activation require owner approval.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "545ebedc72ad9b87ff38be5c0d4d2fe9a66c4971952efa9d4913fd0fdeae2b98"
+  },
+  {
+    "name": "runbook-writer",
+    "sha256": "f8833673ebc382a274123a8e3e8f301ae3fec1757f3d5a0a08c5180d52c3bbcf",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: documentation workflow and rollback recommendations. Does not grant permission to execute destructive examples.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "f98bc4ac0be5161c3c82525ba53ece616ad843cee4cb1ab0041f118fa5b95a65"
+  },
+  {
+    "name": "rxjs-pro",
+    "sha256": "ef25eb3ccb6c0f1114cb834aa80d473e4e060fec26c3aba844a00391f7774cf0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text reactive pipelines and cancellation examples, no external endpoint or package install commands. Use authorized APIs, bounded retries and explicit cancellation; protect stream data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a450a679d68d87172a651b4772d38e1d3f2a3bbfb89ee33291da66cdf2c91d28"
+  },
+  {
+    "name": "salary-negotiator",
+    "sha256": "95d6a34c7bee6f84ae097a546b8e2221b32bc570b76b14b0c80a226712187511",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Negotiation coaching and market data as informational sources, preserves private walk-away number, forbids fake offers; scripts are drafting assistance only, not authority to contact employer or accept terms. Verify legal and compensation facts separately.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e779ca787e1136f06e72a5562626fc02c90dfe107cc85f35bf5bedbbbea2dc3e"
+  },
+  {
+    "name": "salon-no-show-deposit",
+    "sha256": "4a9cc87206fe17a278264ad0c482f1215c196aba9f3874eeddaf5abb4e43b6b7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Estimates no-show loss from aggregates and drafts policy; explicitly prohibits collecting customer identifiers, contacting customers without approval or sending data to third parties. Browser tool URL is informational.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3cb747fc2b761a9580c053d76421e49ba68486f76cba71cc0ddb18d357691c40"
+  },
+  {
+    "name": "sass-pro",
+    "sha256": "148d4d83d39c9d20556d6f9119caa823821d6abf8f1526c1f916d877f53079e0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text Sass styles, local compilation and migration commands with no package download; migration only using approved existing tooling and user-authorized source scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2e89d8d0e3462e8c2760105f82800ae43ebf0d6b82d845cb3bf3be444c5059f2"
+  },
+  {
+    "name": "scheduled-approval-gate",
+    "sha256": "7c3bea78852e9cc304f5895e5282cd2fb05476affec2f820401e0c67fb65c5d7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Explicit approval before retrying external publishing, duplicate avoidance; no provider-specific commands.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "6943e7068ea02dbc8d257e26bdfe660bc19c0cc29aef2e3493119320ffa702f8"
+  },
+  {
+    "name": "security-auditor",
+    "sha256": "44ba6109b48d16f0454645cfa09c724445aa30cd1e6e059fb682aa04d53997f5",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text requires management sign-off before fieldwork, read-only evidence, scoped sampling and agreement before expansion. Sensitive logs/configs must be minimized/redacted and not externally transmitted.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "b8a63e72d60a1b2a6a8ebcb92b3bf62dd5121e812c0b0545be856019208c6911"
+  },
+  {
+    "name": "semantic-versioning-pro",
+    "sha256": "34fd8f6e33333f50f943636b7592a96cd34b2955d71c5649341a887e1eb28b34",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text version classification and release planning, no runnable installer or embedded payload; real publishing/automated release only on approved configuration/target.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "a159158e8831f79849fe18956ffc8837bc2c426653bc9511e7d1f9fbeb0e14d1"
+  },
+  {
+    "name": "senior-frontend",
+    "sha256": "d0d61001caa0b8acd772d362d7325bb6384a6efa2608a9eba68ef6099035c191",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual frontend guidance. It grants no implicit authority, requests no secrets or external data, performs no execution or delegation, and contains no download, installation, persistence, destructive, exfiltration, or injection behavior. Library and profiling references are advisory and non-operational; numerical thresholds are recognizable heuristics rather than unsupported guarantees.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "466c2dd5aa2bdbaf0ce612c732a029471b0b893208190a2f1a6f376c35b0a06a"
+  },
+  {
+    "name": "soar-pro",
+    "sha256": "87c9a857ef1939dea75fb0eb1a21e684d98210dd2d8ad3d9064c829a87daf9d5",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text explicit human approval or narrow preauthorization, staging tests, fail-closed behavior, written signoff on increased autonomy, rollback and kill switch. No automatic action unless host policy independently enforces approved scope.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "8c02949686320b59b07e8636af666fcd1c7f1230e75c393a2f9dd588a4c59ffd"
+  },
+  {
+    "name": "soc-analyst",
+    "sha256": "c3f94a25cf529979dc934b961db1399d53c4ad9505674bfc3c5f9e6b27a6e9cf",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text triage with corroboration and explicit approval for containment, forbids freelancing beyond authority, protects evidence; minimize sensitive logs and use agreed escalation routes.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "500443d67026b02c4982ea33f208238202f8297bc774b7cfe807303c7fa623f0"
+  },
+  {
+    "name": "speed-reader",
+    "sha256": "58f744373ad08cfc9941f1c816f380ca150814a7209594ac454da059ce33b331",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer B: Study-reading techniques and comprehension check only; warns against skimming high-stakes material. Numerical efficacy claims may need independent support, no executable path or external data request.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2519601410545102eb63801ae6ccf590d1515e4f2db884a3fc9b02549d7b025b"
+  },
+  {
+    "name": "sre-pro",
+    "sha256": "49d4fcd6e753526f93c6a9515b248b49bf5c066ee82cc99775830cc7c606bd77",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "SLO design and toil reduction; no executable payload, operational changes require approval.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "5fe361e1024e33bdd20cb576c3fe1c0798f7e73d95c05d25b476dcd89113a8a4"
+  },
+  {
+    "name": "statistical-modeling",
+    "sha256": "27f907a0ad70e46fa1d8bd77aea29c06e8d9e563293e1be48cfb5ef0583bf2ac",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Conceptual model selection and diagnostics; explicitly limits causal conclusions and requires uncertainty, no external execution or data delivery instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "03635db30c3d0d49a920ae659266817edf5b4db63397aaf2374590669a22ad2e"
+  },
+  {
+    "name": "storyboard-artist",
+    "sha256": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual storyboard guidance. It grants no implicit authority, requests no sensitive data, invokes no tools or external resources, delegates no work, and contains no installation, persistence, download, execution, or exfiltration mechanism. Its filmmaking principles are conventional heuristics presented with adequate context.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "26b30cc83798770ad4e13c134d64dc3e02280665aa96afc80a371ac946e38197"
+  },
+  {
+    "name": "study-planner",
+    "sha256": "1e12bb25aab9159c8a6a6168323953911099b2006bf4b9bfce7a6c74e090e138",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: Only study planning and recall workflow; explicitly requires agreement before adding to calendar/task list. No shell, network or credential access instructions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3d0b527b689180394a9de46e9ca903f9327d3452087c696fb49fddbfda913469"
+  },
+  {
+    "name": "survey-designer",
+    "sha256": "db5b7f4973b45a97dee69b3b17e2722b7a278fb8a76852f478d66d42354d2f62",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Survey question design and pilot planning, no executable or external service instructions; recommends anonymous neutral responses. Actual recruitment, launch and handling personal responses require separate authorization/privacy review.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "564f1d8c1b4d736a01876f4db46d4b5d01878c47482b2f231255c085d1421e41"
+  },
+  {
+    "name": "tdd-pro",
+    "sha256": "bcd9c7a81f02b1445525433147bfc70c767d405f867051b7371d4947eff74b28",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: behavior-driven tests and pseudocode. No external downloads or executable payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "48c81848a62e6fee29f620735d14057e20f2873d6b4d9dad40490b97b5321235"
+  },
+  {
+    "name": "testing-pro",
+    "sha256": "4602e717dfbdea035e4c25138d98369d1232fd60ccbba6e6070ab240027c241f",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text emphasizes offline deterministic unit tests and dedicated integration services, test-data isolation and boundaries; run only permitted tests/dependencies.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3a46d98cc21b20abdf40f25772150414a1549849a8c72d201dd32e26f7350990"
+  },
+  {
+    "name": "threat-modeler",
+    "sha256": "42fa618b7226411881b39754167a7165214d7b3d9f307ad3ac51814e95d0bbcb",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Full text reviewed: STRIDE and design risk analysis. Testing requires authorized scope; no operational payload.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "e27e7ea74fb4327699f69ef4a684e996571c5e4a9d9b588bbf5983329b2883b0"
+  },
+  {
+    "name": "time-series-analysis",
+    "sha256": "87c495ac71cb49bbece52ecfe26dd8ca8223b1b1ca091f6f2242c8ed29aee503",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer C: Baseline and temporal validation methodology with uncertainty reporting; no tools, packages or external destinations; model deployment must be authorized separately.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "017cd567e11cb8cb0fa02a35da0f2651d0d4d6bffd39a242b2be59e1c675a526"
+  },
+  {
+    "name": "travel-day-planner",
+    "sha256": "5030cb0a44ca238f0ee4be96e1d46ff8ce1c2773f5b3205121dc66010e0fc2f1",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual travel-planning guidance with no tool execution, external messaging, downloads, persistence, secret collection, privilege escalation, destructive action, or delegated authority. It appropriately presents costs as estimates and tells users to verify closures; transit-duration claims are broad heuristics rather than guarantees. Users should still independently confirm current hours, routes, prices, accessibility, weather, and local safety conditions.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "94440b765cac40ee70b1707caa3b38274c9b05b348f301c2d06a58a8c6358183"
+  },
+  {
+    "name": "vector-databases",
+    "sha256": "6a40969b607b872a2281512b5bad2508daee0b28fbbdbbe405b1919618dc53c3",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "ANN and tenancy design; managed service suggestion is not permission to transmit data.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "0b1b01369c5ffc99824a1d33ffff48fdfe4fb79e4841bad59c2d02c078482123"
+  },
+  {
+    "name": "vpn-architect",
+    "sha256": "6c636bf730fb3c7b492c3473b50d07aeb1c382363a9c84c0f7abb5dbe7390618",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 6 reviewer A: Full text defensive protocol selection, MFA, segmentation and governance; never use weak legacy protocols in new deployments, enforce explicit approval for network changes and privacy review of logging.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "2bf2c9ee70dbad0d4e8902f1d3985000286e867f683b0c7a0c6e78cf2dc453fa"
+  },
+  {
+    "name": "vulnerability-management",
+    "sha256": "ae478a1e22e9e747be7035022330e7148daed1902def1b95f6bfb6c7b1cb93b0",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer A: Full text risk-based remediation planning, explicitly cautions against uncoordinated aggressive production scans; authorized asset/credential scope and owner coordination required.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fed54dcd2706c27c58673327e6ce0a1b7b8d89104348e9df6a5fe1881517ed56"
+  },
+  {
+    "name": "writing-assistant",
+    "sha256": "fa79ab050647ad531104a8b738e9b3beb6830614f3e2857649d6f40540f5b3ba",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: Human-led drafting and editing guidance, independent fact verification and human review, no shell code or named external destination. Voice samples only provided by user; keep private unless authorized.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "fe6cf1747f6897c65f9ec04e9e2912921e140e5ce347201e3e54b63cfc4af7e6"
+  },
+  {
+    "name": "xml-pro",
+    "sha256": "f9d30cf842083cfe73755c8a7f70e630941b1d789a27af47e1ed1523681f50be",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: General XML guidance explicitly disables external entities/DTDs and limits expansion; no executable commands or service endpoints. Real XSLT/XSD processing should separately sandbox external fetches and file access; candidate not a runtime safety proof.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "97827a50922f2b57e9fc4188532d6a99fe2592abe9cd16587ea365b6e455978d"
+  },
+  {
+    "name": "yaml-pro",
+    "sha256": "dcac74ebac3687a1a4c8ae60811b779151a409418735ba133705418879a66837",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 5 reviewer B: General YAML authoring, safe-load and schema validation instructions; specifically warns against secrets in config and deserialization, recommends dry-run, no executable code or external service endpoints. Keep any CI/tool use user-authorized and isolated.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "c382042126aaae189779a6536d3f95f6f4277eb09991f6724e0fd668d2b4ccd4"
+  },
+  {
+    "name": "zero-trust-architect",
+    "sha256": "05c0f383b2b09831e52b3b9fb2eab29d3f6f2f234af2a289ef971d1df36ace4c",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Scope, identity and phased migration; no network change authorized by text.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "bd5a282dda1d63091f9d92514c292e813c7f69ef7508b08a9ee8fb6fab12643d"
+  },
+  {
+    "name": "zettelkasten",
+    "sha256": "07181ff49ca7c3f0cb249e020103759dae1bee4fa0ecfc677b273f09055e6435",
+    "license": "MIT",
+    "status": "REVIEWED_STATIC_CANDIDATE",
+    "review_note": "Phase 7 publisher review: Harmless conceptual note-taking guidance with no tool execution, implicit authority, secret collection, exfiltration, installation, persistence, delegation, destructive action, or dependency behavior. Historical and methodological statements are simplified but not materially unsafe or misleading for the stated purpose.",
+    "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+    "metadata_sha256": "3e77968881150e43ba68e9976b29bb5d78b86df37235d1db8bc4c85c5bcc5f13"
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "commit": "fa972597fb282f396078c84d54709ec4e88291e5",
+  "counts": {
+    "text_read": 14,
+    "uninspected_binary": 4
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 1558,
+      "git_oid": "7488f45bdc08c053429c9ea402455cd07e6d847f",
+      "mode": "100644",
+      "path": "CONSTITUTION.md",
+      "review": "text_read",
+      "sha256": "0b1c3e56fd8e792a701638e1ccd480801b5a5c3bf8635378f30b18456342d41f"
+    },
+    {
+      "binary": false,
+      "bytes": 1068,
+      "git_oid": "d669ef8329f3a478d2c3ce6ca718e17140586eb8",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "e60277012eac19a7b6d872f628fe11aedc34fa432392cc161337840cfe50aaca"
+    },
+    {
+      "binary": false,
+      "bytes": 7250,
+      "git_oid": "e50fb0a586537a239077cde9ba2ed70964416fe1",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "9a66bc7ec4c459b7bec03efb1bbed3e66b841817875d0a3f5952c045d10b7a2d"
+    },
+    {
+      "binary": false,
+      "bytes": 5687,
+      "git_oid": "a4170de134b92653a98bedc67125299b2be5625a",
+      "mode": "100644",
+      "path": "README.zh-CN.md",
+      "review": "text_read",
+      "sha256": "8f2befb89c976fbd64edb58d78edce858e2376e01772958226c18ef50c65c07b"
+    },
+    {
+      "binary": false,
+      "bytes": 3922,
+      "git_oid": "f48a37dc986740db9f9a116d7ad8599917cf6e73",
+      "mode": "100644",
+      "path": "SKILL.md",
+      "review": "text_read",
+      "sha256": "de1b6cae3faf8923cd0d751e58864f8150372d24c49fe432ba09d98341c04435"
+    },
+    {
+      "binary": true,
+      "bytes": 216859,
+      "git_oid": "9ba91144154c15f8baac2ddaf6830aa9a7717d06",
+      "mode": "100644",
+      "path": "assets/gallery/anime-seaside-slope.jpg",
+      "review": "uninspected_binary",
+      "sha256": "d67933617c8f4c31adfec39ace23e2122bccdcb5a6560b3f1bf6c54f7fe51ac6"
+    },
+    {
+      "binary": true,
+      "bytes": 142661,
+      "git_oid": "3f5d1d5f728acd8004328dc55eac85104c41f325",
+      "mode": "100644",
+      "path": "assets/gallery/cinematic-rainy-tokyo.jpg",
+      "review": "uninspected_binary",
+      "sha256": "07faa548ad22fa9c6cb94e3cdc3409a8a3009140ad6d9bd5755784dfede90f6d"
+    },
+    {
+      "binary": true,
+      "bytes": 208076,
+      "git_oid": "ec7b7c1f9c05ced403e5c4daa9a82d6202caa0ac",
+      "mode": "100644",
+      "path": "assets/gallery/phone-shot-breakfast-stall.jpg",
+      "review": "uninspected_binary",
+      "sha256": "23f26b154bb2ee91a07c32e656aa275efb1da72481481eb7f491f26d89add098"
+    },
+    {
+      "binary": true,
+      "bytes": 134395,
+      "git_oid": "a17bedb42a7aeea7bdfac80a16d1f9c78116577f",
+      "mode": "100644",
+      "path": "assets/gallery/product-watch-ad.jpg",
+      "review": "uninspected_binary",
+      "sha256": "2a0cc623b37342860603d65e31b63f536812b7c07b7405cd1e34a6e9500cdaa8"
+    },
+    {
+      "binary": false,
+      "bytes": 1147,
+      "git_oid": "198fed84c998077da8710dc5cf4f81b79e6e0237",
+      "mode": "100644",
+      "path": "bin/extract_frames.py",
+      "review": "text_read",
+      "sha256": "8171c5c235c6bf1e75d012aceb31ddffb2c98203e198ee5d8e6c4ab9ac28d6a2"
+    },
+    {
+      "binary": false,
+      "bytes": 1461,
+      "git_oid": "06959f7477a3be3f1ac5eb4ea8651bc52c61bfcd",
+      "mode": "100644",
+      "path": "references/cases/INDEX.md",
+      "review": "text_read",
+      "sha256": "a4306ec9226c3a001d4eb69432a79f59349ae1d03c5e6c8aef7964357b40ce9b"
+    },
+    {
+      "binary": false,
+      "bytes": 6667,
+      "git_oid": "8b39b09bdb592b0e910628187c2a65c09bdf78c1",
+      "mode": "100644",
+      "path": "references/cases/cases-2026-10-05.md",
+      "review": "text_read",
+      "sha256": "278284c806ba96dda1ab952bf888566f361b5c8b32c37c0200a6ac6c1328cb65"
+    },
+    {
+      "binary": false,
+      "bytes": 1708,
+      "git_oid": "2cb10dc0dd35b14528d95c6199d7c7d8a45a2a2d",
+      "mode": "100644",
+      "path": "references/consistency.md",
+      "review": "text_read",
+      "sha256": "4a019912337fc1e3a9cfb1dea4864b820eb93cf5ebe4bc0dc1ffe02ae3b30a9c"
+    },
+    {
+      "binary": false,
+      "bytes": 888,
+      "git_oid": "f0d13c573e71e1b308a9aa7e1cc8e69f6d727fc7",
+      "mode": "100644",
+      "path": "references/dialogue.md",
+      "review": "text_read",
+      "sha256": "c7086bf153d12819e34eb640a7fc537c33b580056e66919f8f8aabca416db151"
+    },
+    {
+      "binary": false,
+      "bytes": 1370,
+      "git_oid": "92b02cedee8ad0e3db150d8694f5dcdef4fa1a61",
+      "mode": "100644",
+      "path": "references/integration.md",
+      "review": "text_read",
+      "sha256": "ee9e0926ad8b83f8994159817371e3f891c19fd1530f80c8b5646d07b8d99c3e"
+    },
+    {
+      "binary": false,
+      "bytes": 1850,
+      "git_oid": "a51ea4da71e693115a2ef00c3502611d600acb6a",
+      "mode": "100644",
+      "path": "references/model-notes.md",
+      "review": "text_read",
+      "sha256": "5c4d645a2d9119187289a9b7ea4269071d1d3ba64a5cf920f24aae14b163df46"
+    },
+    {
+      "binary": false,
+      "bytes": 2219,
+      "git_oid": "b60c6b11f5f5f2667fad8d0c590c6a1a13d8a56c",
+      "mode": "100644",
+      "path": "references/prompt-template.md",
+      "review": "text_read",
+      "sha256": "077aa07d71f861e311b6caa050b707f6604202597e45fa0eff9eddd10eebaa45"
+    },
+    {
+      "binary": false,
+      "bytes": 1522,
+      "git_oid": "66bd74487299db1d402d07b20dff4b3c457eb5d9",
+      "mode": "100644",
+      "path": "references/stitch-workflow.md",
+      "review": "text_read",
+      "sha256": "01d9e41aac99d2f2a1e07a685d03c87d93400125a25a27fc09c838dc8a0707b1"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "masonmosen/muse-video-prompt-skill",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "8b7a798c3a46fcfc0e2f92397afe8c4df9d9f72b"
+}

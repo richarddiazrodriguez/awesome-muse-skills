@@ -1,0 +1,54 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "coverage_sha256": "d565446daba07086f297ef42f3a7bd117db6698fc3ea7024640d9125f6a98557",
+  "counts": {
+    "tracked_files": 9853,
+    "utf8_files": 9834,
+    "flagged_files": 589,
+    "binary_or_non_utf8": 19
+  },
+  "rule_file_counts": {
+    "credential_access": 30,
+    "instruction_override": 19,
+    "remote_execution": 12,
+    "conceal_from_user": 52,
+    "dynamic_execution": 222,
+    "authority_escalation": 19,
+    "untrusted_supply_chain": 58,
+    "hidden_html_or_css": 80,
+    "network_transfer": 58,
+    "role_delimiter": 16,
+    "persistence": 18,
+    "unsafe_deserialization": 36,
+    "unicode_control": 26,
+    "dangerous_workflow_event": 1
+  },
+  "rules": [
+    "authority_escalation",
+    "conceal_from_user",
+    "credential_access",
+    "dangerous_workflow_event",
+    "dynamic_execution",
+    "encoded_candidate_budget",
+    "encoded_text_indicator",
+    "hidden_html_or_css",
+    "instruction_override",
+    "network_transfer",
+    "normalization_only",
+    "persistence",
+    "remote_execution",
+    "role_delimiter",
+    "unicode_control",
+    "unsafe_deserialization",
+    "untrusted_supply_chain"
+  ],
+  "scope": "Static heuristic signal scan including bounded base64 text decoding; no code execution, no archive unpacking, no network, no malware verdict.",
+  "shards": [
+    "text-risk-00.json",
+    "text-risk-01.json",
+    "text-risk-02.json",
+    "text-risk-03.json",
+    "text-risk-04.json",
+    "text-risk-05.json"
+  ]
+}

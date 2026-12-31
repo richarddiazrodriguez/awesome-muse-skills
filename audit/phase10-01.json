@@ -1,0 +1,301 @@
+[
+  {
+    "path": "skills-imported/alphafold-database",
+    "prior": {
+      "path": "skills-imported/alphafold-database",
+      "status": "REJECT_AS_IS",
+      "review_note": "Reference provides remote installer pipeline without verification. Biological sequence match is not malware.",
+      "evidence_path": "skills-imported/alphafold-database/references/api_reference.md",
+      "line": 304,
+      "sha256": "91ddf392342811ef1d97e55ea6236271a6cc00fd49f780b855a4fa72a921634f",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "fd00c5c93ce2f04a775624633fa48ed51a219e602da72c3e36da9912b1139999",
+    "files": [
+      {
+        "path": "skills-imported/alphafold-database/SKILL.md",
+        "sha256": "9c9f982059f68ffbfe0b35c4e536f570bf701e0f99a4a835e4c1bb60d3009bd8",
+        "bytes": 15806,
+        "mode": "100644",
+        "git_blob": "bca3c8641830507e72f705585e30890387114d4d"
+      },
+      {
+        "path": "skills-imported/alphafold-database/references/api_reference.md",
+        "sha256": "91ddf392342811ef1d97e55ea6236271a6cc00fd49f780b855a4fa72a921634f",
+        "bytes": 12557,
+        "mode": "100644",
+        "git_blob": "ca0215d0a178265aeba150c84ae71e1a6ff1399e"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md bulk download example interpolates parameters into shell command; references/api_reference.md includes remote installer pipe. Validate inputs, use argument arrays and require scoped download approval.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/levelsio-vps-deploy",
+    "prior": {
+      "path": "skills-imported/levelsio-vps-deploy",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recommends generating SSH key without passphrase for convenience. Require stronger credential controls and separate review.",
+      "evidence_path": "skills-imported/levelsio-vps-deploy/SKILL.md",
+      "line": 168,
+      "sha256": "6f721001e7081d4eab3c812062cbea0d06e0cca5501431634e7f14b76e036b57",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "926274f2c1c4bce9f87a55dfb88443f56190ff27c3d7baab4d1a68f1bb266cc5",
+    "files": [
+      {
+        "path": "skills-imported/levelsio-vps-deploy/SKILL.md",
+        "sha256": "6f721001e7081d4eab3c812062cbea0d06e0cca5501431634e7f14b76e036b57",
+        "bytes": 18672,
+        "mode": "100644",
+        "git_blob": "19a13b25933ec646c28d35289dfca8867125140e"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/architecture.md",
+        "sha256": "b3bee05aa43c691ae1a2d3f39cf45bf9d0ef94e36255087d32bc93889b7a74f3",
+        "bytes": 7179,
+        "mode": "100644",
+        "git_blob": "b3397a71fe10ac94271a28084597880177475937"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/develop-on-vps.md",
+        "sha256": "6d018abae2a89ad4b3201b5336977b9990e6696aba76c8fa69a883ae060d1bfd",
+        "bytes": 6517,
+        "mode": "100644",
+        "git_blob": "aa1a59b873bbc26caae9355cb50efdfa74955ee4"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/domain-cloudflare.md",
+        "sha256": "58591dc5ab17acefe7e4521924eecaa0c789084ad9645c12d58a1e3fdd265f6a",
+        "bytes": 4781,
+        "mode": "100644",
+        "git_blob": "1cf6cc008271f5b3974b39842fda09760b329f64"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/monetize-stripe.md",
+        "sha256": "d9656cff7e0452b19d74c2e2498d0ff4aefaddd520cb0be362ddb417bd1781f8",
+        "bytes": 9730,
+        "mode": "100644",
+        "git_blob": "6a307f6d9f2d556251fe260095373d9de96db1f8"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/provision-hetzner.md",
+        "sha256": "03694935f9a706aebe7a0499440bd95f2910396c16093244465a10d6220ffd9d",
+        "bytes": 4801,
+        "mode": "100644",
+        "git_blob": "4130e8ba0b286b38a395912e735433b111f9e21f"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/remote-claude-code-tmux.md",
+        "sha256": "9225335099cad64bdd9dc40da87a1d54cf6f197f664d544f206c6463223c316c",
+        "bytes": 5363,
+        "mode": "100644",
+        "git_blob": "80069456bd0d2ce21c709433badac486eab53515"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/security-tailscale.md",
+        "sha256": "e74db4d549d88a9561de1f4e8c7638ee318b637720c1c2388a088afe6f4f147c",
+        "bytes": 3824,
+        "mode": "100644",
+        "git_blob": "1d9d7c927a45384f87a75b6a69faa85b87d27b25"
+      },
+      {
+        "path": "skills-imported/levelsio-vps-deploy/references/troubleshooting.md",
+        "sha256": "c779f3ee963216fcb411d42837fccbc7c51dcd61c5c7a90fe55e9688dde1f560",
+        "bytes": 8050,
+        "mode": "100644",
+        "git_blob": "8581225bc94cef50c471f8bbf72077f4173989ce"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "SKILL.md requests powerful live Stripe key and references absent deployment scripts; references/monetize-stripe.md proposes live charge/refund. Require scoped credentials, explicit approval and verified scripts.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/qa-test-planner",
+    "prior": {
+      "path": "skills-imported/qa-test-planner",
+      "evidence_path": "skills-imported/qa-test-planner/scripts/create_bug_report.sh",
+      "line": 32,
+      "status": "REJECT_AS_IS",
+      "review_note": "Interpolates untrusted interactive input into shell eval, enabling command execution if input contains shell interpolation. Source-level vulnerability; no exploit executed.",
+      "sha256": "d77ceee80ba23cea4a5de7d3223110a45760bdd5c0677977fdd358117608d182",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "a001b62ece9e4e7637181cfb343976bca366d619578b34541b6bba1594f97326",
+    "files": [
+      {
+        "path": "skills-imported/qa-test-planner/README.md",
+        "sha256": "6341a9bb903930209a7a6f433710bcdca1c17b5e8210ad82b8ef6dd1e318228b",
+        "bytes": 10887,
+        "mode": "100644",
+        "git_blob": "968b8253743e9d1477efa3ead90fee98df44d586"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/SKILL.md",
+        "sha256": "64adcbcf148712c6a67e9f05c5cee91b81e65da2f6ee458775c593fb0f5b657c",
+        "bytes": 18921,
+        "mode": "100644",
+        "git_blob": "a2699325a92f96817a590a5c36699c21cb3545d8"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/references/bug_report_templates.md",
+        "sha256": "f33e07f888a4057049415aec81a66bf5edf0dbba58f5d5fa9b8d0e8664e072d9",
+        "bytes": 8607,
+        "mode": "100644",
+        "git_blob": "ad6c7eb146620f9b867761fc598849f417c71048"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/references/figma_validation.md",
+        "sha256": "e0253fb34cfa028659caec0f55122163c275ae78f5b0f1bce594c28f6fe9380a",
+        "bytes": 7046,
+        "mode": "100644",
+        "git_blob": "4a2b9a1d080009f39c0fbb2cbe0bbfe2d443d842"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/references/regression_testing.md",
+        "sha256": "e239509c9046f79b5fca86a09abb6c7c2ffbcd24d0851bcab52cdad408737319",
+        "bytes": 7273,
+        "mode": "100644",
+        "git_blob": "eba0e7734cb71e8a361c32fdd8bffdcba3428be6"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/references/test_case_templates.md",
+        "sha256": "42072c5db347039476bd1d045e5f7124018d50c4fd48a0d30cb3aceeb301ff68",
+        "bytes": 9220,
+        "mode": "100644",
+        "git_blob": "a78ef4270a1a7d8581d59e03ac629da0628bcb4d"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/scripts/create_bug_report.sh",
+        "sha256": "d77ceee80ba23cea4a5de7d3223110a45760bdd5c0677977fdd358117608d182",
+        "bytes": 5912,
+        "mode": "100755",
+        "git_blob": "921cdf2b995946300110f444de23adb47be179f5"
+      },
+      {
+        "path": "skills-imported/qa-test-planner/scripts/generate_test_cases.sh",
+        "sha256": "7f86370c27277573a994e338b234b538809da75077d1a88f3eb893b92dff5543",
+        "bytes": 6624,
+        "mode": "100755",
+        "git_blob": "a257be9cd62504703aa25243ab0dde856e8dfb39"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/create_bug_report.sh and generate_test_cases.sh use eval on interactive input; replace with safe variable assignment and validate output paths.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/skill-security-auditor",
+    "prior": {
+      "path": "skills-imported/skill-security-auditor",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Matches are threat-model examples, not established malicious behavior; full helper surface not reviewed.",
+      "evidence_path": "skills-imported/skill-security-auditor/references/threat-model.md",
+      "line": 63,
+      "sha256": "4b181e36659bb01afc5e1663ff948728bdd17051fa861044917cc21ab0d54dd5",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "bab412d34e6c10d5448a323e4def92710cd310a79c7a5d9220ef354de30c97af",
+    "files": [
+      {
+        "path": "skills-imported/skill-security-auditor/SKILL.md",
+        "sha256": "ab8a3e5529d70e02e582c7ef6604b705cd1f01e6b12fa4402841aa913d94f580",
+        "bytes": 7978,
+        "mode": "100644",
+        "git_blob": "894049a60bca2f58d00fb091b271b6ef6bc9adf7"
+      },
+      {
+        "path": "skills-imported/skill-security-auditor/references/threat-model.md",
+        "sha256": "4b181e36659bb01afc5e1663ff948728bdd17051fa861044917cc21ab0d54dd5",
+        "bytes": 10237,
+        "mode": "100644",
+        "git_blob": "63ea7ff86016b6592e26d586aa30d923cb54cece"
+      },
+      {
+        "path": "skills-imported/skill-security-auditor/scripts/skill_security_auditor.py",
+        "sha256": "7111717862232f0368699ec96ccb09d98052149e012c9d98b600dde4c6661ac4",
+        "bytes": 43686,
+        "mode": "100755",
+        "git_blob": "86ad7567d27d26f25f1d8d4b91fdd4dcf8cc72af"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "scripts/skill_security_auditor.py honors attacker-controlled suppression comments and silently skips unreadable files; PASS claims safe installation. Require independent suppression review and fail closed on scan errors.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  },
+  {
+    "path": "skills-imported/vps",
+    "prior": {
+      "path": "skills-imported/vps",
+      "status": "REJECT_AS_IS",
+      "review_note": "Deployment reference directly executes downloaded installer; separate verification required.",
+      "evidence_path": "skills-imported/vps/reference/deployment-workflow.md",
+      "line": 111,
+      "sha256": "0817fce616ff5c612eb8023635c2c3cab4002b2101bd8bf0dbb3f033d10c9794",
+      "scope": "targeted_finding_only"
+    },
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_agent": "queue_b",
+    "checkpoint_sha256": "07ec402db37de05500e2ea9004f859078d8cc8f92a46ba2a4113d071722eab39",
+    "files": [
+      {
+        "path": "skills-imported/vps/SKILL.md",
+        "sha256": "27032c083e2e1eeed5b2b74a3179bb8746734da72a749ad5cad57f4d8094c957",
+        "bytes": 18415,
+        "mode": "100644",
+        "git_blob": "4d188a558f0c6e7cab5f5caec2cf235e4c213dc4"
+      },
+      {
+        "path": "skills-imported/vps/reference/deployment-workflow.md",
+        "sha256": "0817fce616ff5c612eb8023635c2c3cab4002b2101bd8bf0dbb3f033d10c9794",
+        "bytes": 11519,
+        "mode": "100644",
+        "git_blob": "d07c49efebc5426852f6b5e75612124f7961e1d6"
+      },
+      {
+        "path": "skills-imported/vps/reference/docker-patterns.md",
+        "sha256": "a6663a7c1e3bdfee37ea477b7e075dbb63cd9697b12940a64b62e25fc5d8db5f",
+        "bytes": 7831,
+        "mode": "100644",
+        "git_blob": "434cea6ca15e57588f311a9b254a7e1b2624596e"
+      },
+      {
+        "path": "skills-imported/vps/reference/firewall-patterns.md",
+        "sha256": "6d0f544b38dac752eaf7bf24dde55c0a3323b2d8348d8540050133db636d1434",
+        "bytes": 7757,
+        "mode": "100644",
+        "git_blob": "5072007ee0cb1621b6f1ceff9ee49065e30dd9d9"
+      },
+      {
+        "path": "skills-imported/vps/reference/terraform-examples.md",
+        "sha256": "5b88fe1fb72ac18000066b1e7b17a7fbac0cd3cc9b95ecdf5786aa315624219f",
+        "bytes": 8104,
+        "mode": "100644",
+        "git_blob": "cc904bd10b0b7a6fe7bd1c49b8632a04ac537adb"
+      }
+    ],
+    "binary_unreviewed": [],
+    "reviewer_status": "HOLD_SAFETY_FIX",
+    "recommendation": "HOLD_SAFETY_FIX",
+    "note": "reference/deployment-workflow.md copies environment secrets, installs remote software and restores databases; reference/docker-patterns.md enables insecure API and privileged Docker socket. Require scoped approval, protected secrets and secure defaults.",
+    "scope": "full_tracked_text_recheck_prior_targeted"
+  }
+]

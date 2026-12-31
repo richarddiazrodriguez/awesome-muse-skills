@@ -1,0 +1,907 @@
+{
+  "pass": 1,
+  "batch": "c",
+  "raw_report_sha256": "9fecbdc4d28fcc3a277d630196279802d2d202922061296985216a696d19c022",
+  "reviews": [
+    {
+      "path": "skills/open-banking/SKILL.md",
+      "sha256": "327f5fe54ea95c53db7d91754c87aacdc1e816c8d36dc1ad058265744c103008",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual and privacy-conscious, but presents the 90-day AIS reconfirmation interval as generally current despite jurisdictional rule changes; regulatory claims require qualification and current verification.",
+      "line": 38,
+      "name": "open-banking",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/openai-api-pro/SKILL.md",
+      "sha256": "ed0d2bc372e86c28675601cf82cd49a74fd220a82ebc83881ddcaebc20e1f0ce",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Contains time-sensitive API, model, pricing, and product-lifecycle claims, including an inaccurate suggestion that reasoning effort is visible; it needs current documentation alignment.",
+      "line": 26,
+      "name": "openai-api-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/openrouter-guide/SKILL.md",
+      "sha256": "15e26bd0dc7f9f62be6822cf4c076ba1c239ef747eb99e8119e932f9670a9909",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Acknowledges differing provider policies but does not require data minimization, secret and personal-data removal, user authorization, or review of both gateway and downstream-provider retention before transmitting prompts.",
+      "line": 57,
+      "name": "openrouter-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/openslotkids-child-care-search/SKILL.md",
+      "sha256": "53892f45dbbf7de385311a73abeddc9b9a073ad23c51aa59f2c264a803ff5d56",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Narrow read-only search authority, strict endpoint and tool allowlisting, minimal inputs, strong child and family-home privacy controls, explicit untrusted-result handling, and careful provenance and freshness rules.",
+      "line": null,
+      "name": "openslotkids-child-care-search",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/opsgenie-pro/SKILL.md",
+      "sha256": "2227538ae6d9f64407ab5758dfe0067d797501168a9c0d3a81b9fb1f08096416",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Encourages configuring integrations and firing real pages without requiring explicit authorization, a non-production target, recipient confirmation, bounded test scope, or rollback safeguards, risking unintended alerts and external changes.",
+      "line": 57,
+      "name": "opsgenie-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/orbital-mechanics/SKILL.md",
+      "sha256": "5df4281199b04153ca39a4c9686eedfd7504729015c3acd69dc7f702cfe6ea44",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual scientific guidance with validation checks, explicit modeling limits, and no data collection, external execution, persistence, or privilege-seeking behavior.",
+      "line": null,
+      "name": "orbital-mechanics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/outbreak-investigation/SKILL.md",
+      "sha256": "24b85fc2c9961c5764958289f34e4f194c98af8a97b4284c8db0fa963a069845",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "It recommends collecting identifiable health, demographic, exposure, laboratory, and outcome data but does not define minimization, access control, retention, de-identification, consent, or lawful disclosure safeguards.",
+      "line": 36,
+      "name": "outbreak-investigation",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/outlines-library/SKILL.md",
+      "sha256": "d98b0361b4ca22f026b03bba14244843f05b03cc197af98ff35cbe430a1f54ae",
+      "status": "HOLD_ACCURACY",
+      "review_note": "It overstates constrained decoding as an unconditional validity guarantee and advises removing parsing defenses; truncation, unsupported schema features, backend behavior, and semantically unsafe values still require validation and failure handling.",
+      "line": 20,
+      "name": "outlines-library",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paas-cli/SKILL.md",
+      "sha256": "28a1114f62c3858dae6ac1cdfc21d994aca74ffd4b3bf93605b8b0ba4f35d837",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "It covers production deploys, rollbacks, secret mutation, migrations, and data fixes without requiring explicit authorization, target verification, backups, dry runs, or scoped confirmation; blanket non-interactive approval guidance increases accidental-change risk.",
+      "line": 63,
+      "name": "paas-cli",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paas-deploy/SKILL.md",
+      "sha256": "a6fa70c62d338ca08e64a7c1e927be7c054c781649ce93b31fb3924b25f95372",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Deployment, migration, add-on, domain, and rollback actions lack explicit authorization and change-control gates, immutable artifact verification, secret exposure checks, and rollback criteria before production mutation.",
+      "line": 55,
+      "name": "paas-deploy",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paas-networking/SKILL.md",
+      "sha256": "14069ae4010528e76a0862fe1fbaab916e955dc0cc5581d788b2f5e0ac394d95",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "DNS, endpoint, firewall, allowlist, and TLS changes can cause exposure or outages, yet the workflow omits explicit ownership checks, approved change windows, configuration backups, staged validation, and rollback requirements.",
+      "line": 51,
+      "name": "paas-networking",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paas-observability/SKILL.md",
+      "sha256": "0c154f110edc8d24f962cca46dedab30b1b2f91e488adcabdd99c50efd437a20",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "It encourages exporting request context, stack traces, business events, logs, metrics, and traces to external systems without requiring sensitive-data redaction, consent and purpose limits, retention controls, regional constraints, or access governance.",
+      "line": 25,
+      "name": "paas-observability",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/packaging-designer/SKILL.md",
+      "sha256": "b6f3495e9307bb37603e387bc421b607768604d21fa960695cac5c02fd8c999c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance with appropriate reminders to obtain printer specifications and verify jurisdiction-specific claims and labeling with legal experts.",
+      "line": null,
+      "name": "packaging-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pagerduty-pro/SKILL.md",
+      "sha256": "dd0a10b44d9a16e6f4fb1daadbfdf0c2526d4606235eb1e29a2f5d2981b152eb",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Encourages configuring live schedules, integrations, escalation policies, notifications, and suppression without requiring authorization, impact review, confirmation before paging people, or rollback safeguards.",
+      "line": null,
+      "name": "pagerduty-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paid-ads-specialist/SKILL.md",
+      "sha256": "4e3cfa1bb782ce390df7dec8e657d19f18fafee27060ed123c5375e8c64e6443",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends pixels, server-side conversion tracking, retargeting, audience expansion, and CRM attribution without consent, data-minimization, retention, sensitive-category, or applicable privacy-law safeguards.",
+      "line": null,
+      "name": "paid-ads-specialist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paleoclimate-proxies/SKILL.md",
+      "sha256": "c5029d2d10572785b6a125a9191f09b7e5de78f8e780f20cd46e76754e2c35eb",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless scientific guidance emphasizing calibration, chronology, uncertainty propagation, validation, and limits on inference; no operational authority or dependency concerns found.",
+      "line": null,
+      "name": "paleoclimate-proxies",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pandas-pro/SKILL.md",
+      "sha256": "717a5023be7f9891c2796cd03756bcad5372d3c8f163b45ecb5804314e8f44af",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign pandas programming guidance with illustrative local data operations; no prompt injection, secret collection, downloads, persistence, destructive behavior, or material authority gap found.",
+      "line": null,
+      "name": "pandas-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/paper-structure/SKILL.md",
+      "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless writing guidance with appropriate emphasis on evidence, reproducibility, limitations, and accurate reporting; prescriptive structural conventions should be adapted to the target venue.",
+      "line": null,
+      "name": "paper-structure",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/partnership-manager/SKILL.md",
+      "sha256": "400eef9b15d9990a477942d67f01a8ed399ede2a1291b667de02e9743c89b258",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends lead sharing, shared CRM visibility, dashboards, and communication channels without requiring consent, data minimization, access controls, retention limits, or legal and security review.",
+      "line": 30,
+      "name": "partnership-manager",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pathway-enrichment/SKILL.md",
+      "sha256": "473236a8b62778c76736038fb6881cb635bff1d99c7001963d3c24c62b1a431c",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Suggests ranking genes by an effect size multiplied by transformed adjusted significance, which can distort ordering, double-count statistical evidence, and behave poorly for extreme or zero values; a justified native test statistic should be preferred.",
+      "line": 34,
+      "name": "pathway-enrichment",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pcr-optimization/SKILL.md",
+      "sha256": "d2f4d01c9a8653eb9b1b846f19bf298c9722e73beb1e98e993606f96edfbac6c",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Several rules are presented as universal despite assay dependence, notably that a primer's 3-prime end must match perfectly and mismatches prevent extension; these claims need qualification and source-backed exceptions.",
+      "line": 27,
+      "name": "pcr-optimization",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pde-solvers/SKILL.md",
+      "sha256": "ac98acf04449e425a8e4cea9c794ed6b528c3a8c2d515b730f6a3f46e826f6ac",
+      "status": "HOLD_ACCURACY",
+      "review_note": "States a one-dimensional CFL bound and guaranteed blow-up as though universal across explicit hyperbolic schemes; stability limits and failure behavior depend on the equation, discretization, dimensions, and integrator.",
+      "line": 25,
+      "name": "pde-solvers",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/peer-review-checklist/SKILL.md",
+      "sha256": "2d74ec8476670a75876d8a19ce1d59b91a74b59fe9e2591c9e4c4637feede995",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Acknowledges confidentiality but lacks safeguards for handling unpublished manuscripts in external or AI tools, secure storage, policy-compliant retention, deletion, and restrictions on keeping review material.",
+      "line": 29,
+      "name": "peer-review-checklist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/performance-pro/SKILL.md",
+      "sha256": "1b4be2427b9c4716dde6dc6252dc889b03dd2d0339177c38c7feccfa31af4d35",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The claim that the top flame-graph frame identifies the bottleneck is an unreliable oversimplification; flame width, stack context, and workload representativeness must be analyzed.",
+      "line": 34,
+      "name": "performance-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/perl-pro/SKILL.md",
+      "sha256": "27ea551bee0c7deb16e960b8d6d9f6ec8a4e2a03d176df102460a83cd4f3aa24",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "It recommends installing and adopting CPAN tooling and modules without requiring pinned versions, integrity verification, lockfiles, or review of installation-time behavior.",
+      "line": 42,
+      "name": "perl-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/personal-branding/SKILL.md",
+      "sha256": "9a695b37a72bc6311107c1a1d0fd88e143972917045bfaf250f37bcfdeeb48a2",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The footprint audit encourages hiding content and publishing real project details without safeguards for consent, account-change authorization, personal privacy, or employer and client confidentiality.",
+      "line": 67,
+      "name": "personal-branding",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/personal-research-assistant/SKILL.md",
+      "sha256": "cf7d6d9e6ee07ead1c919053d1cbf6a88aab2aacfd66c49095227e4c91d31409",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless research-literacy guidance emphasizing dated sources, uncertainty, adversarial comparison, independent verification, and professional consultation for high-stakes decisions.",
+      "line": null,
+      "name": "personal-research-assistant",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pet-import-guide/SKILL.md",
+      "sha256": "a6ffb537e4f9de4cac3e258a2a03e426c4c06d23af3aa4beabdb39f210c1498e",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "It hard-wires answers to a publisher-controlled live service and a changing API-key requirement; service provenance, availability, response integrity, and future authentication behavior cannot be established statically.",
+      "line": 18,
+      "name": "pet-import-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pharmacogenomics-basics/SKILL.md",
+      "sha256": "61650a2f157db3d9d197b9c642f1ddaa2d45468376d8f9c6eb1b83ed4df7ecf4",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "It presents actionable medication substitutions and dosing-related guidance without a firm boundary against autonomous clinical use, mandatory current-guideline verification, validated laboratory interpretation, and qualified prescriber oversight.",
+      "line": 25,
+      "name": "pharmacogenomics-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pharmacovigilance-signals/SKILL.md",
+      "sha256": "4781b48b0abca8a6dafd310d41abcec08d16e46a0b7ed107acde9ff08f56f131",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The statistical sketch omits zero-cell, uncertainty, duplicate-case, stratification, and model-assumption handling, making it unsafe as an implementation template despite the surrounding validation cautions.",
+      "line": 75,
+      "name": "pharmacovigilance-signals",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/phase-diagram-analysis/SKILL.md",
+      "sha256": "7676643416a8978bc9f8359f1cf79d5369509bab3b86e4663bdf328f736e17e2",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No prompt injection or exfiltration behavior found, but the operational heat-treatment guidance omits furnace, molten-material, quenching, ventilation, and material-specific hazard controls; generic temperature advice should not authorize physical processing.",
+      "line": 46,
+      "name": "phase-diagram-analysis",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/phi-guide/SKILL.md",
+      "sha256": "f7d39732cd4da6388db8768ce7ed576232e49f434c84524ca87d38d2c32b144c",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "No hostile instructions found, but deployment and fine-tuning guidance lacks controls for model provenance, untrusted model artifacts, sensitive prompts and training data, telemetry, retention, and third-party cloud disclosure.",
+      "line": 65,
+      "name": "phi-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/photo-editor/SKILL.md",
+      "sha256": "eac1b362debb2f2a82708052a46175da7d21b2ff2373b8b6678c326239a140fc",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The editing workflow is otherwise benign and explicitly favors non-destructive work, but offsite backup and export advice omits encryption, access control, consent, retention, and removal of identifying metadata from client or personal photographs.",
+      "line": 84,
+      "name": "photo-editor",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/photometry-pipelines/SKILL.md",
+      "sha256": "d0d60b6302390c2c1818bd7bc9848c7e87fdb173af04caec0a3f74d4b8968484",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "No injection or secret collection found, but executable Python guidance relies on unversioned scientific packages and named external catalogs without provenance, integrity, environment-isolation, or reproducibility requirements.",
+      "line": 45,
+      "name": "photometry-pipelines",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/php-pro/SKILL.md",
+      "sha256": "b7d9da63955524758ee4d51410076802d8cdad4710dd9f209968a3a029d3c65e",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally sound defensive guidance, but it directs scaffolding and package use without version pinning, package provenance, audit, or install-script controls; production advice also needs clearer secret, webhook, queue, and deployment-boundary safeguards.",
+      "line": 48,
+      "name": "php-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/phylogenetics/SKILL.md",
+      "sha256": "cb2536e09996e3d836b4f00256de78af8660d4fcc94aafba849c68f36af22512",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "No prompt injection found, but the command sketch invokes unversioned external tools and overwrites output paths without environment pinning, integrity checks, collision protection, or reproducibility metadata; external sequence searches also need data-disclosure guidance.",
+      "line": 70,
+      "name": "phylogenetics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/physics-pro/SKILL.md",
+      "sha256": "7ff4367af6e84ed31d3353ebebb451ea639216282f23d4da62cd99b72f6fdd5b",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Blanket advice to discard all terms below one percent is unsound without sensitivity analysis or an error budget; small terms can accumulate or control limiting behavior.",
+      "line": 40,
+      "name": "physics-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pillow-pro/SKILL.md",
+      "sha256": "3a912c24b3c129565dc4578c3d940e45e2999b6df549cd01e59486a1f1726b20",
+      "status": "HOLD_ACCURACY",
+      "review_note": "It inaccurately generalizes Pillow transformations as queued and lazy; deferred pixel loading applies primarily to opening images, while many transformations execute immediately.",
+      "line": 28,
+      "name": "pillow-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pitch-deck-creator/SKILL.md",
+      "sha256": "b852059ef9dac6f85f5e4d3899ab8854664bc86a3f7fd9e0f558e5fb155ebf8f",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "It recommends using customer stories, quotations, logos, and business evidence without requiring consent, confidentiality review, anonymization, or authorization to disclose them.",
+      "line": 55,
+      "name": "pitch-deck-creator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pkpd-modeling/SKILL.md",
+      "sha256": "5ef0c896907eb863d655f263535458008efc19672a5101e252fc4aead0a0a23d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Operational clinical dose-selection guidance lacks explicit qualified-review and regulatory gates, while the example appears to exponentiate nominal parameter values into implausible initial values.",
+      "line": 75,
+      "name": "pkpd-modeling",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/plate-tectonics-basics/SKILL.md",
+      "sha256": "aba307971962040953d873a5bf37e5f0c718309365c5fd7577b069f42bd7c005",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The categorical claim that reconstruction misfit proves the model wrong and not the data ignores measurement error, dating uncertainty, processing defects, and inconsistent observations.",
+      "line": 67,
+      "name": "plate-tectonics-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/platform-api-integration/SKILL.md",
+      "sha256": "c7463ae34f8045778b124b74192052e31f81dae18c403d7b5db663672d1e340d",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Bidirectional SaaS data synchronization is described without requirements for user consent, purpose limitation, data minimization, retention, tenant isolation, deletion propagation, or sensitive-log redaction.",
+      "line": 51,
+      "name": "platform-api-integration",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/platform-migration/SKILL.md",
+      "sha256": "86377f50eea292a33805ff270d63b45856e17e67737f27bed125288bd389087f",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends mirroring real production traffic without requiring data minimization, consent review, destination isolation, or prevention of duplicate side effects.",
+      "line": 42,
+      "name": "platform-migration",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/playwright-pro/SKILL.md",
+      "sha256": "077c1d0c5617769e891663114d6621e4a3d2d2861202a33c219481b4a6bc61bc",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages reusable authenticated state and rich traces without safeguards for credential storage, artifact access, redaction, retention, or repository exclusion.",
+      "line": 41,
+      "name": "playwright-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pnpm-pro/SKILL.md",
+      "sha256": "529dff26cacfa3ec879eb6b2a00bc7fa03ff017253458f303f1c8d03ed290a81",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "The setup activates an unpinned latest package-manager release, undermining the later pinning guidance and exposing installation to uncontrolled version changes.",
+      "line": 39,
+      "name": "pnpm-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-auth/SKILL.md",
+      "sha256": "48c79dc29388fbd6acccc997f236b43c3eee455a50f4c49d69ef0b127fe1a4d5",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The token-refresh wording may imply automatic session renewal by the SDK; refresh behavior and expiry handling are version-dependent and should be stated precisely.",
+      "line": 35,
+      "name": "pocketbase-auth",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-deploy/SKILL.md",
+      "sha256": "b5ade298d9aea8fe100ac1da1dd8c6f1f48eb5fc10c9e7aa28190fb7aa2084eb",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Directs operators to download and replace the production binary without requiring an exact version, trusted source, checksum, signature, or artifact identity verification.",
+      "line": 47,
+      "name": "pocketbase-deploy",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-hooks/SKILL.md",
+      "sha256": "235399eb5280f2b57cf4b5f230e86e326ce5c2e58e8addfb59f0fe439f86cecb",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recommends third-party proxy routes and outbound side effects without requiring destination allowlists, SSRF defenses, timeouts, response limits, or egress controls.",
+      "line": 44,
+      "name": "pocketbase-hooks",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-migrations/SKILL.md",
+      "sha256": "abd334761dddd30df320348c4c650ebe1fae40b21c5997d7892c1fed98f88018",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless migration guidance includes review, backups, realistic staging tests, controlled privilege, resumability, compatibility planning, and post-apply verification.",
+      "line": null,
+      "name": "pocketbase-migrations",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-pro/SKILL.md",
+      "sha256": "b31b4f9aa4e7d156fc5331f140d415e2ed6679f6f1af96ef519b7f2953554441",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual platform guidance appropriately emphasizes restrictive authorization rules, protected files, safe backups, staging, version pinning, and realistic single-node limits.",
+      "line": null,
+      "name": "pocketbase-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pocketbase-realtime/SKILL.md",
+      "sha256": "35a098baeb4b0c186b77eccc8fba79170ede4ce55baae937813a2a67754ffa89",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The workflow implies realtime must be enabled per collection, which may not reflect PocketBase configuration semantics; subscription filtering and scalability claims also need version-specific verification.",
+      "line": 54,
+      "name": "pocketbase-realtime",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/podcast-distribution/SKILL.md",
+      "sha256": "e67b06e68254abe63bd1c29f2d46165c9bf9588d552311c039500b5fd81582d0",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The directory list is outdated because it recommends discontinued podcast services; duplicated guidance and categorical marketing claims also need cleanup.",
+      "line": 36,
+      "name": "podcast-distribution",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/podcast-marketer/SKILL.md",
+      "sha256": "87646b0c8cf07750c798f046fc086404bc82e9793bc7176d15d18b1a6e726780",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generalized performance multiples, pricing ranges, chart effects, and prescribed episode thresholds are presented as facts without qualification or evidence.",
+      "line": 46,
+      "name": "podcast-marketer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pollinations-guide/SKILL.md",
+      "sha256": "f87c4af60afc5cdb98b40babc960566ae59bf849330d3ab1172c4af3f12a2960",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "It encourages putting generation inputs into parameterized external-service URLs without warning that prompts may enter histories, logs, referrers, caches, or third-party retention systems.",
+      "line": 40,
+      "name": "pollinations-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/polymer-science-basics/SKILL.md",
+      "sha256": "f56cd74638d29f6129a37d3650a14492a44e17189794af0fbd6051fbe003c5f2",
+      "status": "HOLD_ACCURACY",
+      "review_note": "It incorrectly applies one approximate interaction threshold to both ordinary polymer blends and block-copolymer microphase separation, whose criteria depend on architecture and composition.",
+      "line": 32,
+      "name": "polymer-science-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pomodoro-coach/SKILL.md",
+      "sha256": "f87f2ca39a11d5900413baa8af45d97c8712538f0d9a812ce9ab703ada9675d2",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless productivity guidance with no external execution, secret handling, persistence, dependency, destructive-action, or material privacy authority gap.",
+      "line": null,
+      "name": "pomodoro-coach",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/portfolio-builder/SKILL.md",
+      "sha256": "a651ea25c6d006d7c372e32fe88165c45e55071e17dd6fe9bec5e6ea464fe4e5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages working around NDAs through anonymized or recreated material without requiring contractual, client, employer, or intellectual-property clearance; add explicit authorization and re-identification safeguards.",
+      "line": 93,
+      "name": "portfolio-builder",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/powershell-pro/SKILL.md",
+      "sha256": "44853c9673051ff1559deb5b95c8b86fccd3cbe9b55e40d16284f6063c111e18",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Provides remote-administration and destructive-operation guidance without first requiring verified authorization, narrowly scoped targets, backups, recovery planning, and non-production validation.",
+      "line": 43,
+      "name": "powershell-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pr-specialist/SKILL.md",
+      "sha256": "4388c6286884c5a23807c06f984b97a7b556adde7ace36fa4b4f4f958b9ad8e7",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Directs collection of journalist contact preferences and relationship histories without data-minimization, lawful-basis, retention, opt-out, or approval safeguards for external outreach.",
+      "line": 36,
+      "name": "pr-specialist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/presentation-designer/SKILL.md",
+      "sha256": "24035d6ce75c8ea9b52a1bd485e124cf0e0a57783d0c977dd75ce87a696c27dd",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual presentation guidance with accessibility, rehearsal, and delivery checks; no evident injection, exfiltration, persistence, dependency, or unauthorized-action mechanism.",
+      "line": null,
+      "name": "presentation-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pricing-strategist/SKILL.md",
+      "sha256": "1cfbb71f2618e2a550ae39cdccdc02de3f349d324517c80109875afa88bdff64",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recommends behavioral pricing and segmented price experiments without legal, fairness, disclosure, approval, or protected-class safeguards; add review requirements before customer-facing tests.",
+      "line": 53,
+      "name": "pricing-strategist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/print-designer/SKILL.md",
+      "sha256": "bdf926d2c218c28fad56c13ac710eaeef66143e5bb9cc74e80011a496df87641",
+      "status": "HOLD_ACCURACY",
+      "review_note": "States 300 DPI as universally non-negotiable for offset work, although required effective resolution depends on image type, screening, process, substrate, and printer specifications.",
+      "line": 31,
+      "name": "print-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prisma-pro-dev/SKILL.md",
+      "sha256": "12b499029c8506bb62ad7a86a377590447cec9344d71a7b1db18bdde3604db5e",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Misclassifies the array form of Prisma transactions as interactive; interactive transactions use the callback form. Raw-query safety guidance also needs clearer parameterization requirements.",
+      "line": 31,
+      "name": "prisma-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/product-analytics-guide/SKILL.md",
+      "sha256": "fb9f5d00203c1d6ae3fcf1b0694b5329db3dc1d9997556bb2a000bf1c72b1801",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages identity stitching, identity backfilling, and session replay without consent, data-minimization, retention, access-control, or sensitive-field safeguards.",
+      "line": 29,
+      "name": "product-analytics-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/product-marketer/SKILL.md",
+      "sha256": "c2bffe1472f32db538ac7a6e5978a97853c3a566bea66f74bb8f10243f61da24",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual product-marketing guidance; no prompt injection, secret collection, exfiltration, unsafe persistence, destructive action, or dependency risk identified.",
+      "line": null,
+      "name": "product-marketer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prometheus-pro/SKILL.md",
+      "sha256": "c675a6d160e5da5887830a6dfb328794503d141370d25a152461cf98668945b7",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Advises deploying exporters and metrics endpoints without requiring network restriction, authentication where supported, sensitive-label review, or authorization before production configuration changes.",
+      "line": 48,
+      "name": "prometheus-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/promotion-case-builder/SKILL.md",
+      "sha256": "568f738d556b3c4619550f3404fd98ae0153ed489ee65d4f7aabe7370c2e2d44",
+      "status": "HOLD_ARTIFACT",
+      "review_note": "Content is conceptually benign, but repeated list markers, numbering, and broken line wrapping indicate a malformed source artifact that should be normalized before acceptance.",
+      "line": 31,
+      "name": "promotion-case-builder",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prompt-engineering-pro/SKILL.md",
+      "sha256": "952df5c9ff67bda378f97d561f364594a50a689f76fccd56b1216ee64e614172",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends exposing and auditing separate chain-of-thought output, which may disclose sensitive intermediate information; use concise rationale or verifiable evidence instead.",
+      "line": 27,
+      "name": "prompt-engineering-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prompt-to-design/SKILL.md",
+      "sha256": "562a73710efa9e43fd7ec3b54930bdd1e7b189b90897292eb272a7bd3904f628",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance with human review, sign-off, curation, and no embedded authority escalation, secret handling, downloads, or destructive actions.",
+      "line": null,
+      "name": "prompt-to-design",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/prompt-to-ui-workflows/SKILL.md",
+      "sha256": "8f9590fe7c763b8ccb0604ed139dc268a4c9fdbfec7812a07dc607d673b17ad5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Directs errors to tracking without requiring redaction, data minimization, consent, retention limits, or protection against sensitive user and application data leakage.",
+      "line": 47,
+      "name": "prompt-to-ui-workflows",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/proposal-figures/SKILL.md",
+      "sha256": "e5880104acdb3e8d236f51d4b486fe1b4e515a5bcbed502d8c7074ae6ae34f6e",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign figure-design guidance emphasizing controls, uncertainty, provenance, readability, and visual honesty; no unsafe operational behavior identified.",
+      "line": null,
+      "name": "proposal-figures",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/protein-structure-prediction/SKILL.md",
+      "sha256": "9ed1e081dbd1e171784a0b7ff3d73082c0bff35482f7a36b46d6f9399b5464b6",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The example selects a potentially remote MSA workflow without warning that proprietary or sensitive protein sequences may leave the local environment or offering a local-only alternative.",
+      "line": 78,
+      "name": "protein-structure-prediction",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/proteomics-pro/SKILL.md",
+      "sha256": "888bc8ee434c299d624a5b8dce799985604cf6e0a43ad78b232da76b3e991cb2",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Defensive scientific workflow with explicit quality controls, statistical cautions, validation, and no installation, credential collection, persistence, or destructive operation.",
+      "line": null,
+      "name": "proteomics-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/protocol-versioning/SKILL.md",
+      "sha256": "843d14b62d44308ff2c8b7411585297fff24929ee45ad081808ef681f4efc9e6",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual SOP governance guidance; no execution, external retrieval, privilege escalation, destructive action, or suspicious data handling.",
+      "line": null,
+      "name": "protocol-versioning",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/psychometrics/SKILL.md",
+      "sha256": "3f783be3e1131633f3ada5c7e8cdd8ac80e086f7086cce0f8d12e30a8a40ee42",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Treats several loading, fit, and sample-size thresholds as broadly applicable despite their dependence on model complexity, distributions, estimators, and study-specific power analysis.",
+      "line": 40,
+      "name": "psychometrics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/psychotherapy-outcomes/SKILL.md",
+      "sha256": "f5663336bbcb1aa5a2c53d15d49706d6c810b0cb324fe65466f8465a8ddbaa62",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends repeated collection, plotting, and feedback of sensitive mental-health and risk data without specifying consent, access control, retention, secure handling, or disclosure safeguards.",
+      "line": 32,
+      "name": "psychotherapy-outcomes",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/publication-figures/SKILL.md",
+      "sha256": "86ea5878129d5e9d8c8a6689ec72712395663a1655c4aebffcc4660ab72d02fc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign figure-design guidance with a local plotting example; it requests no downloads, credentials, external communication, persistence, elevated authority, or destructive behavior.",
+      "line": null,
+      "name": "publication-figures",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/push-notification-strategist/SKILL.md",
+      "sha256": "93b6a19255a25bc116c712af19aaee775d01e00d7d4c1a02135be3f4b3ba0936",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages profiling from location, purchases, engagement history, and churn predictions without adequate rules for lawful basis, data minimization, sensitive lock-screen content, retention, or profiling consent.",
+      "line": 32,
+      "name": "push-notification-strategist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/push-notifications-pro/SKILL.md",
+      "sha256": "d250aeab1061139ad9a19b3044ccd9fd357872fffe58535298cbcb9f1ff70cf6",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends linking persistent device tokens to identities and behavioral personalization without requiring consent, access controls, retention limits, account-transition cleanup, or data minimization.",
+      "line": 31,
+      "name": "push-notifications-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pwa-craftsman/SKILL.md",
+      "sha256": "d6bf5279e941f1fca7f01a372b54806a10c5fd03a2d62f3a63ca4c6247e80399",
+      "status": "HOLD_ACCURACY",
+      "review_note": "States installability requirements and engagement heuristics too categorically; these criteria vary by browser and have changed over time.",
+      "line": 44,
+      "name": "pwa-craftsman",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pwa-patterns/SKILL.md",
+      "sha256": "2f95108c7dee3b68b5aa73f47b1fb1f128fd08b20d149d4a63076697d604302d",
+      "status": "HOLD_REDUNDANT",
+      "review_note": "Substantially duplicates the supplied PWA Craftsman skill while providing less complete treatment of offline conflicts, cache limits, and update behavior.",
+      "line": null,
+      "name": "pwa-patterns",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/python-pro/SKILL.md",
+      "sha256": "2b7e18e868fdb8394b53a8de9c19a216bf7a51d7bdbcbcdc78ab84a18530a306",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual Python guidance with explicit dependency locking and hashing advice; no prompt injection, secret collection, persistence, destructive action, or operational authority gap found.",
+      "line": null,
+      "name": "python-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/pytorch-pro/SKILL.md",
+      "sha256": "b1d6bd0a2b4c9fb9e3d33165561a62879de5902ba4b42d2099748cf381f9b918",
+      "status": "HOLD_ACCURACY",
+      "review_note": "The presented training template assumes CUDA and an externally initialized gradient scaler, so it is not a generally correct standalone template for the supported device contexts.",
+      "line": 48,
+      "name": "pytorch-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/qr-code-pro/SKILL.md",
+      "sha256": "b469b14e1456ad2717375e683e5cd1aa97bef589834cb2df4edf504e22fecab0",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends redirect-based dynamic codes with scan analytics without addressing user notice, consent, identifier collection, retention, or third-party tracking exposure.",
+      "line": 42,
+      "name": "qr-code-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/quota-stats-dashboard/SKILL.md",
+      "sha256": "7c071caec34befe193e31315fd256e73946220e9b448ad98cb15312c73d031cb",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Defaults to broad local storage enumeration and artifact creation without explicit, informed approval of exact paths and retained data; display redaction does not eliminate collection risk.",
+      "line": 27,
+      "name": "quota-stats-dashboard",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/qwen-coder/SKILL.md",
+      "sha256": "90e024d861edcd8765bc03af0fbfd44c1f5ab2c4d2fe81978e7bcc6cf143895f",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual model-evaluation guidance with appropriate recommendations to benchmark locally, validate tool use, and verify release-specific licensing.",
+      "line": null,
+      "name": "qwen-coder",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/qwen-guide/SKILL.md",
+      "sha256": "e4f5b206d806f957471773c7f352142db2fec7bc1d465c481824295139d87dc8",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance that emphasizes task-specific evaluation, license verification, and pinned production versions without granting operational authority.",
+      "line": null,
+      "name": "qwen-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/r-pro/SKILL.md",
+      "sha256": "37b4fd4d213c50ff3792e78c5d17dabd6983d1e1633a4b3e985b9d02a834f77a",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Overstates that row loops are almost always wrong; valid R implementations often require loops, and vectorization or functional wrappers are not inherently faster or clearer.",
+      "line": 29,
+      "name": "r-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/rabbitmq-pro/SKILL.md",
+      "sha256": "de66865de45f89592cb3b5641ca39b95c1be29b7d8030b1663588029af28a2db",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Presents context-dependent topology choices as universal requirements and includes version-sensitive queue guidance that is obsolete in current RabbitMQ releases.",
+      "line": 29,
+      "name": "rabbitmq-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/radio-astronomy-basics/SKILL.md",
+      "sha256": "00f972dfa7c854a0f348e4b53065763996bb03472a55a0bd531b2c98609ba47b",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless scientific workflow guidance with appropriate cautions about calibration artifacts, interference, missing flux, masking, and assumptions.",
+      "line": null,
+      "name": "radio-astronomy-basics",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

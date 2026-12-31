@@ -1,34 +1,47 @@
 # Changelog
 
-All notable changes to awesome-muse-skills. Format follows Keep a Changelog;
-versions follow SemVer for the catalog as a whole.
+## RHODIZ audit candidate 1
+- Inventoried upstream baseline e879b5fdf396ac9ed5d5955d14970ac549b35d64 offline.
+- Retained ten original Markdown skills as static-review candidates, not production-certified.
+- Excluded every unreviewed skill from the installable candidate, preserving upstream commit history.
+- Replaced inherited publishing workflow with a minimal admission gate; added inventory and tests.
 
-## [1.0.0] — 2026-12-27
+## RHODIZ audit candidate 2
+- Expanded reviewed static candidates to 37. Recorded seven targeted rejections and 23 holds.
+- Hardened the admission gate against routing metadata injection, unexpected files, altered evidence and source-hash drift.
 
-Foundation release.
+## RHODIZ audit candidate 3
+- Offline AST triage of 724 Python scripts; two additional rejections for reproducible syntax failures.
+- Explicit license and duplicate-file policy flags for 1,551 distinct imports.
 
-### Added
-- 950 original skills across 36 categories (docs-only markdown), including
-  `threejs-for-the-web` — general-purpose Three.js beyond games.
-- 42 community skills merged from 28 contributor PRs after safety recheck.
-- Muse-first, portable-second positioning with an honest compatibility table.
-- Animated catalog demo GIF, founder/projects section, GitTrend badges.
-- GitHub Sponsors live (goal $1,000/month) with supporter tiers.
-- `CITATION.cff`, this changelog, contributors leaderboard, good-first-issue guide.
-- Website catalog (GitHub Pages) counts corrected to 950 / 2,535 / 3,485.
+## RHODIZ audit candidate 4
+- Integrated 3 independent review reports and targeted decisions; tightened admission to 34 static-review candidates.
+- Added deterministic review-only Markdown export, externally pinned digest verifier, Unicode and archive defenses. Production authorization remains blocked.
 
-### Changed
-- Curated imports: 2,535 pinned, attributed snapshots (see SECURITY.md).
+## RHODIZ audit candidate 5
+- 125 additional full independent static reviews; 79 static candidates, 20 rejected as-is and 113 held in total.
+- Added dependency declarations and per-import provenance evidence. Production remains blocked.
 
-### Removed
-- 25 attack-execution / credential-export imports in the 2026-12-27 safety
-  audit (cookie-export, Metasploit, SQLMap, privilege-escalation, etc.).
-- Pipe-to-shell installer instructions rewritten to download-inspect-run.
+## RHODIZ audit candidate 6
+- 130 additional independently reviewed original entrypoints: 111 static candidates, 20 rejected and 211 held total.
+- Shell/JavaScript-family static triage of 205 tracked files; gate reconciles reviewer decisions with evidence.
+- Production remains blocked.
 
-### Security
-- `SECURITY.md` with audit method, findings, removal list and honest limits.
-- `scripts/audit-safety.py` — repeatable scan; originals enforced docs-only.
+## RHODIZ audit candidate 7 (checkpoint)
+- 314 source-bound RHODIZ-Fast first-pass records and eight second-pass records. No new admissions; all model proposals remain excluded.
 
-## Pre-1.0 history
-- 2026-09-26 — original catalog launched (907 skills, 31 categories).
-- 2026-09-27 → 2026-12-05 — curated imports added in waves with attribution.
+- Phase 7 extended: 364 first-pass, 36 second-pass and 18 publisher full-entrypoint reviews; 120 static candidates total. Production blocked.
+
+- Phase 7 extended: 380 first-pass, 39 second-pass and 20 publisher full-entrypoint reviews; 120 static candidates total. Production blocked.
+
+- Phase 7 extended: 392 first-pass, 42 second-pass and 22 publisher full-entrypoint reviews; 121 static candidates total. Production blocked.
+
+- Phase 7 extended: 558 first-pass, 48 second-pass and 25 publisher full-entrypoint reviews; 122 static candidates total. Production blocked.
+
+- Supplementary source-only injection/hidden-text/execution indicator scan over all 9,853 tracked files, with source-bound evidence and gate consistency checks.
+
+- Phase 7 extended: 641 first-pass, 104 second-pass and 25 publisher full-entrypoint reviews; 122 static candidates total. Production blocked.
+
+- Phase 7 extended: 643 first-pass, 121 second-pass and 25 publisher full-entrypoint reviews; 122 static candidates total. Production blocked.
+
+- Phase 7 extended: 643 first-pass, 122 second-pass and 65 publisher full-entrypoint reviews; 135 static candidates total. Production blocked.

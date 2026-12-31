@@ -1,0 +1,110 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase10-00.json",
+    "phase10-01.json",
+    "phase10-02.json"
+  ],
+  "skills": 26,
+  "remaining_targeted": 5,
+  "counts": {
+    "HOLD_SAFETY_FIX": 18,
+    "HOLD_REVIEW": 5,
+    "REJECT_AS_IS": 2,
+    "HOLD_ARTIFACT": 1
+  },
+  "checkpoints": {
+    "9da0d4523d893cdd0ade8a76f7288446298682bdaf43f32516fe760c71c69649": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 4
+    },
+    "6ee12795d6abcbd422a29e1a29c1464df92db30cb552b0011e7c55bdc68dfeb4": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 4
+    },
+    "be58c894b688df12181f63d6a0b91e55a713bf585a61222de359e27f320801c1": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 3
+    },
+    "75469681ecfab4ed5a124a487708f53fdc1168cecc3359c256d5c84c1ebdd7c5": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "1d693fd4bc080585057bc0739040800e7d88ee45ffbc5b2add3f05053f960c8a": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "f87ca2d31d45d9efd53578740219b8b79223c8b336d063fcbdb8bfcfb8cb0615": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "4d0eeaf04fa64b5ce4cb5b95a4a6ea640f11259b064ad067d5365bc823be8e60": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "f9e74fe2dd1b67840215f2b4149dc2e47046c8b01404ae108c4b5316d7185980": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "b6bc17bb01d003cd39ea30aff286aa29a212fa7108f89634636cca0463cf32da": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "db92164312027b98866288dea84b110bb8f66542f4d12eecf7ffbf46b450c17b": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "9fd4f2438209335ec12363601a4fe81f4ea4cf6736f25eca32e7c40ea0d885ec": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "07ec402db37de05500e2ea9004f859078d8cc8f92a46ba2a4113d071722eab39": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "bab412d34e6c10d5448a323e4def92710cd310a79c7a5d9220ef354de30c97af": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "fd00c5c93ce2f04a775624633fa48ed51a219e602da72c3e36da9912b1139999": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "a001b62ece9e4e7637181cfb343976bca366d619578b34541b6bba1594f97326": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "926274f2c1c4bce9f87a55dfb88443f56190ff27c3d7baab4d1a68f1bb266cc5": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "715157cbfe9d9f4f5d9cd2c8a660bd6ab1be18703bf3cb9532c86e07dda94c17": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    },
+    "c4e37683bc11299ff3f1f0d215069a89349ff7d29f70161dfa980e506b966ffa": {
+      "agent": "queue_b",
+      "model": "gpt-6-luna",
+      "count": 1
+    }
+  },
+  "scope": "full_tracked_text_recheck_prior_targeted",
+  "policy": "Existing negative decisions retained; new recommendation is supplemental, not admission."
+}

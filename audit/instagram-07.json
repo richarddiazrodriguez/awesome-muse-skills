@@ -1,0 +1,132 @@
+{
+  "commit": "b77c30f6a88bf6382039d47be3e20cb746cfe526",
+  "counts": {
+    "text_read": 9,
+    "uninspected_binary": 4
+  },
+  "disposition": "HOLD",
+  "files": [
+    {
+      "binary": false,
+      "bytes": 41,
+      "git_oid": "28c925bb48194594d2ed4b648f24e63d89efe11b",
+      "mode": "100644",
+      "path": ".gitignore",
+      "review": "text_read",
+      "sha256": "4462133ab589487ef8d33f45f4b000a92698ef215f2a6a8baea3b010b8032588"
+    },
+    {
+      "binary": false,
+      "bytes": 1067,
+      "git_oid": "dee9b8d9c7bd993d3ee167b4a74d2b53e06c4018",
+      "mode": "100644",
+      "path": "LICENSE",
+      "review": "text_read",
+      "sha256": "25d81c6a47c2b342186f0bd95db4ccb949f7cf2b8bd4a1f608e1fa990cb65f0b"
+    },
+    {
+      "binary": false,
+      "bytes": 3325,
+      "git_oid": "0b06754f78be19f11bbe05fd668f6092a2912576",
+      "mode": "100644",
+      "path": "README.md",
+      "review": "text_read",
+      "sha256": "3d6ca6f20278ebf1a68143f0dfccaac17cafd3238c71b76e349f59b01f5f291d"
+    },
+    {
+      "binary": false,
+      "bytes": 7093,
+      "git_oid": "9f761690c71465235c0fd06727048ac85863fa7c",
+      "mode": "100644",
+      "path": "SKILL.md",
+      "review": "text_read",
+      "sha256": "e32f19db858908f1369cf33ff7935ac276a31f05a7ad7832cc2ff7c3efdbfcac"
+    },
+    {
+      "binary": true,
+      "bytes": 46854,
+      "git_oid": "1c06f313f59ff596a8845a8a6292b276d7bba325",
+      "mode": "100644",
+      "path": "docs/screenshots/card-detail.png",
+      "review": "uninspected_binary",
+      "sha256": "0ac7a2b9f1c20eea24e739fedfc69495354fbd79cb4791c02f5ef83bd358f928"
+    },
+    {
+      "binary": true,
+      "bytes": 210274,
+      "git_oid": "95bd7e66c382de3c947637a7bd91813678a79d1f",
+      "mode": "100644",
+      "path": "docs/screenshots/mobile.png",
+      "review": "uninspected_binary",
+      "sha256": "c9f8efbe09d3f8bbca2da2cfb38dc6a0010a9b6ff0d7f4c0f2ed87ad621a6cf3"
+    },
+    {
+      "binary": true,
+      "bytes": 57658,
+      "git_oid": "7ea56cf1dc1fb747391e0573cb2559a7e4b594cb",
+      "mode": "100644",
+      "path": "docs/screenshots/overview.png",
+      "review": "uninspected_binary",
+      "sha256": "39e4707ee0d18f2da70da8325b6b73b968c94e9ed6ffa85c1e1a28e0ae3521b3"
+    },
+    {
+      "binary": true,
+      "bytes": 392311,
+      "git_oid": "2cd322fcd9b4b61897cec0ad23b564ee6f9ef15d",
+      "mode": "100644",
+      "path": "docs/screenshots/panel-overview.png",
+      "review": "uninspected_binary",
+      "sha256": "8edf9d3274dcefd685c4119b146950a1bb3284db28af25359087eb2a6b6dac88"
+    },
+    {
+      "binary": false,
+      "bytes": 1695,
+      "git_oid": "597fb0749deac51eb7eb4efaed56e54db9557600",
+      "mode": "100644",
+      "path": "references/health-rules.md",
+      "review": "text_read",
+      "sha256": "9847f90902dbda8b13331f97871918e2eeaba1b2f0a5416f10a58a062cde8017"
+    },
+    {
+      "binary": false,
+      "bytes": 4898,
+      "git_oid": "b81979cc93c26df736baf98bc6731ce8d74cc16a",
+      "mode": "100644",
+      "path": "references/intro-zh.json",
+      "review": "text_read",
+      "sha256": "ee588b7490deae34af70f4a5f76c97c65cd5303393f5299e73fd051e89609e5e"
+    },
+    {
+      "binary": false,
+      "bytes": 3137,
+      "git_oid": "4cbdb5ba4a78f0929535a02e3a420b99888a2f63",
+      "mode": "100644",
+      "path": "references/panel-spec.md",
+      "review": "text_read",
+      "sha256": "3a05c1f864cba3890b2c21f02758c8aee0010c4a0dbe16cfed43dce618de4e36"
+    },
+    {
+      "binary": false,
+      "bytes": 908,
+      "git_oid": "8ca5163539e850261acd4745d409e491212886ad",
+      "mode": "100644",
+      "path": "references/source-urls.json",
+      "review": "text_read",
+      "sha256": "33929be089c613a68fef1cada4b33f03cd6569b7bd6ed534219990179d1302d3"
+    },
+    {
+      "binary": false,
+      "bytes": 12332,
+      "git_oid": "323e9e098a2e339a41c85f26e7ce9a8a1efe2ae1",
+      "mode": "100644",
+      "path": "scripts/inventory.py",
+      "review": "text_read",
+      "sha256": "8d671c96a00ba06296e34e901d51fc287f3f03582ff870564bd33ca6c4c76ff5"
+    }
+  ],
+  "provenance": "EXACT_INSTAGRAM_LINK_UNCORROBORATED",
+  "repository": "zhenbai123/muse-skill-manager",
+  "same_blob_any_path": 0,
+  "same_path_same_blob": 0,
+  "tree": "af858b49758fd7688d4e2d18d3626cf23b0e9a83"
+}

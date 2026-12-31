@@ -1,0 +1,2057 @@
+[
+  {
+    "name": "general-counsel-advisor",
+    "path": "skills-imported/general-counsel-advisor",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "generate-image",
+    "path": "skills-imported/generate-image",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "generic-language-killer",
+    "path": "skills-imported/generic-language-killer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "geniml",
+    "path": "skills-imported/geniml",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "geo-database",
+    "path": "skills-imported/geo-database",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "geo-fundamentals",
+    "path": "skills-imported/geo-fundamentals",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "geopandas",
+    "path": "skills-imported/geopandas",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gepetto",
+    "path": "skills-imported/gepetto",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gesture-patterns",
+    "path": "skills-imported/gesture-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "get-available-resources",
+    "path": "skills-imported/get-available-resources",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "code-review",
+    "path": "skills-imported/getsentry-skills-code-review",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gget",
+    "path": "skills-imported/gget",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gh-address-comments",
+    "path": "skills-imported/gh-address-comments",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gh-fix-ci",
+    "path": "skills-imported/gh-fix-ci",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "giasip-research",
+    "path": "skills-imported/giasip-research",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gif-sticker-maker",
+    "path": "skills-imported/gif-sticker-maker",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gis-3d-scene-developer",
+    "path": "skills-imported/gis-3d-scene-developer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-analyst",
+    "path": "skills-imported/gis-analyst",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-bim-specialist",
+    "path": "skills-imported/gis-bim-specialist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-cartography-designer",
+    "path": "skills-imported/gis-cartography-designer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-drone-reality-mapping",
+    "path": "skills-imported/gis-drone-reality-mapping",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-geoai-ml-engineer",
+    "path": "skills-imported/gis-geoai-ml-engineer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-geoprocessing-specialist",
+    "path": "skills-imported/gis-geoprocessing-specialist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-qa-engineer",
+    "path": "skills-imported/gis-qa-engineer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-solution-engineer",
+    "path": "skills-imported/gis-solution-engineer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-spatial-data-engineer",
+    "path": "skills-imported/gis-spatial-data-engineer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-spatial-data-scientist",
+    "path": "skills-imported/gis-spatial-data-scientist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-technical-consultant",
+    "path": "skills-imported/gis-technical-consultant",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gis-web-gis-developer",
+    "path": "skills-imported/gis-web-gis-developer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "git-commit-helper",
+    "path": "skills-imported/git-commit-helper",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "git-context-controller",
+    "path": "skills-imported/git-context-controller",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "git-guardrails-claude-code",
+    "path": "skills-imported/git-guardrails-claude-code",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "git-pushing",
+    "path": "skills-imported/git-pushing",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "git-workflow",
+    "path": "skills-imported/git-workflow",
+    "source": "affaan-m/ECC",
+    "source_url": "https://github.com/affaan-m/ECC",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "git-workflow-and-versioning",
+    "path": "skills-imported/git-workflow-and-versioning",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "github-actions-creator",
+    "path": "skills-imported/github-actions-creator",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "github-actions-templates",
+    "path": "skills-imported/github-actions-templates",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "github-image-upload",
+    "path": "skills-imported/github-image-upload",
+    "source": "user-attachments/assets",
+    "source_url": "https://github.com/user-attachments/assets",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "github-issue-creator",
+    "path": "skills-imported/github-issue-creator",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "github-ops",
+    "path": "skills-imported/github-ops",
+    "source": "affaan-m/ECC",
+    "source_url": "https://github.com/affaan-m/ECC",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "github-push",
+    "path": "skills-imported/github-push",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "github-workflow-automation",
+    "path": "skills-imported/github-workflow-automation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gitops-workflow",
+    "path": "skills-imported/gitops-workflow",
+    "source": "org/gitops-repo",
+    "source_url": "https://github.com/org/gitops-repo",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gke-basics",
+    "path": "skills-imported/gke-basics",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "glass-dark-mode-clock",
+    "path": "skills-imported/glass-dark-mode-clock",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "glass-dark-ui",
+    "path": "skills-imported/glass-dark-ui",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "globe-gl",
+    "path": "skills-imported/globe-gl",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "globe-particles",
+    "path": "skills-imported/globe-particles",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gmaps-scraper",
+    "path": "skills-imported/gmaps-scraper",
+    "source": "gosom/google-maps-scraper",
+    "source_url": "https://github.com/gosom/google-maps-scraper",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "godot-gameplay-scripter",
+    "path": "skills-imported/godot-gameplay-scripter",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "godot-multiplayer-engineer",
+    "path": "skills-imported/godot-multiplayer-engineer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "godot-shader-developer",
+    "path": "skills-imported/godot-shader-developer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "golang-pro",
+    "path": "skills-imported/golang-pro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gongwen",
+    "path": "skills-imported/gongwen",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "PolyForm-Noncommercial-1.0.0",
+    "legal_files": []
+  },
+  {
+    "name": "gooey-blob-system",
+    "path": "skills-imported/gooey-blob-system",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-analytics",
+    "path": "skills-imported/google-analytics",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-auth",
+    "path": "skills-imported/google-cloud-auth",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-networking-observability",
+    "path": "skills-imported/google-cloud-networking-observability",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-onboarding",
+    "path": "skills-imported/google-cloud-onboarding",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-recipe-auth",
+    "path": "skills-imported/google-cloud-recipe-auth",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-recipe-onboarding",
+    "path": "skills-imported/google-cloud-recipe-onboarding",
+    "source": "google/skills",
+    "source_url": "https://github.com/google/skills",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-cost-optimization",
+    "path": "skills-imported/google-cloud-waf-cost-optimization",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-operational-excellence",
+    "path": "skills-imported/google-cloud-waf-operational-excellence",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-performance-optimization",
+    "path": "skills-imported/google-cloud-waf-performance-optimization",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-reliability",
+    "path": "skills-imported/google-cloud-waf-reliability",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-security",
+    "path": "skills-imported/google-cloud-waf-security",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "google-cloud-waf-sustainability",
+    "path": "skills-imported/google-cloud-waf-sustainability",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gooseworks",
+    "path": "skills-imported/gooseworks",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "governance",
+    "path": "skills-imported/governance",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "grafana-dashboards",
+    "path": "skills-imported/grafana-dashboards",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "grammar-check",
+    "path": "skills-imported/grammar-check",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "grant-rfp-writer",
+    "path": "skills-imported/grant-rfp-writer",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "graph-query",
+    "path": "skills-imported/graph-query",
+    "source": "23blocks-os/ai-maestro",
+    "source_url": "https://github.com/23blocks-os/ai-maestro",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "graphify",
+    "path": "skills-imported/graphify",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "graphql",
+    "path": "skills-imported/graphql",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "graphql-architect",
+    "path": "skills-imported/graphql-architect",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "graphql-operations",
+    "path": "skills-imported/graphql-operations",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "graphql-schema",
+    "path": "skills-imported/graphql-schema",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "grilling",
+    "path": "skills-imported/grilling",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "grok-video-prompting",
+    "path": "skills-imported/grok-video-prompting",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "See LICENSE file",
+    "legal_files": [
+      {
+        "path": "skills-imported/grok-video-prompting/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e"
+      }
+    ]
+  },
+  {
+    "name": "grow-pipeline",
+    "path": "skills-imported/grow-pipeline",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "growth-loops",
+    "path": "skills-imported/growth-loops",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "growth-pulse",
+    "path": "skills-imported/growth-pulse",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "gsap",
+    "path": "skills-imported/gsap",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gsap-core",
+    "path": "skills-imported/gsap-core",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-frameworks",
+    "path": "skills-imported/gsap-frameworks",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-performance",
+    "path": "skills-imported/gsap-performance",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-plugins",
+    "path": "skills-imported/gsap-plugins",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-react",
+    "path": "skills-imported/gsap-react",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-scrolltrigger",
+    "path": "skills-imported/gsap-scrolltrigger",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-scrolltrigger-storytelling",
+    "path": "skills-imported/gsap-scrolltrigger-storytelling",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gsap-timeline",
+    "path": "skills-imported/gsap-timeline",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gsap-utils",
+    "path": "skills-imported/gsap-utils",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "gtars",
+    "path": "skills-imported/gtars",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gtm-motions",
+    "path": "skills-imported/gtm-motions",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "gtm-strategy",
+    "path": "skills-imported/gtm-strategy",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "guideline-generation",
+    "path": "skills-imported/guideline-generation",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "gwas-database",
+    "path": "skills-imported/gwas-database",
+    "source": "ebispot/gwas_catalog-workshop",
+    "source_url": "https://github.com/ebispot/gwas_catalog-workshop",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hand-drawn-diagrams",
+    "path": "skills-imported/hand-drawn-diagrams",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "handle-objection",
+    "path": "skills-imported/handle-objection",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "handoff",
+    "path": "skills-imported/handoff",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "handoff-spec",
+    "path": "skills-imported/handoff-spec",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hard-call",
+    "path": "skills-imported/hard-call",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "haskell-pro",
+    "path": "skills-imported/haskell-pro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "headline-matrix",
+    "path": "skills-imported/headline-matrix",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "healthcare-clinical-evidence-agent",
+    "path": "skills-imported/healthcare-clinical-evidence-agent",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "healthcare-innovation-strategist",
+    "path": "skills-imported/healthcare-innovation-strategist",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "healthcare-sovereign-health-systems-agent",
+    "path": "skills-imported/healthcare-sovereign-health-systems-agent",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "helius",
+    "path": "skills-imported/helius",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "helm-chart-scaffolding",
+    "path": "skills-imported/helm-chart-scaffolding",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hermoso",
+    "path": "skills-imported/hermoso",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "heuristic-evaluation",
+    "path": "skills-imported/heuristic-evaluation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "heygen-best-practices",
+    "path": "skills-imported/heygen-best-practices",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hicks-law",
+    "path": "skills-imported/hicks-law",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-brandkit",
+    "path": "skills-imported/higgsfield-brandkit",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-generate",
+    "path": "skills-imported/higgsfield-generate",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-marketplace-cards",
+    "path": "skills-imported/higgsfield-marketplace-cards",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-product-photoshoot",
+    "path": "skills-imported/higgsfield-product-photoshoot",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-soul-id",
+    "path": "skills-imported/higgsfield-soul-id",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-video-explainer",
+    "path": "skills-imported/higgsfield-video-explainer",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-websites",
+    "path": "skills-imported/higgsfield-websites",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "higgsfield-youtube-thumbnail",
+    "path": "skills-imported/higgsfield-youtube-thumbnail",
+    "source": "higgsfield-ai/skills",
+    "source_url": "https://github.com/higgsfield-ai/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "high-contrast-skeuomorphic-clean",
+    "path": "skills-imported/high-contrast-skeuomorphic-clean",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hiring-screener",
+    "path": "skills-imported/hiring-screener",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "histolab",
+    "path": "skills-imported/histolab",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hmdb-database",
+    "path": "skills-imported/hmdb-database",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hono",
+    "path": "skills-imported/hono",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hook-development",
+    "path": "skills-imported/hook-development",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "horizons",
+    "path": "skills-imported/horizons",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hosting",
+    "path": "skills-imported/hosting",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hubspot-integration",
+    "path": "skills-imported/hubspot-integration",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "huggingface-gradio",
+    "path": "skills-imported/huggingface-gradio",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "human-gate",
+    "path": "skills-imported/human-gate",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "humanize-chinese",
+    "path": "skills-imported/humanize-chinese",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "humanizer",
+    "path": "skills-imported/humanizer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "humanizer",
+    "path": "skills-imported/humanizer-humanizer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "humanizer-ru",
+    "path": "skills-imported/humanizer-ru",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "humanizer-ru",
+    "path": "skills-imported/humanizer-ru-humanizer-ru",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "humanizer-zh-next",
+    "path": "skills-imported/humanizer-zh-next",
+    "source": "op7418/humanizer-zh",
+    "source_url": "https://github.com/op7418/humanizer-zh",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "humanizer-zh-tw",
+    "path": "skills-imported/humanizer-zh-tw",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "hunyuan-video-prompting",
+    "path": "skills-imported/hunyuan-video-prompting",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "See LICENSE file",
+    "legal_files": [
+      {
+        "path": "skills-imported/hunyuan-video-prompting/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e"
+      }
+    ]
+  },
+  {
+    "name": "hupu-upload",
+    "path": "skills-imported/hupu-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "hyper-elements",
+    "path": "skills-imported/hyper-elements",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hyperexecute-skill",
+    "path": "skills-imported/hyperexecute-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "hyperframes",
+    "path": "skills-imported/hyperframes",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hypogenic",
+    "path": "skills-imported/hypogenic",
+    "source": "chicagohai/hypogenic-datasets.git",
+    "source_url": "https://github.com/chicagohai/hypogenic-datasets.git",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "hypothesis-generation",
+    "path": "skills-imported/hypothesis-generation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "i18n-localization",
+    "path": "skills-imported/i18n-localization",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "icon-system",
+    "path": "skills-imported/icon-system",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "idea-refine",
+    "path": "skills-imported/idea-refine",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ideal-customer-profile",
+    "path": "skills-imported/ideal-customer-profile",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "identify-assumptions-existing",
+    "path": "skills-imported/identify-assumptions-existing",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "identify-assumptions-new",
+    "path": "skills-imported/identify-assumptions-new",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "illustration-style",
+    "path": "skills-imported/illustration-style",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "image-enhancer",
+    "path": "skills-imported/image-enhancer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "image-first-grid-layout",
+    "path": "skills-imported/image-first-grid-layout",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "image-provider-guide",
+    "path": "skills-imported/image-provider-guide",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "See LICENSE file",
+    "legal_files": [
+      {
+        "path": "skills-imported/image-provider-guide/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e"
+      }
+    ]
+  },
+  {
+    "name": "image-to-code",
+    "path": "skills-imported/image-to-code",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "imagegen",
+    "path": "skills-imported/imagegen",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": [
+      {
+        "path": "skills-imported/imagegen/LICENSE.txt",
+        "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+      }
+    ]
+  },
+  {
+    "name": "imagen",
+    "path": "skills-imported/imagen",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "images-search",
+    "path": "skills-imported/images-search",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "impeccable",
+    "path": "skills-imported/impeccable",
+    "source": "pbakaus/impeccable",
+    "source_url": "https://github.com/pbakaus/impeccable",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "implement",
+    "path": "skills-imported/implement",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "implement-spec",
+    "path": "skills-imported/implement-spec",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "implementing-domain-driven-design",
+    "path": "skills-imported/implementing-domain-driven-design",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "improve-animations",
+    "path": "skills-imported/improve-animations",
+    "source": "emilkowalski/skills",
+    "source_url": "https://github.com/emilkowalski/skills",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "path": "skills-imported/improve-codebase-architecture",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "improve-content",
+    "path": "skills-imported/improve-content",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "inbox-manager",
+    "path": "skills-imported/inbox-manager",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "inbox-sweep",
+    "path": "skills-imported/inbox-sweep",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "incident-commander",
+    "path": "skills-imported/incident-commander",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "incident-reporting-navigator",
+    "path": "skills-imported/incident-reporting-navigator",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "CC-BY-4.0",
+    "legal_files": []
+  },
+  {
+    "name": "incident-responder",
+    "path": "skills-imported/incident-responder",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "incident-response",
+    "path": "skills-imported/incident-response",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "incremental-implementation",
+    "path": "skills-imported/incremental-implementation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "inference-serving-llama-cpp",
+    "path": "skills-imported/inference-serving-llama-cpp",
+    "source": "ggerganov/llama.cpp",
+    "source_url": "https://github.com/ggerganov/llama.cpp",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "inference-serving-sglang",
+    "path": "skills-imported/inference-serving-sglang",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "inference-serving-tensorrt-llm",
+    "path": "skills-imported/inference-serving-tensorrt-llm",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "inference-serving-vllm",
+    "path": "skills-imported/inference-serving-vllm",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "information-architecture",
+    "path": "skills-imported/information-architecture",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "information-security-manager-iso27001",
+    "path": "skills-imported/information-security-manager-iso27001",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "infrastructure-lambda-labs",
+    "path": "skills-imported/infrastructure-lambda-labs",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "infrastructure-modal",
+    "path": "skills-imported/infrastructure-modal",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "infrastructure-skypilot",
+    "path": "skills-imported/infrastructure-skypilot",
+    "source": "skypilot-org/skypilot",
+    "source_url": "https://github.com/skypilot-org/skypilot",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "ink-theater-animation",
+    "path": "skills-imported/ink-theater-animation",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "See LICENSE file",
+    "legal_files": [
+      {
+        "path": "skills-imported/ink-theater-animation/LICENSE-NOTE.md",
+        "sha256": "bcb8ce7cf0fcc0f39fa20e55b370ee7fa7e13e0c56af74268499b7cc65c1877e"
+      }
+    ]
+  },
+  {
+    "name": "inngest",
+    "path": "skills-imported/inngest",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "instagram-upload",
+    "path": "skills-imported/instagram-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "instrument-data-to-allotrope",
+    "path": "skills-imported/instrument-data-to-allotrope",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": [
+      {
+        "path": "skills-imported/instrument-data-to-allotrope/LICENSE.txt",
+        "sha256": "7505b489cc8ad7f16ba08343184320f1583303cfacdb9121b9b756bc073df1ab"
+      }
+    ]
+  },
+  {
+    "name": "interactive-portfolio",
+    "path": "skills-imported/interactive-portfolio",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "interfaces-that-feel",
+    "path": "skills-imported/interfaces-that-feel",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "internal-comms",
+    "path": "skills-imported/internal-comms",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/internal-comms/LICENSE.txt",
+        "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      }
+    ]
+  },
+  {
+    "name": "internal-comms-anthropic",
+    "path": "skills-imported/internal-comms-anthropic",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/internal-comms-anthropic/LICENSE.txt",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+      }
+    ]
+  },
+  {
+    "name": "internal-comms-community",
+    "path": "skills-imported/internal-comms-community",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Complete terms in LICENSE.txt",
+    "legal_files": [
+      {
+        "path": "skills-imported/internal-comms-community/LICENSE.txt",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+      }
+    ]
+  },
+  {
+    "name": "internal-narrative",
+    "path": "skills-imported/internal-narrative",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "internet-court",
+    "path": "skills-imported/internet-court",
+    "source": "internet-court/internet-court-skill",
+    "source_url": "https://github.com/internet-court/internet-court-skill",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "interview-me",
+    "path": "skills-imported/interview-me",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "interview-prep",
+    "path": "skills-imported/interview-prep",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "interview-prep-generator",
+    "path": "skills-imported/interview-prep-generator",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "interview-script",
+    "path": "skills-imported/interview-script",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "inventory-planner",
+    "path": "skills-imported/inventory-planner",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "invoice-chase",
+    "path": "skills-imported/invoice-chase",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "invoice-organizer",
+    "path": "skills-imported/invoice-organizer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "ios-application-dev",
+    "path": "skills-imported/ios-application-dev",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "ios-simulator-skill",
+    "path": "skills-imported/ios-simulator-skill",
+    "source": "facebook/idb",
+    "source_url": "https://github.com/facebook/idb",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "isms-audit-expert",
+    "path": "skills-imported/isms-audit-expert",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "it-operations",
+    "path": "skills-imported/it-operations",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "iterate-pr",
+    "path": "skills-imported/iterate-pr",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "itqan",
+    "path": "skills-imported/itqan",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "jakobs-law",
+    "path": "skills-imported/jakobs-law",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "jasmine-skill",
+    "path": "skills-imported/jasmine-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "java-pro",
+    "path": "skills-imported/java-pro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "javascript-mastery",
+    "path": "skills-imported/javascript-mastery",
+    "source": "leonardomso/33-js-concepts",
+    "source_url": "https://github.com/leonardomso/33-js-concepts",
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "javascript-pro",
+    "path": "skills-imported/javascript-pro",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "javascript-testing-patterns",
+    "path": "skills-imported/javascript-testing-patterns",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "jest-skill",
+    "path": "skills-imported/jest-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "jev-seo",
+    "path": "skills-imported/jev-seo",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": [
+      {
+        "path": "skills-imported/jev-seo/LICENSE",
+        "sha256": "497a34b9e35e77e337b5923e0e58cd2a4cebadd6838cd854baab5915d6c12599"
+      }
+    ]
+  },
+  {
+    "name": "jev-social",
+    "path": "skills-imported/jev-social",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "job-application-agent",
+    "path": "skills-imported/job-application-agent",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "job-description-analyzer",
+    "path": "skills-imported/job-description-analyzer",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "job-post-builder",
+    "path": "skills-imported/job-post-builder",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "job-stories",
+    "path": "skills-imported/job-stories",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "jobs-to-be-done",
+    "path": "skills-imported/jobs-to-be-done",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "join-meeting",
+    "path": "skills-imported/join-meeting",
+    "source": "pattern-ai-labs/agentcall",
+    "source_url": "https://github.com/pattern-ai-labs/agentcall",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "journal-entry",
+    "path": "skills-imported/journal-entry",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "journal-entry-prep",
+    "path": "skills-imported/journal-entry-prep",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "journey-map",
+    "path": "skills-imported/journey-map",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "json-canvas",
+    "path": "skills-imported/json-canvas",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "junit-5-skill",
+    "path": "skills-imported/junit-5-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "jupyter-notebook",
+    "path": "skills-imported/jupyter-notebook",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "Apache-2.0",
+    "legal_files": [
+      {
+        "path": "skills-imported/jupyter-notebook/LICENSE.txt",
+        "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+      }
+    ]
+  },
+  {
+    "name": "k6-load-testing",
+    "path": "skills-imported/k6-load-testing",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kaizen",
+    "path": "skills-imported/kaizen",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kanecli-skill",
+    "path": "skills-imported/kanecli-skill",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kb-article",
+    "path": "skills-imported/kb-article",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "keep-the-why",
+    "path": "skills-imported/keep-the-why",
+    "source": "oliver-zehentleitner/keep-the-why",
+    "source_url": "https://github.com/oliver-zehentleitner/keep-the-why",
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "kegg-database",
+    "path": "skills-imported/kegg-database",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "keyword-deep-dive",
+    "path": "skills-imported/keyword-deep-dive",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kicad",
+    "path": "skills-imported/kicad",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kiln",
+    "path": "skills-imported/kiln",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kilo-kit-core",
+    "path": "skills-imported/kilo-kit-core",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "knowledge-ops",
+    "path": "skills-imported/knowledge-ops",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "knowledge-synthesis",
+    "path": "skills-imported/knowledge-synthesis",
+    "source": "anthropics/knowledge-work-plugins",
+    "source_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "license_metadata": "Apache-2.0",
+    "legal_files": []
+  },
+  {
+    "name": "kordoc",
+    "path": "skills-imported/kordoc",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT",
+    "legal_files": []
+  },
+  {
+    "name": "kotlin-coroutines-expert",
+    "path": "skills-imported/kotlin-coroutines-expert",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kuaishou-upload",
+    "path": "skills-imported/kuaishou-upload",
+    "source": null,
+    "source_url": null,
+    "license_metadata": "MIT-0",
+    "legal_files": []
+  },
+  {
+    "name": "kubegap",
+    "path": "skills-imported/kubegap",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "kubernetes-architect",
+    "path": "skills-imported/kubernetes-architect",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "labarchive-integration",
+    "path": "skills-imported/labarchive-integration",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "lamindb",
+    "path": "skills-imported/lamindb",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "landing-page",
+    "path": "skills-imported/landing-page",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  },
+  {
+    "name": "langfuse",
+    "path": "skills-imported/langfuse",
+    "source": null,
+    "source_url": null,
+    "license_metadata": null,
+    "legal_files": []
+  }
+]

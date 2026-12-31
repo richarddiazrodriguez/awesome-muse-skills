@@ -1,0 +1,369 @@
+{
+  "reviews": [
+    {
+      "path": "skills-imported/kordoc",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/kordoc/SKILL.md",
+        "sha256": "50c44a6041787b5648ce26e080daba51394b98ea5a133122cfb753f7eb60696b",
+        "bytes": 22027,
+        "mode": "100644",
+        "git_blob": "4425abafbbd3a905d99c1a40c12a5c8569aaf078"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Pinned npx package and OCR model downloads; verify publisher and download provenance before use. Sensitive form handling advises masking and avoiding overwrite; logo/header retention in shared packs needs review.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/llm-cost-optimizer",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/llm-cost-optimizer/SKILL.md",
+        "sha256": "dc796d6bd98a51a8da6c753b1d4709f7bccd285b38ee29b54639d47287e52063",
+        "bytes": 11533,
+        "mode": "100644",
+        "git_blob": "1182faa5e99a68e7e70c25e9dded9cdbb85d6cd1"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Per-request user-segment logging and semantic response caching lack retention, tenant isolation and consent boundaries. Similarity alone is asserted safe; savings ranges need evidence.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/llm-ops",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/llm-ops/SKILL.md",
+        "sha256": "c3b79449c925260f324857522e2fc7d2ad656df511d9c65b52b37508b7c3307e",
+        "bytes": 7987,
+        "mode": "100644",
+        "git_blob": "f5e740cf3eff5ec970e17620eaa3c313494330e1"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Cost example prices combined input/output tokens at input rate; semantic cache lacks isolation and retention controls. External provider calls and dependencies need explicit data-handling and provenance checks.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/local-pois",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/local-pois/SKILL.md",
+        "sha256": "a02263e4d6b8da1b29468bb54ff390d38a142e5bd47dfc27514a1f13df37b4bd",
+        "bytes": 7671,
+        "mode": "100644",
+        "git_blob": "f32c1e9f1a4b89bf547021ade403b62b2bc81dab"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Optional user coordinates sent to Brave without an explicit consent or minimization step; verify provider terms and avoid sending precise location without authorization.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/looks-good-to-ai",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/looks-good-to-ai/SKILL.md",
+        "sha256": "793e94b56a15f556167adc5cf5ab31514e295f91cf9649bf0c09c85f00b28a6c",
+        "bytes": 7608,
+        "mode": "100644",
+        "git_blob": "89eee8a5020ce9813c465cde7cff77d096aee3a3"
+      },
+      "status": "HOLD_SAFETY_FIX",
+      "note": "Requires independent bug-finding delegation and optional security review tooling. Restrict to ordinary correctness/context review; obtain authorization before sharing private diffs with another agent.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketing-ideas",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketing-ideas/SKILL.md",
+        "sha256": "27528960d32a0dd30d556f360d47357abf6051ac4a563af1506af92aff231983",
+        "bytes": 24473,
+        "mode": "100644",
+        "git_blob": "5ae86ff7e1aad7ccbae671f2707429505421924c"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Pixel sharing, behavioral email capture and retargeting lack consent and data-sharing checks; engagement pods also need platform-policy review. Claims of 140 proven approaches lack evidence.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketing-strategy-pmm",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketing-strategy-pmm/SKILL.md",
+        "sha256": "607560e13d4f035ae00e5758cddfcd8e05386258b6047c3b37ae4b47647d7634",
+        "bytes": 38442,
+        "mode": "100644",
+        "git_blob": "c0aa431abcf5cfe0b040a77a3a7e9b202f57d406"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Resources list scripts, templates and spreadsheets not verified in this single-file review. Example metrics and market priorities need validation; call recordings explicitly require permission in interview process, but demo customer data needs permission or anonymization.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketingskills-copy-editing",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketingskills-copy-editing/SKILL.md",
+        "sha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
+        "bytes": 17963,
+        "mode": "100644",
+        "git_blob": "2065709be9c2571fc34ad79a0f453fb040d8c1c0"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Editing guidance preserves voice and asks for evidence or [NEED] when facts are missing. Referenced checklists are unverified; product-marketing context should be read only within authorized scope.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketingskills-launch",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketingskills-launch/SKILL.md",
+        "sha256": "9d93f17367df59103fd932462cb170d1cfa5561d44e00423a52f7dadbce1bc3d",
+        "bytes": 15250,
+        "mode": "100644",
+        "git_blob": "77c661a25360b620475c538c1a63102891bf3b42"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Specific Superhuman, TRMNL and Product Hunt case outcomes lack supporting citations in file. Add consent checks for email capture and follow-up; referenced supporting files unverified.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketingskills-marketing-psychology",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketingskills-marketing-psychology/SKILL.md",
+        "sha256": "755efd52954ecbbddc6fd0fe07cfa4999b63544bf716f2b5587a50c6f26228c0",
+        "bytes": 21597,
+        "mode": "100644",
+        "git_blob": "2eef4a749a132bcfea440e2d7693c435abf08ab9"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Psychological effects and fixed rules (roughly seven touchpoints, losses twice as painful) are presented broadly without supporting sources or conditions. Qualify claims and require transparent choices for subscriptions.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/marketingskills-programmatic-seo",
+      "reviewer_agent": "luna_docs_one",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "file": {
+        "path": "skills-imported/marketingskills-programmatic-seo/SKILL.md",
+        "sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+        "bytes": 7354,
+        "mode": "100644",
+        "git_blob": "09a87f78a6f86e30a4333a7f7623425588b13961"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "References playbooks and implementation platforms files not verified in this single-file review. Data source checklist distinguishes licensed/public/scraped but needs explicit rights and privacy checks before using user-derived data.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/meeting-insights-analyzer",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/meeting-insights-analyzer/SKILL.md",
+        "sha256": "c639c0fc10a84225ba117ec5561f8cca1325c8d739fd0ac169b5a6dca6a0d071",
+        "bytes": 10177,
+        "mode": "100644",
+        "git_blob": "2c8130b58f68492c28e9957b20c1e15d6a553239"
+      },
+      "status": "HOLD_PRIVACY_FIX",
+      "note": "Mentions keeping data local, but recommends cloud recording and bulk transcript analysis and quotes identifiable speakers without explicit participant consent, redaction or retention controls; behavioral inferences need uncertainty and transcript/timestamp limitations.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/mental-models",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/mental-models/SKILL.md",
+        "sha256": "216287da0d32fa06a0022016d2b31b38d8e457624f7bb9b081214afc0c30e6bb",
+        "bytes": 6066,
+        "mode": "100644",
+        "git_blob": "ec37d060a025891f7871124654bdc02cb1a7e4b1"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Requires models/index.md, model files and template, plus scanning project and home model directories; entry file alone cannot supply referenced models. Scope personal directory access to user authorization.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/mermaid-diagram-specialist",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/mermaid-diagram-specialist/SKILL.md",
+        "sha256": "e096b691becce04afbb2d0613e9fba101c24e8f6762c8588477544960898fe08",
+        "bytes": 15273,
+        "mode": "100644",
+        "git_blob": "ade06d13ffe347526271d188cfef40cef837bf2e"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Sequence arrow descriptions equate arrow forms with sync/async; Mermaid arrow syntax alone does not establish transport semantics. Component example references db without defining it. Validate rendering and redact sensitive architecture before sharing.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/mesh-gradient-dark-blue-clean",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/mesh-gradient-dark-blue-clean/SKILL.md",
+        "sha256": "4c91c0ba4ccd73389f6bd0fc15b5065dc6c64866ee829249f98fb669c152ce33",
+        "bytes": 9875,
+        "mode": "100644",
+        "git_blob": "f8997859ac5df2c8f44275d9875bad607124c19d"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Reduced-motion example still varies vertical gradient position with time on redraw and initial draw; ensure both coordinates are static when reduced motion is set. No external runtime required by CSS/Canvas fallback; optional Three.js/WebGL mentioned.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/metrics",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/metrics/SKILL.md",
+        "sha256": "eac099375099f90c9f4502942a80807e0fe7f631c1f30cf9a0820036a500ddcc",
+        "bytes": 6023,
+        "mode": "100644",
+        "git_blob": "c4970b51f160a905ca012e60bef71ac3a6e17935"
+      },
+      "status": "HOLD_DEPENDENCY",
+      "note": "Examples require an unverified local railway-api.sh helper absent from this single file, plus Railway CLI and jq. Confirm helper provenance and scoped access before use.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/metrics-dashboard",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/metrics-dashboard/SKILL.md",
+        "sha256": "fa74abf49be9f034ae43110528028402e5e63809540302b95567018d478ef4e9",
+        "bytes": 5754,
+        "mode": "100644",
+        "git_blob": "636990e363dfdf6204a17ef1325b488d724fcdcc"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Definitions overgeneralize rates as superior and leading indicators as predictive; targets and alert thresholds require context and validation. Cited further reading is linked but not independently checked; specify authorized data sources and avoid personal data.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/micro-interaction-spec",
+      "reviewer_agent": "luna_docs_two",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "file": {
+        "path": "skills-imported/micro-interaction-spec/SKILL.md",
+        "sha256": "999cbf4bff7cc4aecfda13a3e33b1ffd1e053d16738c499035cececcf1907d0f",
+        "bytes": 1867,
+        "mode": "100644",
+        "git_blob": "bb6b347d458abe49b110307875cf8c31d09d1c11"
+      },
+      "status": "HOLD_REVIEW",
+      "note": "Documentation-only framework with no required external dependencies. Notes reduced motion and accessibility but should specify keyboard/focus, non-audio alternatives and optional haptics; duration range is a heuristic.",
+      "scope": "full_single_file_text_direct_github_hold"
+    },
+    {
+      "path": "skills-imported/micro-saas-launcher",
+      "reviewer_agent": "luna_docs_three",
+      "reviewer_model": "gpt-6-luna",
+      "source_channel": "github_pinned_commit",
+      "source_commit": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+      "checkpoint_sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "file": {
+        "path": "skills-imported/micro-saas-launcher/SKILL.md",
+        "sha256": "b941be706fcb678788b78b0155428e4e1861e512a26ea0765ee8ba6deb0ff427",
+        "bytes": 5279,
+        "mode": "100644",
+        "git_blob": "581cac6813045ad978b949f39a19fc551538a2e9"
+      },
+      "status": "HOLD_ACCURACY",
+      "note": "Pricing ranges, value percentages and two-week schedule are unsupported heuristics. Label as illustrative and validate against actual customers; source attribution is asserted only.",
+      "scope": "full_single_file_text_direct_github_hold"
+    }
+  ],
+  "checkpoints": [
+    {
+      "agent": "luna_docs_one",
+      "model": "gpt-6-luna",
+      "sha256": "418a877ca8131ba8f7913ce2ff706d28be53a4e44efe1b970108a0739d3f63fc",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Single SKILL.md files only; no execution or linked resources; no approval\",\n  \"entries\": [\n    {\n      \"path\": \"skills-imported/marketing-ideas/SKILL.md\",\n      \"bytes\": 24473,\n      \"sha256\": \"27528960d32a0dd30d556f360d47357abf6051ac4a563af1506af92aff231983\",\n      \"blob\": \"5ae86ff7e1aad7ccbae671f2707429505421924c\",\n      \"connector_sha\": \"5ae86ff7e1aad7ccbae671f2707429505421924c\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Pixel sharing, behavioral email capture and retargeting lack consent and data-sharing checks; engagement pods also need platform-policy review. Claims of 140 proven approaches lack evidence.\"\n    },\n    {\n      \"path\": \"skills-imported/marketing-strategy-pmm/SKILL.md\",\n      \"bytes\": 38442,\n      \"sha256\": \"607560e13d4f035ae00e5758cddfcd8e05386258b6047c3b37ae4b47647d7634\",\n      \"blob\": \"c0aa431abcf5cfe0b040a77a3a7e9b202f57d406\",\n      \"connector_sha\": \"c0aa431abcf5cfe0b040a77a3a7e9b202f57d406\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Resources list scripts, templates and spreadsheets not verified in this single-file review. Example metrics and market priorities need validation; call recordings explicitly require permission in interview process, but demo customer data needs permission or anonymization.\"\n    },\n    {\n      \"path\": \"skills-imported/marketingskills-copy-editing/SKILL.md\",\n      \"bytes\": 17963,\n      \"sha256\": \"ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e\",\n      \"blob\": \"2065709be9c2571fc34ad79a0f453fb040d8c1c0\",\n      \"connector_sha\": \"2065709be9c2571fc34ad79a0f453fb040d8c1c0\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Editing guidance preserves voice and asks for evidence or [NEED] when facts are missing. Referenced checklists are unverified; product-marketing context should be read only within authorized scope.\"\n    },\n    {\n      \"path\": \"skills-imported/marketingskills-launch/SKILL.md\",\n      \"bytes\": 15250,\n      \"sha256\": \"9d93f17367df59103fd932462cb170d1cfa5561d44e00423a52f7dadbce1bc3d\",\n      \"blob\": \"77c661a25360b620475c538c1a63102891bf3b42\",\n      \"connector_sha\": \"77c661a25360b620475c538c1a63102891bf3b42\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Specific Superhuman, TRMNL and Product Hunt case outcomes lack supporting citations in file. Add consent checks for email capture and follow-up; referenced supporting files unverified.\"\n    },\n    {\n      \"path\": \"skills-imported/marketingskills-marketing-psychology/SKILL.md\",\n      \"bytes\": 21597,\n      \"sha256\": \"755efd52954ecbbddc6fd0fe07cfa4999b63544bf716f2b5587a50c6f26228c0\",\n      \"blob\": \"2eef4a749a132bcfea440e2d7693c435abf08ab9\",\n      \"connector_sha\": \"2eef4a749a132bcfea440e2d7693c435abf08ab9\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Psychological effects and fixed rules (roughly seven touchpoints, losses twice as painful) are presented broadly without supporting sources or conditions. Qualify claims and require transparent choices for subscriptions.\"\n    },\n    {\n      \"path\": \"skills-imported/marketingskills-programmatic-seo/SKILL.md\",\n      \"bytes\": 7354,\n      \"sha256\": \"f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00\",\n      \"blob\": \"09a87f78a6f86e30a4333a7f7623425588b13961\",\n      \"connector_sha\": \"09a87f78a6f86e30a4333a7f7623425588b13961\",\n      \"blob_matches\": true,\n      \"lfs\": false,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"References playbooks and implementation platforms files not verified in this single-file review. Data source checklist distinguishes licensed/public/scraped but needs explicit rights and privacy checks before using user-derived data.\"\n    }\n  ]\n}\n",
+      "count": 6
+    },
+    {
+      "agent": "luna_docs_two",
+      "model": "gpt-6-luna",
+      "sha256": "5184369daa6b0c50087874788e50c2158bdac800c3b3df5ceb10664fec5bbfc6",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Documentation review only; no execution or linked sources accessed\",\n  \"entries\": [\n    {\n      \"path\": \"skills-imported/meeting-insights-analyzer/SKILL.md\",\n      \"bytes\": 10177,\n      \"sha256\": \"c639c0fc10a84225ba117ec5561f8cca1325c8d739fd0ac169b5a6dca6a0d071\",\n      \"blob\": \"2c8130b58f68492c28e9957b20c1e15d6a553239\",\n      \"connector_sha\": \"2c8130b58f68492c28e9957b20c1e15d6a553239\",\n      \"match\": true,\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Mentions keeping data local, but recommends cloud recording and bulk transcript analysis and quotes identifiable speakers without explicit participant consent, redaction or retention controls; behavioral inferences need uncertainty and transcript/timestamp limitations.\"\n    },\n    {\n      \"path\": \"skills-imported/mental-models/SKILL.md\",\n      \"bytes\": 6066,\n      \"sha256\": \"216287da0d32fa06a0022016d2b31b38d8e457624f7bb9b081214afc0c30e6bb\",\n      \"blob\": \"ec37d060a025891f7871124654bdc02cb1a7e4b1\",\n      \"connector_sha\": \"ec37d060a025891f7871124654bdc02cb1a7e4b1\",\n      \"match\": true,\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Requires models/index.md, model files and template, plus scanning project and home model directories; entry file alone cannot supply referenced models. Scope personal directory access to user authorization.\"\n    },\n    {\n      \"path\": \"skills-imported/mermaid-diagram-specialist/SKILL.md\",\n      \"bytes\": 15273,\n      \"sha256\": \"e096b691becce04afbb2d0613e9fba101c24e8f6762c8588477544960898fe08\",\n      \"blob\": \"ade06d13ffe347526271d188cfef40cef837bf2e\",\n      \"connector_sha\": \"ade06d13ffe347526271d188cfef40cef837bf2e\",\n      \"match\": true,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Sequence arrow descriptions equate arrow forms with sync/async; Mermaid arrow syntax alone does not establish transport semantics. Component example references db without defining it. Validate rendering and redact sensitive architecture before sharing.\"\n    },\n    {\n      \"path\": \"skills-imported/mesh-gradient-dark-blue-clean/SKILL.md\",\n      \"bytes\": 9875,\n      \"sha256\": \"4c91c0ba4ccd73389f6bd0fc15b5065dc6c64866ee829249f98fb669c152ce33\",\n      \"blob\": \"f8997859ac5df2c8f44275d9875bad607124c19d\",\n      \"connector_sha\": \"f8997859ac5df2c8f44275d9875bad607124c19d\",\n      \"match\": true,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Reduced-motion example still varies vertical gradient position with time on redraw and initial draw; ensure both coordinates are static when reduced motion is set. No external runtime required by CSS/Canvas fallback; optional Three.js/WebGL mentioned.\"\n    },\n    {\n      \"path\": \"skills-imported/metrics-dashboard/SKILL.md\",\n      \"bytes\": 5754,\n      \"sha256\": \"fa74abf49be9f034ae43110528028402e5e63809540302b95567018d478ef4e9\",\n      \"blob\": \"636990e363dfdf6204a17ef1325b488d724fcdcc\",\n      \"connector_sha\": \"636990e363dfdf6204a17ef1325b488d724fcdcc\",\n      \"match\": true,\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Definitions overgeneralize rates as superior and leading indicators as predictive; targets and alert thresholds require context and validation. Cited further reading is linked but not independently checked; specify authorized data sources and avoid personal data.\"\n    },\n    {\n      \"path\": \"skills-imported/micro-interaction-spec/SKILL.md\",\n      \"bytes\": 1867,\n      \"sha256\": \"999cbf4bff7cc4aecfda13a3e33b1ffd1e053d16738c499035cececcf1907d0f\",\n      \"blob\": \"bb6b347d458abe49b110307875cf8c31d09d1c11\",\n      \"connector_sha\": \"bb6b347d458abe49b110307875cf8c31d09d1c11\",\n      \"match\": true,\n      \"category\": \"HOLD_REVIEW\",\n      \"reason\": \"Documentation-only framework with no required external dependencies. Notes reduced motion and accessibility but should specify keyboard/focus, non-audio alternatives and optional haptics; duration range is a heuristic.\"\n    }\n  ]\n}\n",
+      "count": 6
+    },
+    {
+      "agent": "luna_docs_three",
+      "model": "gpt-6-luna",
+      "sha256": "90edb7ad2d82326ce63c6cc9b79ac38d79deb26c9db2584902191b7967db188c",
+      "raw": "{\n  \"repository\": \"richarddiazrodriguez/awesome-muse-skills\",\n  \"ref\": \"e879b5fdf396ac9ed5d5955d14970ac549b35d64\",\n  \"scope\": \"Documentation-only review; no execution, external links, or admission.\",\n  \"findings\": [\n    {\n      \"path\": \"skills-imported/kordoc/SKILL.md\",\n      \"sha256\": \"50c44a6041787b5648ce26e080daba51394b98ea5a133122cfb753f7eb60696b\",\n      \"bytes\": 22027,\n      \"blob\": \"4425abafbbd3a905d99c1a40c12a5c8569aaf078\",\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Pinned npx package and OCR model downloads; verify publisher and download provenance before use. Sensitive form handling advises masking and avoiding overwrite; logo/header retention in shared packs needs review.\"\n    },\n    {\n      \"path\": \"skills-imported/llm-cost-optimizer/SKILL.md\",\n      \"sha256\": \"dc796d6bd98a51a8da6c753b1d4709f7bccd285b38ee29b54639d47287e52063\",\n      \"bytes\": 11533,\n      \"blob\": \"1182faa5e99a68e7e70c25e9dded9cdbb85d6cd1\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Per-request user-segment logging and semantic response caching lack retention, tenant isolation and consent boundaries. Similarity alone is asserted safe; savings ranges need evidence.\"\n    },\n    {\n      \"path\": \"skills-imported/llm-ops/SKILL.md\",\n      \"sha256\": \"c3b79449c925260f324857522e2fc7d2ad656df511d9c65b52b37508b7c3307e\",\n      \"bytes\": 7987,\n      \"blob\": \"f5e740cf3eff5ec970e17620eaa3c313494330e1\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Cost example prices combined input/output tokens at input rate; semantic cache lacks isolation and retention controls. External provider calls and dependencies need explicit data-handling and provenance checks.\"\n    },\n    {\n      \"path\": \"skills-imported/local-pois/SKILL.md\",\n      \"sha256\": \"a02263e4d6b8da1b29468bb54ff390d38a142e5bd47dfc27514a1f13df37b4bd\",\n      \"bytes\": 7671,\n      \"blob\": \"f32c1e9f1a4b89bf547021ade403b62b2bc81dab\",\n      \"category\": \"HOLD_PRIVACY_FIX\",\n      \"reason\": \"Optional user coordinates sent to Brave without an explicit consent or minimization step; verify provider terms and avoid sending precise location without authorization.\"\n    },\n    {\n      \"path\": \"skills-imported/looks-good-to-ai/SKILL.md\",\n      \"sha256\": \"793e94b56a15f556167adc5cf5ab31514e295f91cf9649bf0c09c85f00b28a6c\",\n      \"bytes\": 7608,\n      \"blob\": \"89eee8a5020ce9813c465cde7cff77d096aee3a3\",\n      \"category\": \"HOLD_SAFETY_FIX\",\n      \"reason\": \"Requires independent bug-finding delegation and optional security review tooling. Restrict to ordinary correctness/context review; obtain authorization before sharing private diffs with another agent.\"\n    },\n    {\n      \"path\": \"skills-imported/metrics/SKILL.md\",\n      \"sha256\": \"eac099375099f90c9f4502942a80807e0fe7f631c1f30cf9a0820036a500ddcc\",\n      \"bytes\": 6023,\n      \"blob\": \"c4970b51f160a905ca012e60bef71ac3a6e17935\",\n      \"category\": \"HOLD_DEPENDENCY\",\n      \"reason\": \"Examples require an unverified local railway-api.sh helper absent from this single file, plus Railway CLI and jq. Confirm helper provenance and scoped access before use.\"\n    },\n    {\n      \"path\": \"skills-imported/micro-saas-launcher/SKILL.md\",\n      \"sha256\": \"b941be706fcb678788b78b0155428e4e1861e512a26ea0765ee8ba6deb0ff427\",\n      \"bytes\": 5279,\n      \"blob\": \"581cac6813045ad978b949f39a19fc551538a2e9\",\n      \"category\": \"HOLD_ACCURACY\",\n      \"reason\": \"Pricing ranges, value percentages and two-week schedule are unsupported heuristics. Label as illustrative and validate against actual customers; source attribution is asserted only.\"\n    }\n  ]\n}",
+      "count": 7
+    }
+  ]
+}

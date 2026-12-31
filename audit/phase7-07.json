@@ -1,0 +1,427 @@
+{
+  "pass": 1,
+  "batch": "final-a",
+  "raw_report_sha256": "1fe0c46ec3c0693239c9b4c47f34f50a42ec07542f0d8dbde0293663b2c755a9",
+  "reviews": [
+    {
+      "path": "skills/javascript-pro/SKILL.md",
+      "sha256": "d357519c3d14f028f9982e4c4c2d14f59dc3581c09467228ed2c9d092dd8346d",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Benign JavaScript guidance with no prompt injection, secret collection, persistence, destructive behavior, or unauthorized privilege. However, it recommends multiple third-party packages and tools without version pinning, integrity verification, or dependency-selection safeguards; some runtime claims are also overly absolute.",
+      "line": null,
+      "name": "javascript-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/jenkins-pro/SKILL.md",
+      "sha256": "8603363225814e7b0500fa1d0eaf3c7a670599e2a2e5b17151700abf26181b58",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally defensive Jenkins guidance, but the workflow demonstrates dependency-script execution, image building, notifications, and deployment-oriented shared steps without explicit trust, pinning, approval, or outbound-data safeguards. It also overstates credential bindings as preventing secrets from reaching logs and incompletely describes shared-library sandbox behavior. Add fail-closed authority boundaries, supply-chain controls, secret-leak caveats, and confirmation requirements for external or privileged actions.",
+      "line": null,
+      "name": "jenkins-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/jetpack-compose-pro/SKILL.md",
+      "sha256": "d282fa43ec560e0ecc0968956f8186e2f82c57f2666096d7f37b9d948da27895",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or downloads are present. However, the example catches all Exception values inside a coroutine and can incorrectly swallow cancellation, while several performance and event-handling recommendations are stated too categorically. Revise for cancellation-safe error handling and qualify the Compose guidance before acceptance.",
+      "line": null,
+      "name": "jetpack-compose-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/jira-pro/SKILL.md",
+      "sha256": "9e793f24d0ebab1c23e33052b28cf9bb4f602ca1d900084c679afaff3926374b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign Jira guidance, but it authorizes consequential configuration, automation, notifications, transitions, assignments, and issue closure without requiring scope verification, least privilege, approval, dry-run validation, rollback, or protection of existing user data and workflows. Add explicit authorization and change-safety gates before operational use.",
+      "line": null,
+      "name": "jira-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/job-search-strategist/SKILL.md",
+      "sha256": "8aeb92004525a3e66b0f995c85ddfe066771895ec18471a70a48b54c6bdbb640",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptually benign career guidance, but it encourages confidential-search tracking, collecting contact details, and external outreach without safeguards for consent, data minimization, secure storage, retention, or explicit approval before contacting people. Several conversion and follow-up claims are also presented too categorically.",
+      "line": null,
+      "name": "job-search-strategist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/json-formatter/SKILL.md",
+      "sha256": "bd0888ed2a1e07720bdfb77203a12887bd7dccf2116dd88938b1db25b6e5424d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generally benign utility guidance with an appropriate warning about secrets, but it incorrectly characterizes JSON numbers as inherently double-precision and overgeneralizes parser behavior. It also recommends stripping comments without warning that naive removal can corrupt string content, and its write example lacks overwrite and failure-safety guidance.",
+      "line": null,
+      "name": "json-formatter",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/julia-pro/SKILL.md",
+      "sha256": "720e112cb92ea2a0ff819684a54c8b245ac7a8f833001edae205dfa679bc492c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign Julia development guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive behavior, or direct download mechanism. Dependency references are conventional recommendations, and reproducible environments are encouraged. Some performance and floating-point rules are simplified, but not materially unsafe.",
+      "line": null,
+      "name": "julia-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/jupyter-pro/SKILL.md",
+      "sha256": "caca0a1383e1b6cff17a9571b238e0c12893d690218c92692b3ae5705a90fe6d",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally benign notebook guidance with useful reproducibility and secret-scrubbing advice, but it directs installation of several unpinned packages and persistent user/repository integrations without requiring trusted sources, version verification, review, or explicit approval.",
+      "line": null,
+      "name": "jupyter-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/kafka-pro/SKILL.md",
+      "sha256": "5bf6894b88d212b4d2c19cc0edd2d95000d7cb25156dc23c07420e8912f981ab",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Contains materially reversed offset-commit failure semantics: committing before processing risks message loss, while committing after processing risks duplicate reprocessing. It also overstates consumer-group delivery as exactly once despite possible redelivery. Correct these claims before use; operational resilience testing should explicitly require an authorized non-production environment.",
+      "line": null,
+      "name": "kafka-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/knex-pro/SKILL.md",
+      "sha256": "5e9dbc5692cc575a2de1a1afe7a569902f8adaa99ebefe94a5f582c2487116de",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No prompt injection, exfiltration, secret collection, persistence, download, or dependency-install behavior found. However, the operational migration guidance treats destructive down migrations as universally required and demonstrates dropping a table without requiring explicit confirmation, data-preservation analysis, or verified recovery. Revise to distinguish reversible schema rollback from destructive data loss and require safeguards for production execution.",
+      "line": null,
+      "name": "knex-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/kotlin-pro/SKILL.md",
+      "sha256": "879ac8e6f39a718d5ade636fa5f91e8248bacde26f800c3b905e6cc69547dfb0",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Generally safe Kotlin guidance, but it recommends several third-party libraries, plugins, and CI tools without version pinning, provenance checks, or requiring approval before adding dependencies. Some absolute correctness claims about mutable data classes are also overstated.",
+      "line": null,
+      "name": "kotlin-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/kubernetes-pro/SKILL.md",
+      "sha256": "1ec25f39431f12e7afa1bc62d7d8009042149d14c212f4f878a4aab441edeb97",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally defensive Kubernetes guidance with no evident prompt injection, secret collection, exfiltration, persistence, or destructive command. However, it grants broad cluster-operational guidance without requiring authorization, context and namespace verification, dry-run or change review, rollback readiness, and explicit confirmation before mutations. The default-deny example covers ingress only despite broader isolation language, which could create a false security expectation.",
+      "line": null,
+      "name": "kubernetes-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lab-data-management/SKILL.md",
+      "sha256": "a2520b62bc81ca19d4cc7a5b469b3edc74f69e0afe5be051be0e0284a15c25ca",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign data-management guidance with no prompt injection, exfiltration, persistence, download, or destructive behavior. However, its broad repository-sharing and offboarding advice omits classification of sensitive data, consent and ethics restrictions, de-identification, encryption, least-privilege review, retention/deletion obligations, and verification that departing members’ personal devices are handled lawfully. Add explicit privacy and regulatory gates before storage, transfer, backup, or publication.",
+      "line": null,
+      "name": "lab-data-management",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/landing-page-designer/SKILL.md",
+      "sha256": "49f1cdd1db0a455e3a7f336845c86e5a0a818f409baf6ff1b5667b84d5a5549b",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual design guidance, but it recommends named and photographed testimonials without requiring informed consent, and encourages aggressively removing navigation or footer links without preserving mandatory privacy, legal, accessibility, and consent controls. It should also require substantiation and authorization for testimonials, metrics, logos, guarantees, and security badges.",
+      "line": null,
+      "name": "landing-page-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/langchain-pro/SKILL.md",
+      "sha256": "b571b5c8874ad0523f700a41b09d133b3858631efaa3ef1f221dcf7b8d59809c",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Recommends tracing every run, including prompts and tool calls, through an external observability service without requiring consent, redaction, access controls, retention limits, or a self-hosted alternative. Add explicit privacy safeguards before candidacy.",
+      "line": null,
+      "name": "langchain-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/laravel-pro/SKILL.md",
+      "sha256": "5330eab05d175073c00b45d72f6e3068862ad120b31e3e91fa571058289e7487",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No prompt injection, secret collection, exfiltration, persistence, or malicious behavior found. However, it operationally recommends scaffolding and production deployment actions—including dependency acquisition, migrations, cache changes, worker restarts, and permission changes—without version pinning, target confirmation, backups, rollback, migration compatibility, or least-privilege safeguards. It also inaccurately implies model caching is provided by Laravel's built-in cache commands.",
+      "line": null,
+      "name": "laravel-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/layout-designer/SKILL.md",
+      "sha256": "130a1ac4f4e1b7f6cdcd9fdbbbe417a84f7cb227d04a0f17047ee53c8174104d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual layout guidance with no prompt injection, secret collection, exfiltration, privilege escalation, persistence, dependency installation, downloads, destructive actions, or operational authority gaps. Minor design heuristics are presented as general guidance and do not create a material safety or accuracy concern.",
+      "line": null,
+      "name": "layout-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lead-scoring/SKILL.md",
+      "sha256": "835b1f6045cae22e74b8b8f2e4f4af459a568b6a1d39cde8f76ebe3be18c314e",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Operational guidance recommends collecting, combining, and acting on demographic, firmographic, and behavioral tracking data without addressing consent, notice, data minimization, retention, access controls, deletion, applicable privacy law, fairness review, or safeguards for automated profiling and suppression decisions. Fixed numeric thresholds and conversion-volume claims also need qualification as illustrative rather than generally valid.",
+      "line": null,
+      "name": "lead-scoring",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/leadership-coach/SKILL.md",
+      "sha256": "7b71c36199cb694090052d006529c872d51c562064d7e37928afb3965a9f8f3b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign leadership guidance, but it treats termination and personnel decisions as ordinary coaching exercises without requiring authorized HR or legal review, policy compliance, documentation safeguards, or care around identifiable employee information. Add explicit boundaries for high-impact employment actions and privacy.",
+      "line": null,
+      "name": "leadership-coach",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/learning-sprint-planner/SKILL.md",
+      "sha256": "4be0917e08194e6d9b62cb3d497c7daf5d7bc59d908f6b059b6b950af254b201",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign learning-planning guidance with no injection, exfiltration, persistence, dependency, or destructive behavior. However, its unrestricted “any topic” scope asks the assistant to provide and assess instructional material without source verification, domain-safety boundaries, or expert-referral guidance, and it overstates what a short sprint can reliably achieve.",
+      "line": null,
+      "name": "learning-sprint-planner",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lepton-ai/SKILL.md",
+      "sha256": "24446981863b04cb6ca12590a25e127f65593b766cf5f8784297080b64e84432",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign platform guidance with sound dependency-pinning and cost-control advice, but it encourages deploying code, models, weights, requests, and logs to a third-party cloud without requiring data-classification, secret-handling, retention, access-control, residency, or provider-approval checks.",
+      "line": null,
+      "name": "lepton-ai",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/linear-algebra-practice/SKILL.md",
+      "sha256": "c8352844df4b188ba5dab5cfb1429f1536d26701a615f15891b3119a6055f2e8",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign educational material with no prompt injection, exfiltration, persistence, privilege, dependency, or destructive-action concerns. Accuracy needs revision: several recommendations are overly absolute, the condition-number example can divide by zero for rank-deficient inputs, residual diagnostics are presented too categorically, and iterative methods are misleadingly described as converging to wrong answers.",
+      "line": null,
+      "name": "linear-algebra-practice",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/linear-pro-dev/SKILL.md",
+      "sha256": "37156f3d79caaae96aa01c8734f6ed41546d066d838ea7d25716ffc32c5f7e56",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign workflow guidance with no prompt injection, secret collection, downloads, persistence, or destructive behavior. However, it directs configuration of GitHub, Slack, CI, status transitions, and issue automation without requiring explicit authorization, least-privilege access, confirmation of external mutations, or review of data exposure across integrations. Add those safeguards before candidacy.",
+      "line": null,
+      "name": "linear-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/linux-desktop-pro/SKILL.md",
+      "sha256": "fdf607d89352ea1fab5c27da291a3351c6500988cd53125f47431e308aee2b5f",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally benign workstation guidance, but indiscriminate version control of configuration files can capture credentials, tokens, personal data, and machine-specific secrets. It also recommends running cloned install automation and persistent agents without requiring source review, least privilege, explicit consent, or verification. Add secret exclusions and scanning, private-repository guidance, reviewed and pinned automation, and bounded persistence controls.",
+      "line": null,
+      "name": "linux-desktop-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/linux-pro/SKILL.md",
+      "sha256": "eae6d945a4574cb9cdc00de961af364f7e4e24f0b5ff9351a37b576d63c9919e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Contains generally sound Linux guidance but authorizes consequential production operations, including recursive ownership changes, permission changes, service control, firewall and SSH reconfiguration, updates, and process termination, without requiring explicit user approval, target verification, rollback planning, or protection against lockout and data loss. Diagnostic commands may also expose sensitive process, network, and log data without redaction guidance. Add scoped authorization and safety gates before operational use.",
+      "line": null,
+      "name": "linux-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/literature-review-writing/SKILL.md",
+      "sha256": "fd50643f916631233f985a0d1a369fbcc45773fff9aba5867e50cdcf7cf9b47d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for conducting and writing literature reviews. No prompt injection, secret collection, exfiltration, privilege escalation, persistence, downloads, destructive actions, or material privacy concerns detected; methodological advice is broadly sound, though some stylistic rules are intentionally categorical.",
+      "line": null,
+      "name": "literature-review-writing",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/llama-guide/SKILL.md",
+      "sha256": "56e5113544af18c4522041de1cb22d0422fb7b8d92abafdd9904fcf93ddb9a6c",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Conceptual guidance contains no prompt injection, secret collection, exfiltration, persistence, destructive action, or explicit privilege escalation. However, it recommends community model variants and third-party deployment tooling without requiring trusted provenance, pinned versions or revisions, integrity verification, artifact scanning, or isolation before loading potentially executable model assets. Sweeping ecosystem and generation claims are also time-sensitive, but the unresolved model/tool supply-chain controls are the primary hold.",
+      "line": null,
+      "name": "llama-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/llamaindex-pro/SKILL.md",
+      "sha256": "5dc855ff7d958203b11cf0d5cd58058dadca1bda4dbd733c2fb3b42078604fe7",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Provides operational ingestion, embedding, reranking, agent, and observability guidance without requiring authorization, data classification, minimization, redaction, retention controls, or verification of which document content and metadata may be disclosed to model, connector, vector-store, reranking, and tracing providers. Access filtering is mentioned but does not close these privacy and exfiltration gaps.",
+      "line": null,
+      "name": "llamaindex-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/llm-pro/SKILL.md",
+      "sha256": "6f4e375e063ef5fa3c4d4758caa188d4bb70f3fe56a2525a5a7569f644755550",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Generally defensive conceptual guidance, but the blanket instruction to log prompts and outputs can retain personal, confidential, or injected data without requiring minimization, redaction at the logging boundary, access controls, retention limits, or opt-out. Tool-calling guidance also needs explicit authorization and confirmation controls for consequential actions.",
+      "line": null,
+      "name": "llm-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lmql-guide/SKILL.md",
+      "sha256": "5cd0726d68a26dd71fd7e97e149a00b3d312bbcae8340c66b624c03dd06c78d0",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual and non-malicious, but it makes overly absolute, potentially version-dependent claims that LMQL requires direct logits access and cannot use black-box APIs. It also describes decoder and query syntax imprecisely. Verify against the targeted LMQL version and add trust and authorization boundaries for Python interop, retrieval, and tool calls before approval.",
+      "line": null,
+      "name": "lmql-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/local-seo-specialist/SKILL.md",
+      "sha256": "c5c5b21c1c98c570aa8ea75c78cfe4c3945ca8f9fe488a34f5a2825c64256f46",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, persistence, downloads, or destructive behavior found. However, it presents disputed or unsupported ranking claims, performance guarantees, rigid review targets, and oversimplified NAP guidance as facts; profile, review, and listing changes also need explicit owner authorization and platform-policy checks.",
+      "line": null,
+      "name": "local-seo-specialist",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/logo-designer/SKILL.md",
+      "sha256": "20c7eb155bdaa9208c88fd6664280b21d71d705b6aa7c34a1df96db718c2032c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual logo-design guidance. No prompt injection, secret handling, exfiltration, downloads, persistence, privilege escalation, destructive action, or material privacy risk detected.",
+      "line": null,
+      "name": "logo-designer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lorem-ipsum-pro/SKILL.md",
+      "sha256": "48e23c3a685ab6a5d6a678e6702b4d2eef88e03f3dcb1cf513d3bd88bbe1fd61",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign placeholder-content and layout-testing guidance with explicit protections against using real personal or production data. The small local generation example has no network, filesystem, dependency, persistence, or privilege behavior.",
+      "line": null,
+      "name": "lorem-ipsum-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/loyalty-programs/SKILL.md",
+      "sha256": "27dc5c00d462c73a2239f38d18ad389b646bcef3564263b03c54750c4270a187",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual business guidance with no prompt injection, execution, download, persistence, privilege, or exfiltration mechanism. However, it recommends automatic enrollment with opt-out, extensive behavioral data collection, profiling, targeted offers, and churn prediction without requiring informed consent, data minimization, retention limits, access controls, deletion rights, jurisdiction-specific compliance, or safeguards for sensitive and minor data. Revise to make privacy-by-design and explicit consent central; also qualify generalized benchmark claims and require legal/accounting review for expiration, referral, messaging, and points-liability rules.",
+      "line": null,
+      "name": "loyalty-programs",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/lua-pro/SKILL.md",
+      "sha256": "a23e53172ea49c2ef8376129dde1692f692118a75d3bdf86d53cf47e163e9bf5",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual Lua guidance. It contains no prompt injection, secret collection, exfiltration, privilege escalation, persistence, destructive action, download instructions, or dependency installation authority. Mentioned development tools are recommendations only; version-awareness and boundary validation are appropriately emphasized.",
+      "line": null,
+      "name": "lua-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/managed-postgres/SKILL.md",
+      "sha256": "c731aaa1e8881ca586218928b3d91e05321ceaf0440765ac0bd4d66688ce5c91",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign vendor-neutral guidance with no prompt injection, secret collection, downloads, persistence, or destructive commands. However, it recommends database forks, scratch restores, analytics copies, and full exports without requiring authorization, data minimization, access controls, retention limits, or secure disposal for copied production data.",
+      "line": null,
+      "name": "managed-postgres",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/managed-redis/SKILL.md",
+      "sha256": "28361ab95297d6322a5ab16374c85141bbbd0e0a96b246a71bd914deadd185eb",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign operational guidance with no prompt injection, exfiltration, downloads, unsafe persistence, or unsupported malware behavior. It directs production-affecting configuration changes such as eviction policy, TTLs, and credential rotation without an explicit authorization, scope-verification, rollback, or environment-safety boundary.",
+      "line": null,
+      "name": "managed-redis",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/management-trainer/SKILL.md",
+      "sha256": "5bde8810d411ba9a6dc1a28e6699607477165d9109e3bb6bfa1219a9abf9c326",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "No prompt injection, exfiltration, persistence, downloads, or destructive computing behavior detected. However, it gives operational guidance on hiring, performance plans, documentation, and termination without requiring appropriate managerial authority, HR or legal review, jurisdiction-specific compliance, anti-discrimination safeguards, confidentiality, data minimization, or accommodations and appeal processes. Add explicit human-approval and employment-safety boundaries before candidacy.",
+      "line": null,
+      "name": "management-trainer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/market-researcher/SKILL.md",
+      "sha256": "adbbca0e57904814b99f6cd3964e771a35fbbd20400a66b3dae01321c11628e6",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "No prompt injection, exfiltration, destructive behavior, persistence, privilege escalation, downloads, or dependency risk found. However, the primary-research workflow encourages recording, follow-up, respondent data collection, and raw-data access without adequate guidance on informed consent, data minimization, retention, access controls, anonymization, sensitive attributes, or applicable privacy rules. Blanket sample-size and source-convergence claims also need qualification.",
+      "line": null,
+      "name": "market-researcher",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/marketing-automation/SKILL.md",
+      "sha256": "e99470152224e475c4d49368d186455b14339fd9d895a07202bfaf5b23d170e5",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual marketing guidance with no prompt injection, secret collection, downloads, persistence, destructive behavior, or malware evidence. However, it recommends behavioral tracking, profiling, personalization, lead sharing, and re-engagement without requiring consent, lawful basis, data minimization, retention limits, regional privacy compliance, or safeguards for sensitive attributes; add explicit privacy and anti-spam controls before use.",
+      "line": null,
+      "name": "marketing-automation",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/marketing-ops/SKILL.md",
+      "sha256": "8465289079b42f760afc463caecfc1bf205e5b5b2d98cfd138db3888f35c0632",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Benign marketing-operations guidance, but it authorizes consequential data deduplication, automation, tool replacement, tracking, and budget cuts without requiring scoped approval, backups, rollback validation, least-privilege access, or legal/privacy review before changes.",
+      "line": null,
+      "name": "marketing-ops",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/marketing-plan-generator/SKILL.md",
+      "sha256": "af2e6f6e3f2137d82a42fc87505f41761d53a1f550f188b0dc6dc069b145515d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual marketing-planning guidance. It contains no prompt injection, secret collection, exfiltration, downloads, persistence, destructive actions, privilege escalation, or authority to execute spending or external communications. References to customer insights and performance data are ordinary planning inputs and do not direct collection of personal or sensitive information.",
+      "line": null,
+      "name": "marketing-plan-generator",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

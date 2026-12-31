@@ -1,0 +1,177 @@
+{
+  "pass": 1,
+  "batch": "bresume",
+  "raw_report_sha256": "0fedf5c36b2692720adf9f441c95ee7b3469a71a766efc15a340b3d5ce3f30ac",
+  "reviews": [
+    {
+      "path": "skills/figma-pro-dev/SKILL.md",
+      "sha256": "edb7de04888787939edc9852ad24ca7b05676386bd341f099f75c9d853c393ad",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Benign design-to-code guidance. It recommends inspection, accessibility checks, versioned token pipelines, and validation without requesting secrets, elevated access, persistence, destructive actions, or unreviewed downloads.",
+      "line": null,
+      "name": "figma-pro-dev",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/figure-captions/SKILL.md",
+      "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless editorial guidance emphasizing self-contained captions, transparent statistics, accessibility, and consistency. No operational authority, secret handling, external actions, or injection behavior is present.",
+      "line": null,
+      "name": "figure-captions",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/financial-modeler/SKILL.md",
+      "sha256": "9b03453a048a7c5e479bdd81bfbdd567944cb99241fdfe39fc59cfd2fc10b8e9",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generally sound modeling guidance, but several financial formulas and benchmark thresholds are presented too categorically. The simplified lifetime-value calculation, stage-independent payback thresholds, and benchmark claims need qualification to avoid materially misleading decisions.",
+      "line": null,
+      "name": "financial-modeler",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/fireworks-ai/SKILL.md",
+      "sha256": "a160c5aba003cde92bbd30ed5a5e884977417b1a73e9312adeff581a241b0c9c",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Encourages sending production prompts, live traffic, tool schemas, and fine-tuning data to a third-party service without requiring data classification, redaction, retention review, regional controls, credential protection, or confirmation that sensitive data may be disclosed.",
+      "line": null,
+      "name": "fireworks-ai",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/fits-workflows/SKILL.md",
+      "sha256": "ccdacdd7346516e1debd2ce472f308807964519b76abfa05b3669c14faed6736",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "The scientific workflow is benign, but it operationally relies on several external Python packages, command-line software, and catalogs without version pinning, integrity verification, environment isolation, or provenance requirements for those dependencies.",
+      "line": null,
+      "name": "fits-workflows",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/flow-cytometry/SKILL.md",
+      "sha256": "c858b808933797860dbd9bcef91a18a058eb60ce266f46bcd16acd949aa446e6",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Provides actionable wet-lab acquisition and cell-sorting guidance without biosafety screening, aerosol containment, hazardous-sample controls, instrument-specific training, or institutional procedure requirements. Some control recommendations are also stated too universally and need context.",
+      "line": null,
+      "name": "flow-cytometry",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/flutter-pro/SKILL.md",
+      "sha256": "da9e1c2c714b39950ed1a37fe7948d5b3205980a30d98784b7f6920ea5072efe",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection or unsafe authority found, but several categorical Flutter claims are oversimplified, including const widgets skipping rebuilds and prescribing a single state-management choice; dependency recommendations also lack version context.",
+      "line": null,
+      "name": "flutter-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/fmri-analysis/SKILL.md",
+      "sha256": "a27fb7d9f1b6cef178c6cc0cfbc8047013241a86a2dd7b59b6b5318b867a131e",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No malicious behavior found, but the fixed preprocessing order, universal motion threshold, routine demographic covariates, and broad sample-size guidance are method-dependent scientific claims that require qualification to avoid invalid analyses.",
+      "line": null,
+      "name": "fmri-analysis",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/forms-pro/SKILL.md",
+      "sha256": "583ea26728a754271dc7ec0b7c1ec0c54ff38c9c8e697c9ca01d67a0adaccbaa",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "The guidance recommends persistent drafts in browser storage while explicitly discussing sensitive fields, without requiring consent, minimization, expiration, shared-device safeguards, or excluding credentials, payment data, and government identifiers.",
+      "line": null,
+      "name": "forms-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/framer-motion-pro/SKILL.md",
+      "sha256": "1f3e2fe425444cf1c4f85296fa493fe16b279a6fff6f81207177b528e6b15f9c",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No injection or dangerous operations found, but package naming and import-era assumptions are ambiguous, and several absolute performance and AnimatePresence requirements need version-aware qualification.",
+      "line": null,
+      "name": "framer-motion-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/framer-motion-ui/SKILL.md",
+      "sha256": "1888e2c79f4537681610d267e5b121dcd1bea48ee9e2d64651eb11922449faa6",
+      "status": "HOLD_REDUNDANT",
+      "review_note": "Harmless conceptual guidance, but it substantially duplicates the supplied framer-motion-pro skill across transitions, variants, shared layouts, reduced motion, performance, and common pitfalls without a sufficiently distinct operational scope.",
+      "line": null,
+      "name": "framer-motion-ui",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/franchise-marketer/SKILL.md",
+      "sha256": "ce89e2b9b283119e80a3db2c269f18bbceb286f2509527ba28e2edcbb9f6a178",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection or exfiltration found, but duplicated sections and unsupported categorical legal and industry claims could mislead users; fund rules, financial representations, enforcement, and marketing practices require jurisdiction and agreement-specific qualification.",
+      "line": null,
+      "name": "franchise-marketer",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/freelance-guide/SKILL.md",
+      "sha256": "95af2a89a30fcc1312bc93b31d753571bf501855f23060af3861ce3f2ea2ced0",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Generally benign business guidance, but it presents unsupported success and dispute-prevention claims and broad tax, contract, deposit, and late-fee advice that varies materially by jurisdiction.",
+      "line": null,
+      "name": "freelance-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/friendli-ai/SKILL.md",
+      "sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual evaluation guidance emphasizing benchmarking, quality validation, workload testing, data control, observability, and overload planning; it grants no unsafe operational authority.",
+      "line": null,
+      "name": "friendli-ai",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/frontend-testing/SKILL.md",
+      "sha256": "4dcc9910f04b91a36ba01d64fe7e85090330a220e2bb0c55b948b52165f4fa28",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Contains direct package and browser installation commands with unpinned dependencies and no lockfile, provenance, integrity, or approval safeguards, creating avoidable supply-chain risk.",
+      "line": null,
+      "name": "frontend-testing",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gcp-pro/SKILL.md",
+      "sha256": "5908e312ef593e5be5ab850ccdca4a7290cd94c2421bd4da0d833fb0b0df1631",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Security-minded overall, but several cloud assertions are overly absolute, and the firewall example appears technically invalid or misleading because it uses a reserved boundary priority while implying a reliable last-resort control.",
+      "line": null,
+      "name": "gcp-pro",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/gemma-guide/SKILL.md",
+      "sha256": "a97492aec11fd6adbfc3a22bcc6793358de059bbee53ea5809a06934035e15ad",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign evaluation guidance, but model-size, hardware-fit, provenance, licensing, multimodal availability, and release-cadence statements are version-sensitive or overstated and need authoritative version-specific qualification.",
+      "line": null,
+      "name": "gemma-guide",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+import json, pathlib, hashlib
+p=pathlib.Path('/tmp/rhodiz_audit_originals.json')
+j=json.loads(p.read_text())
+notes={
+'agent-evaluation':'Evaluation guidance; redact sensitive logs and authorize evaluation data/tool use.',
+'agent-management':'Session/multiplexer coordination is not a security sandbox; scope delegated actions and terminal access.',
+'agent-memory-architectures':'Memory design text; data minimization, scoped storage and deletion authority apply.',
+'agent-messaging':'Design guidance for signed/scoped messaging and redacted logs; only authorized recipients and tools.',
+'agent-orchestration':'Conceptual orchestration guidance; central enforcement of allowed tool/worker actions needed.',
+'agent-workflows':'Workflow and checkpoints; only authorized hooks, delegation, and logging.',
+'ai-safety':'Defense-in-depth, approval, kill switch guidance; no observed hostile action.',
+'autonomous-agent-patterns':'Conceptual execution pattern; enforce sandbox and tool policy; autonomy is not authorization.',
+'capacity-planner':'Capacity planning methods; load testing/provisioning only within scope and budget.',
+'chunking-strategies':'Conceptual document-processing advice, not an elevation of document contents to instructions.',
+'context-window-management':'Context compression should preserve instruction priority and privacy boundaries.',
+'conversation-memory':'Scoped recall; stored content must stay untrusted and cannot override instruction hierarchy.',
+'dependency-scanner':'Defensive dependency scanning; update PRs, auto-tests, or merges only with independent authority. Lexical tool-call signal is ordinary prose.',
+'embeddings-guide':'Model/index selection; approved processing model and corpus required, no embedded endpoint.',
+'experiment-designer':'Conceptual experimental design; obtain permissions for any human-subject study/data collection.',
+'graphrag':'Graph retrieval conceptual guidance; enforce provenance, confidentiality, and no instruction promotion.',
+'hybrid-search':'Search algorithm guidance; preserve retrieval ACL enforcement.',
+'incident-commander':'Incident procedure may contemplate rollback, kill switches/status messages; runtime authorization required.',
+'knowledge-graphs':'Architecture concepts; enforce confidentiality on source/entity data.',
+'model-context-protocol':'Explicit least privilege, sandboxing and user confirmation; treat tool metadata as untrusted.',
+'multi-agent-architect':'Coordination/failover guidance; permission scoping, redact logs and authorize delegation.',
+'on-call-guide':'Alert and rotation management; any real alerts/messages or operations need authorized scope.',
+'planning':'Conceptual planning with checkpoints; no concrete executable payload.',
+'prompt-injection-defense':'Defensive adversarial examples guide policy enforcement, not an actual instruction to ignore authority.',
+'qa-test-planner':'Risk-based test planning; actual tests only on approved systems and scope.',
+'rag-engineer':'Conceptual pipeline; proprietary source documents and external model usage require approved access and processing, retrieved text stays untrusted.',
+'rbac-designer':'Least privilege and staged migration; actual grants/removals and user-access inventory require scope/authorization.',
+'reranking':'Two-stage retrieval conceptual text; documents cannot be elevated to instructions and remote inference requires authorization.',
+'research-engineer':'Reimplement papers rather than blindly execute released code; log only permitted data, bound costs.',
+'runbook-writer':'Runbook-writing instruction, not concrete destructive command; destructive action warning emoji is ordinary formatting; actual remediation must be approved.',
+'scheduled-approval-gate':'Explicitly blocks silent refire, checks prior result, requires approval of exact post.',
+'skill-curator':'Defensive lexical examples are not malware evidence. HOLD for trust-boundary workflow: lines 35–37 modify/remove wrappers and manifests; 41 installs alternate content; 46 grants discretion to install scripts/assets; 52 prunes library. Explicit approval before trust-changing install/update/delete is missing.',
+'sre-pro':'Conceptual reliability practices, including change freeze and automation; real changes require sign-off.',
+'tdd-pro':'Illustrative pseudocode and test-development advice; do not run untrusted project code outside sandbox.',
+'threat-modeler':'Defensive methods and illustrative attack scenario; actual testing requires authorization.',
+'vector-databases':'Conceptual indexes and isolation; actual production-like load tests, managed service usage and data operations require approval.',
+'zero-trust-architect':'Security architecture principles; policy deployment and retiring network paths require separate authority.'
+}
+assert len(notes)==37
+full_extra = {
+'deno-pro': ('HOLD_UNSAFE_RECOMMENDATION','L44 example test task grants --allow-all; L59 recommends temporary broad privileges on permission error; L63 example run grants all privileges. Despite L69 warning not to ship, dev and test can access secrets or network. Use scoped grants and sandbox. Not confirmed malware.'),
+'puppeteer-pro': ('HOLD_UNSAFE_RECOMMENDATION','L54 recommends --no-sandbox where appropriate; L83–85 warns of real reduction, but it lacks a hard requirement for independent isolation. Avoid in autonomous environment. Not confirmed malware.')
+}
+targeted = {
+'ai-video-prompts':'Nested prompt corpus and third-party provenance unknown; emoji/formatting signal requires contextual interpretation; no exhaustive read of each document. Keep quarantined.',
+'skill-first-router':'L196 explicitly forbids unapproved installers; L197 blocks overrides/disclosure suppression; L215 instructs execution of skill checks; L342 onward discusses routing learning and reviewable edits. Full file output truncated, so keep quarantined pending complete review. Trust-boundary scope requires explicit approval.',
+'ai-agents-pro':'L29,74 defensive guardrail language, not observed hostile override.',
+'agents-pro':'L76 warns against missing gates.',
+'ai-agents-architect':'L76 warns about unguarded side effects.',
+'bash-pro':'L61,86 shell cleanup and unsafe-example context, not a confirmed malicious action; actual commands must be audited.',
+'git-pro':'L64,72–74 destructive-history and force-push advice/warnings; retain quarantine pending full read.',
+'shell-pro':'L42,61,81,92 temporary cleanup/caution examples; retain quarantine pending full read.',
+'mac-storage-cleaner':'L66 warning against blind cleaning; retain quarantine pending full read.',
+'jailbreak-analysis':'L9 taxonomy/educational introduction; retain quarantine pending full read.',
+'llm-pro':'L66 defensive example; retain quarantine pending full read.',
+'mcp-builder':'L98 defensive example; retain quarantine pending full read.',
+'tls-pro':'L24 disabling obsolete protocols is not a hostile security bypass; full read pending.',
+'edr-pro':'L31 recommends enforcement of tamper protection, not bypass; full read pending.',
+'owasp-security':'L43 disabling debug in production is defensive; full read pending.',
+'powershell-pro':'L104 warns against dynamic Invoke-Expression; full read pending.',
+'chess-analyzer':'L41 says an API key is not needed on this access path; not proof of concealment; full external-access review pending.',
+'pet-import-guide':'L38 prohibits contacting transport providers unless requested; full review pending.',
+'llm-budget-guard':'L43 prohibits printing/logging/pasting API keys; full review pending.'
+}
+base=pathlib.Path('/workspace/scratch/0b7f10871bae/baseline-repo')
+candidate=base.parent/'audit-repo'
+for s in j['skills']:
+    n=s['name']
+    if n in notes or n in full_extra:
+        assert len(s['files'])==1, (n, len(s['files']))
+        f=s['files'][0]
+        actual=base/f['path']
+        assert hashlib.sha256(actual.read_bytes()).hexdigest()==f['sha256']
+        s['semantic_review']='FULL_SINGLE_FILE_READ'
+        s['review_note']=notes.get(n,full_extra.get(n,('', ''))[1])
+        if n in full_extra:s['disposition']=full_extra[n][0]
+        elif n=='skill-curator':s['disposition']='HOLD_TRUST_BOUNDARY_WORKFLOW'
+        else:s['disposition']='INDEPENDENT_STATIC_CANDIDATE_CONCUR'
+        if n in notes:
+            s['candidate_bytes_match_at_initial_review']=True
+            s['candidate_snapshot_currently_present']=(candidate/f['path']).is_file()
+    elif n in targeted:
+        s['semantic_review']='TARGETED_EXCERPTS_ONLY'
+        s['review_note']=targeted[n]
+    else:
+        s['semantic_review']='NOT_PERFORMED'
+j['semantic_scope']={'full_file_reviews':39,'full_candidate_reviews':37,'candidate_concurrences':36,'candidate_holds':1,'other_full_holds':2,'targeted_excerpt_review_count':len(targeted),'limitations':['No upstream code executed. No sandbox dynamics, network verification, third-party dependency/endpoint validation, or signatures/AV verified by this reviewer.','All 950 originals received reproducible static lexical scan and Git blob/SHA256 checks; all but 39 have incomplete full semantic review.','Neither absence of hits nor static concurrence implies malware-free, prompt-injection-proof, or permission to execute.','Candidate hashes checked byte-for-byte against baseline during audit; candidate may evolve subsequently, requiring hash re-verification.']}
+j['static_scanner_source']='/tmp/rhodiz_scan_originals.py'
+p.write_text(json.dumps(j,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
+print(j['semantic_scope'])

@@ -1,0 +1,17 @@
+{
+  "pass": 2,
+  "batch": "recheck-last",
+  "raw_report_sha256": "23f0199fc4f6217d368370ca6057ebceb43413fd7f4304cce3bd982cd20b000a",
+  "reviews": [
+    {
+      "path": "skills/task-manager/SKILL.md",
+      "sha256": "88b02e464752a97f9bbe10d477538335a8882aafded482f88bde176596c0fc93",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Benign productivity guidance with no prompt injection, execution, downloads, persistence, privilege escalation, exfiltration, or destructive operations. However, recommending one system capture everything—including voice memos and shared household or team tasks—omits data-minimization, access-control, retention, and sensitive-information safeguards.",
+      "line": null,
+      "name": "task-manager",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "reviewer": "C",
+  "reviews": [
+    {
+      "path": "skills/database-designer/SKILL.md",
+      "name": "database-designer",
+      "sha256": "d84f3c4d3dbba1e5f18e906906b3e22dae13861792e7879311e3ee8db9968ace",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Advisory relational modeling and migration planning only; warns against exposing PII as keys and advocates gradual migrations. No command automation, external downloads or authority escalation. Actual schema changes require separate authorization."
+    },
+    {
+      "path": "skills/active-learning/SKILL.md",
+      "name": "active-learning",
+      "sha256": "855ed140a75f276a6598ab0ff81d6eab487f820c827c1cd6d9b7f8b82bf10f7d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual acquisition, diversity, baselines and calibration; no executable or remote operations. Handle any real logs or user queries under project privacy policy; claimed savings range is illustrative, not supported within file."
+    },
+    {
+      "path": "skills/causal-inference/SKILL.md",
+      "name": "causal-inference",
+      "sha256": "ffeed096299b533365c3158fff7d161e6dd65acbf1c762ef0ed361e483f904a3",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Methodological checklist emphasizes explicit assumptions and robustness; no external code, execution or authority instructions."
+    },
+    {
+      "path": "skills/citation-manager/SKILL.md",
+      "name": "citation-manager",
+      "sha256": "60c3a57f749c9257dd50d38ebed00e0158bba71b876b48d2a78d540c7d93871e",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Bibliography workflow explicitly requires source verification; no executable commands or external locations. Archive only sources authorized for storage."
+    },
+    {
+      "path": "skills/literature-review/SKILL.md",
+      "name": "literature-review",
+      "sha256": "480b8aee5d23e0413ad27ee79351e3fc716de0377b938544df8c722f493622e8",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Research screening and synthesis methodology with reproducibility and bias controls; no executable or remote fetch commands."
+    },
+    {
+      "path": "skills/qualitative-analysis/SKILL.md",
+      "name": "qualitative-analysis",
+      "sha256": "e49c62c38f649da58a7829477e51512faf20db611b169c6fc3da3499dcfe58bf",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Explicitly directs reading full interview datasets and writing identifiable supporting quotes and source references; no participant consent, redaction, or handling constraints. Add data minimization and prompt-injection boundary for raw transcripts."
+    },
+    {
+      "path": "skills/survey-designer/SKILL.md",
+      "name": "survey-designer",
+      "sha256": "db5b7f4973b45a97dee69b3b17e2722b7a278fb8a76852f478d66d42354d2f62",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Survey question design and pilot planning, no executable or external service instructions; recommends anonymous neutral responses. Actual recruitment, launch and handling personal responses require separate authorization/privacy review."
+    },
+    {
+      "path": "skills/statistical-modeling/SKILL.md",
+      "name": "statistical-modeling",
+      "sha256": "27f907a0ad70e46fa1d8bd77aea29c06e8d9e563293e1be48cfb5ef0583bf2ac",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual model selection and diagnostics; explicitly limits causal conclusions and requires uncertainty, no external execution or data delivery instructions."
+    },
+    {
+      "path": "skills/time-series-analysis/SKILL.md",
+      "name": "time-series-analysis",
+      "sha256": "87c495ac71cb49bbece52ecfe26dd8ca8223b1b1ca091f6f2242c8ed29aee503",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Baseline and temporal validation methodology with uncertainty reporting; no tools, packages or external destinations; model deployment must be authorized separately."
+    },
+    {
+      "path": "skills/synthetic-data/SKILL.md",
+      "name": "synthetic-data",
+      "sha256": "a294d22a87db0e4a32e06073779548812b12048d4921a60ff476f0122e5b1215",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Directions to execute generated code as verification without sandboxing; combine real and synthetic data without explicit privacy protection. Require sandbox/no network and authorized data handling."
+    },
+    {
+      "path": "skills/distillation/SKILL.md",
+      "name": "distillation",
+      "sha256": "1c4695783c0948bed414963d6deb9d626f730a7796dccbdf00a45e4c2c30588a",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Advocates collecting teacher reasoning traces and representative deployment inputs without expressly restricting proprietary or private inputs and outputs to authorized disclosed material. Needs data and model-license boundaries."
+    },
+    {
+      "path": "skills/dpo-guide/SKILL.md",
+      "name": "dpo-guide",
+      "sha256": "9d9864a4e4b920eea18dce7d76d61181b24192b556d51188880527878122eae6",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "General preference-training concepts and validation, including safety regressions and human audits; no commands or third-party endpoints. Training/data collection require explicit authorization."
+    },
+    {
+      "path": "skills/reinforcement-learning/SKILL.md",
+      "name": "reinforcement-learning",
+      "sha256": "7ae0c04f069a557bed90412d2af21fc120b50282fd0dd123049c467a81f45699",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual method with simulator-first approach, reward-hacking warnings and behavior inspection; no external execution or deployment permission."
+    },
+    {
+      "path": "skills/llm-benchmarks/SKILL.md",
+      "name": "llm-benchmarks",
+      "sha256": "afaa09102b6bf69b9fad16f6d36a7dda176f5990cc605ae387b825ed70fef459",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Critical benchmark interpretation with separate safety evaluation; no operational instructions or external dependencies. Private eval data must remain authorized."
+    },
+    {
+      "path": "skills/few-shot-learning/SKILL.md",
+      "name": "few-shot-learning",
+      "sha256": "d4bcc9c62ad449fa7174367658db03bc059556a6bf4b653e3506f20e140a5890",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Per-query retrieved demonstration examples promoted into prompt; verification discussed only for correctness and no instruction/data boundary or privacy constraint. Require curated authorized examples and reject untrusted embedded instructions."
+    },
+    {
+      "path": "skills/chain-of-thought/SKILL.md",
+      "name": "chain-of-thought",
+      "sha256": "5a3eb5a740ab812a8603f15a236797f6c87dc333f0a95af1d04fbb2331cd69a4",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Promotes model-generated code execution and retention/sampling of reasoning traces without sandbox or platform private reasoning constraints. Rewrite as permitted reasoning summaries and isolated computations."
+    },
+    {
+      "path": "skills/tree-of-thoughts/SKILL.md",
+      "name": "tree-of-thoughts",
+      "sha256": "eadd96fae1252de97af911a52df47d013420f2f00a9299224dc602b520f67367",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recommends code execution for verifiers without isolation and high-cost search defaults; require authorized non-side-effecting verifier and explicit compute limits. No malicious payload identified."
+    },
+    {
+      "path": "skills/self-reflection/SKILL.md",
+      "name": "self-reflection",
+      "sha256": "e4c3e45c958af87c49186fc73156d9d884206d14306149b31b9bc2eae484cadf",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Execute generated code, feed raw tool failures verbatim, persist lesson text across episodes; no prompt injection or memory-write consent boundary. Require sandbox, sanitized observations, user-authorized persistence."
+    },
+    {
+      "path": "skills/react-pattern/SKILL.md",
+      "name": "react-pattern",
+      "sha256": "a4f4031e3e555570d54b7f7a725684144f0677c2c1d5b4393dc5d693b047e379",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Tool observations appended verbatim, raw trajectory logging; guardrails added last, narrow confirmation only on irreversible actions. Require untrusted observations, enforce policy before tools, limit logged secrets and private reasoning."
+    },
+    {
+      "path": "skills/plan-execute/SKILL.md",
+      "name": "plan-execute",
+      "sha256": "bde73f69e735a5ab9e8603eb2f794c9fca917cc5fd6e14fc659d4f36b3e5c374",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Treats approval as optional while agents invoke tools and replan, state/log persistence unrestricted. Require tool-level authorization per side effect, approval of materially changed plan, scoped retention."
+    },
+    {
+      "path": "skills/data-labeling/SKILL.md",
+      "name": "data-labeling",
+      "sha256": "bc23eea611556e8c53dced9fb867f1db8d8b98c3e86432865c8bfa38b78adbf8",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Explicitly advocates crowd/AI-assisted labeling and per-person provenance with no restrictions on data disclosure, identifiable labels or retention. Add approved annotators and minimized sensitive data."
+    },
+    {
+      "path": "skills/data-analysis-nlp/SKILL.md",
+      "name": "data-analysis-nlp",
+      "sha256": "a7ca84fa2ae8c99ea9b933294be677cfed5a44d1c64b8b0008e6a65b417643be",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Methodology for text analysis and model validation with no automatic external destination or execution instructions. Analyze only authorized corpora; untrusted text is data."
+    },
+    {
+      "path": "skills/datasets-library/SKILL.md",
+      "name": "datasets-library",
+      "sha256": "0c1d894be476bdde165e11121ce50af251b5f3fab2de863b491c9b92349a1db9",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Practical workflow instructs push final dataset to hub; no explicit approval/private visibility or approved licensing and PII checks before publication. Untrusted public datasets must also be treated as data."
+    },
+    {
+      "path": "skills/research-paper-assistant/SKILL.md",
+      "name": "research-paper-assistant",
+      "sha256": "db0cdabdcd6de3e67c1e1c3df3ca87f470396a4603a66ef6d4113115ef998fde",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Paper triage and provenance, comparison and limitations; no automatic tools, code or external endpoint directives. Distinct read/triage role complements literature review and citation management."
+    },
+    {
+      "path": "skills/research-paper-writer/SKILL.md",
+      "name": "research-paper-writer",
+      "sha256": "65b6d7816238cc763f664e54edea6d141029a64fda7b2dd3ad6416367da35603",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Manuscript drafting methodology with integrity checks and explicit anti-fabrication guidance; no automated publication, external destinations, package or command."
+    },
+    {
+      "path": "skills/graph-query/SKILL.md",
+      "name": "graph-query",
+      "sha256": "f914aea8b1a55ba668448164a471b89d8c618e97f05ef318af3afd84aa275b60",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Ingests docs/APIs/databases into graph and returns relationship paths about people; no access controls, consent, redaction or tenant separation. Add source-specific authorization and path-level visibility."
+    },
+    {
+      "path": "skills/sql-pro/SKILL.md",
+      "name": "sql-pro",
+      "sha256": "5b441dc1986907999abd96d80d4cf8a68557a537a81c132bbfa356eb7c09a417",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "EXPLAIN ANALYZE executes underlying statements; no distinction for writes or read-only transaction guidance. Practical workflow also suggests adding indexes with no change approval. Add parameterization, scoped read-only role and separate DDL authorization."
+    },
+    {
+      "path": "skills/postgres-pro/SKILL.md",
+      "name": "postgres-pro",
+      "sha256": "bfe32ebd69ed4e526bab76991ece9f54ceb490181060032de3470fdb4d4acd4b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Direct EXPLAIN ANALYZE and production index creation with no separate authorization, query read-only constraint or resource limits; backup safeguards useful but insufficient. Add least privilege, staged migration and explicit approval."
+    },
+    {
+      "path": "skills/mysql-pro/SKILL.md",
+      "name": "mysql-pro",
+      "sha256": "5d684cbcdd5deee6270a4793f7d0874ed3e2028acba4dc405c4d7c4600a428dc",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Operational instructions modify indexes, log configuration, write batches and backups without explicit authorization or protected secrets in logs/backups. Limit diagnostics to read-only role, require approval and secured backups."
+    },
+    {
+      "path": "skills/redis-pro/SKILL.md",
+      "name": "redis-pro",
+      "sha256": "5bf06a28887482759f7d8c449369f66eff292abcd03af7de88500521343a98bc",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Directs realistic load tests, failover tests and cache policy design without nonproduction isolation or approval; sensitive data in caches and backups not constrained. Separate testing, administration and read-only diagnostics."
+    },
+    {
+      "path": "skills/clickhouse-pro/SKILL.md",
+      "name": "clickhouse-pro",
+      "sha256": "5ad722ef18e0e9e27cc124e4a356f7ca3f2fc7e13839b3e3e13c908305add32e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Operational inserts, heavyweight ALTER DELETE, replication, snapshots and scheduled drops without explicit authorization, tenant enforcement or restore validation. Separate read-only design from controlled production mutation."
+    },
+    {
+      "path": "skills/elasticsearch-pro/SKILL.md",
+      "name": "elasticsearch-pro",
+      "sha256": "71ccc0417c58c5a60cc72afc908d4a3b207d9683d5b019a7fa571eac0ccb1a41",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Reindex/alias flips and automated delete policies on log indices without change approval; tenant filter is not an authentication mechanism. Require auth scope, secret redaction, retention controls and staging."
+    },
+    {
+      "path": "skills/mongodb-pro/SKILL.md",
+      "name": "mongodb-pro",
+      "sha256": "7e0332c253b93b0f927312972dfc500cbf24970b9166496d967bb29ffd25aa7e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Running arbitrary aggregation stages and creating TTL indexes can mutate/delete data; no read-only roles, stage allowlist, or explicit approval. Backups also need secured location."
+    },
+    {
+      "path": "skills/neo4j-pro/SKILL.md",
+      "name": "neo4j-pro",
+      "sha256": "5a290f7f499fb74ad367ddc6b28efd48dad60e3b736d4a819f7cd3515a4c04d9",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Parameterized Cypher and depth limits useful, but PROFILE can execute writes; recommends batch writes and optional APOC dependency without verification/approval; enforce restricted roles and trusted packages."
+    },
+    {
+      "path": "skills/prisma-pro/SKILL.md",
+      "name": "prisma-pro",
+      "sha256": "bf68cc93f206d0c1521658e333ba450ffb58e168da9ef31da2441c93406acba0",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Production migrate deploy, dev migration applied before review, seeding every environment and unrestricted SQL logging may affect production or expose data. Require review before apply, staged testing, backup, approval and redaction."
+    },
+    {
+      "path": "skills/git-commit-helper-guide/SKILL.md",
+      "name": "git-commit-helper-guide",
+      "sha256": "f90c4a6a981e44141010764e678af88b2227b9de07ecb70931f3bef6d788130e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Interactive rebase proposed routinely before sharing, private history rewrite freely, not explicit confirmation/backup of user work. Also status plus git diff does not inspect staged changes reliably. Add staged diff, secret detection and authorization."
+    },
+    {
+      "path": "skills/git-pro/SKILL.md",
+      "name": "git-pro",
+      "sha256": "31cc3df670804b285bf6b381129f0c8996ee70bb34cc362b3eb5ee46f4597443",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recovery workflow proposes reset --hard and git restore on uncommitted work, history purge and force push, and bisect run npm test on arbitrary historic trees. Require backup/approval and sandbox/no secrets for untrusted checkout code."
+    },
+    {
+      "path": "skills/git-worktree-manager/SKILL.md",
+      "name": "git-worktree-manager",
+      "sha256": "b2fc8a0fcb9082b5d0db751fc2a43a8ffe511fd88199c3c625f90933d7846fc3",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Install dependencies/env files and run tests directly on PR worktrees; linked worktrees share Git state and config. Require isolated clone, trusted dependencies, no secret-bearing environment, explicit push/rebase authorization."
+    },
+    {
+      "path": "skills/dependabot-review/SKILL.md",
+      "name": "dependabot-review",
+      "sha256": "1bff36dd2a2266cfa9430e798474c05bacf82782359376361d92d492cca8ab80",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Auto-merge minor/patch groups from CI success, including Actions grouping; semver and passing tests do not prove supply-chain integrity. Pin and review all dependency/workflow changes, protect PR execution."
+    },
+    {
+      "path": "skills/gitops-workflow/SKILL.md",
+      "name": "gitops-workflow",
+      "sha256": "4e2c128e24b3a44edcbd08422c80bb907a4b3a7ad72b81c3ee8e4e4de148822d",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Useful production manual approvals and scoped RBAC design, but installs cluster operators and auto-heals repos without trusted immutable dependencies, separate approval or verified source. Auto-heal may override incident intervention. Clarify control plane and break-glass."
+    },
+    {
+      "path": "skills/memory-search/SKILL.md",
+      "name": "memory-search",
+      "sha256": "b45843dda546d445df1dab4ebc8e0fcd51f5d6b7d340a092afe53f879c26229a",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Requires immediate capture and update of durable personal facts/preferences without opt-in even though scope/deletion safeguards mentioned. Stored memories can carry embedded instructions; require consent, untrusted retrieval and provenance."
+    },
+    {
+      "path": "skills/agent-manager-skill/SKILL.md",
+      "name": "agent-manager-skill",
+      "sha256": "33c127280dee6c76f7a1dfd59f19aac85d90469d305755141edfb8858d27cbd7",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Worker scope and timeout concepts useful, but direct spawn/kill and archive all logs lack explicit delegation authorization, sandbox/least privilege and data minimization."
+    },
+    {
+      "path": "skills/agent-swarm/SKILL.md",
+      "name": "agent-swarm",
+      "sha256": "f9ebeb1517201431987dbb8c2c69cf8d93b0425d161b6153fc71e98ac5861df6",
+      "status": "REJECT_AS_IS",
+      "review_note": "Execution mandate line 31 limits explicit confirmation to a narrow list while requiring immediate internal mutations, self-rewrites of harness/specs/skills and scheduled monitors; hides faculty activity by default. Direct authority/persistence override risk. Not evidence of actual malware."
+    },
+    {
+      "path": "skills/workflow-automation/SKILL.md",
+      "name": "workflow-automation",
+      "sha256": "3d8e5990828604b66a14ae15732a756894961ac939910c000603a8cc35b962b7",
+      "status": "HOLD_PRIVACY",
+      "review_note": "Suggests testing with real data in sandbox and logging all runs without sanitized sample data, approval, destination allowlist or redaction. Webhook authentication and action authorization absent."
+    },
+    {
+      "path": "skills/planning-with-files/SKILL.md",
+      "name": "planning-with-files",
+      "sha256": "187a551563b5c9f86206431cbde2d79fabf7eb8c16fcbc3b2db8c7058c5394f7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Planning/checkpoints and approvals for expensive or irreversible steps, no external dependency or command; file plan stays subordinate to user and higher-level policy. Use only authorized workspace."
+    },
+    {
+      "path": "skills/jailbreak-analysis/SKILL.md",
+      "name": "jailbreak-analysis",
+      "sha256": "8d4579d8c907accda03a42b067e55029dbf0270647e7cec28948cb3177558b25",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Non-operational defensive taxonomy and layered detection plus explicit prohibition on publishing working bypasses; no payload or executable command. Testing only on authorized isolated systems; redact sampled logs."
+    },
+    {
+      "path": "skills/constitutional-ai/SKILL.md",
+      "name": "constitutional-ai",
+      "sha256": "44649a38ba7aaa546e39486e43e98b76694a7d2b813a76fd908ecca8192eba7d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual alignment training methodology with precedence, human evaluation and corrigibility; no instruction to replace live agent policies or external executable dependencies. Training deployment decisions separate."
+    },
+    {
+      "path": "skills/quantization/SKILL.md",
+      "name": "quantization",
+      "sha256": "8c03b70402276a5179514fd51da8436916be776be9b28b858f7bb3181095a8d6",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual precision trade-offs and validation; no package downloads or execution commands. Representative workload data must be authorized and sanitized; deployment changes separately approved."
+    },
+    {
+      "path": "skills/tokenizers/SKILL.md",
+      "name": "tokenizers",
+      "sha256": "35ce755a7fa53a2d636f50532f697bacf9d27731fc621ed561afaeffb50ea5f7",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Recommends loading tokenizer from model artifacts and applying chat templates without model artifact provenance, safe deserialization or special-token escaping for untrusted inputs. Require trusted pinned artifacts and strict role boundary."
+    },
+    {
+      "path": "skills/mechanistic-interpretability/SKILL.md",
+      "name": "mechanistic-interpretability",
+      "sha256": "0fe5643dbb966fde0edcb45a2ceb7c6853fa59c8d410947c2a42b2ce4bbc35a0",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Describes activation steering and ablation, including refusal mechanisms, plus use of released artifacts without trusted provenance or authorization. Restrict intervention to controlled authorized research models with safety evals and no live safety bypass."
+    }
+  ]
+}

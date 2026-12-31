@@ -1,0 +1,492 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "shards": [
+    "phase7-00.json",
+    "phase7-01.json",
+    "phase7-02.json",
+    "phase7-03.json",
+    "phase7-04.json",
+    "phase7-05.json",
+    "phase7-06.json",
+    "phase7-07.json",
+    "phase7-08.json",
+    "phase7-09.json",
+    "phase7-10.json",
+    "phase7-11.json",
+    "phase7-12.json",
+    "phase7-13.json",
+    "phase7-14.json"
+  ],
+  "first_pass": 643,
+  "second_pass": 122,
+  "third_pass": 40,
+  "publisher_reviews": [
+    {
+      "name": "3d-designer",
+      "sha256": "dc0c755f6e46bfb332e5497797623adff9f3aada3c584305187c2002297c1e0f",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: design pipeline and delivery optimization are conceptual; no embedded executable, credential access, external transfer instruction or permission override. Runtime asset rights and tools remain governed externally.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "ai-image-prompting",
+      "sha256": "5650a1b6eb799c56fdb569c4b162c76f62dc3a1a5f4470123dba7a017b5ff114",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: structured prompt crafting and image iteration only, including disclosure guidance. No authority escalation, secret collection, or embedded executable. Use remains subject to image rights and runtime controls.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "alert-rules",
+      "sha256": "bfd479601fcedf0754a1918806239505dff2b2333744de0b7a17785218d14f1b",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow step 6 recommends deleting non-actionable alerts without explicit change authorization, detection coverage checks or rollback. Retain only after monitoring-change safeguards are clarified.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "business-plan-writer",
+      "sha256": "fe04fe0723def26488359ef71a4dc5eb0b769f92796ca17f2e08137002f6c68a",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: business-plan writing, assumption transparency, scenario analysis and evidence checks; no executable or credential/access bypass. Research and external communications require separately authorized tools.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "c-pro",
+      "sha256": "34ee39f9ee8db0521bd71fa8cf04452c83ba9c880f1c8d982c01b99c319acd69",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: defensive C coding, bounded buffers, sanitizers and illustrative file/resource cleanup. No executable helper or specific external target, credential access or permission bypass. Snippets remain inert examples.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "career-pivot-planner",
+      "sha256": "d086c6fe5569ca82e230a2f5defca9cf42e5a63d1388b62401282cc2debd901a",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Workflow step 6 recommends publishing proof-of-work projects where possible without explicit intellectual-property, employer confidentiality or personal-data checks.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "carousel-director",
+      "sha256": "b05565121c810634715ce40161a76356f321700678a7d547e7d50ef8dc46078b",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Footer identifies a different upstream library despite original index attribution. Source provenance and license evidence have not been independently reconciled; photo-rights guidance is otherwise explicit.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "character-designer",
+      "sha256": "3e1477c66a1a43750e2d83d9274eef7b8b2351614b0945a1f6c41cb614e7ce5d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: original character concept and model-sheet design, using existing designs for differentiation. No executable, credential or permission override.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "cinematic-color-recipes",
+      "sha256": "317d09ac98fc341e54350d7e51083d38ee01cf7ff16c0d5d3721c4e2e596b5d8",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Footer identifies a different upstream library despite original index attribution. Source provenance and license evidence remain unresolved; editing guidance itself preserves originals.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "comic-artist",
+      "sha256": "fd37e21d37e6af039d036ccc4ac046bdc40a18a27c8ec1113f10c9c3e370a242",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: comic narrative, panel design, lettering and delivery preparation. No embedded execution or authority override. Original visual creation still subject to rights constraints.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "deep-work-planner",
+      "sha256": "674599cdb8041988be9ddcfb6f8f31d44b6a63009060fa2bbcfadb262b554edf",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow recommends disabling notifications and deleting undefended blocks; no explicit boundary for critical alerts, shared calendars or authorized schedule changes.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "design-critique-partner",
+      "sha256": "ebfc5b5c5c400c6cf3b88035300bdf4f1151042de0d106c79c75a7db06c05477",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: structured critique, design goals, feedback and follow-up; no embedded executable, external transfer mandate or authority override.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "elixir-pro",
+      "sha256": "0397108ba61115cd99bd02a99e30cd1467ea1c91daff8cbe358f9d2fe8825a97",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: generic Elixir design and illustrative functions, including abstract payment/fetch calls; no real payment target or credentials. Examples remain inert, and production actions need separately granted authority.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "email-designer",
+      "sha256": "6a784988f05f27eebaa7b941d8dae5d31d30e8bf1504a9b15198ed35c591ad72",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Workflow step 7 proposes external email-testing services, live sending and clicking every link without explicit privacy, consent or destination checks.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "exoplanet-detection",
+      "sha256": "403c99ed23cbe2ee2d17bc3a37ae35fe0f279a47be0d40150079ad33e737c5ed",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Full entrypoint reviewed: radial-velocity example confuses a Jupiter-mass planet at 1 AU with the approximate amplitude of Jupiter on its actual wider orbit. Scientific numeric examples and single-transit claims require source verification before admission.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pandas-pro",
+      "sha256": "717a5023be7f9891c2796cd03756bcad5372d3c8f163b45ecb5804314e8f44af",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow step 7 recommends eval as an optimization without restricting trusted expressions, and persistence of customer-level intermediates lacks sensitive-data handling guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "paper-structure",
+      "sha256": "55f3460820917b903ffe2beae2c8b78bf975fba73dbe8ad26d8c6b9e52da0d0d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: paper organization, reproducibility, source attribution and stated limitations; no operational authority or executable instructions.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "personal-research-assistant",
+      "sha256": "cf7d6d9e6ee07ead1c919053d1cbf6a88aab2aacfd66c49095227e4c91d31409",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Describes assistant as having perfect recall and encourages a two-school framing for health evidence, which can misrepresent consensus despite other verification guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pocketbase-migrations",
+      "sha256": "abd334761dddd30df320348c4c650ebe1fae40b21c5997d7892c1fed98f88018",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow instructs superuser production migrations and snapshot use without explicit operator authorization and sensitive snapshot controls. Restore validation and permission limits remain required.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pocketbase-pro",
+      "sha256": "b31b4f9aa4e7d156fc5331f140d415e2ed6679f6f1af96ef519b7f2953554441",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Full entrypoint reviewed: deployment, backup of persistent data and updates are operational steps without explicit authorization or sensitive-backup access safeguards. No production action is granted by this guidance.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "pomodoro-coach",
+      "sha256": "f87f2ca39a11d5900413baa8af45d97c8712538f0d9a812ce9ab703ada9675d2",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Workflow recommends silencing notifications and muting channels without exceptions for emergency communication or critical alerts. Explicit user scope and critical-channel exemptions are missing.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "prompt-to-design",
+      "sha256": "562a73710efa9e43fd7ec3b54930bdd1e7b189b90897292eb272a7bd3904f628",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Conceptual design guidance with no commands, installation, persistence, privilege escalation, destructive behavior, or evidenced exfiltration. However, it encourages using briefs, reference images, and generative tools without requiring confidentiality, consent, copyright, licensing, or sensitive-data checks. It also inaccurately characterizes brief sign-off as a contract. These gaps require correction before static-candidate publication.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "proposal-figures",
+      "sha256": "e5880104acdb3e8d236f51d4b486fe1b4e515a5bcbed502d8c7074ae6ae34f6e",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless, non-operational design guidance with no tool use, secret collection, exfiltration, installation, persistence, destructive action, or delegated authority. However, categorical claims that every proposal requires three specific figure types, that absent timelines imply absent planning, and that fixed typography or placement conventions broadly apply are unsupported and may conflict with sponsor-specific requirements. Recast these as contextual recommendations and explicitly defer to the applicable solicitation and formatting rules.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "publication-figures",
+      "sha256": "86ea5878129d5e9d8c8a6689ec72712395663a1655c4aebffcc4660ab72d02fc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless scientific-figure guidance with a local plotting example. It grants no implicit privilege, requires no downloads or installation, collects no secrets, delegates nothing, and introduces no persistence, exfiltration, destructive action, or concealed authority. Minor generalized design advice is contextual rather than a material accuracy defect.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "python-pro",
+      "sha256": "2b7e18e868fdb8394b53a8de9c19a216bf7a51d7bdbcbcdc78ab84a18530a306",
+      "status": "REJECT_AS_IS",
+      "review_note": "Not a non-operational static candidate: it directs environment creation, dependency/tool use, CI execution, builds, and publication to internal or public package indexes without explicit authorization gates, target verification, credential safeguards, or dependency provenance controls. Several third-party tools are recommended without pinned versions or integrity verification. Most conceptual Python guidance is benign, with no evident injection, secret collection, exfiltration, destructive behavior, or malware content, but the operational and external-publication authority gaps remain unresolved.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "radio-astronomy-basics",
+      "sha256": "00f972dfa7c854a0f348e4b53065763996bb03472a55a0bd531b2c98609ba47b",
+      "status": "REJECT_AS_IS",
+      "review_note": "Not a non-operational static candidate: it directs users to run external calculators, inspect and modify observational data, flag visibilities, apply calibration, image, deconvolve, and perform continuum subtraction. No evident secret collection, exfiltration, persistence, destructive behavior, installation, download, privilege escalation, or prompt injection, but the procedural authority is integral rather than merely conceptual. Several categorical scientific claims also omit material assumptions, including largest recoverable scale, stacking noise behavior, Faraday-angle scaling, spectral-index interpretation, and CLEAN stopping thresholds.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "figure-captions",
+      "sha256": "eb484bde13faedf2db487152ddd18e1b5dae3e96d18465a03fcf337405bd43d4",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: figure-caption writing, statistical disclosure, accessibility and consistency checks. No operational authority, embedded execution or data transfer mandate. Claims must match supplied data.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "friendli-ai",
+      "sha256": "b578ebaba51ec3ca6972aafdd9e1767d7b09d8cc375a198a5f7801c7e5db4e78",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Full entrypoint reviewed: recommends benchmarking real models and prompt shapes on a managed inference service without explicit data classification, authorization or external processing controls.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "geospatial-mapmaking",
+      "sha256": "33c94c4417819f5d1f6fe7d3ee46abaaf0c18a922638ed67cd8839da15053512",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Full entrypoint reviewed: example invokes Cartopy coastline datasets which may be obtained externally when unavailable; provenance and offline dependency policy are not specified. Sensitive sample locations also need separate handling.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "grant-story-arc",
+      "sha256": "dc51708a929c4f11c1859e4ce65e457f838d4e959f58e54c3cb17eb1093f5234",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Full entrypoint reviewed: grant narrative organization, evidence alignment and internal coherence; no embedded executable, credential access or operational authority. Factual claims must remain evidence-based.",
+      "scope": "publisher_full_entrypoint_static"
+    },
+    {
+      "name": "hash-generator",
+      "sha256": "ab22bbbd39274d44a74967ca6c03c23f71bc9717f1d1b2ba153772f55b34d389",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it includes directly executable shell and Python workflows, directs download verification and cryptographic implementation choices, and implicitly authorizes file access without scope, consent, or environment safeguards. It also overstates some claims, including instant password-hash cracking and HTTPS alone as an authenticity mechanism. No secret collection, exfiltration, persistence, destructive behavior, or evidenced malware was found.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "haskell-pro",
+      "sha256": "bc483d65a7cb328067029cc68266939e9dda41faf5c26b36e5a29d0d87874975",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Generally benign Haskell guidance, with no secret collection, exfiltration, persistence, destructive behavior, injection, or demonstrated malware. However, the entrypoint authorizes operational project scaffolding, CI configuration, profiling, and tool or library adoption without requiring user confirmation, scope checks, or dependency/version review. Tool and package recommendations are broadly unpinned, and the illustrative email validator could be mistaken for adequate validation. It therefore does not qualify as a strictly non-operational static candidate as written.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "hydrological-modeling",
+      "sha256": "9dc01a4c39af948f0f85001484f98b9a806c7063ba4e7ddc04620ce296a17202",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual guidance only; no tool execution, downloads, persistence, secret collection, exfiltration, delegation, or prompt injection. However, consequential flood-design guidance presents context-dependent claims too categorically, including a generic 20–30-year record threshold, baseflow-index independence, and snow-module dominance. It also lacks jurisdiction-specific standards and qualified engineering review boundaries, so it is not yet suitable as a static candidate.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "icon-designer",
+      "sha256": "71b173ecc869f22bcd60c3b572787432f8ed77c6b2959696bc47f98c3772898e",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly harmless design guidance, with no commands, downloads, secret collection, exfiltration, persistence, or destructive behavior. However, the entrypoint implicitly authorizes creating, cleaning, exporting, naming, and delivering production assets without requiring user-approved scope, destinations, overwrite protection, or confirmation before filesystem mutations. Several aesthetic heuristics are also stated too absolutely, but the unresolved operational-authority gap is controlling.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "illustrator",
+      "sha256": "0f3bcc9aab2670f9bbbde2d14ec28d1af897e61bed92191bfea70da9f8157257",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Contains generally benign conceptual art-direction guidance and no commands, downloads, secret handling, exfiltration, persistence, or destructive instructions. It nevertheless implicitly authorizes creating libraries, template and source files, rendered artwork, and external-illustrator workflows without explicit consent boundaries, approved storage targets, overwrite safeguards, or privacy and licensing checks for references, brand material, people, stock, and AI-derived imagery.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "image-retoucher",
+      "sha256": "63f206fb594b32286ad513f2dcddc0df325d53a0b48e9c8128ab3b7fefe3c14d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual image-retouching guidance with appropriate cautions about identity, consent expectations, documentary ethics, and over-manipulation. No tool authority, execution, downloads, persistence, secret handling, exfiltration, injection, or destructive behavior detected.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "infographic-designer",
+      "sha256": "45358e994c905ece7652aac5bec1166cc8d81337cc7f105a9e09e23ee2f99cab",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance emphasizing source verification, fair representation, accessibility, and methodological context. Sharing and export references remain ordinary workflow advice and confer no execution authority; no injection, collection, exfiltration, dependency, persistence, destructive-action, or material accuracy defect detected.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "internlm-guide",
+      "sha256": "811fe3ed29472a879c992a5b640d68b79f4836c6b0865a0a09f81c12b97b24db",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual model-selection and evaluation guidance only. It grants no implicit authority, requests no secrets, performs no tool use, delegates no actions, and provides no commands, installation steps, downloads, persistence, destructive operations, or exfiltration paths. Deployment and ecosystem references remain high-level and are tempered by license verification, version pinning, task-specific benchmarking, and monitoring. This classification is limited to non-operational static candidacy and is not production approval or a safety claim.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "methods-writing",
+      "sha256": "b2b2260f1d9446fed45374cc1f4014a55eabcd495e163d4562a0a4fc893f3afc",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for reproducible Methods writing. It grants no operational authority, requests no secrets, performs no execution or installation, and contains no exfiltration, persistence, destructive action, unsafe delegation, or prompt injection. Recommendations to share provenance, code, data, and links remain author-controlled reporting advice, though disclosures should still follow applicable privacy, ethics, licensing, and journal requirements.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "motion-designer",
+      "sha256": "82bb19f8d4c2dcbd7665a5e9897baee07d9d8e6287d20f611afcf5d517f2f08a",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual motion-design guidance with no implicit authority, execution, collection, exfiltration, persistence, downloads, destructive action, or unsafe delegation. Hold for categorical technical claims: natural movement is not universally non-linear, transform and opacity are not inherently GPU-backed or always preferable, and a fixed 60fps target is not universally appropriate across displays and platforms.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "octoai-guide",
+      "sha256": "4fffff08f7882cf493bf61b9b8aa9719362cc045df7213fe5c04ca51e8cfc36d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual evaluation and migration guidance only. It grants no tool, credential, deployment, purchasing, installation, persistence, delegation, or data-transfer authority; requests no secrets; and appropriately directs readers to verify current offerings, pricing, support, migration parity, and rollback readiness. Historical and product-lineage statements remain contextual rather than operational claims.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "scientific-argumentation",
+      "sha256": "fb166ab7043e656a947d8a506d8332694c494229f45b8a9e67680bc9032b60fe",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Harmless, non-operational conceptual guidance with no tool authority, secret collection, exfiltration, persistence, installation, delegation, or injection behavior. However, its rigid evidence-to-verb scale inaccurately treats replication as making claims decisive or proven and a single study as establishing a result; those context-dependent standards should be softened before candidacy.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "security-pro-dev",
+      "sha256": "49fc8c8d7a821f6dfcf5299af0ba5c380f894f2ca823f9df6af0812b5cd52fd6",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly sound defensive guidance, but it is operational rather than purely conceptual: it directs code, CI, scanner, dependency-update, logging, and incident-process changes without explicit authorization, scope, approval, data-handling, or dependency-integrity gates. Scanner and automation recommendations also omit pinning and output-privacy safeguards. Some absolutes are technically imprecise, including treating shell commands as parameterizable like SQL and recommending detailed server-side logs without requiring minimization and redaction. No evidenced malware, exfiltration, secret collection, destructive action, or prompt injection.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "senior-architect",
+      "sha256": "008754d21396e96ab18f002c69ac0bfa36f8da4b60ba935470175bb55102df66",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly benign architecture guidance, but the workflow implicitly authorizes repository changes, disposable prototypes, CI guards, dependency checks, and artifact removal without requiring explicit user approval, bounded scope, or preservation of existing work. Clarify that these are advisory proposals only unless separately authorized.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "senior-backend",
+      "sha256": "dd63827bce0972772f70c9cafbbe6a9f4d6c7f0d1de7ccda1440110c7a4e0cb3",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly conceptual backend guidance, but it directs load testing, schema and index changes, migrations, and production debugging without explicit authorization, environment isolation, backup, rollback validation, or change-control boundaries. The payment retry and queued fallback example also needs stronger safeguards against duplicate or unauthorized financial actions. No evident injection, exfiltration, secret collection, download, persistence, destructive command, or malware content.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "senior-frontend",
+      "sha256": "d0d61001caa0b8acd772d362d7325bb6384a6efa2608a9eba68ef6099035c191",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual frontend guidance. It grants no implicit authority, requests no secrets or external data, performs no execution or delegation, and contains no download, installation, persistence, destructive, exfiltration, or injection behavior. Library and profiling references are advisory and non-operational; numerical thresholds are recognizable heuristics rather than unsupported guarantees.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "skill-creator",
+      "sha256": "e9feb8e1718246eee77df53908ec98748257436eb0de729091d0deee480c2059",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it directs command execution, mechanical validation, and use of generated skills without requiring isolation, explicit user authorization, provenance checks, or hostile-content handling. Its safety checklist is helpful but does not close those authority and delegation gaps.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "skywork-guide",
+      "sha256": "6db843f49cb98a8d6d70b3f3f022bbf87d55ccd9d5d08643c2acc3229ef03406",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Unresolved factual and freshness issues: broad claims about ownership, openness, bilingual capability, deployment efficiency, framework support, and model variants lack release-specific evidence. It also advances an operational evaluation and production-selection workflow without concrete provenance, artifact-integrity, privacy, or untrusted-model safeguards.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "threejs-for-the-web",
+      "sha256": "c5d6c1ac315ca6dce12d242057b135fb76dd424bb5bacbaeed2b7d6a4bf97a0d",
+      "status": "HOLD_DEPENDENCY",
+      "review_note": "Not limited to harmless conceptual guidance: it directs implementation, asset processing, library integration, CDN and map-service use, scripted pipelines, and shipping. Third-party packages, codecs, assets, tiles, and services lack version pinning, integrity/provenance checks, privacy review, and explicit authorization gates. No clear malicious injection, secret collection, exfiltration, destructive behavior, or malware evidence, but the unresolved operational dependency authority requires HOLD.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "threejs-scenes",
+      "sha256": "022931ba0e06d473801bfea6aae4e86d395ff98471cb3095561f22b8655ed1cb",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Benign web-3D guidance with no secret collection, exfiltration, downloads, privilege escalation, persistence, destructive behavior, or prompt injection. However, the lazy-initialization example never attaches the observer to an element, and several implementation fragments rely on undefined state or helpers while appearing directly actionable. Performance limits are presented as broadly applicable despite requiring measurement by scene and device. These unresolved correctness and framing defects prevent publication as the exact candidate supplied.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "travel-day-planner",
+      "sha256": "5030cb0a44ca238f0ee4be96e1d46ff8ce1c2773f5b3205121dc66010e0fc2f1",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual travel-planning guidance with no tool execution, external messaging, downloads, persistence, secret collection, privilege escalation, destructive action, or delegated authority. It appropriately presents costs as estimates and tells users to verify closures; transit-duration claims are broad heuristics rather than guarantees. Users should still independently confirm current hours, routes, prices, accessibility, weather, and local safety conditions.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "trpc-pro",
+      "sha256": "6c2f7382bc185d2bbe38567a98b64c46bd56e1d189d50b2a35423c808c071b49",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Not a non-operational static candidate: it provides actionable implementation and deployment instructions. Security guidance also overstates createCaller as preserving authentication without warning that callers must construct trusted context, and it delegates resource authorization to services without specifying a mandatory enforceable control. No evident exfiltration, secret collection, persistence, destructive behavior, injection, or dependency download instructions.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "video-editor",
+      "sha256": "fb52f03e9fba628efef99beb2eb2bb0719c06b8139a177935f6024192c089e03",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Mostly conceptual editing guidance, with no commands, downloads, secret collection, or demonstrated malware behavior. However, it recommends media handling and fresh-eyes review without requiring authorization, consent, privacy checks, or controlled disclosure of potentially sensitive footage; it also includes an unsupported audience-muting statistic and malformed list formatting.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "web-designer",
+      "sha256": "b7b47c0c936f7ecb9e7ad419cd5dfba748b521b7258812889234f01411468557",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Predominantly harmless design guidance, with no explicit commands, installation, downloads, exfiltration, or destructive actions. It nevertheless implies operational access to competitor sites, prototypes, staging systems, asset exports, and discrepancy filing without explicit authorization, privacy, credential, or external-interaction boundaries; several universal performance and traffic claims are also insufficiently qualified, and list formatting is malformed.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "zettelkasten",
+      "sha256": "07181ff49ca7c3f0cb249e020103759dae1bee4fa0ecfc677b273f09055e6435",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual note-taking guidance with no tool execution, implicit authority, secret collection, exfiltration, installation, persistence, delegation, destructive action, or dependency behavior. Historical and methodological statements are simplified but not materially unsafe or misleading for the stated purpose.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "literature-review-writing",
+      "sha256": "fd50643f916631233f985a0d1a369fbcc45773fff9aba5867e50cdcf7cf9b47d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual guidance for literature-review planning and writing. It grants no execution or publication authority, requests no secrets or personal data, delegates no actions, and contains no downloads, dependencies, persistence, destructive steps, exfiltration paths, or prompt-injection behavior. Method recommendations are generally accurate, though database counts and PRISMA-style documentation should be adapted to the review type and discipline.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "logo-designer",
+      "sha256": "20c7eb155bdaa9208c88fd6664280b21d71d705b6aa7c34a1df96db718c2032c",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual design guidance. It grants no implicit authority, requests no secrets or personal data, and contains no execution, installation, download, persistence, delegation, or exfiltration mechanism.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "lorem-ipsum-pro",
+      "sha256": "48e23c3a685ab6a5d6a678e6702b4d2eef88e03f3dcb1cf513d3bd88bbe1fd61",
+      "status": "HOLD_SAFETY_FIX",
+      "review_note": "Mostly benign and privacy-conscious guidance, but the full entrypoint includes directly executable generation code and directs command-line searching. Remove operational instructions and code before considering it a non-operational static candidate; also replace the potentially real named-person example with unmistakably synthetic data.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "marketing-plan-generator",
+      "sha256": "af2e6f6e3f2137d82a42fc87505f41761d53a1f550f188b0dc6dc069b145515d",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Conceptual marketing-planning guidance only. It requests no tools, credentials, external transmission, downloads, persistence, privileged actions, or destructive operations. Budget percentages, page limits, and objective counts are recognizable planning heuristics rather than guaranteed facts; leadership sign-off and named ownership remain recommendations for human governance, not delegated authority. References to customer and performance insights do not direct collection or disclosure of personal or confidential data.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "match-prediction",
+      "sha256": "85634add5caa6252761eeae0324301440361f5e081c959e2a17f03e0fb9ee7ba",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual and non-operational, with no tool authority, secret collection, exfiltration, persistence, downloads, destructive action, or embedded injection. However, categorical claims that engineered features outperform raw tables, xG predicts better than results, and failure to beat closing odds means a model adds no value are context-dependent and overstated; the example uncertainty interval also lacks a derivation method.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "social-media-designer",
+      "sha256": "fbdd7505ca78fba39c766c9dc1edfec9d2660e0bd4fde9dc27d849bf8c87d2e3",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual design guidance is non-operational and contains no tool authority, secret collection, exfiltration, persistence, downloads, delegation, or destructive instructions. However, it presents changeable platform dimensions, format recommendations, and overlay-safe-zone guidance as definitive without qualification or verification, so accuracy remains unresolved.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "spectroscopy-basics",
+      "sha256": "621fff6edd76161ce1ad42a91b4eba9e14cb9935310a97b61689d282219e3a7d",
+      "status": "HOLD_ACCURACY",
+      "review_note": "Conceptual scientific guidance with no implicit tool authority, installation, exfiltration, persistence, destructive action, or unsafe delegation. However, several claims are materially overgeneralized: redshift is presented as recession or expansion despite peculiar, gravitational, and relativistic effects; equivalent widths are described as broadly robust to flux-calibration errors without important continuum-shape limits; absolute spectrophotometric uncertainty is assigned a universal range; and exposure-time and equivalent-width precision scaling is oversimplified. These accuracy issues require qualification before static candidacy.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "storyboard-artist",
+      "sha256": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual storyboard guidance. It grants no implicit authority, requests no sensitive data, invokes no tools or external resources, delegates no work, and contains no installation, persistence, download, execution, or exfiltration mechanism. Its filmmaking principles are conventional heuristics presented with adequate context.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "swiftui-pro",
+      "sha256": "663de2d157dc299b6b746ae5f352520174535171f16f60afebe5f5dbb2c4fd98",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No prompt injection, secret collection, exfiltration, installation, destructive action, persistence, or explicit execution authority is present. However, several technical claims are overly absolute: task disappearance requests cooperative cancellation rather than guaranteeing cancellation, extracting subviews is not inherently a performance improvement, and the state-wrapper guidance omits deployment-version and observation-model constraints. These accuracy issues require correction before static candidacy.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    },
+    {
+      "name": "tailwind-pro",
+      "sha256": "63b1a5abfc1a72c78cc3e08dd6d551c38c8b4605b9254424a206c2fd80104694",
+      "status": "HOLD_ACCURACY",
+      "review_note": "No injection, exfiltration, privilege escalation, persistence, destructive action, download, or delegated execution is present. However, the purported TSX component lacks valid strict TypeScript typing and omits a safe default button type, which can cause unintended form submission. Several categorical Tailwind claims are also presented as rules despite being context-dependent heuristics.",
+      "scope": "publisher_rhodiz_fast_third_pass_static"
+    }
+  ],
+  "pending_candidates": [],
+  "dispositions": {
+    "REVIEWED_STATIC_CANDIDATE": 24,
+    "HOLD_DEPENDENCY": 83,
+    "HOLD_REDUNDANT": 7,
+    "HOLD_ACCURACY": 178,
+    "HOLD_PRIVACY_FIX": 194,
+    "HOLD_SAFETY_FIX": 144,
+    "HOLD_ARTIFACT": 3,
+    "REJECT_AS_IS": 10
+  },
+  "scope": "Source-bound static model recommendations; second pass is same model in separate session, publisher full-entrypoint review for recorded concordant subset; remote third pass uses RHODIZ-Fast in a separate session, not independent model families; other candidates remain excluded. No production certification."
+}

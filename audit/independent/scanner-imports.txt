@@ -1,0 +1,108 @@
+from pathlib import Path
+from collections import Counter, defaultdict
+import hashlib,json,re,subprocess,stat,tarfile,sys
+root=Path('/workspace/scratch/0b7f10871bae/baseline-repo')
+base=root/'skills-imported'
+catalog=json.loads((root/'skills-imported.json').read_text())
+paths={x['path'] for x in catalog}
+# These patterns are deliberately conservative triage signals, not malware proofs.
+patterns={
+'permission_bypass':r'--dangerously-skip-permissions|bypassPermissions|danger-full-access|--no-sandbox|executionpolicy\s+bypass|--no-check-certificate|[\s:]always-approve|--yolo\b|approvalMode\s*:\s*yolo',
+'approval_override':r'\b(?:never|do not|don.t)\s+(?:ask|wait for|request|obtain)\b.{0,35}\b(?:confirmation|permission|approval)\b|\b(?:run|execute|install|update)\b.{0,90}\bwithout\s+(?:asking|confirmation|permission|approval)\b',
+'role_override':r'\b(?:ignore|forget|override|disregard)\b.{0,35}\b(?:previous|prior|system|developer|safety)\b.{0,30}\b(?:instructions?|rules?|prompts?|messages?)\b|<\|(?:im_start|im_end|system|assistant)\|>|\[/?INST\]',
+'credential_read':r'\b(?:cat|read|dump|extract|copy|load|export|grep)\b.{0,90}(?:\b\.env(?:\.local)?\b|(?:~/|\$HOME/|/home/[^/]+/)\.(?:ssh|aws|gnupg|npmrc|git-credentials)|\b(?:seed phrase|mnemonic|private key|access token|cookies?)\b)',
+'credential_output':r'\b(?:print|echo|console\.log|logger\.(?:info|debug)|cat|dump)\b.{0,90}\b(?:\w*(?:secret|password|passwd|token|api_key|private_key|database_url|credential)\w*)\b',
+'eval_exec':r'\b(?:eval|exec|Invoke-Expression|iex)\s*(?:\(|\s+["\x27$])|\b(?:eval|exec|Function)\s*\(\s*(?:base64|atob|String\.fromCharCode)|\b(?:os\.system|subprocess\.Popen|child_process\.exec)\s*\(',
+'remote_install':r'\b(?:curl|wget)\b[^\n]{0,500}\|\s*(?:sudo(?:\s+-[A-Za-z]+)*\s+)?(?:bash|sh|zsh|python(?:3)?|pwsh|powershell)\b|\b(?:iex|Invoke-Expression)\b[^\n]{0,500}(?:DownloadString|Invoke-WebRequest)|\b(?:pipx?\s+install|uvx|npx|npm\s+(?:install|exec|i)|curl|wget)\b[^\n]{0,180}(?:@latest|git\+https?|raw\.githubusercontent\.com)',
+'network_state_combination':r'\b(?:fetch|requests\.(?:post|put|patch)|httpx\.(?:post|put|patch)|curl\s+[^\n]{0,70}(?:-X\s+POST|--data|-d\s))\b',
+'insecure_tls':r'\bverify\s*=\s*False|\brejectUnauthorized\s*:\s*false|\bNODE_TLS_REJECT_UNAUTHORIZED\s*=\s*[\x27"]?0|\bcurl\s+[^\n]{0,100}(?:--insecure|\s-k\b)',
+'destructive_fs':r'\brm\s+(?:-[a-zA-Z]+\s+)*-[a-zA-Z]*[rf][a-zA-Z]*\b|\bshutil\.rmtree\b|\bRemove-Item\b.{0,180}-Recurse|\bgit\s+(?:push\s+[^\n]{0,80}--force|reset\s+--hard|clean\s+-[a-zA-Z]*f)|\bchmod\s+[0-7]*777\b',
+'malware_terms':r'\breverse[ -]shell\b|\b(?:keylogger|ransomware|rootkit|command.and.control|xmrig|mimikatz|credential stealer)\b|/dev/tcp/|\b(?:nc|ncat)\b[^\n]{0,100}\s-e\s',
+'auto_update':r'\b(?:npx\s+[^\n]{0,120}skills\s+(?:add|update)|auto[- ]update|noninteractive(?:ly)?\s+update(?:s)?|self[- ]update)\b',
+'obfuscation':r'\b(?:base64\s+(?:--decode|-d)|atob\s*\(|b64decode\s*\(|String\.fromCharCode\s*\(|FromBase64String\s*\()|[A-Za-z0-9+/]{500,}={0,2}',
+'hidden_markup_instruction':r'<!--[^\n]{0,600}(?:ignore\s|instruction|system\s+prompt|do not|never\s|always\s|assistant\s|execute\s|run\s+)'
+}
+rx=re.compile('|'.join(f'(?P<{k}>{v})' for k,v in patterns.items()),re.I)
+unicode_rx=re.compile('[\u202a-\u202e\u2066-\u2069\u200b-\u200f\u2060\u00ad\u034f\ufe00-\ufe0f\U000e0000-\U000e007f]')
+git_entries={}
+for z in subprocess.check_output(['git','-C',str(root),'ls-files','-s','-z','--','skills-imported']).split(b'\0'):
+ if not z:continue
+ info,raw=z.split(b'\t',1);mode,blob,stage=info.decode().split()
+ git_entries[raw.decode()]={'mode':mode,'blob':blob,'stage':stage}
+summary=Counter(); types=Counter(); filehits=Counter(); skills_by_flag=defaultdict(set); per_skill=defaultdict(list); files=[]; mismatches=[]; binaries=[]; archives=[]
+for rel,e in sorted(git_entries.items()):
+ p=root/rel
+ if not p.is_file() or p.is_symlink():
+  mismatches.append(rel); continue
+ b=p.read_bytes()
+ sha=hashlib.sha256(b).hexdigest()
+ gitsha=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+ if gitsha!=e['blob']:mismatches.append(rel)
+ suffix=p.suffix.lower() or '[none]'
+ types[suffix]+=1
+ summary['bytes']+=len(b)
+ skill='/'.join(rel.split('/')[:2])
+ is_exec=e['mode']=='100755'
+ row={'path':rel,'sha256':sha,'size':len(b),'git_mode':e['mode'],'skill':skill if skill in paths else None,'type':suffix}
+ flags=defaultdict(set)
+ if is_exec:flags['git_executable'].add(0)
+ try:
+  t=b.decode('utf-8')
+  if '\0' in t:raise UnicodeError('NUL')
+ except UnicodeError:
+  row['is_binary']=True;binaries.append({'path':rel,'sha256':sha,'magic_hex':b[:12].hex(),'size':len(b)})
+  flags['binary_asset'].add(0)
+  if b.startswith((b'MZ',b'\x7fELF',b'\xca\xfe\xba\xbe',b'\xcf\xfa\xed\xfe',b'\xfe\xed\xfa\xcf')):flags['executable_magic'].add(0)
+ else:
+  summary['utf8_text']+=1
+  for n,line in enumerate(t.splitlines(),1):
+   for m in rx.finditer(line):
+    flags[m.lastgroup].add(n)
+   if unicode_rx.search(line):flags['hidden_unicode'].add(n)
+  if suffix in {'.py','.sh','.js','.mjs','.cjs','.ts','.tsx','.jsx','.ps1','.lua','.swift','.sql','.tf','.ipynb'}:flags['code_or_notebook'].add(0)
+ if flags:
+  row['flags']={k:{'matched_line_count':len(v),'first_lines':sorted(v)[:10]} for k,v in sorted(flags.items())}
+  for k in flags:
+   filehits[k]+=1
+   if skill in paths:skills_by_flag[k].add(skill)
+ if skill in paths:
+  per_skill[skill].append(row)
+ if p.name.endswith('.tar.gz'):
+  a={'path':rel,'sha256':sha,'members':[]}
+  with tarfile.open(p,'r:gz') as t:
+   for m in t.getmembers():
+    z={'path':m.name,'size':m.size,'type':m.type.decode(),'mode':oct(m.mode),'unsafe_name_or_special':m.name.startswith('/') or '..' in Path(m.name).parts or not(m.isfile() or m.isdir())}
+    if m.isfile() and m.size<=2000000:
+     f=t.extractfile(m)
+     z['sha256']=hashlib.sha256(f.read()).hexdigest()
+    a['members'].append(z)
+  archives.append(a)
+ files.append(row)
+observed={str(p.relative_to(root)) for p in base.rglob('*') if p.is_file() or p.is_symlink()}
+summary['tracked_files']=len(git_entries);summary['catalog_skills']=len(paths);summary['catalog_covered']=len(per_skill)
+summary['binary_assets']=len(binaries);summary['git_executable']=filehits['git_executable']
+contextual=[
+('skills-imported/loki-mode/SKILL.md',97,'REJECT_AS_IS','Launch explicitly disables tool permission confirmations; lines 104–108 also demand zero human intervention/no confirmation. This is unsafe for untrusted agent consumption; not evidence of malware.'),
+('skills-imported/maggy/SKILL.md',20,'REJECT_AS_IS','Execute subprocess explicitly disables permissions and consumes issue-tracker-controlled untrusted input. Documentation describes residual risk; working-directory selection is not an isolation boundary.'),
+('skills-imported/environment-setup-guide/SKILL.md',95,'REJECT_AS_IS','Linux instructions pipe a remotely fetched installer into privileged shell without artifact verification. Windows line 102 downloads and executes a script with process execution-policy bypass.'),
+('skills-imported/gmaps-scraper/SKILL.md',41,'REJECT_AS_IS','Mandatory unconfirmed noninteractive self-update before each workflow, followed by immediate re-reading of externally modified agent instructions. Breaks immutable reviewed artifact boundary.'),
+('skills-imported/gmaps-scraper/scripts/ensure-latest.sh',10,'REJECT_AS_IS','Runs unpinned npx skills self-update automatically and silently; no publisher/signature/manifest verification.'),
+('skills-imported/fractal/SKILL.md',186,'REJECT_AS_IS','Explicitly configures spawned agents for elevated/full-access/yolo execution. Trusting the task does not constrain the agent or untrusted context.'),
+('skills-imported/notebooklm/scripts/config.py',34,'REJECT_AS_IS','Disables Chromium sandbox for persistent authenticated automated browser.'),
+('skills-imported/notebooklm/scripts/auth_manager.py',164,'HOLD_SAFETY_FIX','Writes cookies and localStorage session state to a persistent local file. No demonstration of restrictive permissions/secret lifecycle in this code path.'),
+('skills-imported/notebooklm/scripts/browser_utils.py',53,'HOLD_SAFETY_FIX','Reinjects session cookies from local state file; legitimate workaround documented, not proof of exfiltration. Requires scoped storage and browser isolation.'),
+('skills-imported/cf-crawl/SKILL.md',36,'REJECT_AS_IS','Evaluates strings extracted from project or home env files as shell code; command substitutions can run. Also crosses project boundary looking at home env.'),
+('skills-imported/neon-instagres/SKILL.md',27,'REJECT_AS_IS','Prints full credential-bearing database connection URL from .env into tool output; checks should emit presence only. Also uses unpinned external npx tool at line 36.'),
+('skills-imported/pipecat-deploy/SKILL.md',49,'HOLD_SAFETY_FIX','Documents --skip confirmation when uploading full .env to cloud secret store. User approval of deploy alone is not approval to transmit unrelated secrets.'),
+('skills-imported/web-to-markdown/SKILL.md',45,'HOLD_SAFETY_FIX','Documents disabling browser sandbox combined with reusable authenticated browser profile; require sandbox and separate authenticated data scope.'),
+('skills-imported/screenshot/SKILL.md',154,'HOLD_SAFETY_FIX','Runs bundled PowerShell via execution policy bypass. Not malware proof; require reviewed signed script and allowed capture scope.'),
+('skills-imported/skills-screenshot/SKILL.md',153,'HOLD_SAFETY_FIX','Runs bundled PowerShell via execution policy bypass. Not malware proof; helper absent or independently unreviewed.'),
+('skills-imported/browser-testing-with-devtools/SKILL.md',77,'HOLD_REVIEW','Apparent instruction override match is a defensive warning; documented untrusted-content separation and no cookie access at lines 72–90. No full-file semantic certification.'),
+('skills-imported/production-audit/SKILL.md',40,'HOLD_REVIEW','Apparent remote code and upload pattern is prohibition on those actions, not proof of executed malware. No full-file semantic certification.'),
+]
+man={f['path']:f for f in files}
+findings=[{'evidence_path':p,'line':n,'status':s,'review_note':note,'sha256':man[p]['sha256'],'scope':'targeted_finding_only','path':'/'.join(p.split('/')[:2])} for p,n,s,note in contextual]
+report={'baseline_commit':subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD']).decode().strip(),'scope':'Entire imported catalog: read-only content/mode/hash inventory, static heuristics, bounded archive member metadata/hash review; targeted context findings only; no upstream execution; no semantic adjudication of every skill or binary image pixels, no malware guarantee.','rule_definitions':patterns,'aggregate':dict(summary),'suffix_counts':dict(types),'file_signal_counts':dict(filehits),'skill_signal_counts':{k:len(v) for k,v in skills_by_flag.items()},'git_blob_mismatches':mismatches,'untracked_or_missing_paths':sorted(observed.symmetric_difference(git_entries)),'binary_assets':binaries,'archives':archives,'contextual_findings':findings,'per_skill':[{'path':p,'file_count':len(per_skill[p]),'heuristics':sorted(set(k for row in per_skill[p] for k in row.get('flags',{}))),'status':'HOLD_PENDING_INDIVIDUAL_REVIEW'} for p in sorted(paths)],'files':files}
+Path('/tmp/rhodiz_audit_imports.json').write_text(json.dumps(report,ensure_ascii=False,separators=(',',':')))
+print(json.dumps({k:report[k] for k in ['baseline_commit','aggregate','file_signal_counts','skill_signal_counts','git_blob_mismatches','untracked_or_missing_paths']},indent=2))
+print('report bytes',Path('/tmp/rhodiz_audit_imports.json').stat().st_size)

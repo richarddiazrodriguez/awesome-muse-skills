@@ -1,0 +1,55 @@
+{
+  "baseline": "e879b5fdf396ac9ed5d5955d14970ac549b35d64",
+  "scope": "125 original full reads and imported metadata/dependency inventory; normalized JSON evidence, source report raw hashes retained for identity, not raw byte reconstruction",
+  "shards": [
+    "phase5-00.json",
+    "phase5-01.json",
+    "phase5-02.json",
+    "phase5-03.json",
+    "phase5-04.json",
+    "phase5-05.json",
+    "phase5-06.json",
+    "phase5-07.json",
+    "phase5-08.json",
+    "phase5-09.json",
+    "phase5-10.json",
+    "phase5-11.json",
+    "phase5-12.json",
+    "phase5-13.json",
+    "phase5-14.json"
+  ],
+  "reviewers": [
+    {
+      "reviewer": "A",
+      "raw_report_sha256": "e0784dc5a327d4c89bda687d073f81efe2a8ba5df6ea722ce6cf2429033e0b4a",
+      "full_review_count": 50
+    },
+    {
+      "reviewer": "B",
+      "raw_report_sha256": "e51c7ebc0ca184cc6d02b1b185c3902a67f94be822d6220540e63f870e4c8f48",
+      "full_review_count": 25
+    },
+    {
+      "reviewer": "C",
+      "raw_report_sha256": "5c8c2a3658bc3c3f36fdee9ddb082b7f73fb5d60591bc7c698e822dcbabb524d",
+      "full_review_count": 50
+    }
+  ],
+  "publisher_adjustments": [
+    {
+      "name": "changelog-pro",
+      "reason": "Full text documentation and changelog drafting workflow, human curated release notes; actual public publishing or messages only after separate permission and secret review. Publisher gate refused exact source metadata or text: disallowed invisible/control character U+FE0F"
+    }
+  ],
+  "counts": {
+    "HOLD_DEPENDENCY": 9,
+    "HOLD_SAFETY_FIX": 32,
+    "REVIEWED_STATIC_CANDIDATE": 45,
+    "HOLD_ARTIFACT": 1,
+    "HOLD_REDUNDANT": 1,
+    "HOLD_ACCURACY": 4,
+    "HOLD_PRIVACY_FIX": 13,
+    "HOLD_REVIEW": 19,
+    "REJECT_AS_IS": 1
+  }
+}

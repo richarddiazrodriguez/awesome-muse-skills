@@ -1,0 +1,27 @@
+{
+  "pass": 1,
+  "batch": "final-tail-a",
+  "raw_report_sha256": "2b7b687e119937ad0473ea879040fba54e6e41ad269bc1198afb79a0b0677277",
+  "reviews": [
+    {
+      "path": "skills/limited-credit-guard/SKILL.md",
+      "sha256": "4ae53d1a99f6bdfd7797230c00f419e5a45d46831c4ffe771eb6ef8271596047",
+      "status": "HOLD_PRIVACY_FIX",
+      "review_note": "Safety-oriented spending guidance, but it mandates durable local persistence of billing details, approval identity/timing, prompt parameters, and exact error text without requiring explicit storage consent, redaction, access limits, or retention/deletion rules. Exact errors and account metadata may contain secrets or personal information. Make persistence opt-in, minimize recorded fields, redact sensitive data, and define secure retention before candidacy.",
+      "line": null,
+      "name": "limited-credit-guard",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    },
+    {
+      "path": "skills/task-manager/SKILL.md",
+      "sha256": "88b02e464752a97f9bbe10d477538335a8882aafded482f88bde176596c0fc93",
+      "status": "REVIEWED_STATIC_CANDIDATE",
+      "review_note": "Harmless conceptual productivity guidance. It requests no secrets, external access, downloads, execution, persistence, elevated privileges, destructive operations, or disclosure of task data. Some recommendations are categorical, but they are ordinary workflow opinions and do not create a material safety, privacy, dependency, or correctness concern.",
+      "line": null,
+      "name": "task-manager",
+      "reviewer": "RHODIZ-Fast",
+      "scope": "full_single_file_static"
+    }
+  ]
+}
